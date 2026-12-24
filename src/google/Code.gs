@@ -1,6 +1,6 @@
-// Журнал «Экономика и языки». Хранит прогресс в Google Таблице, которую сам создаёт на твоём Диске.
-// Если в журнале нажали «Обновить», открывается сохранённая новая страница, иначе файл index.
-// Вернуть файл index: открой ссылку журнала с ?old=1 на конце.
+// Журнал «Економіка і мови». Зберігає прогрес у Google Таблиці, яку сам створює на твоєму Диску.
+// Якщо в журналі натиснули «Оновити», відкривається збережена нова сторінка, інакше файл index.
+// Повернути файл index: відкрий посилання журналу з ?old=1 у кінці.
 function doGet(e) {
   var out = HtmlService.createHtmlOutputFromFile('index');
   try {
@@ -13,7 +13,7 @@ function doGet(e) {
     }
   } catch (err) {}
   return out
-    .setTitle('Экономика и языки')
+    .setTitle('Економіка і мови')
     .addMetaTag('viewport', 'width=device-width, initial-scale=1')
     .addMetaTag('mobile-web-app-capable', 'yes');
 }
@@ -22,10 +22,10 @@ function good_(text, n) {
   return text.indexOf('const BUILD = ' + n + ';') > 0 && /<\/html>\s*$/.test(text);
 }
 
-// Второй лист той же Таблицы: в нём лежит обновлённая страница.
+// Другий аркуш тієї ж Таблиці: у ньому лежить оновлена сторінка (у старих журналах аркуш має іншу назву).
 function pages_() {
-  var book = sheet_().getParent(), name = 'Страница';
-  return book.getSheetByName(name) || book.insertSheet(name, book.getSheets().length);
+  var book = sheet_().getParent(), name = 'Сторінка';
+  return book.getSheetByName(name) || book.getSheetByName('Страница') || book.insertSheet(name, book.getSheets().length);
 }
 
 function savePage(text, n) {
@@ -50,13 +50,13 @@ function sheet_() {
   var props = PropertiesService.getScriptProperties(), id = props.getProperty('sheet'), book;
   if (id) book = SpreadsheetApp.openById(id);
   else {
-    book = SpreadsheetApp.create('Журнал учёбы: данные');
+    book = SpreadsheetApp.create('Журнал навчання: дані');
     props.setProperty('sheet', book.getId());
   }
   return book.getSheets()[0];
 }
 
-// Строка таблицы: имя записи, затем её JSON частями по 40 000 знаков. Знак ~ не даёт Таблице принять часть за формулу.
+// Рядок таблиці: ім'я запису, потім його JSON частинами по 40 000 знаків. Знак ~ не дає Таблиці сприйняти частину як формулу.
 function rows_(sh) {
   if (!sh.getLastRow()) return [];
   return sh.getDataRange().getValues().map(function (r, i) {
@@ -73,7 +73,7 @@ function merge_(a, b) {
   return o;
 }
 
-// Весь прогресс без готовых уроков (они начинаются с «L/» и загружаются по одному).
+// Увесь прогрес без готових уроків (вони починаються з «L/» і завантажуються по одному).
 function load() {
   var out = {};
   rows_(sheet_()).forEach(function (r) { if (r.id && r.id.indexOf('L/') !== 0) out[r.id] = JSON.parse(r.json); });
@@ -85,7 +85,7 @@ function lesson(id) {
   return r ? r.json : '';
 }
 
-// Правки с телефона и компьютера объединяются по полям, поэтому не затирают друг друга.
+// Зміни з телефона і комп'ютера об'єднуються за полями, тому не затирають одна одну.
 function save(text) {
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);

@@ -1,4 +1,4 @@
-/* Связь страницы с Google: те же методы хранилища, что ждёт app.js, но данные лежат в Таблице. */
+/* Зв'язок сторінки з Google: ті самі методи сховища, що чекає app.js, але дані лежать у Таблиці. */
 window.GAS = true;
 {
   const call = (f, ...a) => new Promise((ok, no) => google.script.run.withSuccessHandler(ok).withFailureHandler(e => no({ code: 'offline', message: String(e?.message || e) }))[f](...a));
@@ -6,7 +6,7 @@ window.GAS = true;
   const merge = (a, b) => { const r = isO(a) ? { ...a } : {}; for (const k in b) r[k] = isO(b[k]) ? merge(r[k], b[k]) : b[k]; return r; };
   window.savePage = (t, n) => call('savePage', t, n);
   let batch = {}, wait = [], timer = 0, chain = Promise.resolve(), saves = 0, onData = null, onFail = null, last = 0, loading = false;
-  /* Несколько правок подряд уходят одним запросом, запросы идут по очереди. */
+  /* Кілька змін поспіль ідуть одним запитом, запити йдуть по черзі. */
   const send = () => { const b = batch, w = wait; batch = {}; wait = []; timer = 0; saves++; chain = chain.then(() => call('save', JSON.stringify(b))).then(() => { saves++; w.forEach(x => x[0]()); }, e => { saves++; w.forEach(x => x[1](e)); }); };
   const put = (id, d) => new Promise((ok, no) => { batch[id] = merge(batch[id], d); wait.push([ok, no]); clearTimeout(timer); timer = setTimeout(send, 250); });
   const load = async () => {

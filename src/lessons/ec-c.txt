@@ -1,37 +1,37 @@
 @ec15
-G: Объясняешь, как деньги вкладчика доходят до фирмы и кто следит за порядком.
-P: What the financial system does (фінансова система) | Она соединяет тех, у кого лишние деньги (savers, заощаджувачі), с теми, кому они нужны (borrowers, позичальники). Попутно переносит деньги во времени, делит риск и проводит платежи.
-P: Two channels (два канали) | Indirect finance: вкладчик → банк → фирма. Банк берёт риск на себя. Direct finance: фирма сама продаёт акции и облигации инвесторам на рынке.
-P: Commercial banks (комерційні банки) | Банк платит вкладчику меньше, чем берёт с заёмщика. Разница называется interest margin (відсоткова маржа). Банк держит только часть вкладов в виде резервов (reserves), остальное выдаёт в кредит. Поэтому он уязвим, если все придут за деньгами сразу: bank run (банківська паніка).
-P: Markets (ринки) | Primary market (первинний ринок): фирма продаёт новые бумаги и получает деньги, первое размещение акций называется IPO. Secondary market (вторинний ринок): инвесторы торгуют между собой, например на бирже в Варшаве (GPW). Money market: до года. Capital market: дольше года.
-P: Central bank and regulators | Central bank (центральний банк) выпускает деньги, ставит ключевую ставку, следит за инфляцией и помогает банкам при нехватке ликвидности (lender of last resort). В Польше это NBP, в еврозоне ECB. Финансовый надзор в Польше ведёт KNF. Вклады в ЕС защищены до 100 000 евро на человека в одном банке.
-E: Deposits 1000 at 2%, loans 900 at 6% | Доход 54, расход 20, чистый процентный доход 34. Из него банк платит зарплаты и покрывает невозвраты.
-E: You buy a share on the exchange from another investor | Это вторичный рынок. Фирма денег не получает, но цена акции влияет на её будущие размещения.
-T: Which channel is a mortgage from a bank? | Indirect finance: между вкладчиком и заёмщиком стоит банк.
-T: What does liquidity mean? | Ліквідність: насколько быстро и без потерь можно превратить актив в деньги. Наличные ликвидны, квартира нет.
-T: Why does a deposit guarantee reduce bank runs? | Вкладчик не боится потерять деньги и не бежит в банк первым.
-T: What happens to loans when the central bank raises its rate? | Кредиты дорожают, люди и фирмы берут меньше, спрос и инфляция слабеют.
+G: You explain how a saver's money reaches a firm and who keeps the system in order.
+P: What the financial system does (фінансова система) | It connects people who have spare money (savers, заощаджувачі) with people who need it (borrowers, позичальники). It also moves money through time, shares risk and carries out payments.
+P: Two channels (два канали) | Indirect finance: saver → bank → firm. The bank takes the risk. Direct finance: the firm itself sells shares and bonds to investors in the market.
+P: Commercial banks (комерційні банки) | A bank pays savers less than it charges borrowers. The difference is called the interest margin (відсоткова маржа). The bank keeps only part of the deposits as reserves (резерви) and lends out the rest. So it is vulnerable if everyone comes for their money at once: a bank run (банківська паніка).
+P: Markets (ринки) | Primary market (первинний ринок): a firm sells new securities and gets the money; the first sale of shares is called an IPO. Secondary market (вторинний ринок): investors trade with each other, for example on the Warsaw Stock Exchange (GPW). Money market: up to one year. Capital market: longer than one year.
+P: Central bank and regulators | The central bank (центральний банк) issues money, sets the key interest rate, watches inflation and helps banks that run short of liquidity (lender of last resort, кредитор останньої інстанції). In Poland it is NBP, in the euro area the ECB. KNF supervises the financial sector in Poland. Deposits in the EU are protected up to 100 000 euros per person in one bank.
+E: Deposits 1000 at 2%, loans 900 at 6% | Income 54, cost 20, net interest income 34. From this the bank pays salaries and covers loans that are not repaid.
+E: You buy a share on the exchange from another investor | This is the secondary market. The firm gets no money, but the share price affects its future share issues.
+T: Which channel is a mortgage from a bank? | Indirect finance: the bank stands between the saver and the borrower.
+T: What does liquidity mean? | Liquidity (ліквідність) is how quickly and without loss an asset can be turned into money. Cash is liquid, a flat is not.
+T: Why does a deposit guarantee reduce bank runs? | Savers are not afraid of losing their money, so they do not rush to be first at the bank.
+T: What happens to loans when the central bank raises its rate? | Loans become more expensive, people and firms borrow less, demand and inflation weaken.
 S: A bank has deposits of 500 at 3% and loans of 400 at 8%. Find net interest income. | 32 - 15 = 17.
 S: Required reserves are 10%, deposits are 2000. How much can the bank lend at most? | 1800.
-S: A firm needs 10 million. Give one advantage of bonds and one of a bank loan. | Облигации: можно взять у многих инвесторов, часто дешевле для крупной фирмы. Банк: быстрее, условия можно пересмотреть.
-S: You have 130 000 EUR in one EU bank. How much is protected and what can you do? | 100 000. Разделить деньги между двумя банками.
-S: Put in the correct market: an IPO, a 3-month treasury bill, trading old shares. | Первичный, денежный, вторичный.
-W: Нарисуй схему пути 1000 EUR вкладчика до фирмы двумя каналами. Подпиши, кто сколько зарабатывает и кто берёт риск. | Банк: вкладчик 2%, банк маржа, фирма платит 6%, риск у банка. Рынок: инвестор получает доход напрямую и сам несёт риск.
-M: Думать, что банк хранит все вклады в сейфе. Большая часть выдана в кредит.
-M: Считать, что фирма получает деньги при каждой сделке на бирже. Только при размещении.
+S: A firm needs 10 million. Give one advantage of bonds and one of a bank loan. | Bonds: you can borrow from many investors, and for a large firm it is often cheaper. Bank loan: it is faster, and the terms can be renegotiated.
+S: You have 130 000 EUR in one EU bank. How much is protected and what can you do? | 100 000. Split the money between two banks.
+S: Put in the correct market: an IPO, a 3-month treasury bill, trading old shares. | Primary, money, secondary.
+W: Draw a diagram of how 1000 EUR travels from a saver to a firm through the two channels. Show who earns how much and who takes the risk. | Bank: the saver gets 2%, the bank keeps the margin, the firm pays 6%, the bank carries the risk. Market: the investor receives the income directly and carries the risk.
+M: Thinking that a bank keeps all deposits in a safe. Most of them have been lent out.
+M: Thinking that a firm gets money from every trade on the exchange. It gets money only when it issues shares.
 C: saver = заощаджувач; borrower = позичальник; financial intermediary = фінансовий посередник; stock exchange = фондова біржа; reserves = резерви; deposit = депозит; liquidity = ліквідність; regulator = регулятор
 K: 900*.06-1000*.02==34 and 400*.08-500*.03==17 and 2000*.9==1800
 @ec16
-G: Переносишь деньги во времени: считаешь будущую и теперішню вартість одной суммы и серии платежей.
-P: Why money has time value (вартість грошей у часі) | Сто евро сегодня дороже ста евро через год: их можно вложить, цены растут, а будущее не гарантировано. Поэтому суммы из разных лет нельзя просто сложить, сначала приведи их к одной дате.
-P: Future value (майбутня вартість) | Simple interest (прості відсотки): FV = PV · (1 + r · t). Compound interest (складні відсотки): FV = PV · (1 + r)^t, проценты начисляются и на проценты. При начислении m раз в год: FV = PV · (1 + r/m)^(m·t).
-P: Present value (теперішня вартість) | PV = FV / (1 + r)^t. Это discounting (дисконтування). Чем выше ставка и дальше срок, тем меньше сегодняшняя ценность.
-P: Annuity (ануїтет) | Одинаковые платежи C в конце каждого периода. PV = C · (1 - (1 + r)^(-n)) / r. Бесконечный ряд (perpetuity, довічна рента): PV = C / r. Так считают платежи по кредиту.
-P: How to solve any task | 1. Нарисуй ось времени. 2. Отметь суммы и даты. 3. Подбери ставку под период: месячные платежи, месячная ставка. 4. Реши, двигаешь вперёд (умножай) или назад (дели). В Excel: =FV(rate; nper; pmt; pv) и =PV(rate; nper; pmt; fv), знак минус означает, что деньги уходят от тебя.
-E: 1000 EUR for 3 years at 5%, simple and compound | Простые: 1150. Сложные: 1000 · 1.157625 ≈ 1157.63.
+G: You move money through time: you calculate the future and present value of a single amount and of a series of payments.
+P: Why money has time value (вартість грошей у часі) | One hundred euros today is worth more than one hundred euros in a year: you can invest it, prices rise, and the future is not certain. So you cannot simply add up amounts from different years; first bring them to the same date.
+P: Future value (майбутня вартість) | Simple interest (прості відсотки): FV = PV · (1 + r · t). Compound interest (складні відсотки): FV = PV · (1 + r)^t, where you earn interest on interest as well. With compounding m times a year: FV = PV · (1 + r/m)^(m·t).
+P: Present value (теперішня вартість) | PV = FV / (1 + r)^t. This is called discounting (дисконтування). The higher the rate and the longer the time, the smaller the value today.
+P: Annuity (ануїтет) | Equal payments C at the end of each period. PV = C · (1 - (1 + r)^(-n)) / r. An endless series (perpetuity, довічна рента): PV = C / r. Loan payments are calculated this way.
+P: How to solve any task | 1. Draw a time line. 2. Mark the amounts and dates. 3. Match the rate to the period: monthly payments need a monthly rate. 4. Decide whether you move forward (multiply) or back (divide). In Excel: =FV(rate; nper; pmt; pv) and =PV(rate; nper; pmt; fv); a minus sign means that money leaves you.
+E: 1000 EUR for 3 years at 5%, simple and compound | Simple: 1150. Compound: 1000 · 1.157625 ≈ 1157.63.
 E: You will receive 2000 EUR in 4 years, r = 6% | 2000 / 1.06^4 ≈ 1584.19.
 E: 500 EUR at the end of each year for 5 years, r = 4% | 500 · (1 - 1.04^(-5)) / 0.04 ≈ 2225.91.
-T: What is better at r = 5%: 1000 now or 1040 in a year? | 1040 / 1.05 ≈ 990.48. Лучше 1000 сейчас.
+T: What is better at r = 5%: 1000 now or 1040 in a year? | 1040 / 1.05 ≈ 990.48. It is better to take 1000 now.
 T: FV of 800 EUR in 2 years at 10% compound. | 800 · 1.21 = 968.
 T: PV of 1210 EUR in 2 years at 10%. | 1000.
 T: A perpetuity pays 60 a year, r = 5%. Find the PV. | 60 / 0.05 = 1200.
@@ -39,278 +39,278 @@ S: 3000 EUR at 6% for 2 years, monthly compounding. | 3000 · 1.005^24 ≈ 3381.
 S: You want 10 000 EUR in 5 years at 4%. How much to deposit now? | 10 000 / 1.04^5 ≈ 8219.27.
 S: You save 1200 EUR at the end of each year for 4 years at 5%. Find the final amount. | 1200 · (1.05^4 - 1) / 0.05 ≈ 5172.15.
 S: A loan of 5000 EUR for 3 years at 8%, equal yearly payments. Find the payment. | 5000 · 0.08 / (1 - 1.08^(-3)) ≈ 1940.17.
-S: At what rate does 1000 become 1331 in 3 years? | 1.331^(1/3) = 1.1, ставка 10%.
-W: Реши в Excel: FV 2500 за 6 лет под 3%; PV 7000 через 5 лет под 5%; платёж по кредиту 12 000 на 4 года под 7%. | ≈ 2985.13; ≈ 5484.68; ≈ 3542.74. Формулы: =2500*1.03^6, =7000/1.05^5, =PMT(7%;4;-12000).
-M: Складывать суммы из разных лет без приведения к одной дате.
-M: Брать годовую ставку с месячными периодами. Раздели ставку на 12 и умножь годы на 12.
-M: Путать PV и FV. В прошлое деньги уменьшаются, в будущее растут (при положительной ставке).
+S: At what rate does 1000 become 1331 in 3 years? | 1.331^(1/3) = 1.1, so the rate is 10%.
+W: Solve in Excel: FV of 2500 after 6 years at 3%; PV of 7000 due in 5 years at 5%; the payment on a loan of 12 000 for 4 years at 7%. | ≈ 2985.13; ≈ 5484.68; ≈ 3542.74. Formulas: =2500*1.03^6, =7000/1.05^5, =PMT(7%;4;-12000).
+M: Adding amounts from different years without bringing them to one date.
+M: Using a yearly rate with monthly periods. Divide the rate by 12 and multiply the years by 12.
+M: Mixing up PV and FV. Going back in time money gets smaller, going forward it grows (if the rate is positive).
 C: time value of money = вартість грошей у часі; present value = теперішня вартість; future value = майбутня вартість; discount rate = ставка дисконтування; annuity = ануїтет; perpetuity = довічна рента; simple interest = прості відсотки; instalment = внесок за кредитом
 K: round(2000/1.06**4,2)==1584.19 and round(500*(1-1.04**-5)/.04,2)==2225.91 and round(1040/1.05,2)==990.48 and round(3000*1.005**24,2)==3381.48
 K: round(10000/1.04**5,2)==8219.27 and round(1200*(1.05**4-1)/.05,2)==5172.15 and round(5000*.08/(1-1.08**-3),2)==1940.17
 K: round(2500*1.03**6,2)==2985.13 and round(7000/1.05**5,2)==5484.68 and round(12000*.07/(1-1.07**-4),2)==3542.74
 @ec17
-G: Оцениваешь облигацию и акцию и понимаешь, почему цена облигации падает при росте ставок.
-P: Bond (облігація) | Bond is a loan divided into tradable parts. Face value (номінал): сумма, которую вернут. Coupon (купон): регулярный процент. Maturity (строк погашення): дата возврата. Инвестор это кредитор, а не владелец.
-P: Bond price | Цена = PV всех купонов + PV номинала. Если рыночная ставка равна купонной, цена равна номиналу. Ставка выше, цена ниже номинала (discount). Ставка ниже, цена выше (premium). Правило: rates up, bond prices down.
-P: Yield (дохідність) | Current yield = годовой купон / цена. Yield to maturity (YTM, дохідність до погашення) это ставка, при которой PV платежей равна цене. Она учитывает и купоны, и разницу с номиналом.
-P: Share (акція) | Share is a part of ownership. Владелец получает дивиденды (dividends), если их объявят, и рост цены. При банкротстве платят сначала кредиторам, акционерам в последнюю очередь, поэтому риск и ожидаемая доходность выше.
-P: Stock valuation (оцінка акцій) | Если дивиденд растёт на g в год: P = D1 / (r - g), где D1 дивиденд следующего года, r требуемая доходность. Работает только при r > g. Ещё показатель P/E = цена / прибыль на акцию (EPS): сколько платят за евро прибыли.
-E: Face 1000, coupon 5%, 3 years, market rate 6% | 50/1.06 + 50/1.06^2 + 1050/1.06^3 ≈ 973.27. Ниже номинала, потому что рынок даёт больше.
+G: You value a bond and a share and understand why bond prices fall when interest rates rise.
+P: Bond (облігація) | A bond is a loan divided into tradable parts. Face value (номінал): the amount that will be paid back. Coupon (купон): the regular interest payment. Maturity (строк погашення): the date of repayment. The investor is a lender, not an owner.
+P: Bond price | Price = PV of all coupons + PV of the face value. If the market rate equals the coupon rate, the price equals the face value. If the market rate is higher, the price is below face value (discount). If it is lower, the price is above face value (premium). The rule: rates up, bond prices down.
+P: Yield (дохідність) | Current yield = yearly coupon / price. Yield to maturity (YTM, дохідність до погашення) is the rate at which the PV of the payments equals the price. It includes both the coupons and the difference from the face value.
+P: Share (акція) | A share is a part of ownership. The owner receives dividends (дивіденди), if they are declared, and gains if the price rises. In a bankruptcy lenders are paid first and shareholders last, so both the risk and the expected return are higher.
+P: Stock valuation (оцінка акцій) | If the dividend grows by g a year: P = D1 / (r - g), where D1 is next year's dividend and r is the required return. It works only when r > g. Another indicator is P/E = price / earnings per share (EPS): how much investors pay for one euro of profit.
+E: Face 1000, coupon 5%, 3 years, market rate 6% | 50/1.06 + 50/1.06^2 + 1050/1.06^3 ≈ 973.27. It is below face value, because the market pays more.
 E: D1 = 3, r = 9%, g = 4% | P = 3 / 0.05 = 60.
-E: Buy a share for 40, dividend 1, sell for 45 | Доходность (1 + 5) / 40 = 15%.
-T: You own a bond of a company. Do you vote at the meeting? | Нет, голосуют акционеры.
-T: Market rates fall. What happens to old bonds with a high coupon? | Дорожают.
+E: Buy a share for 40, dividend 1, sell for 45 | The return is (1 + 5) / 40 = 15%.
+T: You own a bond of a company. Do you vote at the meeting? | No, shareholders vote.
+T: Market rates fall. What happens to old bonds with a high coupon? | They become more expensive.
 T: Share price is 80, EPS is 5. Find P/E. | 16.
 T: Coupon 40, price 800. Find the current yield. | 5%.
 S: Face 1000, coupon 4%, 2 years, market rate 3%. Find the price. | 40/1.03 + 1040/1.03^2 ≈ 1019.13.
 S: Zero-coupon bond, face 1000, 5 years, rate 7%. Find the price. | 1000 / 1.07^5 ≈ 712.99.
 S: The last dividend was 2, it grows by 5%, r = 10%. Find the price. | D1 = 2.10, P = 2.10 / 0.05 = 42.
-S: In the previous problem r rises to 12%. What is the new price? | 2.10 / 0.07 = 30. Небольшое изменение ставки сильно меняет цену.
+S: In the previous problem r rises to 12%. What is the new price? | 2.10 / 0.07 = 30. A small change in the rate changes the price a lot.
 S: Buy a bond for 950, get one coupon of 50, sell for 970. Find the return. | (50 + 20) / 950 ≈ 7.37%.
-W: Оцени одну облигацию и одну акцию. Облигация: номинал 1000, купон 6%, 4 года, ставка 5%. Акция: последний дивиденд 1.50, рост 3%, r = 8%. | Облигация ≈ 1035.46, выше номинала. Акция: 1.545 / 0.05 = 30.90. Объясни каждую цену двумя фразами.
-M: Считать, что купон меняется вместе с рынком. У обычной облигации он фиксирован, меняется цена.
-M: Подставлять последний дивиденд вместо D1. Сначала умножь на (1 + g).
-M: Покупать акцию только из-за низкого P/E. Возможно, рынок ждёт падения прибыли.
+W: Value one bond and one share. Bond: face value 1000, coupon 6%, 4 years, market rate 5%. Share: last dividend 1.50, growth 3%, r = 8%. | The bond is ≈ 1035.46, above face value. The share: 1.545 / 0.05 = 30.90. Explain each price in two sentences.
+M: Thinking that the coupon changes with the market. On an ordinary bond it is fixed; the price changes.
+M: Using the last dividend instead of D1. First multiply it by (1 + g).
+M: Buying a share only because its P/E is low. Perhaps the market expects profit to fall.
 C: bond = облігація; face value = номінал; coupon = купон; maturity = строк погашення; yield to maturity = дохідність до погашення; share = акція; dividend = дивіденд; shareholder = акціонер
 K: round(50/1.06+50/1.06**2+1050/1.06**3,2)==973.27 and round(40/1.03+1040/1.03**2,2)==1019.13 and round(1000/1.07**5,2)==712.99 and round(70/950*100,2)==7.37
 K: round(sum(60/1.05**t for t in range(1,5))+1000/1.05**4,2)==1035.46 and round(1.5*1.03/.05,2)==30.9
 @ec18
-G: Считаешь ожидаемую доходность и риск и объясняешь, зачем распределять вложения.
-P: Return (дохідність) | Return = (доход + изменение цены) / начальная цена. Expected return (очікувана дохідність) = сумма вероятность × доходность. Это среднее по сценариям, а не обещание.
-P: Risk as standard deviation (стандартне відхилення) | Variance (дисперсія) = сумма вероятность × (доходность - среднее)^2. Стандартное отклонение это корень из неё, в тех же процентах. Больше отклонение, сильнее колебания.
-P: Risk and return go together | За больший риск инвестор требует надбавку: risk premium (премія за ризик) = ожидаемая доходность минус безрисковая ставка. Обещание высокого дохода без риска это признак обмана.
-P: Diversification (диверсифікація) | Если активы движутся не одинаково, их колебания частично гасят друг друга. Correlation (кореляція) от -1 до 1: чем ниже, тем больше польза. Specific risk (риск одной фирмы) убирается, systematic risk (весь рынок) остаётся.
-P: Beta and CAPM | Beta (бета) показывает, как бумага реагирует на рынок: 1.5 значит в среднем в полтора раза сильнее. CAPM: E(r) = rf + β · (E(rm) - rf). По ней оценивают требуемую доходность.
+G: You calculate expected return and risk and explain why investors spread their money.
+P: Return (дохідність) | Return = (income + change in price) / starting price. Expected return (очікувана дохідність) = the sum of probability × return. It is an average over scenarios, not a promise.
+P: Risk as standard deviation (стандартне відхилення) | Variance (дисперсія) = the sum of probability × (return - mean)^2. Standard deviation is its square root and is measured in the same percentages. The larger the deviation, the stronger the ups and downs.
+P: Risk and return go together | For taking more risk an investor wants extra pay: risk premium (премія за ризик) = expected return minus the risk-free rate. A promise of high income with no risk is a sign of fraud (шахрайство).
+P: Diversification (диверсифікація) | If assets do not move in the same way, their ups and downs partly cancel out. Correlation (кореляція) runs from -1 to 1: the lower it is, the greater the benefit. Specific risk (one firm) disappears, systematic risk (the whole market) stays.
+P: Beta and CAPM | Beta (бета) shows how a security reacts to the market: 1.5 means that on average it moves one and a half times as much. CAPM: E(r) = rf + β · (E(rm) - rf). It is used to estimate the required return.
 E: Boom 30%: +20%, normal 50%: +8%, crisis 20%: -10% | E(r) = 6 + 4 - 2 = 8%.
-E: Standard deviation for the same share | 0.3 · 12^2 + 0.5 · 0 + 0.2 · 18^2 = 43.2 + 64.8 = 108. Корень ≈ 10.4%.
+E: Standard deviation for the same share | 0.3 · 12^2 + 0.5 · 0 + 0.2 · 18^2 = 43.2 + 64.8 = 108. The square root is ≈ 10.4%.
 E: rf = 3%, market 8%, β = 1.2 | 3 + 1.2 · 5 = 9%.
-T: Two funds have the same expected return, deviations 8% and 14%. Which is better? | Первый: тот же доход при меньшем риске.
-T: Which risk disappears in a big portfolio? | Специфический риск отдельных фирм.
-T: Is buying five banks a good diversification? | Слабая: они падают вместе, корреляция высокая.
-T: What does β = 0 mean? | Доходность не связана с рынком, требуемая равна безрисковой ставке.
-S: Returns of 10% and -2% are equally likely. Find the expected return and the standard deviation. | Среднее 4%, отклонения ±6, σ = 6%.
+T: Two funds have the same expected return, deviations 8% and 14%. Which is better? | The first: the same return with less risk.
+T: Which risk disappears in a big portfolio? | The specific risk of individual firms.
+T: Is buying five banks a good diversification? | A weak one: they fall together, because their correlation is high.
+T: What does β = 0 mean? | The return is not linked to the market, so the required return equals the risk-free rate.
+S: Returns of 10% and -2% are equally likely. Find the expected return and the standard deviation. | The mean is 4%, the deviations are ±6, σ = 6%.
 S: Portfolio: 60% in A (E = 10%) and 40% in B (E = 5%). Find the expected return. | 6 + 2 = 8%.
-S: rf = 2%, E(rm) = 7%, β = 0.8. Find the required return. The share promises 5.5%. Buy? | 2 + 0.8 · 5 = 6%. Обещает меньше, не покупать.
+S: rf = 2%, E(rm) = 7%, β = 0.8. Find the required return. The share promises 5.5%. Buy? | 2 + 0.8 · 5 = 6%. It promises less, so do not buy.
 S: Two shares with σ = 10% each, half and half, correlation 0. Find the portfolio risk. | √(0.25 · 100 + 0.25 · 100) = √50 ≈ 7.07%.
-S: The same shares with correlation 1 and -1. | При 1 риск 10%, при -1 риск 0.
-W: Сравни риск двух активов: возьми годовые доходности A: 12, -5, 20, 3, 10 и B: 6, 4, 7, 5, 8. Посчитай в Excel среднее и отклонение. | AVERAGE: A 8, B 6. STDEV.S: A ≈ 9.46, B ≈ 1.58. A даёт на 2 пункта больше, но колеблется примерно в 6 раз сильнее.
-M: Считать среднюю доходность гарантией. Это только центр возможных результатов.
-M: Складывать стандартные отклонения. Складываются доходности с весами, а риск зависит от корреляции.
-M: Судить о будущем по одному удачному году.
+S: The same shares with correlation 1 and -1. | With 1 the risk is 10%, with -1 the risk is 0.
+W: Compare the risk of two assets. Yearly returns of A: 12, -5, 20, 3, 10 and of B: 6, 4, 7, 5, 8. Find the mean and the standard deviation in Excel. | AVERAGE: A 8, B 6. STDEV.S: A ≈ 9.46, B ≈ 1.58. A gives 2 points more but moves about 6 times as much.
+M: Treating the average return as a guarantee. It is only the centre of the possible results.
+M: Adding standard deviations. Returns are added with weights, but risk depends on correlation.
+M: Judging the future by one good year.
 C: expected return = очікувана дохідність; variance = дисперсія; standard deviation = стандартне відхилення; risk premium = премія за ризик; diversification = диверсифікація; correlation = кореляція; portfolio = портфель; risk-free rate = безризикова ставка
 K: .3*20+.5*8-.2*10==8 and round((.3*144+.2*324)**.5,1)==10.4 and round(50**.5,2)==7.07
 K: (lambda s:[round(s.mean([12,-5,20,3,10]),2),round(s.mean([6,4,7,5,8]),2),round(s.stdev([12,-5,20,3,10]),2),round(s.stdev([6,4,7,5,8]),2)])(__import__('statistics'))==[8,6,9.46,1.58]
 @ec19
-G: Читаешь бюджет государства, считаешь налог по ступеням и составляешь личный бюджет.
-P: Government budget (державний бюджет) | Revenue (доходи): налоги и взносы. Expenditure (видатки): здравоохранение, образование, оборона, пенсии, проценты по долгу. Расходы больше доходов: deficit (дефіцит). Наоборот: surplus (профіцит).
-P: Deficit and debt (дефіцит і борг) | Deficit это поток за год, public debt (державний борг) это накопленная сумма. В ЕС ориентиры: дефицит до 3% ВВП и долг до 60% ВВП. Долг легче нести, если экономика растёт быстрее, чем процент по нему.
-P: Taxes (податки) | Direct (прямі): с дохода и прибыли, PIT и CIT. Indirect (непрямі): внутри цены, VAT (ПДВ) и акцизы. Progressive (прогресивний): ставка растёт с доходом. Proportional: одна ставка. Regressive: бедный отдаёт большую долю дохода, так часто действует НДС.
-P: Marginal and average tax rate | Предельная ставка (marginal) берётся с последнего евро, средняя = налог / доход. Повышение зарплаты не может уменьшить чистый доход из-за перехода на следующую ступень: высокая ставка действует только на часть сверху.
-P: Personal budget (особистий бюджет) | 1. Запиши чистый доход. 2. Постоянные расходы: жильё, транспорт, связь. 3. Переменные: еда, отдых. 4. Сбережения переведи сразу после зарплаты. 5. Собери запас на 3-6 месяцев расходов. Ориентир 50/30/20: нужное, желаемое, сбережения. Дорогой долг гаси первым.
-E: Tax: 10% up to 10 000, 20% above. Income 25 000 | 1000 + 3000 = 4000. Предельная ставка 20%, средняя 16%.
-E: GDP 800, revenue 320, expenditure 344, debt 400 | Дефицит 24, это 3% ВВП. Долг 50% ВВП.
-E: Net price 100, VAT 23% | Цена 123. Из цены 123 налог 23 / 123 ≈ 18.7%, а не 23%.
-T: Is VAT a direct or an indirect tax? | Косвенный: платит покупатель внутри цены, перечисляет продавец.
-T: The deficit fell from 30 to 20. What happened to the debt? | Вырос ещё на 20: дефицит меньше, но он есть.
-T: Why should an emergency fund be liquid? | Деньги нужны сразу и без потерь.
-T: Which debt should you repay first: 4% or 20%? | 20%. Это как вложение с гарантированной доходностью 20%.
-S: Tax: 0% up to 6000, 15% from 6000 to 20 000, 30% above. Income 30 000. Find the tax and the average rate. | 2100 + 3000 = 5100, средняя 17%.
+G: You read a government budget, calculate tax by brackets and make a personal budget.
+P: Government budget (державний бюджет) | Revenue (доходи): taxes and contributions. Expenditure (видатки): health care, education, defence, pensions, interest on debt. If expenditure is larger than revenue, there is a deficit (дефіцит). The opposite is a surplus (профіцит).
+P: Deficit and debt (дефіцит і борг) | A deficit is a flow over one year; public debt (державний борг) is the total that has built up. The EU guidelines are a deficit of up to 3% of GDP and debt of up to 60% of GDP. Debt is easier to carry if the economy grows faster than the interest rate on it.
+P: Taxes (податки) | Direct (прямі): on income and profit, PIT and CIT. Indirect (непрямі): inside the price, VAT (ПДВ) and excise duties (акцизи). Progressive: the rate rises with income. Proportional: one rate for everyone. Regressive: a poor person gives a larger share of income, which is often how VAT works.
+P: Marginal and average tax rate | The marginal rate (гранична ставка) is taken from the last euro; the average rate = tax / income. A pay rise cannot reduce your net income by moving you into the next bracket (податковий щабель): the higher rate applies only to the part above the limit.
+P: Personal budget (особистий бюджет) | 1. Write down your net income. 2. Fixed costs: housing, transport, phone. 3. Variable costs: food, leisure. 4. Move your savings right after payday. 5. Build a reserve of 3-6 months of spending. The 50/30/20 guideline: needs, wants, savings. Pay off expensive debt first.
+E: Tax: 10% up to 10 000, 20% above. Income 25 000 | 1000 + 3000 = 4000. The marginal rate is 20%, the average rate is 16%.
+E: GDP 800, revenue 320, expenditure 344, debt 400 | The deficit is 24, which is 3% of GDP. Debt is 50% of GDP.
+E: Net price 100, VAT 23% | The price is 123. In a price of 123 the tax is 23 / 123 ≈ 18.7%, not 23%.
+T: Is VAT a direct or an indirect tax? | Indirect: the buyer pays it inside the price and the seller passes it on to the state.
+T: The deficit fell from 30 to 20. What happened to the debt? | It grew by another 20: the deficit is smaller, but it is still there.
+T: Why should an emergency fund be liquid? | You need the money at once and without losses.
+T: Which debt should you repay first: 4% or 20%? | 20%. It is like an investment with a guaranteed return of 20%.
+S: Tax: 0% up to 6000, 15% from 6000 to 20 000, 30% above. Income 30 000. Find the tax and the average rate. | 2100 + 3000 = 5100, the average rate is 17%.
 S: Your salary rises from 20 000 to 21 000 in this system. How much do you keep? | 1000 · 0.7 = 700.
 S: Gross price is 61.50 with 23% VAT. Find the net price. | 61.50 / 1.23 = 50.
-S: Net income 1500 EUR. Apply 50/30/20. How long to save 3 months of needs? | 750 / 450 / 300. Нужно 2250, при 300 в месяц это 7.5, значит 8 месяцев.
-S: A 1000 EUR card debt at 20% or a deposit at 4%: you have 1000 EUR. What to do and what is the gain in a year? | Погасить долг: экономия 200 вместо дохода 40, разница 160.
-W: Составь свой бюджет на 6 месяцев в таблице: доход, постоянные, переменные, сбережения, остаток. | Проверь: сбережения стоят отдельной строкой, есть строка на экзамен B2 и документы для университета, остаток не отрицательный ни в одном месяце.
-M: Путать дефицит и долг. Дефицит это «за год», долг это «всего накоплено».
-M: Брать высшую ставку со всего дохода. Считай каждую ступень отдельно.
-M: Вычитать 23% из цены с НДС. Надо делить на 1.23.
+S: Net income 1500 EUR. Apply 50/30/20. How long to save 3 months of needs? | 750 / 450 / 300. You need 2250; at 300 a month that is 7.5, so 8 months.
+S: A 1000 EUR card debt at 20% or a deposit at 4%: you have 1000 EUR. What to do and what is the gain in a year? | Pay off the debt: you save 200 instead of earning 40, a difference of 160.
+W: Make your own 6-month budget in a table: income, fixed costs, variable costs, savings, balance. | Check: savings have their own line, there is a line for the B2 exam and the university documents, and the balance is not negative in any month.
+M: Mixing up deficit and debt. A deficit is "per year", debt is "the total so far".
+M: Taking the top rate from the whole income. Calculate each bracket separately.
+M: Subtracting 23% from a price that includes VAT. You have to divide by 1.23.
 C: budget deficit = бюджетний дефіцит; public debt = державний борг; expenditure = видатки; value added tax = податок на додану вартість; progressive tax = прогресивний податок; tax bracket = податковий щабель; savings = заощадження; emergency fund = резервний фонд
 K: 14000*.15+10000*.3==5100 and 5100/30000==.17 and round(61.5/1.23,2)==50 and 24/800==.03 and 1000+15000*.2==4000
 @ec20
-G: Описываешь работу любого менеджера через четыре функции, уровни и роли.
-P: Management (управління) | Management is the process of achieving goals with and through people, using resources efficiently and effectively. Effective (результативний): делать правильные вещи. Efficient (ефективний): делать их без лишних затрат. Можно быстро делать ненужное, это efficient, но не effective.
-P: Four functions (чотири функції) | Planning: куда идём и как. Organising: кто что делает. Leading: мотивировать и направлять людей. Controlling: сравнить результат с планом и исправить. Это круг: контроль даёт данные для нового плана.
-P: Levels (рівні) | Top managers: стратегия на годы. Middle managers: переводят её в планы отделов. First-line managers: ежедневная работа сотрудников.
-P: Skills by Katz (навички за Кацом) | Technical: знать саму работу, важнее внизу. Human: работать с людьми, важно везде. Conceptual: видеть целое, важнее наверху.
-P: Mintzberg's roles (ролі за Мінцбергом) | Interpersonal: figurehead, leader, liaison. Informational: monitor, disseminator, spokesperson. Decisional: entrepreneur, disturbance handler, resource allocator, negotiator. Всего десять. День менеджера состоит из коротких разговоров и решений, а не из тихого планирования.
-E: A café manager makes a rota for the week | Organising: распределяет людей по сменам.
-E: The manager sees that sales are 12% below the plan and changes the menu | Controlling, затем новое planning.
-E: A director signs a contract with a supplier after talks | Роль negotiator.
-T: A team finished the project two weeks early, but the client does not need it. Effective or efficient? | Efficient, но не effective.
-T: Which skill matters most for a CEO? | Conceptual, вместе с human.
+G: You describe the work of any manager through the four functions, levels and roles.
+P: Management (управління) | Management is the process of achieving goals with and through people, using resources efficiently and effectively. Effective (результативний): doing the right things. Efficient (ефективний): doing them without waste. You can do something useless very quickly; that is efficient but not effective.
+P: Four functions (чотири функції) | Planning: where we are going and how. Organising: who does what. Leading: motivating and guiding people. Controlling: comparing the result with the plan and correcting it. It is a circle: control provides data for the next plan.
+P: Levels (рівні) | Top managers: strategy for years ahead. Middle managers: turn it into plans for departments. First-line managers: the daily work of employees.
+P: Skills by Katz (навички за Кацом) | Technical: knowing the work itself, more important at the bottom. Human: working with people, important everywhere. Conceptual: seeing the whole picture, more important at the top.
+P: Mintzberg's roles (ролі за Мінцбергом) | Interpersonal: figurehead, leader, liaison. Informational: monitor, disseminator, spokesperson. Decisional: entrepreneur, disturbance handler, resource allocator, negotiator. Ten in total. A manager's day consists of short conversations and decisions, not of quiet planning.
+E: A café manager makes a rota for the week | Organising: the manager assigns people to shifts.
+E: The manager sees that sales are 12% below the plan and changes the menu | Controlling, then new planning.
+E: A director signs a contract with a supplier after talks | The role of negotiator.
+T: A team finished the project two weeks early, but the client does not need it. Effective or efficient? | Efficient but not effective.
+T: Which skill matters most for a CEO? | Conceptual, together with human skills.
 T: Name the function: a manager praises an employee and explains the goal. | Leading.
 T: Who decides to enter a new country? | Top management.
 S: Match the roles: a) cuts a ribbon at an opening, b) reads industry news, c) divides the budget, d) solves a strike. | Figurehead, monitor, resource allocator, disturbance handler.
-S: The best programmer becomes a team leader and fails. Explain with Katz. | Сильные технические навыки, но на новом месте важнее human skills. Нужны обучение и поддержка.
-S: The plan was 500 units with cost 5000. The result is 480 units with cost 4320. Judge effectiveness and efficiency. | План выполнен на 96%, немного не effective. Цена единицы 9 вместо 10, более efficient.
-S: A manager controls every email of employees. Which problem appears? | Микроменеджмент: нет времени на планирование, люди теряют инициативу.
+S: The best programmer becomes a team leader and fails. Explain with Katz. | Strong technical skills, but in the new job human skills matter more. Training and support are needed.
+S: The plan was 500 units with cost 5000. The result is 480 units with cost 4320. Judge effectiveness and efficiency. | The plan was met by 96%, so slightly below effective. The cost per unit is 9 instead of 10, so more efficient.
+S: A manager controls every email of employees. Which problem appears? | Micromanagement: there is no time left for planning, and people lose initiative.
 S: Order the control steps: compare, set a standard, correct, measure. | Set a standard, measure, compare, correct.
-W: Опиши работу знакомого менеджера по четырём функциям: по два реальных действия на каждую, затем одна роль Минцберга и один совет. | Шаблон: As a planner, he/she … . He/she organises … . He/she leads by … . Control means … . The strongest role is … because … . I would advise … .
-M: Переводить effective и efficient одним словом. Result против затрат.
-M: Думать, что контроль это наказание. Его цель исправить план или действия.
+W: Describe the work of a manager you know using the four functions: two real actions for each, then one Mintzberg role and one piece of advice. | Answer frame: As a planner, he/she … . He/she organises … . He/she leads by … . Control means … . The strongest role is … because … . I would advise … .
+M: Using "effective" and "efficient" as if they meant the same. One is about results, the other about costs.
+M: Thinking that control is punishment. Its purpose is to correct the plan or the actions.
 C: planning = планування; organising = організовування; leading = керування людьми; controlling = контроль; effective = результативний; efficient = ефективний; first-line manager = керівник нижчої ланки; decision-making = ухвалення рішень
 K: 4320/480==9 and 480/500==.96
 @ec21
-G: Ставишь цели по SMART, делаешь полезный SWOT и оцениваешь отрасль по пяти силам.
-P: Mission, vision, goals (місія, бачення, цілі) | Mission: зачем фирма существует сейчас. Vision: какой она хочет стать. Goals: измеримые шаги. Планы: strategic на 3-5 лет, tactical на год, operational на недели.
-P: SMART goals | Specific, Measurable, Achievable, Relevant, Time-bound. Плохо: «улучшить английский». Хорошо: «сдать B2 на 75% или больше до конца июня, занимаясь 90 минут в день».
-P: SWOT | Strengths и Weaknesses внутри фирмы, Opportunities и Threats снаружи. Проверка: если фирма может изменить это сама, это внутреннее. Цель SWOT в выводах: какую силу использовать для какой возможности, какую слабость закрыть от какой угрозы.
-P: Porter's five forces (п'ять сил Портера) | Насколько трудно зарабатывать в отрасли: rivalry (конкуренция), threat of new entrants (новые игроки), threat of substitutes (заменители), bargaining power of buyers, bargaining power of suppliers. Чем сильнее силы, тем ниже прибыль.
-P: Generic strategies (базові стратегії) | Cost leadership: самые низкие издержки, Ryanair. Differentiation: особенный продукт за более высокую цену, Apple. Focus: узкая группа покупателей. Застрять посередине опасно.
-E: SWOT line for a small café: Strength own bakery, Opportunity new office building nearby | Вывод: завтраки с доставкой в офисы.
-E: Five forces for taxi in a big city | Заменители сильные: метро, каршеринг. Покупатели сильные: сравнивают цены в приложении. Прибыль низкая.
-T: Is a new law a weakness or a threat? | Threat: внешнее.
-T: Improve the goal: «We want more customers». | Например: увеличить число постоянных клиентов с 200 до 260 до 31 декабря.
-T: Which strategy does IKEA use first of all? | Cost leadership с узнаваемым дизайном.
-T: High costs of building a factory: which force do they make weaker? | Угрозу новых игроков, это entry barrier (бар'єр входу).
+G: You set SMART goals, make a useful SWOT and judge an industry by the five forces.
+P: Mission, vision, goals (місія, бачення, цілі) | Mission: why the firm exists now. Vision: what it wants to become. Goals: measurable steps. Plans: strategic for 3-5 years, tactical for a year, operational for weeks.
+P: SMART goals | Specific, Measurable, Achievable, Relevant, Time-bound. Bad: "improve my English". Good: "pass B2 with 75% or more by the end of June, studying 90 minutes a day".
+P: SWOT | Strengths and Weaknesses are inside the firm, Opportunities and Threats are outside. A test: if the firm can change it by itself, it is internal. The point of a SWOT is the conclusions: which strength to use for which opportunity, and which weakness to protect from which threat.
+P: Porter's five forces (п'ять сил Портера) | They show how hard it is to earn money in an industry: rivalry (суперництво), threat of new entrants (нові гравці), threat of substitutes (замінники), bargaining power of buyers, bargaining power of suppliers (сила покупців і постачальників). The stronger the forces, the lower the profit.
+P: Generic strategies (базові стратегії) | Cost leadership: the lowest costs, Ryanair. Differentiation: a special product at a higher price, Apple. Focus: a narrow group of buyers. Getting stuck in the middle is dangerous.
+E: SWOT line for a small café: Strength own bakery, Opportunity new office building nearby | Conclusion: breakfast deliveries to the offices.
+E: Five forces for taxi in a big city | Strong substitutes: the metro, car sharing. Strong buyers: they compare prices in an app. Profit is low.
+T: Is a new law a weakness or a threat? | A threat: it comes from outside.
+T: Improve the goal: «We want more customers». | For example: increase the number of regular customers from 200 to 260 by 31 December.
+T: Which strategy does IKEA use first of all? | Cost leadership with a recognisable design.
+T: High costs of building a factory: which force do they make weaker? | The threat of new entrants; this is an entry barrier (бар'єр входу).
 S: Put into SWOT: old equipment, loyal clients, falling tourist numbers, a grant from the EU. | W, S, T, O.
-S: Write one strategy from the previous SWOT. | Использовать грант ЕС, чтобы обновить оборудование: O закрывает W.
-S: Rate the forces for the airline industry. | Конкуренция высокая, покупатели сильные, поставщики сильные (Airbus и Boeing), заменители средние, вход трудный, но возможный. Отрасль с низкой прибылью.
-S: A shop offers average quality at average prices next to a discounter and a premium store. What is the risk? | Stuck in the middle: дешёвые покупатели уходят в одну сторону, требовательные в другую.
-S: Turn «learn economics» into a SMART goal for one semester. | Например: до 28 февраля пройти 27 тем первого семестра и набрать 75% в тестах, 2 часа в день шесть дней в неделю.
-W: Сделай SWOT для Vistula University или любимой компании: по 3 пункта в каждую клетку и 2 стратегии. | Проверь: каждый пункт факт, а не лозунг; внутреннее и внешнее не перепутаны; каждая стратегия соединяет две клетки.
-M: Писать в SWOT общие слова вроде «хорошая команда». Добавь факт или число.
-M: Записывать возможности как свои действия. «Открыть сайт» это стратегия, а рост онлайн-покупок это возможность.
+S: Write one strategy from the previous SWOT. | Use the EU grant to replace the equipment: O covers W.
+S: Rate the forces for the airline industry. | High rivalry, strong buyers, strong suppliers (Airbus and Boeing), medium substitutes, entry is hard but possible. An industry with low profit.
+S: A shop offers average quality at average prices next to a discounter and a premium store. What is the risk? | Stuck in the middle: customers who want cheap goods go one way, demanding customers go the other.
+S: Turn «learn economics» into a SMART goal for one semester. | For example: by 28 February complete the 27 topics of the first semester and score 75% in the tests, studying 2 hours a day, six days a week.
+W: Make a SWOT for Vistula University or a company you like: 3 points in each box and 2 strategies. | Check: every point is a fact, not a slogan; internal and external are not mixed up; each strategy connects two boxes.
+M: Writing general words such as "a good team" in a SWOT. Add a fact or a number.
+M: Writing your own actions as opportunities. "Open a website" is a strategy; the growth of online shopping is an opportunity.
 C: mission = місія; strategic plan = стратегічний план; strength = сильна сторона; weakness = слабка сторона; threat = загроза; rivalry = суперництво; bargaining power = ринкова сила; cost leadership = лідерство за витратами
 @ec22
-G: Читаешь и рисуешь организационную структуру и правильно передаёшь задачи.
-P: Organisational structure (організаційна структура) | Structure shows who does what and who reports to whom. Chain of command (ланцюг підпорядкування): линия приказов сверху вниз. Span of control (діапазон контролю): сколько подчинённых у одного руководителя. Широкий диапазон даёт плоскую структуру, узкий высокую.
-P: Functional structure (функціональна) | Отделы по профессиям: производство, маркетинг, финансы. Плюс: специалисты учатся друг у друга. Минус: отделы плохо слышат друг друга. Подходит малым и средним фирмам.
-P: Divisional structure (дивізійна) | Отделения по продуктам, странам или клиентам, у каждого свои маркетинг и финансы. Плюс: быстро реагирует на рынок. Минус: повторение функций и расходов.
-P: Matrix structure (матрична) | У сотрудника два руководителя: функциональный и проектный. Плюс: гибкость. Минус: конфликт приказов, нужны ясные правила.
-P: Centralisation and delegation (централізація, делегування) | Централизация: решения наверху, единый порядок. Децентрализация: решения ближе к клиенту. Делегируя, передай задачу, полномочия (authority, повноваження) и срок. Ответственность за итог (accountability) остаётся у тебя.
-E: 1 director, 4 managers, 5 workers under each | Диапазон контроля директора 4, менеджеров 5. Всего 25 человек, 3 уровня.
-E: «Prepare the report» or «Prepare a 2-page sales report by Friday, you may ask finance for data» | Вторая фраза это настоящее делегирование: результат, срок и полномочия.
-T: Which structure fits a company with very different products? | Дивизиональная.
-T: What is the main risk of a matrix? | Два начальника и противоречивые задания.
-T: Can you delegate accountability? | Нет, итог остаётся на руководителе.
-T: Does a flat structure have a wide or a narrow span of control? | Широкий.
-S: 64 workers, a span of 8 on each level. How many managers are needed including the director? | 8 руководителей и 1 директор, всего 9.
-S: The same 64 workers with a span of 4. | 16 + 4 + 1 = 21. Структура выше и дороже, зато внимания больше.
-S: The marketing department promised a discount that finance did not know about. Which structure is this and how to fix it? | Функциональная. Общая команда проекта, регулярная встреча, правило согласования скидок.
-S: A manager works 12 hours a day because he checks everything. Give a 4-step plan. | Выписать задачи, выбрать повторяющиеся, передать с полномочиями и сроком, проверять по контрольным точкам, а не постоянно.
-S: Which decisions of a restaurant chain should be centralised and which not? | Централизовать закупки и бренд, отдать на места графики и мелкий ремонт.
-W: Нарисуй структуру реальной компании или места, где ты работал. Подпиши тип, диапазон контроля и одно изменение. | Проверь: у каждого, кроме первого, есть начальник; тип назван верно; предложение решает конкретную проблему.
-M: Путать authority и responsibility. Первое это право решать, второе обязанность сделать.
-M: Считать одну структуру лучшей. Она зависит от размера, продукта и среды.
+G: You read and draw an organisational structure and delegate tasks properly.
+P: Organisational structure (організаційна структура) | Structure shows who does what and who reports to whom. Chain of command (ланцюг підпорядкування): the line of orders from top to bottom. Span of control (діапазон контролю): how many people report to one manager. A wide span gives a flat structure, a narrow span gives a tall one.
+P: Functional structure (функціональна) | Departments by profession: production, marketing, finance. Plus: specialists learn from each other. Minus: departments do not hear each other well. It suits small and medium firms.
+P: Divisional structure (дивізійна) | Divisions by product, country or customer, each with its own marketing and finance. Plus: it reacts to the market quickly. Minus: functions and costs are duplicated.
+P: Matrix structure (матрична) | An employee has two managers: a functional one and a project one. Plus: flexibility. Minus: conflicting orders, so clear rules are needed.
+P: Centralisation and delegation (централізація, делегування) | Centralisation: decisions at the top, the same order everywhere. Decentralisation: decisions closer to the customer. When you delegate, hand over the task, the authority (повноваження) and the deadline. Accountability (підзвітність) for the result stays with you.
+E: 1 director, 4 managers, 5 workers under each | The director's span of control is 4, the managers' is 5. 25 people in total, 3 levels.
+E: «Prepare the report» or «Prepare a 2-page sales report by Friday, you may ask finance for data» | The second sentence is real delegation: a result, a deadline and authority.
+T: Which structure fits a company with very different products? | A divisional structure.
+T: What is the main risk of a matrix? | Two bosses and conflicting tasks.
+T: Can you delegate accountability? | No, the manager still answers for the result.
+T: Does a flat structure have a wide or a narrow span of control? | A wide one.
+S: 64 workers, a span of 8 on each level. How many managers are needed including the director? | 8 managers and 1 director, 9 in total.
+S: The same 64 workers with a span of 4. | 16 + 4 + 1 = 21. The structure is taller and more expensive, but people get more attention.
+S: The marketing department promised a discount that finance did not know about. Which structure is this and how to fix it? | A functional one. A joint project team, a regular meeting, a rule for approving discounts.
+S: A manager works 12 hours a day because he checks everything. Give a 4-step plan. | List the tasks, choose the ones that repeat, hand them over with authority and a deadline, then check at agreed points instead of all the time.
+S: Which decisions of a restaurant chain should be centralised and which not? | Centralise purchasing and the brand; leave work schedules and small repairs to the local restaurants.
+W: Draw the structure of a real company or a place where you have worked. Name the type, the span of control and one change you would make. | Check: everyone except the first person has a boss; the type is named correctly; your suggestion solves a specific problem.
+M: Mixing up authority and responsibility. The first is the right to decide, the second is the duty to do the job.
+M: Thinking that one structure is the best. It depends on size, product and environment.
 C: organisational structure = організаційна структура; chain of command = ланцюг підпорядкування; span of control = діапазон контролю; authority = повноваження; accountability = підзвітність; to delegate = делегувати; department = відділ; subordinate = підлеглий
 K: 1+4+20==25 and 64/8+1==9 and 16+4+1==21
 @ec23
-G: Объясняешь поведение сотрудников через теории мотивации и выбираешь стиль лидерства и KPI.
-P: Maslow (ієрархія потреб Маслоу) | Пять уровней: физиологические, безопасность, общение, уважение, самореализация. Идея: сильнее всего мотивирует ещё не закрытая потребность. Критика: порядок у людей разный, доказательств строгой лестницы мало.
-P: Herzberg (двофакторна теорія Герцберга) | Hygiene factors: зарплата, условия, отношения с начальством. Их нехватка злит, но их наличие само по себе не вдохновляет. Motivators: достижения, признание, интересная работа, рост. Сначала убери недовольство, потом добавляй мотиваторы.
-P: Expectancy theory by Vroom (теорія очікувань) | Motivation = Expectancy × Instrumentality × Valence. Верю ли я, что справлюсь? Верю ли, что результат наградят? Ценна ли для меня награда? Если хоть один множитель ноль, мотивации нет.
-P: Leadership styles (стилі лідерства) | Autocratic: решает сам, полезен в аварии. Democratic: решает вместе с командой, даёт идеи и поддержку. Laissez-faire: даёт свободу, подходит опытным специалистам. Situational leadership: стиль меняется вместе с опытом сотрудника.
-P: Control and KPI (ключові показники ефективності) | KPI is a measurable value that shows progress towards a goal. Хороший KPI: связан с целью, сотрудник может на него влиять, его трудно подделать. Плохой показатель портит поведение: платишь за число звонков, получаешь короткие бесполезные звонки.
-E: Employees complain about a cold office. The boss gives a «best worker» award | По Герцбергу не поможет: сначала гигиенический фактор, тепло.
-E: The bonus is large, but nobody believes the target is reachable | Expectancy близко к нулю, поэтому вся мотивация близка к нулю.
-T: To which Maslow level does a permanent contract belong? | Безопасность.
-T: Which style fits a fire in the building? | Авторитарный: нет времени обсуждать.
-T: Is a salary a motivator according to Herzberg? | В основном нет, это гигиенический фактор.
-T: Give a good KPI for a support team. | Доля вопросов, решённых с первого обращения.
-S: Expectancy 0.8, instrumentality 0.5, valence 0.9. Find motivation. What to improve first? | 0.36. Слабее всего 0.5: сделать связь результата и награды понятной.
-S: A new employee is eager but has no skills. Which style? | Чёткие указания и частая обратная связь, затем постепенно больше свободы.
-S: A shop pays only for sales volume. Name two bad effects. | Навязывание товара и возвраты; никто не помогает коллегам. Добавь показатель довольных клиентов.
+G: You explain employees' behaviour with motivation theories and choose a leadership style and KPIs.
+P: Maslow (ієрархія потреб Маслоу) | Five levels: physiological needs, safety, belonging, esteem (повага), self-actualisation (самореалізація). The idea: the need that is not yet met motivates most. The criticism: the order differs between people, and there is little evidence for a strict ladder.
+P: Herzberg (двофакторна теорія Герцберга) | Hygiene factors (гігієнічні фактори): pay, conditions, relations with the boss. People are annoyed when these are bad, but good ones do not inspire by themselves. Motivators: achievement, recognition, interesting work, growth. First remove dissatisfaction, then add motivators.
+P: Expectancy theory by Vroom (теорія очікувань) | Motivation = Expectancy × Instrumentality × Valence. Do I believe I can do it? Do I believe the result will be rewarded? Do I value the reward? If any one of them is zero, there is no motivation.
+P: Leadership styles (стилі лідерства) | Autocratic: decides alone, useful in an emergency. Democratic: decides together with the team, which brings ideas and support. Laissez-faire: gives freedom, suits experienced specialists. Situational leadership: the style changes as the employee gains experience.
+P: Control and KPI (ключові показники ефективності) | A KPI is a measurable value that shows progress towards a goal. A good KPI is linked to the goal, the employee can influence it, and it is hard to fake. A bad indicator spoils behaviour: pay for the number of calls and you get short, useless calls.
+E: Employees complain about a cold office. The boss gives a «best worker» award | According to Herzberg it will not help: first fix the hygiene factor, the heating.
+E: The bonus is large, but nobody believes the target is reachable | Expectancy is close to zero, so motivation as a whole is close to zero.
+T: To which Maslow level does a permanent contract belong? | Safety.
+T: Which style fits a fire in the building? | Autocratic: there is no time to discuss.
+T: Is a salary a motivator according to Herzberg? | Mostly not; it is a hygiene factor.
+T: Give a good KPI for a support team. | The share of questions solved at the first contact.
+S: Expectancy 0.8, instrumentality 0.5, valence 0.9. Find motivation. What to improve first? | 0.36. The weakest part is 0.5: make the link between result and reward clear.
+S: A new employee is eager but has no skills. Which style? | Clear instructions and frequent feedback, then gradually more freedom.
+S: A shop pays only for sales volume. Name two bad effects. | Pushing goods on customers, which leads to returns; nobody helps colleagues. Add an indicator of satisfied customers.
 S: Staff turnover: 6 of 40 people left in a year. Find the rate. | 15%.
-S: The team is paid well but bored. What do you change? | Мотиваторы: ротация задач, свой проект, признание, обучение.
-W: Кейс, 250 слов на английском: в кафе из 12 человек за полгода ушли 5, опаздывают, клиенты жалуются. Как поднять мотивацию? | План: 1. Problem and facts (5 of 12 left, about 42%). 2. Causes: hygiene factors, then motivators. 3. Two theories. 4. Three actions with dates. 5. Two KPIs to check the result.
-M: Предлагать только деньги. Сначала выясни причину.
-M: Измерять то, что легко, а не то, что важно.
+S: The team is paid well but bored. What do you change? | Motivators: rotating tasks, a project of their own, recognition, training.
+W: Case, 250 words: in a café with 12 employees, 5 have left in six months, people come late and customers complain. How can you raise motivation? | Plan: 1. Problem and facts (5 of 12 left, about 42%). 2. Causes: hygiene factors, then motivators. 3. Two theories. 4. Three actions with dates. 5. Two KPIs to check the result.
+M: Offering only money. First find out the cause.
+M: Measuring what is easy instead of what is important.
 C: motivation = мотивація; esteem = повага, визнання; self-actualisation = самореалізація; hygiene factors = гігієнічні чинники; reward = винагорода; leadership style = стиль лідерства; key performance indicator = ключовий показник ефективності; staff turnover = плинність кадрів
 K: round(.8*.5*.9,2)==.36 and 6/40==.15 and round(5/12*100)==42
 @ec24
-G: Собираешь таблицу с формулами, условиями, поиском, сводной таблицей и графиком.
-P: Clean data first | Одна строка это одна запись, один столбец это один признак, первая строка это заголовки. Никаких пустых строк и объединённых ячеек внутри. Затем Ctrl+T: таблица сама растёт вместе с данными.
-P: References (посилання) | A1 relative: при копировании сдвигается. $A$1 absolute: не сдвигается. $A1 и A$1 смешанные. Клавиша F4 переключает варианты. Курс валюты или ставку всегда держи в одной ячейке с $.
-P: Core formulas | SUM (СУММ), AVERAGE (СРЗНАЧ), COUNT (СЧЁТ), IF (ЕСЛИ), SUMIFS (СУММЕСЛИМН), COUNTIFS (СЧЁТЕСЛИМН). Пример: =IF(C2>100,"дорого","ок"). В русской версии аргументы разделяет точка с запятой.
-P: Lookup (пошук) | XLOOKUP(что искать; где искать; что вернуть). В старом Excel: VLOOKUP(что; таблица; номер столбца; FALSE). FALSE обязателен для точного совпадения, а искомый столбец должен стоять первым.
-P: Pivot table (зведена таблиця) | Insert → PivotTable. Перетащи категорию в Rows, месяц в Columns, сумму в Values. За минуту отвечает на вопрос «сколько, где и когда». После изменения данных нажми Refresh.
-P: Chart (діаграма) | Сравнение категорий: столбцы. Изменение во времени: линия. Доли: столбцы, круг только для 2-4 частей. Подпиши оси и напиши вывод в заголовке: «Расходы на еду выросли на 20%».
-E: Price in B2, exchange rate in F1 | =B2*$F$1. Без знаков $ при копировании вниз Excel возьмёт F2, F3 и покажет нули.
-E: Total food spending in March | =SUMIFS(C:C, B:B, "еда", D:D, "март"). Сначала что суммировать, потом пары «где и что».
-E: #N/A after XLOOKUP | Значение не найдено. Часто причина в лишнем пробеле, поможет TRIM.
-T: Which formula counts rows with the category «транспорт» in column B? | =COUNTIF(B:B,"транспорт").
+G: You build a spreadsheet with formulas, conditions, lookup, a pivot table and a chart.
+P: Clean data first | One row is one record, one column is one feature, the first row holds the headers. No empty rows or merged cells inside. Then press Ctrl+T: the table will grow together with the data.
+P: References (посилання) | A1 is relative: it moves when you copy it. $A$1 is absolute: it does not move. $A1 and A$1 are mixed. The F4 key switches between them. Always keep an exchange rate or an interest rate in one cell and refer to it with $.
+P: Core formulas | SUM (сума), AVERAGE (середнє), COUNT (кількість), IF (умова), SUMIFS (сума за умовами), COUNTIFS (кількість за умовами). Example: =IF(C2>100,"expensive","ok"). In some language versions a semicolon separates the arguments instead of a comma.
+P: Lookup (пошук) | XLOOKUP(what to find; where to look; what to return). In older Excel: VLOOKUP(what; table; column number; FALSE). FALSE is required for an exact match, and the column you search must be the first one.
+P: Pivot table (зведена таблиця) | Insert → PivotTable. Drag the category to Rows, the month to Columns and the amount to Values. In a minute it answers "how much, where and when". After you change the data, press Refresh.
+P: Chart (діаграма) | Comparing categories: columns. Change over time: a line. Shares: columns, and a pie only for 2-4 parts. Label the axes and write the conclusion in the title: "Food spending rose by 20%".
+E: Price in B2, exchange rate in F1 | =B2*$F$1. Without the $ signs Excel will take F2, F3 when you copy down, and show zeros.
+E: Total food spending in March | =SUMIFS(C:C, B:B, "food", D:D, "March"). First what to add up, then pairs of "where and what".
+E: #N/A after XLOOKUP | The value was not found. Often the reason is an extra space; TRIM will help.
+T: Which formula counts rows with the category "transport" in column B? | =COUNTIF(B:B,"transport").
 T: What does =$A2 become when you copy it one cell right and one down? | =$A3.
 T: Write a formula: 10% discount if the amount in B2 is 200 or more. | =IF(B2>=200,B2*0.9,B2).
-T: Which chart shows your expenses over 12 months? | Линейный.
-S: Create a table with 20 expenses: date, category, amount, comment. Use 5 categories. | Проверь: каждая дата распознана как дата (выровнена вправо), суммы это числа без «EUR» в ячейке.
-S: Add a column «Month» with a formula. | =TEXT(A2,"yyyy-mm") в английской версии. В русской формат =ТЕКСТ(A2;"гггг-ММ").
+T: Which chart shows your expenses over 12 months? | A line chart.
+S: Create a table with 20 expenses: date, category, amount, comment. Use 5 categories. | Check: every date is recognised as a date (aligned to the right), and the amounts are numbers without "EUR" in the cell.
+S: Add a column «Month» with a formula. | =TEXT(A2,"yyyy-mm").
 S: Make a small table «category, limit» and pull the limit next to each expense. | =XLOOKUP(B2,$H$2:$H$6,$I$2:$I$6).
-S: Build a pivot table: categories in rows, months in columns, sum of amounts. | Сумма внизу сводной должна совпасть с =SUM по исходному столбцу.
-S: Compare actual spending with the limit and highlight what is over. | Столбец «разница» = факт - лимит, затем Conditional Formatting → больше 0 → красный.
-W: Собери из этих шагов файл «Личные расходы»: лист данных, лист сводной, график и 3 вывода текстом. | Проверка: измени одну сумму, нажми Refresh. Сводная, график и отклонения должны измениться сами.
-M: Писать числа внутри формул: =B2*4.3. Вынеси курс в отдельную ячейку.
-M: Оставлять VLOOKUP без FALSE. Он вернёт похожее, но неверное значение.
-M: Хранить числа вместе с текстом, «200 EUR». Такая ячейка не суммируется.
+S: Build a pivot table: categories in rows, months in columns, sum of amounts. | The total at the bottom of the pivot table must equal =SUM of the original column.
+S: Compare actual spending with the limit and highlight what is over. | A "difference" column = actual - limit, then Conditional Formatting → greater than 0 → red.
+W: Use these steps to build a file "Personal expenses": a data sheet, a pivot table sheet, a chart and 3 written conclusions. | Check: change one amount and press Refresh. The pivot table, the chart and the differences should change by themselves.
+M: Writing numbers inside formulas: =B2*4.3. Put the rate in a separate cell.
+M: Using VLOOKUP without FALSE. It will return a similar but wrong value.
+M: Keeping numbers together with text, "200 EUR". Such a cell cannot be added up.
 C: spreadsheet = електронна таблиця; cell = клітинка; absolute reference = абсолютне посилання; pivot table = зведена таблиця; chart = діаграма; row = рядок; column = стовпець; to sort = сортувати
 @ec25
-G: Оформляешь учебный документ со стилями, оглавлением и источниками и делаешь понятную презентацию.
-P: Styles (стилі) | Не увеличивай шрифт вручную: ставь Heading 1, Heading 2, Normal. Тогда изменение одного стиля меняет весь документ, а Word сам строит оглавление: References → Table of Contents.
-P: Structure of an academic paper | Title, introduction (вопрос и план), main part по разделам, conclusion (ответ без новых фактов), references. Абзац: главная мысль, доказательство, пояснение.
-P: Citing sources (посилання на джерела) | Любая чужая мысль требует ссылки, даже пересказанная. APA в тексте: (Cepeda et al., 2008). В списке: автор, год, название, журнал, адрес. В Word: References → Insert Citation, удобнее Zotero. Какой стиль нужен, уточни в университете.
-P: Finding good sources | Google Scholar: кавычки для точной фразы, фильтр по годам, «Cited by» покажет более новые работы. Проверь: кто автор, где опубликовано, какие данные, сколько лет. Википедия хороша для старта, но ссылайся на её источники.
-P: Slides (слайди) | Один слайд, одна мысль. Заголовок это вывод: «Экспорт вырос на 12%», а не «Экспорт». Крупный текст, минимум слов, источник внизу. Говори, а не читай. Примерно минута на слайд.
-E: Bad slide title and good one | «Inflation» и «Inflation in Poland fell for six months in a row». Второй понятен без докладчика (число проверь по источнику).
-E: Search query | "minimum wage" employment Poland, фильтр «с 2018 года». Кавычки держат фразу вместе.
-E: Paraphrase | Оригинал: Spacing out study sessions improves long-term retention. Пересказ: Students remember more when they divide learning into several days (Author, year). Структура другая, ссылка есть.
-T: Why use heading styles? | Автоматическое оглавление, единый вид, навигация.
-T: You retell an idea in your own words. Do you need a citation? | Да.
-T: What must not appear in a conclusion? | Новые аргументы и факты.
-T: Name three signs of a reliable source. | Известный автор или организация, рецензируемый журнал или официальная статистика, есть данные и метод.
-S: Create a document with 3 headings of level 1 and 2 of level 2, insert a table of contents. | Добавь ещё один заголовок и обнови оглавление: Update field. Он должен появиться.
-S: Find one article in Google Scholar on «minimum wage employment» after 2018 and write its reference. | Кнопка «Cite» под статьёй даёт APA. Проверь имя журнала и год на странице статьи.
-S: Paraphrase in English: «Price controls often create shortages because sellers offer less at a lower price». | Например: When governments keep prices low, firms supply less, so buyers may not find enough goods.
-S: Turn a paragraph into a slide: a title with the conclusion and max. 3 short points. | Проверь: заголовок содержит глагол, в каждом пункте не больше 7 слов.
-S: Add page numbers and a caption to a figure. | Insert → Page Number; правой кнопкой по рисунку → Insert Caption.
-W: Документ на 2 страницы на английском с оглавлением и 3 источниками. Тема: «Why do people save money?» | План: введение 80 слов, три раздела (будущие покупки, страх риска, проценты), вывод 60 слов, список из 3 источников. Каждый источник упомянут в тексте.
-M: Копировать абзац и менять два слова. Это тоже плагиат.
-M: Делать пробелами и Enter то, для чего есть отступы и разрыв страницы (Ctrl+Enter).
-M: Ставить на слайд полный текст речи.
+G: You format an academic document with styles, a table of contents and sources, and make a clear presentation.
+P: Styles (стилі) | Do not enlarge the font by hand: use Heading 1, Heading 2, Normal. Then changing one style changes the whole document, and Word builds the table of contents itself: References → Table of Contents.
+P: Structure of an academic paper | Title, introduction (the question and the plan), main part in sections, conclusion (the answer without new facts), references. A paragraph: main idea, evidence, explanation.
+P: Citing sources (посилання на джерела) | Any idea that is not yours needs a reference, even if you retell it. APA in the text: (Cepeda et al., 2008). In the list: author, year, title, journal, address. In Word: References → Insert Citation; Zotero is more convenient. Ask the university which style it requires.
+P: Finding good sources | Google Scholar: quotation marks for an exact phrase, a filter by year, "Cited by" shows newer papers. Check who the author is, where it was published, what data it uses and how old it is. Wikipedia is good for a start, but cite its sources.
+P: Slides (слайди) | One slide, one idea. The title is the conclusion: "Exports grew by 12%", not "Exports". Large text, few words, the source at the bottom. Speak, do not read. About one minute per slide.
+E: Bad slide title and good one | "Inflation" and "Inflation in Poland fell for six months in a row". The second is clear without a speaker (check the number against a source).
+E: Search query | "minimum wage" employment Poland, filter "since 2018". The quotation marks keep the phrase together.
+E: Paraphrase | Original: Spacing out study sessions improves long-term retention. Paraphrase: Students remember more when they divide learning into several days (Author, year). The structure is different and there is a reference.
+T: Why use heading styles? | An automatic table of contents, one consistent look, easy navigation.
+T: You retell an idea in your own words. Do you need a citation? | Yes.
+T: What must not appear in a conclusion? | New arguments and facts.
+T: Name three signs of a reliable source. | A known author or organisation, a peer-reviewed journal (рецензований журнал) or official statistics, clear data and method.
+S: Create a document with 3 headings of level 1 and 2 of level 2, insert a table of contents. | Add one more heading and update the table of contents: Update field. The heading should appear.
+S: Find one article in Google Scholar on «minimum wage employment» after 2018 and write its reference. | The "Cite" button under the article gives APA. Check the name of the journal and the year on the article page.
+S: Paraphrase in English: «Price controls often create shortages because sellers offer less at a lower price». | For example: When governments keep prices low, firms supply less, so buyers may not find enough goods.
+S: Turn a paragraph into a slide: a title with the conclusion and max. 3 short points. | Check: the title contains a verb, and each point has no more than 7 words.
+S: Add page numbers and a caption to a figure. | Insert → Page Number; right-click the figure → Insert Caption.
+W: A 2-page document with a table of contents and 3 sources. Topic: "Why do people save money?" | Plan: introduction 80 words, three sections (future purchases, fear of risk, interest), conclusion 60 words, a list of 3 sources. Every source is mentioned in the text.
+M: Copying a paragraph and changing two words. This is plagiarism too.
+M: Using spaces and Enter where you need indents and a page break (Ctrl+Enter).
+M: Putting the full text of your talk on a slide.
 C: heading = заголовок; table of contents = зміст; reference list = список джерел; citation = посилання, цитування; to paraphrase = перефразувати; peer-reviewed = рецензований; caption = підпис; slide = слайд
 @ec26
-G: Понимаешь, как отвечает языковая модель, и честно используешь её в учёбе и работе.
-P: What AI is (штучний інтелект) | Machine learning (машинне навчання): программа находит закономерности в данных, а не следует готовым правилам. Large language model, LLM (велика мовна модель) обучена на огромном объёме текста предсказывать следующий фрагмент текста.
-P: Why it makes mistakes | Модель строит правдоподобное продолжение, а не ищет истину в базе. Поэтому возможны hallucinations (галюцинації): уверенно выдуманные факты, числа, статьи. Ещё есть bias (упередженість): модель повторяет перекосы данных. Знания могут быть старыми.
-P: A good prompt (запит) | Роль и контекст, точная задача, формат, ограничения. Плохо: «расскажи про инфляцию». Хорошо: «Я студент первого курса. Объясни инфляцию спроса и издержек, 150 слов, по одному примеру, затем задай мне 3 вопроса».
-P: Fact-checking (перевірка фактів) | 1. Выдели проверяемое: числа, имена, даты, цитаты. 2. Найди первичный источник сам, а не проси модель подтвердить. 3. Сравни. 4. Не нашёл, не используй. Существование каждой статьи проверяй отдельно.
-P: Honest use (академічна доброчесність) | Обычно можно: объяснить тему, проверить грамматику, придумать вопросы. Нельзя: сдать чужой текст как свой. Правила у каждого преподавателя свои, спроси заранее и укажи, как использовал ИИ. Не вставляй личные данные и секреты фирмы.
-E: AI gives a perfect-looking article title with a doi | Проверь в Google Scholar и на doi.org. Если такой статьи нет, это выдумка.
-E: Use for learning | «Не давай ответ. Задавай по одному вопросу, пока я сам не решу задачу». Так ты учишься, а не копируешь.
-E: Business use | Черновик письма, краткое содержание встречи, сортировка отзывов. Решение и проверка остаются за человеком.
-T: What is a hallucination? | Правдоподобный, но выдуманный ответ модели.
-T: Why should you not paste a client database into a public chatbot? | Это личные данные: риск утечки и нарушения GDPR.
-T: Is AI always wrong about numbers? | Нет, но числа надо проверять или считать самому.
-T: What can bias in hiring software lead to? | Дискриминация: система повторяет прошлые несправедливые решения.
-S: Improve the prompt: «Write about supply». | Например: «Объясни закон предложения студенту B2 на английском, 120 слов, один пример из рынка кофе и одна типичная ошибка».
-S: AI says: «Poland joined the EU in 2007». Check it. | Неверно: 1 мая 2004 года. Источник: официальный сайт ЕС.
-S: AI says: «If a price rises by 20% and falls by 20%, it returns to the start». Check it. | Неверно: 1.2 · 0.8 = 0.96, минус 4%.
-S: Sort into allowed, ask first, not allowed: grammar check, a full essay, a plan of an essay, fake survey data. | Грамматика обычно можно; план: спроси; целое эссе за тебя и выдуманные данные нельзя.
+G: You understand how a language model produces answers and use it honestly in study and work.
+P: What AI is (штучний інтелект) | Machine learning (машинне навчання): a program finds patterns in data instead of following ready-made rules. A large language model, LLM (велика мовна модель), is trained on a huge amount of text to predict the next piece of text.
+P: Why it makes mistakes | The model builds a likely continuation; it does not look up the truth in a database. So hallucinations (галюцинації) are possible: facts, numbers and articles that are made up but sound confident. There is also bias (упередженість): the model repeats distortions in its data. Its knowledge may be out of date.
+P: A good prompt (запит) | Role and context, an exact task, a format, limits. Bad: "tell me about inflation". Good: "I am a first-year student. Explain demand-pull and cost-push inflation in 150 words with one example of each, then ask me 3 questions".
+P: Fact-checking (перевірка фактів) | 1. Mark what can be checked: numbers, names, dates, quotations. 2. Find the original source yourself; do not ask the model to confirm. 3. Compare. 4. If you cannot find it, do not use it. Check separately that every article really exists.
+P: Honest use (академічна доброчесність) | Usually allowed: explaining a topic, checking grammar, making up questions. Not allowed: handing in someone else's text as your own. Every lecturer has their own rules, so ask in advance and state how you used AI. Do not paste personal data or company secrets.
+E: AI gives a perfect-looking article title with a doi | Check it in Google Scholar and on doi.org. If there is no such article, it was made up.
+E: Use for learning | "Do not give me the answer. Ask me one question at a time until I solve the problem myself." This way you learn instead of copying.
+E: Business use | A draft of an email, a summary of a meeting, sorting reviews. The decision and the checking stay with a person.
+T: What is a hallucination? | An answer from the model that sounds likely but is made up.
+T: Why should you not paste a client database into a public chatbot? | It is personal data: there is a risk of a leak and of breaking GDPR.
+T: Is AI always wrong about numbers? | No, but you need to check the numbers or calculate them yourself.
+T: What can bias in hiring software lead to? | Discrimination: the system repeats unfair decisions made in the past.
+S: Improve the prompt: «Write about supply». | For example: "Explain the law of supply to a B2 student in 120 words, with one example from the coffee market and one typical mistake".
+S: AI says: «Poland joined the EU in 2007». Check it. | Wrong: it was 1 May 2004. Source: the official EU website.
+S: AI says: «If a price rises by 20% and falls by 20%, it returns to the start». Check it. | Wrong: 1.2 · 0.8 = 0.96, a fall of 4%.
+S: Sort into allowed, ask first, not allowed: grammar check, a full essay, a plan of an essay, fake survey data. | Grammar is usually allowed; a plan: ask first; a whole essay written for you and invented data are not allowed.
 S: Write one sentence that honestly declares AI use. | I used an AI tool to check grammar and to generate practice questions; the analysis and the text are my own.
-W: Попроси ИИ дать 5 фактов об экономике Польши и проверь каждый. | Таблица: утверждение, источник, верно или нет, исправление. Подойдут World Bank, Eurostat, GUS. В конце 3 предложения: где модель ошиблась и почему.
-M: Просить модель проверить саму себя и на этом остановиться. Нужен внешний источник.
-M: Сдавать текст, который не можешь объяснить. Преподаватель спросит устно.
+W: Ask an AI for 5 facts about the Polish economy and check each one. | A table: statement, source, true or false, correction. World Bank, Eurostat and GUS are suitable. At the end 3 sentences: where the model was wrong and why.
+M: Asking the model to check itself and stopping there. You need an outside source.
+M: Handing in a text you cannot explain. The lecturer will ask you about it.
 C: artificial intelligence = штучний інтелект; machine learning = машинне навчання; language model = мовна модель; bias = упередженість; prompt = запит; fact-checking = перевірка фактів; academic integrity = академічна доброчесність; personal data = персональні дані
 K: round(1.2*.8,2)==.96
 @ec27
-G: Различаешь авторское право, патент и товарный знак и знаешь, что можно брать из интернета.
-P: Intellectual property, IP (інтелектуальна власність) | IP is the legal protection of creations of the mind. Зачем: дать автору заработать и мотивировать создавать новое. Цена для общества: временная монополия. Поэтому защита почти всегда ограничена сроком.
-P: Copyright (авторське право) | Защищает форму: текст, музыку, фото, код. Возникает автоматически при создании, регистрация не нужна. В ЕС действует 70 лет после смерти автора. Идею не защищает: сюжет «бедный парень и богатая девушка» свободен, а конкретный роман нет.
-P: Patent (патент) | Защищает изобретение: новое, неочевидное, промышленно применимое. Нужны заявка и регистрация. Обычно до 20 лет. Взамен автор раскрывает, как оно работает.
-P: Trademark (торговельна марка) | Знак, по которому узнают товар: имя, логотип. Регистрируют, продлевают каждые 10 лет сколько угодно раз. Ещё есть industrial design (внешний вид) и trade secret (комерційна таємниця), рецепт Coca-Cola.
-P: Licences and plagiarism (ліцензії, плагіат) | Лицензия это разрешение на условиях. Creative Commons: BY укажи автора, NC не для прибыли, ND без изменений, SA делись на тех же условиях. Plagiarism это чужое без ссылки, нарушение правил учёбы. Нарушение авторского права это уже закон. Можно нарушить одно без другого.
-P: AI and law | EU AI Act делит системы по риску: недопустимые запрещены (социальный рейтинг), высокий риск со строгими требованиями (найм, экзамены), для чат-ботов прозрачность, у остальных правил мало. Работа, созданная только ИИ без творческого вклада человека, во многих странах не получает авторских прав. Право здесь быстро меняется, проверяй свежие источники.
-E: You write a new song | Copyright появляется сразу, без регистрации.
-E: A new type of battery | Патент. До подачи заявки нельзя публиковать описание: изобретение перестанет быть новым.
-E: A photo with the licence CC BY-NC in your blog with adverts | Нельзя без разрешения: реклама это коммерческое использование.
-T: What protects the name and logo of a café? | Товарный знак.
-T: Is the idea of a language-learning app protected by copyright? | Нет, только код, тексты и дизайн.
-T: You cite a source but copy the whole chapter. Is it plagiarism? Is it legal? | Не плагиат, но может нарушать авторское право: слишком большой объём.
-T: Why are patents temporary? | Чтобы после прибыли изобретателя знание стало доступно всем.
-S: Choose protection for a phone: camera chip, brand name, shape, operating system code. | Патент, товарный знак, промышленный образец, авторское право.
-S: A company keeps its recipe secret and does not patent it. Give one plus and one minus. | Плюс: защита без срока. Минус: если конкурент придумает сам, запретить нельзя.
-S: A student uses a Polish author's text from 1890; the author died in 1912. Is it free? | Да, прошло больше 70 лет после смерти автора. Современный перевод может быть защищён.
-S: Which AI Act risk group: a system that marks exams at a university? | Высокий риск: образование и оценка людей.
-S: Someone sells T-shirts with a famous logo. What is violated? | Права на товарный знак.
-W: Разбери спор: художница дала ИИ 600 запросов и исправила картину вручную. Кто автор? 200 слов на английском. | План: факты; кто претендует (художница, разработчик, никто); критерий творческого вклада человека; аргументы за и против; твой вывод с оговоркой, что законы стран отличаются.
-M: Думать, что всё из Google можно брать. По умолчанию изображение защищено.
-M: Считать, что ссылка на автора заменяет разрешение. Для учёбы нужна ссылка, для публикации часто и лицензия.
+G: You tell copyright, patents and trademarks apart and know what you may take from the internet.
+P: Intellectual property, IP (інтелектуальна власність) | IP is the legal protection of creations of the mind. Its purpose is to let authors earn money and to encourage new creations. The price for society is a temporary monopoly. That is why the protection almost always has a time limit.
+P: Copyright (авторське право) | It protects the form: a text, music, a photo, code. It arises automatically when the work is created, with no registration. In the EU it lasts 70 years after the author's death. It does not protect ideas: the plot "poor boy, rich girl" is free, but a particular novel is not.
+P: Patent (патент) | It protects an invention that is new, not obvious and useful in industry. You need an application and registration. It usually lasts up to 20 years. In return the inventor makes public how it works.
+P: Trademark (торговельна марка) | A sign by which people recognise a product: a name, a logo. It is registered and can be renewed every 10 years without limit. There are also industrial designs (промисловий зразок, the look of a product) and trade secrets (комерційна таємниця), such as the Coca-Cola recipe.
+P: Licences and plagiarism (ліцензії, плагіат) | A licence is permission under certain conditions. Creative Commons: BY name the author, NC not for profit, ND no changes, SA share under the same conditions. Plagiarism is using someone's work without a reference and breaks academic rules. Copyright infringement (порушення авторського права) breaks the law. You can do one without the other.
+P: AI and law | The EU AI Act sorts systems by risk: unacceptable ones are banned (social scoring), high-risk ones face strict requirements (hiring, exams), chatbots must be transparent, and the rest have few rules. A work made only by AI, without a human creative contribution, gets no copyright in many countries. The law here changes fast, so check recent sources.
+E: You write a new song | Copyright appears at once, without registration.
+E: A new type of battery | A patent. You must not publish a description before you apply, or the invention will no longer be new.
+E: A photo with the licence CC BY-NC in your blog with adverts | Not without permission: advertising is commercial use.
+T: What protects the name and logo of a café? | A trademark.
+T: Is the idea of a language-learning app protected by copyright? | No, only the code, the texts and the design.
+T: You cite a source but copy the whole chapter. Is it plagiarism? Is it legal? | It is not plagiarism, but it may infringe copyright, because the copied part is too large.
+T: Why are patents temporary? | So that the knowledge becomes available to everyone after the inventor has made a profit.
+S: Choose protection for a phone: camera chip, brand name, shape, operating system code. | Patent, trademark, industrial design, copyright.
+S: A company keeps its recipe secret and does not patent it. Give one plus and one minus. | Plus: protection without a time limit. Minus: if a competitor invents the same thing, you cannot forbid it.
+S: A student uses a Polish author's text from 1890; the author died in 1912. Is it free? | Yes, more than 70 years have passed since the author's death. A modern translation may still be protected.
+S: Which AI Act risk group: a system that marks exams at a university? | High risk: education and assessing people.
+S: Someone sells T-shirts with a famous logo. What is violated? | Trademark rights.
+W: Analyse a dispute: an artist gave an AI 600 prompts and then corrected the picture by hand. Who is the author? 200 words. | Plan: the facts; who claims authorship (the artist, the developer, nobody); the test of a human creative contribution; arguments for and against; your conclusion, noting that laws differ between countries.
+M: Thinking that you may take anything from Google. By default an image is protected.
+M: Thinking that naming the author replaces permission. For study you need a reference; for publication you often need a licence too.
 C: intellectual property = інтелектуальна власність; copyright = авторське право; patent = патент; trademark = торговельна марка; licence = ліцензія; plagiarism = плагіат; trade secret = комерційна таємниця; invention = винахід

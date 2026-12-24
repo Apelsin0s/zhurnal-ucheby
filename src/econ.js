@@ -1,304 +1,304 @@
-// Economics, Vistula University. "# предмет ; ECTS ; источник" и под ним темы: "тема | что освоить | задание".
-// Строка "=" после тем: термины "английский:українська" для карточек. Одна тема = 2 учебных дня по 2 часа.
+// Economics, Vistula University. "# subject ; ECTS ; source", then topics: "topic | what to master | task".
+// The "=" line: card terms "English:українська". One topic = 2 study days, 2 hours each.
 const OS = 'OpenStax ';
-COURSE.ec = { name: 'Экономика', levels: [
-{ id: '1', name: 'Семестр 1', words: 60, check: 'Тест по каждому предмету на 75%', skills: ['Решаю производные и нахожу максимум прибыли', 'Объясняю на графике, как меняется цена', 'Считаю приведённую и будущую стоимость денег', 'Строю в Excel таблицу с формулами и графиком', 'Объясняю на английском 60 базовых терминов'],
-s: `# Mathematics in Social Sciences ; 4 ; ${OS}College Algebra и Calculus Volume 1, Khan Academy
-Algebra review: equations, inequalities, powers | Преобразования, проценты, логарифмы, степени | Реши 15 уравнений и 5 задач на проценты
-Functions and graphs | Линейная, квадратичная, степенная, показательная функции, наклон | Построй графики спроса и предложения по 3 уравнениям
-Sequences, limits, continuity | Прогрессии, предел, непрерывность, число e | Посчитай 10 пределов и сумму вклада за 10 лет
-Derivatives | Правила дифференцирования, производная как предельная величина | Найди предельные издержки и доход для 5 функций
-Optimisation | Экстремумы, вторая производная, максимум прибыли | Реши 5 задач на максимум прибыли
-Matrices and linear systems | Действия с матрицами, определитель, метод Гаусса | Реши 4 системы, одну в Excel
-Functions of two variables, integrals | Частные производные, метод Лагранжа, площадь под кривой | Посчитай излишек потребителя через интеграл
+COURSE.ec = { name: 'Економіка', levels: [
+{ id: '1', name: 'Семестр 1', words: 60, check: 'Тест із кожного предмета на 75%', skills: ['Розв’язую похідні й знаходжу максимум прибутку', 'Пояснюю на графіку, як змінюється ціна', 'Рахую теперішню і майбутню вартість грошей', 'Будую в Excel таблицю з формулами і графіком', 'Пояснюю англійською 60 базових термінів'],
+s: `# Mathematics in Social Sciences ; 4 ; ${OS}College Algebra and Calculus Volume 1, Khan Academy
+Algebra review: equations, inequalities, powers | Algebraic manipulation, percentages, logarithms, powers | Solve 15 equations and 5 percentage problems
+Functions and graphs | Linear, quadratic, power and exponential functions, slope | Plot demand and supply curves from 3 equations
+Sequences, limits, continuity | Progressions, limits, continuity, the number e | Calculate 10 limits and the value of a deposit after 10 years
+Derivatives | Differentiation rules, the derivative as a marginal quantity | Find marginal cost and marginal revenue for 5 functions
+Optimisation | Extrema, the second derivative, profit maximisation | Solve 5 profit maximisation problems
+Matrices and linear systems | Matrix operations, determinant, Gaussian elimination | Solve 4 systems, one of them in Excel
+Functions of two variables, integrals | Partial derivatives, the Lagrange method, area under a curve | Calculate consumer surplus with an integral
 = derivative:похідна;slope:нахил;equation:рівняння;inequality:нерівність;matrix:матриця;constraint:обмеження;integral:інтеграл;growth rate:темп зростання
-# Introduction to Economics ; 8 ; ${OS}Principles of Economics 3e, главы 1-8 и 19-24
-Scarcity, choice, opportunity cost | Ограниченность, альтернативная стоимость, кривая производственных возможностей | Разбери 3 своих решения через альтернативную стоимость
-Demand and supply | Кривые, равновесие, сдвиги и движение вдоль кривой | Нарисуй 6 ситуаций со сдвигом кривых
-Market interventions and elasticity | Потолок и пол цены, налог, эластичность | Посчитай эластичность по 5 примерам
-Comparative advantage and trade | Абсолютное и сравнительное преимущество, выгода от обмена | Реши 3 задачи на специализацию двух стран
-Market failure and government | Внешние эффекты, общественные блага, монополия | Опиши провал рынка в своём городе, 200 слов
-Measuring the economy: GDP, CPI, unemployment | ВВП, индекс цен, уровень безработицы | Сравни Польшу и Украину по 3 показателям с сайта Eurostat или World Bank
-Economic systems and schools of thought | Классики, Кейнс, монетаристы, институционалисты | Таблица: 4 школы, главная идея, рецепт от кризиса
+# Introduction to Economics ; 8 ; ${OS}Principles of Economics 3e, chapters 1-8 and 19-24
+Scarcity, choice, opportunity cost | Scarcity, opportunity cost, the production possibilities frontier | Analyse 3 of your own decisions using opportunity cost
+Demand and supply | Curves, equilibrium, shifts versus movements along a curve | Draw 6 situations in which the curves shift
+Market interventions and elasticity | Price ceiling and price floor, tax, elasticity | Calculate elasticity for 5 examples
+Comparative advantage and trade | Absolute and comparative advantage, gains from trade | Solve 3 problems on the specialisation of two countries
+Market failure and government | Externalities, public goods, monopoly | Describe a market failure in your city, 200 words
+Measuring the economy: GDP, CPI, unemployment | GDP, price index, unemployment rate | Compare Poland and Ukraine on 3 indicators using Eurostat or World Bank data
+Economic systems and schools of thought | Classical, Keynesian, monetarist and institutional economists | Table: 4 schools, main idea, remedy for a crisis
 = scarcity:обмеженість ресурсів;opportunity cost:альтернативна вартість;supply:пропозиція;demand:попит;equilibrium:рівновага;elasticity:еластичність;comparative advantage:порівняльна перевага;externality:зовнішній ефект;public good:суспільне благо;unemployment:безробіття
-# Introduction to Finance ; 5 ; ${OS}Principles of Finance, главы 1-8
-Financial system and institutions | Банки, биржи, центральный банк, регуляторы | Схема: как деньги вкладчика попадают к фирме
-Time value of money | Простые и сложные проценты, PV и FV | Реши 10 задач на PV и FV в Excel
-Bonds and stocks | Облигация, купон, доходность, акция, дивиденд | Оцени одну облигацию и одну акцию
-Risk and return | Ожидаемая доходность, стандартное отклонение, диверсификация | Сравни риск двух активов по данным за год
-Public and personal finance | Бюджет государства, налоги, личный бюджет | Составь свой бюджет на 6 месяцев
+# Introduction to Finance ; 5 ; ${OS}Principles of Finance, chapters 1-8
+Financial system and institutions | Banks, stock exchanges, the central bank, regulators | Diagram: how a saver's money reaches a firm
+Time value of money | Simple and compound interest, PV and FV | Solve 10 PV and FV problems in Excel
+Bonds and stocks | Bond, coupon, yield, share, dividend | Value one bond and one share
+Risk and return | Expected return, standard deviation, diversification | Compare the risk of two assets using one year of data
+Public and personal finance | Government budget, taxes, personal budget | Make your own 6-month budget
 = interest rate:відсоткова ставка;present value:теперішня вартість;future value:майбутня вартість;bond:облігація;share:акція;yield:дохідність;liquidity:ліквідність;loan:позика;securities:цінні папери;central bank:центральний банк
 # Introduction to Management ; 4 ; ${OS}Principles of Management
-Managers and functions of management | Планирование, организация, мотивация, контроль; роли по Минцбергу | Опиши работу знакомого менеджера по 4 функциям
-Planning and strategy | Миссия, цели SMART, SWOT, пять сил Портера | SWOT для Vistula или любимой компании
-Organisation and structure | Линейная, функциональная, матричная структура, делегирование | Нарисуй структуру реальной компании
-Motivation, leadership, control | Маслоу, Герцберг, стили лидерства, KPI | Кейс: как поднять мотивацию команды, 250 слов
+Managers and functions of management | Planning, organising, motivating, controlling; Mintzberg's roles | Describe the work of a manager you know using the 4 functions
+Planning and strategy | Mission, SMART goals, SWOT, Porter's five forces | SWOT for Vistula or a company you like
+Organisation and structure | Line, functional and matrix structures, delegation | Draw the structure of a real company
+Motivation, leadership, control | Maslow, Herzberg, leadership styles, KPIs | Case: how to raise team motivation, 250 words
 = management:управління;goal:ціль;strategy:стратегія;leadership:лідерство;employee:працівник;delegation:делегування;stakeholder:зацікавлена сторона;performance:результативність
 # Digital Skills and Tools ; 2 ; Microsoft Learn: Excel, Word, PowerPoint
-Spreadsheets | Формулы, ссылки, ЕСЛИ, ВПР или XLOOKUP, сводные таблицы | Таблица личных расходов со сводной и графиком
-Documents, presentations, sources | Стили, оглавление, ссылки, поиск в Google Scholar | Документ на 2 страницы с оглавлением и 3 источниками
+Spreadsheets | Formulas, references, IF, VLOOKUP or XLOOKUP, pivot tables | A personal expenses table with a pivot table and a chart
+Documents, presentations, sources | Styles, table of contents, references, searching Google Scholar | A 2-page document with a table of contents and 3 sources
 = spreadsheet:електронна таблиця;cell:клітинка;pivot table:зведена таблиця;chart:діаграма;reference:посилання
-# Artificial Intelligence and Intellectual Property Protection ; 2 ; WIPO: What is Intellectual Property?, AI Act Евросоюза
-AI in study and business | Как работают языковые модели, ошибки, проверка фактов, честное использование | Проверь 5 утверждений ИИ по источникам
-Copyright, patents, trademarks | Авторское право, патент, товарный знак, лицензии, плагиат, AI Act | Разбери спор об авторстве работы, созданной ИИ
+# Artificial Intelligence and Intellectual Property Protection ; 2 ; WIPO: What is Intellectual Property?, the EU AI Act
+AI in study and business | How language models work, their errors, fact-checking, fair use | Check 5 AI statements against sources
+Copyright, patents, trademarks | Copyright, patent, trademark, licences, plagiarism, the AI Act | Analyse a dispute about who is the author of AI-made work
 = intellectual property:інтелектуальна власність;copyright:авторське право;patent:патент;trademark:торговельна марка;plagiarism:плагіат` },
-{ id: '2', name: 'Семестр 2', words: 130, check: 'Тест по каждому предмету на 75%', skills: ['Считаю среднее, дисперсию, корреляцию и объясняю их', 'Решаю задачи на выбор потребителя и издержки фирмы', 'Составляю проводки, баланс и отчёт о прибыли', 'Читаю простой договор и нахожу риски', 'Планирую проект с диаграммой Ганта'],
-s: `# Quantitative Methods and Basics of Statistics ; 5 ; ${OS}Introductory Business Statistics, главы 1-6
-Data and sampling | Типы данных, шкалы, генеральная совокупность и выборка | Опиши переменные в реальном наборе данных
-Describing data | Среднее, медиана, дисперсия, квартили, графики | Полное описание 30 чисел в Excel
-Probability | События, условная вероятность, формула Байеса | Реши 10 задач на вероятность
-Random variables and distributions | Биномиальное, Пуассона, ожидание | Посчитай 6 вероятностей вручную и в Excel
-Normal distribution | z-оценка, правило трёх сигм, таблица | Реши 8 задач с z-оценкой
-Correlation and index numbers | Корреляция, индексы цен, временные ряды | Посчитай корреляцию двух показателей и объясни её
+{ id: '2', name: 'Семестр 2', words: 130, check: 'Тест із кожного предмета на 75%', skills: ['Рахую середнє, дисперсію, кореляцію і пояснюю їх', 'Розв’язую задачі на вибір споживача й витрати фірми', 'Складаю проведення, баланс і звіт про прибутки', 'Читаю простий договір і знаходжу ризики', 'Планую проєкт із діаграмою Ганта'],
+s: `# Quantitative Methods and Basics of Statistics ; 5 ; ${OS}Introductory Business Statistics, chapters 1-6
+Data and sampling | Types of data, scales, population and sample | Describe the variables in a real data set
+Describing data | Mean, median, variance, quartiles, charts | A full description of 30 numbers in Excel
+Probability | Events, conditional probability, Bayes' formula | Solve 10 probability problems
+Random variables and distributions | Binomial and Poisson distributions, expected value | Calculate 6 probabilities by hand and in Excel
+Normal distribution | z-score, the three-sigma rule, the table | Solve 8 z-score problems
+Correlation and index numbers | Correlation, price indices, time series | Calculate the correlation of two indicators and explain it
 = mean:середнє;median:медіана;variance:дисперсія;standard deviation:стандартне відхилення;sample:вибірка;population:генеральна сукупність;probability:ймовірність;distribution:розподіл;correlation:кореляція
-# Microeconomics I ; 4 ; ${OS}Principles of Economics 3e, главы 5-11; Varian, Intermediate Microeconomics
-Consumer choice and utility | Полезность, бюджетное ограничение, кривые безразличия | Реши 4 задачи на оптимальный выбор
-Income and substitution effects | Нормальные и инфериорные товары, эффект Гиффена | Разложи изменение цены на два эффекта на графике
-Elasticities in depth | Эластичность по цене, доходу, перекрёстная, выручка | Посчитай эластичность и дай совет фирме
-Production | Производственная функция, предельный продукт, отдача от масштаба | Таблица и график предельного продукта
-Costs | Постоянные, переменные, средние, предельные издержки | Построй кривые издержек в Excel
-Perfect competition | Условие P = MC, точка закрытия, долгосрочное равновесие | Реши 5 задач на прибыль фирмы
-Monopoly | MR = MC, потери общества, ценовая дискриминация | Сравни монополию и конкуренцию на одном графике
+# Microeconomics I ; 4 ; ${OS}Principles of Economics 3e, chapters 5-11; Varian, Intermediate Microeconomics
+Consumer choice and utility | Utility, budget constraint, indifference curves | Solve 4 optimal choice problems
+Income and substitution effects | Normal and inferior goods, the Giffen effect | Split a price change into two effects on a graph
+Elasticities in depth | Price, income and cross elasticity, revenue | Calculate elasticity and advise a firm
+Production | Production function, marginal product, returns to scale | A table and a graph of marginal product
+Costs | Fixed, variable, average and marginal costs | Plot cost curves in Excel
+Perfect competition | The P = MC condition, shutdown point, long-run equilibrium | Solve 5 problems on a firm's profit
+Monopoly | MR = MC, deadweight loss, price discrimination | Compare monopoly and competition on one graph
 = utility:корисність;budget constraint:бюджетне обмеження;indifference curve:крива байдужості;marginal cost:граничні витрати;fixed cost:постійні витрати;variable cost:змінні витрати;revenue:виторг;profit:прибуток;returns to scale:віддача від масштабу
-# Introduction to Accounting, Accountant in Business ; 5 ; ${OS}Principles of Accounting, Volume 1; программа ACCA BT
-Role of accounting and the accounting equation | Активы = обязательства + капитал, пользователи отчётности | Разнеси 15 статей по группам
-Double entry | Дебет, кредит, счета, журнал | Сделай 15 проводок
-Adjustments and trial balance | Начисление, амортизация, оборотная ведомость | Составь оборотную ведомость фирмы
-Balance sheet and income statement | Структура отчётов, связь между ними | Составь два отчёта по 12 операциям
-Cash flow statement and ratios | Денежный поток, ликвидность, рентабельность | Посчитай 6 коэффициентов реальной компании
-Costs for decisions | Точка безубыточности, маржинальный доход | Найди точку безубыточности кофейни
-Accountant in business: governance and ethics | Структура бизнеса, внутренний контроль, этика, мошенничество | Кейс об этической дилемме бухгалтера
+# Introduction to Accounting, Accountant in Business ; 5 ; ${OS}Principles of Accounting, Volume 1; ACCA syllabus BT
+Role of accounting and the accounting equation | Assets = liabilities + equity, users of financial statements | Sort 15 items into groups
+Double entry | Debit, credit, accounts, the journal | Make 15 journal entries
+Adjustments and trial balance | Accruals, depreciation, trial balance | Prepare a trial balance for a firm
+Balance sheet and income statement | Structure of the statements and the link between them | Prepare both statements from 12 transactions
+Cash flow statement and ratios | Cash flow, liquidity, profitability | Calculate 6 ratios for a real company
+Costs for decisions | Break-even point, contribution margin | Find the break-even point of a coffee shop
+Accountant in business: governance and ethics | Business structure, internal control, ethics, fraud | A case on an accountant's ethical dilemma
 = assets:активи;liabilities:зобов’язання;equity:власний капітал;debit:дебет;credit:кредит;depreciation:амортизація;balance sheet:баланс;income statement:звіт про прибутки та збитки;cash flow:грошовий потік;break-even point:точка беззбитковості
-# Business Law ; 4 ; Конспект лекций, biznes.gov.pl (английская версия)
-Legal system and sources of law | Право Польши и ЕС, иерархия актов | Схема источников права
-Contracts | Оферта, акцепт, недействительность, ответственность | Найди 5 рисков в образце договора
-Forms of business in Poland | JDG, spółka z o.o., spółka akcyjna, регистрация в CEIDG и KRS | Выбери форму для своего стартапа и обоснуй
-Labour, consumer and competition law | Umowa o pracę, zlecenie, права потребителя, UOKiK | Сравни трудовой договор и zlecenie
+# Business Law ; 4 ; Lecture notes, biznes.gov.pl (English version)
+Legal system and sources of law | Polish and EU law, hierarchy of legal acts | A diagram of the sources of law
+Contracts | Offer, acceptance, invalidity, liability | Find 5 risks in a sample contract
+Forms of business in Poland | JDG, spółka z o.o., spółka akcyjna, registration in CEIDG and KRS | Choose a form for your start-up and justify it
+Labour, consumer and competition law | Umowa o pracę, zlecenie, consumer rights, UOKiK | Compare an employment contract with zlecenie
 = contract:договір;liability:відповідальність;party:сторона договору;breach:порушення;limited liability company:товариство з обмеженою відповідальністю;consumer rights:права споживача;employment contract:трудовий договір
-# Behavioral Economics ; 3 ; Kahneman, Thinking, Fast and Slow; Thaler и Sunstein, Nudge
-Bounded rationality and heuristics | Система 1 и 2, якорь, доступность, репрезентативность | Найди 5 искажений в своих покупках
-Prospect theory | Неприятие потерь, точка отсчёта, фрейминг | Проведи мини-опрос на 10 человек
-Nudges, fairness, self-control | Подталкивание, ментальный учёт, игра «Ультиматум» | Придумай nudge для кампуса, 200 слов
+# Behavioral Economics ; 3 ; Kahneman, Thinking, Fast and Slow; Thaler and Sunstein, Nudge
+Bounded rationality and heuristics | System 1 and System 2, anchoring, availability, representativeness | Find 5 biases in your own purchases
+Prospect theory | Loss aversion, reference point, framing | Run a mini-survey of 10 people
+Nudges, fairness, self-control | Nudging, mental accounting, the ultimatum game | Design a nudge for the campus, 200 words
 = bias:упередження;heuristic:евристика;loss aversion:неприйняття втрат;framing:фреймінг;nudge:підштовхування;bounded rationality:обмежена раціональність
 # Introduction to Project Management ; 3 ; PMBOK Guide, Scrum Guide
-Project life cycle and scope | Цели, устав, WBS, стейкхолдеры | Устав проекта «подготовка к университету»
-Schedule, budget, risk | Критический путь, диаграмма Ганта, реестр рисков | Диаграмма Ганта в Excel и 8 рисков
-Agile and Scrum | Спринт, бэклог, роли, Kanban | Веди неделю учёбы на доске Kanban
+Project life cycle and scope | Goals, project charter, WBS, stakeholders | A charter for the project "getting ready for university"
+Schedule, budget, risk | Critical path, Gantt chart, risk register | A Gantt chart in Excel and 8 risks
+Agile and Scrum | Sprint, backlog, roles, Kanban | Run one week of study on a Kanban board
 = scope:обсяг проєкту;deadline:кінцевий термін;milestone:ключова віха;risk:ризик;critical path:критичний шлях;deliverable:результат проєкту
 # IT Tools in Business ; 2 ; Microsoft Learn: Power BI, Power Query
-Data cleaning and analysis in Excel | Power Query, продвинутые формулы, условное форматирование | Очисти набор данных на 200 строк
-Databases and dashboards | Таблицы и связи, основы SQL, Power BI | Панель из 3 графиков
+Data cleaning and analysis in Excel | Power Query, advanced formulas, conditional formatting | Clean a data set of 200 rows
+Databases and dashboards | Tables and relationships, SQL basics, Power BI | A dashboard with 3 charts
 = database:база даних;query:запит;dashboard:інформаційна панель;data cleaning:очищення даних` },
-{ id: '3', name: 'Семестр 3', words: 190, check: 'Тест по каждому предмету на 75%', skills: ['Объясняю модели AD-AS и IS-LM на графике', 'Проверяю гипотезы и строю доверительные интервалы', 'Считаю аннуитет и график погашения кредита', 'Решаю игры и нахожу равновесие Нэша', 'Представляю бизнес-идею за 5 минут на английском'],
-s: `# Macroeconomics I ; 4 ; ${OS}Principles of Economics 3e, главы 19-31; Mankiw, Macroeconomics
-National accounts | ВВП тремя методами, реальный и номинальный, дефлятор | Посчитай реальный ВВП и дефлятор
-Economic growth | Производительность, капитал, модель Солоу | Сравни рост Польши и Украины с 1990 года
-Labour market | Виды безработицы, NAIRU, участие в рабочей силе | Разбор данных о безработице, 200 слов
-Money and banking | Функции денег, мультипликатор, центральный банк | Реши 5 задач на денежный мультипликатор
-Inflation | Причины, издержки, уравнение обмена, кривая Филлипса | Объясни инфляцию в Польше 2021-2024 годов
-Aggregate demand and supply | AD-AS, шоки, фискальная и монетарная политика | Покажи на графике 5 шоков и ответ политики
+{ id: '3', name: 'Семестр 3', words: 190, check: 'Тест із кожного предмета на 75%', skills: ['Пояснюю моделі AD-AS та IS-LM на графіку', 'Перевіряю гіпотези й будую довірчі інтервали', 'Рахую ануїтет і графік погашення кредиту', 'Розв’язую ігри і знаходжу рівновагу Неша', 'Презентую бізнес-ідею за 5 хвилин англійською'],
+s: `# Macroeconomics I ; 4 ; ${OS}Principles of Economics 3e, chapters 19-31; Mankiw, Macroeconomics
+National accounts | GDP by three methods, real and nominal, the deflator | Calculate real GDP and the deflator
+Economic growth | Productivity, capital, the Solow model | Compare growth in Poland and Ukraine since 1990
+Labour market | Types of unemployment, NAIRU, labour force participation | Analyse unemployment data, 200 words
+Money and banking | Functions of money, the multiplier, the central bank | Solve 5 money multiplier problems
+Inflation | Causes, costs, the equation of exchange, the Phillips curve | Explain inflation in Poland in 2021-2024
+Aggregate demand and supply | AD-AS, shocks, fiscal and monetary policy | Show 5 shocks and the policy response on a graph
 = gross domestic product:валовий внутрішній продукт;inflation:інфляція;deflator:дефлятор;fiscal policy:фіскальна політика;monetary policy:монетарна політика;aggregate demand:сукупний попит;aggregate supply:сукупна пропозиція;business cycle:діловий цикл;recession:рецесія
-# Mathematical Statistics ; 3 ; ${OS}Introductory Business Statistics, главы 7-13
-Sampling distributions and CLT | Центральная предельная теорема, стандартная ошибка | Проверь теорему симуляцией в Excel
-Point and interval estimation | Свойства оценок, доверительный интервал | Построй 5 доверительных интервалов
-Hypothesis testing | H0 и H1, p-value, ошибки I и II рода | Проверь 5 гипотез о среднем
-Comparing groups | t-тест, хи-квадрат, дисперсионный анализ | Сравни две группы данных
-Simple regression | Метод наименьших квадратов, R², значимость | Построй регрессию по 30 точкам
+# Mathematical Statistics ; 3 ; ${OS}Introductory Business Statistics, chapters 7-13
+Sampling distributions and CLT | Central limit theorem, standard error | Check the theorem with a simulation in Excel
+Point and interval estimation | Properties of estimators, confidence interval | Build 5 confidence intervals
+Hypothesis testing | H0 and H1, p-value, Type I and Type II errors | Test 5 hypotheses about a mean
+Comparing groups | t-test, chi-square, analysis of variance | Compare two groups of data
+Simple regression | Least squares, R², significance | Fit a regression to 30 points
 = confidence interval:довірчий інтервал;null hypothesis:нульова гіпотеза;significance level:рівень значущості;estimator:оцінювач;standard error:стандартна похибка;p-value:p-значення
 # Microeconomics II ; 3 ; Varian, Intermediate Microeconomics
-Oligopoly and game theory | Дилемма заключённого, равновесие Нэша, Курно, Бертран | Реши 5 игр и задачу Курно
-Monopolistic competition and pricing | Дифференциация, двухчастный тариф, пакеты | Разбери ценообразование Netflix или Spotify
-Factor markets | Спрос на труд, рента, капитал, минимальная зарплата | Покажи эффект минимальной зарплаты на графике
-Asymmetric information and welfare | Отбор, моральный риск, эффективность по Парето | Объясни рынок подержанных авто, 200 слов
+Oligopoly and game theory | Prisoner's dilemma, Nash equilibrium, Cournot, Bertrand | Solve 5 games and a Cournot problem
+Monopolistic competition and pricing | Differentiation, two-part tariff, bundling | Analyse the pricing of Netflix or Spotify
+Factor markets | Demand for labour, rent, capital, minimum wage | Show the effect of a minimum wage on a graph
+Asymmetric information and welfare | Selection, moral hazard, Pareto efficiency | Explain the used car market, 200 words
 = game theory:теорія ігор;Nash equilibrium:рівновага Неша;oligopoly:олігополія;asymmetric information:асиметрична інформація;moral hazard:моральний ризик;adverse selection:несприятливий відбір;welfare:добробут
-# Financial Mathematics ; 2 ; ${OS}Principles of Finance, главы 7-10
-Interest and effective rates | Номинальная и эффективная ставка, непрерывное начисление | Сравни 4 вклада по эффективной ставке
-Annuities and loan repayment | Аннуитет, перпетуитет, график погашения | График погашения ипотеки в Excel
-Bond pricing and investment evaluation | Цена облигации, дюрация, NPV, IRR | Оцени 3 проекта по NPV и IRR
+# Financial Mathematics ; 2 ; ${OS}Principles of Finance, chapters 7-10
+Interest and effective rates | Nominal and effective rate, continuous compounding | Compare 4 deposits by effective rate
+Annuities and loan repayment | Annuity, perpetuity, repayment schedule | A mortgage repayment schedule in Excel
+Bond pricing and investment evaluation | Bond price, duration, NPV, IRR | Evaluate 3 projects by NPV and IRR
 = annuity:ануїтет;discount rate:ставка дисконтування;net present value:чиста теперішня вартість;internal rate of return:внутрішня норма дохідності;repayment:погашення
 # Entrepreneurship ; 3 ; ${OS}Entrepreneurship
-Opportunity and idea validation | Проблема клиента, интервью, MVP | Возьми интервью у 5 возможных клиентов
-Business model | Business Model Canvas, юнит-экономика | Заполни Canvas для своей идеи
-Financing and pitch | Источники денег, инвесторы, гранты ЕС, питч | Питч на 5 минут, 8 слайдов
+Opportunity and idea validation | Customer problem, interviews, MVP | Interview 5 potential customers
+Business model | Business Model Canvas, unit economics | Fill in the Canvas for your own idea
+Financing and pitch | Sources of money, investors, EU grants, the pitch | A 5-minute pitch, 8 slides
 = entrepreneur:підприємець;startup:стартап;venture capital:венчурний капітал;business plan:бізнес-план;value proposition:ціннісна пропозиція
 # Presentation and Interpretation of Research Results ; 2 ; Knaflic, Storytelling with Data
-Choosing and designing charts | Тип графика, оси, ошибки, цвет | Исправь 3 плохих графика
-Interpreting and presenting results | От числа к выводу, структура отчёта, речь | Отчёт на 2 страницы и доклад на 5 минут
+Choosing and designing charts | Chart types, axes, mistakes, colour | Fix 3 bad charts
+Interpreting and presenting results | From a number to a conclusion, report structure, speaking | A 2-page report and a 5-minute talk
 = findings:результати дослідження;axis:вісь;trend:тенденція;conclusion:висновок
-# Introduction to Cyber Security ; 3 ; ENISA, курсы Cisco Networking Academy
-Threats and personal security | Фишинг, вредоносные программы, пароли, 2FA | Включи 2FA и проверь свои аккаунты
-Security in organisations | Конфиденциальность, целостность, доступность, GDPR, инциденты | План действий фирмы при утечке данных
+# Introduction to Cyber Security ; 3 ; ENISA, Cisco Networking Academy courses
+Threats and personal security | Phishing, malware, passwords, 2FA | Turn on 2FA and check your accounts
+Security in organisations | Confidentiality, integrity, availability, GDPR, incidents | An action plan for a firm after a data breach
 = threat:загроза;breach of data:витік даних;encryption:шифрування;vulnerability:вразливість;authentication:автентифікація` },
-{ id: '4', name: 'Семестр 4', words: 240, check: 'Тест по каждому предмету на 75%', skills: ['Строю множественную регрессию и читаю её таблицу', 'Объясняю модель IS-LM и политику в открытой экономике', 'Объясняю валютный курс и платёжный баланс', 'Составляю план исследования с вопросом и методом', 'Читаю научную статью и пересказываю её за 3 минуты'],
-s: `# Introduction to Econometrics ; 4 ; Wooldridge, Introductory Econometrics, главы 1-7; программа gretl
-What econometrics does; data types | Модель, перекрёстные, временные и панельные данные | Установи gretl и открой учебный набор данных
-Simple linear regression | МНК, интерпретация коэффициентов, R² | Регрессия зарплаты на образование
-Multiple regression | Смысл «при прочих равных», смещение из-за пропущенной переменной | Добавь 3 переменные и сравни результаты
-Inference | t-тест, F-тест, доверительные интервалы | Проверь значимость модели
-Dummy variables and functional form | Фиктивные переменные, логарифмы, взаимодействия | Оцени разрыв в зарплатах с логарифмом
-Diagnostics | Гетероскедастичность, мультиколлинеарность, автокорреляция | Проведи 3 теста и исправь модель
+{ id: '4', name: 'Семестр 4', words: 240, check: 'Тест із кожного предмета на 75%', skills: ['Будую множинну регресію і читаю її таблицю', 'Пояснюю модель IS-LM і політику у відкритій економіці', 'Пояснюю валютний курс і платіжний баланс', 'Складаю план дослідження з питанням і методом', 'Читаю наукову статтю і переказую її за 3 хвилини'],
+s: `# Introduction to Econometrics ; 4 ; Wooldridge, Introductory Econometrics, chapters 1-7; gretl software
+What econometrics does; data types | The model; cross-sectional, time series and panel data | Install gretl and open a teaching data set
+Simple linear regression | OLS, interpreting coefficients, R² | Regress wages on education
+Multiple regression | The meaning of "other things equal", omitted variable bias | Add 3 variables and compare the results
+Inference | t-test, F-test, confidence intervals | Test the significance of a model
+Dummy variables and functional form | Dummy variables, logarithms, interactions | Estimate a wage gap with a logarithm
+Diagnostics | Heteroskedasticity, multicollinearity, autocorrelation | Run 3 tests and fix the model
 = regression:регресія;coefficient:коефіцієнт;dependent variable:залежна змінна;independent variable:незалежна змінна;error term:випадкова похибка;omitted variable bias:зміщення через пропущену змінну;heteroskedasticity:гетероскедастичність;dummy variable:фіктивна змінна
 # Macroeconomics II ; 4 ; Mankiw, Macroeconomics; Blanchard, Macroeconomics
-IS-LM model | Товарный и денежный рынок, политика | Реши 4 задачи и покажи сдвиги
-Open economy | Mundell-Fleming, режимы курса | Сравни политику при плавающем и фиксированном курсе
-Expectations, consumption, investment | Кейнс, перманентный доход, роль ожиданий | Почему люди сберегают: 250 слов
-Debt, crises, stabilisation policy | Госдолг, правила ЕС, кризисы 2008 и 2020 годов | Разбор одного кризиса на 1 страницу
+IS-LM model | The goods market and the money market, policy | Solve 4 problems and show the shifts
+Open economy | Mundell-Fleming, exchange rate regimes | Compare policy under floating and fixed rates
+Expectations, consumption, investment | Keynes, permanent income, the role of expectations | Why people save: 250 words
+Debt, crises, stabilisation policy | Government debt, EU rules, the crises of 2008 and 2020 | A 1-page analysis of one crisis
 = government debt:державний борг;exchange rate:валютний курс;consumption:споживання;investment:інвестиції;savings:заощадження;budget deficit:дефіцит бюджету
 # World Economy I ; 3 ; Krugman, Obstfeld, Melitz, International Economics; WTO, IMF
-Globalisation and trade patterns | Структура мировой торговли, цепочки стоимости | Карта торговли Польши: 5 главных партнёров
-Trade theory | Рикардо, Хекшер-Олин, эффект масштаба | Реши 3 задачи и сравни теории
-Trade policy and integration | Тарифы, квоты, ВТО, этапы интеграции ЕС | Покажи эффект тарифа на графике
-Balance of payments and capital flows | Счета платёжного баланса, ПИИ, МВФ | Разбери платёжный баланс одной страны
+Globalisation and trade patterns | Structure of world trade, value chains | A trade map of Poland: 5 main partners
+Trade theory | Ricardo, Heckscher-Ohlin, economies of scale | Solve 3 problems and compare the theories
+Trade policy and integration | Tariffs, quotas, the WTO, stages of EU integration | Show the effect of a tariff on a graph
+Balance of payments and capital flows | Balance of payments accounts, FDI, the IMF | Analyse one country's balance of payments
 = tariff:мито;quota:квота;export:експорт;import:імпорт;balance of payments:платіжний баланс;foreign direct investment:прямі іноземні інвестиції;supply chain:ланцюг постачання
 # Research Methods ; 4 ; Bryman, Business Research Methods
-Research question and literature | Проблема, вопрос, гипотеза, обзор литературы, APA | Вопрос исследования и 8 источников
-Quantitative and qualitative methods | Опрос, интервью, эксперимент, выборка, анкета | Анкета на 12 вопросов
-Research design and ethics | План, надёжность, валидность, согласие участников | План исследования на 2 страницы
+Research question and literature | Problem, question, hypothesis, literature review, APA | A research question and 8 sources
+Quantitative and qualitative methods | Survey, interview, experiment, sample, questionnaire | A 12-question questionnaire
+Research design and ethics | Plan, reliability, validity, participants' consent | A 2-page research plan
 = research question:дослідницьке питання;literature review:огляд літератури;survey:опитування;questionnaire:анкета;validity:валідність;reliability:надійність
 # Innovation and International Technology Transfer ; 2 ; OECD Oslo Manual, WIPO
-Innovation types and systems | Продуктовая и процессная инновация, S-кривая, экосистемы | Разбери инновацию одной польской компании
-Technology transfer | Лицензия, франшиза, совместное предприятие, спин-офф | Выбери способ выхода технологии на рынок
+Innovation types and systems | Product and process innovation, the S-curve, ecosystems | Analyse an innovation by one Polish company
+Technology transfer | Licence, franchise, joint venture, spin-off | Choose a way to bring a technology to market
 = innovation:інновація;technology transfer:трансфер технологій;licence:ліцензія;joint venture:спільне підприємство
 # Intercultural Communication ; 3 ; Hofstede Insights; Meyer, The Culture Map
-Culture dimensions | Модели Хофстеде и Холла, стереотипы | Сравни Украину, Польшу и Японию по 4 измерениям
-Communication and negotiation across cultures | Высокий и низкий контекст, конфликт, переговоры | Сценарий переговоров с японской фирмой
+Culture dimensions | Hofstede's and Hall's models, stereotypes | Compare Ukraine, Poland and Japan on 4 dimensions
+Communication and negotiation across cultures | High and low context, conflict, negotiation | A script for negotiations with a Japanese firm
 = negotiation:переговори;value:цінність;awareness:обізнаність;stereotype:стереотип` },
-{ id: 'R', sh: 'П', name: 'Повторение перед учёбой', words: 240, check: 'Четыре пробных экзамена на 75%', skills: ['Сдал пробный экзамен по семестру 1', 'Сдал пробный экзамен по семестру 2', 'Сдал пробный экзамен по семестру 3', 'Сдал пробный экзамен по семестру 4', 'Знаю свои слабые темы и план работы с ними'],
-s: `# Итоговое повторение ;  ; Твои конспекты и карточки
-Mathematics review | Производные, оптимизация, матрицы | Реши 20 задач на время
-Introduction to Economics review | Спрос, предложение, провалы рынка, показатели | Объясни 10 графиков вслух
-Finance and financial mathematics review | PV, FV, аннуитет, облигации, NPV | 15 задач в Excel без подсказок
-Management and projects review | Функции, стратегия, мотивация, проект | Один большой кейс
-Mock exam: semester 1 | Все предметы семестра 1 | Экзамен на 90 минут и разбор ошибок
-Statistics review | Вероятность, распределения, гипотезы, регрессия | 20 задач на время
-Microeconomics review | Потребитель, фирма, структуры рынка, игры | 15 задач и 8 графиков
-Accounting and law review | Проводки, отчёты, коэффициенты, договоры | Полный цикл учёта маленькой фирмы
-Mock exam: semester 2 | Все предметы семестра 2 | Экзамен на 90 минут и разбор ошибок
-Macroeconomics review | AD-AS, IS-LM, деньги, рост, открытая экономика | Объясни 8 моделей вслух
-Mock exam: semester 3 | Все предметы семестра 3 | Экзамен на 90 минут и разбор ошибок
-Econometrics review | Регрессия, выводы, диагностика | Мини-исследование в gretl на 3 страницы
-Mock exam: semester 4 | Все предметы семестра 4 | Экзамен на 90 минут и разбор ошибок
-Weak topics and first week plan | Самые слабые темы по тестам | План первых двух недель в университете` },
-{ id: '5', name: 'Семестр 5', words: 290, check: 'Тест по каждому предмету на 75%', skills: ['Строю модель временного ряда и прогноз', 'Оцениваю компанию и инвестиционный проект', 'Провожу анализ рынка с выводами', 'Объясняю процесс найма и оценки персонала', 'Имею тему и план дипломной работы'],
-s: `# Econometrics ; 3 ; Wooldridge, Introductory Econometrics, главы 8-17
-Heteroskedasticity and specification | Робастные ошибки, тест RESET | Исправь модель из семестра 4
-Time series basics | Тренд, сезонность, стационарность | Разложи ряд ВВП Польши
-Autocorrelation and dynamic models | Лаги, ADL, тест Дарбина-Уотсона | Модель инфляции с лагами
-Panel data and instrumental variables | Фиксированные эффекты, эндогенность, инструменты | Разбор одной статьи с инструментом
-Binary outcomes and forecasting | Логит, пробит, ошибка прогноза | Прогноз на 4 квартала
+{ id: 'R', sh: 'П', name: 'Повторення перед навчанням', words: 240, check: 'Чотири пробні іспити на 75%', skills: ['Склав пробний іспит за семестр 1', 'Склав пробний іспит за семестр 2', 'Склав пробний іспит за семестр 3', 'Склав пробний іспит за семестр 4', 'Знаю свої слабкі теми і план роботи з ними'],
+s: `# Final review ;  ; Your notes and cards
+Mathematics review | Derivatives, optimisation, matrices | Solve 20 timed problems
+Introduction to Economics review | Demand, supply, market failures, indicators | Explain 10 graphs aloud
+Finance and financial mathematics review | PV, FV, annuity, bonds, NPV | 15 Excel problems without hints
+Management and projects review | Functions, strategy, motivation, project | One big case
+Mock exam: semester 1 | All semester 1 subjects | A 90-minute exam and a review of mistakes
+Statistics review | Probability, distributions, hypotheses, regression | 20 timed problems
+Microeconomics review | Consumer, firm, market structures, games | 15 problems and 8 graphs
+Accounting and law review | Journal entries, statements, ratios, contracts | The full accounting cycle of a small firm
+Mock exam: semester 2 | All semester 2 subjects | A 90-minute exam and a review of mistakes
+Macroeconomics review | AD-AS, IS-LM, money, growth, open economy | Explain 8 models aloud
+Mock exam: semester 3 | All semester 3 subjects | A 90-minute exam and a review of mistakes
+Econometrics review | Regression, inference, diagnostics | A 3-page mini-study in gretl
+Mock exam: semester 4 | All semester 4 subjects | A 90-minute exam and a review of mistakes
+Weak topics and first week plan | Your weakest topics according to the tests | A plan for the first two weeks at university` },
+{ id: '5', name: 'Семестр 5', words: 290, check: 'Тест із кожного предмета на 75%', skills: ['Будую модель часового ряду і прогноз', 'Оцінюю компанію та інвестиційний проєкт', 'Проводжу аналіз ринку з висновками', 'Пояснюю процес найму й оцінювання персоналу', 'Маю тему і план дипломної роботи'],
+s: `# Econometrics ; 3 ; Wooldridge, Introductory Econometrics, chapters 8-17
+Heteroskedasticity and specification | Robust errors, the RESET test | Fix the model from semester 4
+Time series basics | Trend, seasonality, stationarity | Decompose Poland's GDP series
+Autocorrelation and dynamic models | Lags, ADL, the Durbin-Watson test | An inflation model with lags
+Panel data and instrumental variables | Fixed effects, endogeneity, instruments | Analyse one paper that uses an instrument
+Binary outcomes and forecasting | Logit, probit, forecast error | A 4-quarter forecast
 = time series:часовий ряд;stationarity:стаціонарність;lag:лаг;panel data:панельні дані;endogeneity:ендогенність;forecast:прогноз
-# Corporate Finance, Financial Management ; 5 ; ${OS}Principles of Finance, главы 5-6 и 11-20
-Financial statement analysis | Коэффициенты, DuPont, сравнение с отраслью | Анализ компании с Варшавской биржи
-Capital budgeting | NPV, IRR, окупаемость, анализ чувствительности | Оцени проект с 3 сценариями
-Cost of capital | WACC, CAPM, бета | Посчитай WACC компании
-Capital structure and dividends | Рычаг, Модильяни-Миллер, дивиденды | Заём или акции: совет фирме
-Working capital and valuation | Оборотный капитал, DCF, мультипликаторы | Оцени компанию двумя способами
+# Corporate Finance, Financial Management ; 5 ; ${OS}Principles of Finance, chapters 5-6 and 11-20
+Financial statement analysis | Ratios, DuPont, comparison with the industry | Analyse a company from the Warsaw Stock Exchange
+Capital budgeting | NPV, IRR, payback, sensitivity analysis | Evaluate a project with 3 scenarios
+Cost of capital | WACC, CAPM, beta | Calculate a company's WACC
+Capital structure and dividends | Leverage, Modigliani-Miller, dividends | Loan or shares: advice for a firm
+Working capital and valuation | Working capital, DCF, multiples | Value a company in two ways
 = cost of capital:вартість капіталу;leverage:фінансовий важіль;dividend:дивіденд;working capital:оборотний капітал;valuation:оцінка вартості;capital budgeting:бюджетування капіталу
-# World Economy II ; 2 ; Krugman, Obstfeld, Melitz; отчёты МВФ и Всемирного банка
-Exchange rates and monetary systems | Паритет, Бреттон-Вудс, зона евро | Стоит ли Польше вводить евро: 250 слов
-Development and inequality | Бедность, помощь, институты, миграция | Сравни развитие двух стран
-Global challenges | Энергия, климат, геополитика, цепочки поставок | Доклад на 5 минут
+# World Economy II ; 2 ; Krugman, Obstfeld, Melitz; IMF and World Bank reports
+Exchange rates and monetary systems | Parity, Bretton Woods, the euro area | Should Poland adopt the euro: 250 words
+Development and inequality | Poverty, aid, institutions, migration | Compare the development of two countries
+Global challenges | Energy, climate, geopolitics, supply chains | A 5-minute talk
 = currency:валюта;inequality:нерівність;emerging market:ринок, що розвивається;migration:міграція
 # Human Resources Management ; 3 ; Armstrong, Handbook of HRM Practice
-Recruitment and selection | Описание должности, интервью, отбор | Вакансия и 10 вопросов интервью
-Training, appraisal, pay | Обучение, оценка, системы оплаты | Система оценки для отдела продаж
-Employment relations and diversity | Вовлечённость, профсоюзы, разнообразие | Кейс о конфликте в команде
+Recruitment and selection | Job description, interview, selection | A job advert and 10 interview questions
+Training, appraisal, pay | Training, appraisal, pay systems | An appraisal system for a sales department
+Employment relations and diversity | Engagement, trade unions, diversity | A case about conflict in a team
 = recruitment:набір персоналу;training:навчання;salary:заробітна плата;appraisal:оцінювання;turnover:плинність кадрів
 # Market Analysis ; 2 ; ${OS}Principles of Marketing
-Market size and segmentation | TAM, SAM, SOM, сегменты, позиционирование | Оцени объём рынка для своей идеи
-Competitor and customer analysis | Конкуренты, поведение покупателя, опросы | Таблица 5 конкурентов
-Market report | Данные, выводы, рекомендации | Отчёт на 3 страницы
+Market size and segmentation | TAM, SAM, SOM, segments, positioning | Estimate the market size for your idea
+Competitor and customer analysis | Competitors, consumer behaviour, surveys | A table of 5 competitors
+Market report | Data, conclusions, recommendations | A 3-page report
 = market share:частка ринку;segmentation:сегментація;competitor:конкурент;customer:клієнт
-# Diploma Seminar 1 ; 5 ; Правила дипломных работ Vistula
-Topic and thesis plan | Тема, цель, гипотеза, структура | Предложи 3 темы и план лучшей
-Literature review for the thesis | Поиск, менеджер ссылок Zotero, цитирование | Обзор 10 источников на 3 страницы
+# Diploma Seminar 1 ; 5 ; Vistula thesis rules
+Topic and thesis plan | Topic, aim, hypothesis, structure | Suggest 3 topics and a plan for the best one
+Literature review for the thesis | Searching, the Zotero reference manager, citation | A 3-page review of 10 sources
 = thesis:дипломна робота;supervisor:науковий керівник;hypothesis:гіпотеза` },
-{ id: '6', name: 'Семестр 6', words: 330, check: 'Тест по предметам и пробная защита', skills: ['Объясняю демографические тренды и пенсионную систему', 'Разбираю цифровую стратегию компании', 'Читаю нефинансовый отчёт по ESRS', 'Имею черновик дипломной работы', 'Отвечаю на вопросы устного экзамена'],
-s: `# Demography and Social Policy ; 4 ; Eurostat, ZUS, отчёты ОЭСР
-Population structure and trends | Рождаемость, смертность, пирамида возрастов | Сравни пирамиды Польши и Японии
-Ageing and pensions | Демографическая нагрузка, пенсии, ZUS | Хватит ли пенсий: 250 слов
-Social policy instruments | Пособия, 800+, здравоохранение, модели государства | Сравни две страны ЕС
-Migration and labour market | Причины, интеграция, эффект для экономики | Разбор данных об украинцах на рынке труда Польши
+{ id: '6', name: 'Семестр 6', words: 330, check: 'Тест із предметів і пробний захист', skills: ['Пояснюю демографічні тренди і пенсійну систему', 'Розбираю цифрову стратегію компанії', 'Читаю нефінансовий звіт за ESRS', 'Маю чернетку дипломної роботи', 'Відповідаю на запитання усного іспиту'],
+s: `# Demography and Social Policy ; 4 ; Eurostat, ZUS, OECD reports
+Population structure and trends | Birth rate, death rate, population pyramid | Compare the pyramids of Poland and Japan
+Ageing and pensions | Dependency ratio, pensions, ZUS | Will pensions be enough: 250 words
+Social policy instruments | Benefits, 800+, health care, welfare state models | Compare two EU countries
+Migration and labour market | Causes, integration, economic effect | Analyse data on Ukrainians in the Polish labour market
 = birth rate:народжуваність;ageing:старіння населення;pension:пенсія;social security:соціальне забезпечення;benefit:соціальна допомога
-# Digital Transformation in Economy ; 3 ; OECD Digital Economy Outlook, индекс DESI
-Digital economy and platforms | Сетевые эффекты, данные, платформы | Разбери модель Allegro
-Technologies in business | ИИ, облако, автоматизация, интернет вещей | План цифровизации малого бизнеса
-Policy and future of work | DSA, DMA, рынок труда, цифровой разрыв | Эссе о будущем одной профессии
+# Digital Transformation in Economy ; 3 ; OECD Digital Economy Outlook, the DESI index
+Digital economy and platforms | Network effects, data, platforms | Analyse Allegro's business model
+Technologies in business | AI, cloud, automation, the Internet of Things | A digitalisation plan for a small business
+Policy and future of work | DSA, DMA, labour market, digital divide | An essay on the future of one profession
 = platform:платформа;network effect:мережевий ефект;automation:автоматизація;digital divide:цифровий розрив
-# Sustainable Business and Non-Financial Reporting ; 4 ; ESRS, GRI, Цели устойчивого развития ООН
-Sustainability and CSR | ESG, цели ООН, тройной итог | ESG-профиль компании
-EU regulation | CSRD, ESRS, таксономия ЕС, двойная существенность | Матрица существенности для фирмы
-Carbon footprint | Scope 1, 2, 3, снижение выбросов | Посчитай свой углеродный след
-Writing a sustainability report | Структура, показатели, гринвошинг | Отчёт на 2 страницы
+# Sustainable Business and Non-Financial Reporting ; 4 ; ESRS, GRI, UN Sustainable Development Goals
+Sustainability and CSR | ESG, UN goals, the triple bottom line | An ESG profile of a company
+EU regulation | CSRD, ESRS, the EU taxonomy, double materiality | A materiality matrix for a firm
+Carbon footprint | Scope 1, 2 and 3, cutting emissions | Calculate your own carbon footprint
+Writing a sustainability report | Structure, indicators, greenwashing | A 2-page report
 = sustainability:сталий розвиток;carbon footprint:вуглецевий слід;non-financial reporting:нефінансова звітність;greenwashing:зелений камуфляж;materiality:суттєвість
-# Diploma Seminar 2 ; 10 ; Правила дипломных работ Vistula
-Empirical part of the thesis | Данные, метод, результаты | Черновик эмпирической главы
-Defence preparation | Презентация, вопросы по программе, ответы | Пробная защита на 10 минут
+# Diploma Seminar 2 ; 10 ; Vistula thesis rules
+Empirical part of the thesis | Data, method, results | A draft of the empirical chapter
+Defence preparation | Slides, questions on the programme, answers | A 10-minute mock defence
 = defence:захист роботи;abstract:анотація;bibliography:бібліографія` } ] };
 
-COURSE.en = { name: 'Английский', levels: [
-{ id: 'B2', name: 'Экзамен ESOL B2', dur: 1, words: 800, book: 'Destination B2 или Complete First', extra: 'сборник LanguageCert B2 Communicator Practice Tests', listen: 'BBC 6 Minute English, записи пробных тестов', read: 'BBC News, статьи The Conversation, тексты пробных тестов',
- check: 'Пробный экзамен B2 на 75% и выше', skills: ['Пишу письмо и эссе за 60 минут без черновика', 'Говорю 2 минуты на незнакомую тему без пауз', 'Делаю аудирование с первого раза на 75%', 'Делаю чтение на время на 75%', 'Сдал три пробных экзамена подряд на 75%'],
- units: `Диагностика: пробный экзамен B2 и слабые места | Учёба и планы | Эссе о том, зачем мне экономика, 200 слов
-Настоящие времена и state verbs | Повседневная жизнь | Письмо другу о своей неделе, 150 слов
-Прошедшие времена и used to, would | Опыт и воспоминания | История из детства, 180 слов
-Present Perfect и Past Simple | Работа и карьера | Письмо о приёме на работу, 180 слов
-Будущее время: все способы | Планы и технологии | Статья о жизни через 20 лет
-Экзамен, чтение: главная мысль и детали | Город и транспорт | Письмо в мэрию с предложением, 150 слов
-Модальные глаголы: догадка, совет, обязанность | Здоровье и спорт | Письмо с советом другу
-Пассив и каузатив have something done | Дом и услуги | Жалоба на плохой ремонт, 150 слов
-Условные предложения 0, 1, 2 | Решения и последствия | Эссе: стоит ли переезжать, 200 слов
-Условные предложения 3 и смешанные, wish | Сожаления | Письмо с извинением и объяснением
-Экзамен, аудирование: короткие диалоги и заметки | Путешествия | Отзыв об отеле, 180 слов
-Герундий и инфинитив | Хобби и досуг | Статья о своём увлечении
-Косвенная речь и глаголы передачи речи | Новости и медиа | Пересказ интервью, 180 слов
-Итог: пробный экзамен 1 | Обобщение тем | Письмо и эссе на время
-Артикли, исчисляемость, количество | Еда и покупки | Отчёт о магазине, 150 слов
-Относительные и причастные обороты | Люди и отношения | Портрет человека, 180 слов
-Экзамен, письмо: официальное письмо | Жалобы и запросы | Два официальных письма
-Сравнение: степени, as, the more | Города и страны | Сравни Лондон и Варшаву, 200 слов
-Предлоги и устойчивые сочетания | Образование | Эссе: онлайн или очно, 200 слов
-Фразовые глаголы, часть 1 | Быт и общение | Неформальное письмо с 8 фразовыми глаголами
-Экзамен, речь: рассказ о себе и ситуации | Знакомство, услуги | Сценарий 6 диалогов
-Связки и структура абзаца | Общество | Эссе «за и против», 220 слов
-Словообразование: приставки и суффиксы | Наука | Статья об изобретении
-Итог: пробный экзамен 2 | Обобщение тем | Письмо и эссе на время
-Фразовые глаголы, часть 2 | Деньги и работа | Письмо банку, 150 слов
-Инверсия и усиление: so, such, too, enough | Природа и климат | Эссе о климате, 220 слов
-Экзамен, письмо: эссе и статья | Спорные темы | Эссе и статья на время
-Коллокации с make, do, take, get | Бизнес | Отчёт о проекте, 180 слов
-Экзамен, речь: обмен мнениями и монолог | Культура | Монолог на 2 минуты по 5 темам
-Частые ошибки украиноязычных на B2 | Повторение грамматики | Правка трёх своих работ
-Экзамен, чтение и аудирование на время | Повторение стратегий | Разбор ошибок по типам заданий
-Итог: пробный экзамен 3 | Обобщение тем | Письмо и эссе на время
-Самые слабые темы по пробным экзаменам | Повторение | Две работы на слабые темы
-Итог: пробный экзамен 4 и план дня экзамена | Обобщение тем | Письмо и эссе на время` },
-{ id: 'C1', sub: '', dur: 1, words: 2000, book: 'Complete Advanced или Destination C1&C2', extra: 'Academic Vocabulary in Use', listen: 'лекции Yale и LSE, подкасты The Economist, Planet Money', read: 'The Economist, Financial Times, главы учебников по экономике',
- check: 'IELTS 7.0+ или C1 Advanced', skills: ['Слушаю лекцию 45 минут и делаю связный конспект', 'Пишу академический текст с цитатами', 'Делаю презентацию на 10 минут и отвечаю на вопросы', 'Спорю вежливо и точно на семинаре', 'Читаю главу учебника за один подход'],
- units: `Инверсия и усиление | Лидерство | Речь на 2 минуты
-Расщеплённые предложения: It is... that, What... is | Приоритеты | Эссе-мнение, 250 слов
-Смешанные условные предложения | Экономические кризисы | Что было бы, если бы не кризис 2008 года
-Осторожные формулировки: may, tend to, appear to | Исследования | Абзац с выводами по данным
-Номинализация и академический стиль | Рост и развитие | Перепиши разговорный текст академически
-Академическая лексика: Academic Word List, часть 1 | Университет | Резюме статьи, 200 слов
-Академическая лексика: Academic Word List, часть 2 | Методы исследования | Описание метода, 200 слов
-Коллокации экономики: raise, cut, soar, plunge | Рынки | Описание двух графиков
-Конспект лекции: метод Корнелла | Микроэкономика | Конспект и пересказ лекции
-Чтение учебника: поиск тезиса и аргумента | Макроэкономика | Резюме главы, 250 слов
-Перефраз и цитирование без плагиата | Академическая честность | Три абзаца с источниками APA
-Эссе: тезис, довод, контрдовод | Государство и рынок | Эссе, 350 слов
-Фразовые глаголы в деловой речи | Переговоры | Диалог на переговорах
-Деловая переписка с преподавателем и деканатом | Университетская жизнь | Четыре письма
-Презентация: структура и переходы | Бизнес-идея | Презентация на 7 минут
-Семинар: согласие, возражение, уточнение | Спорные темы экономики | 15 фраз и запись дискуссии
-Произношение: ударение, слитность, интонация | Публичная речь | Запись 3 минут и разбор
-Идиомы и метафоры в прессе | Финансы | Пересказ статьи The Economist
-Сложные предлоги и управление | Право и договоры | Разбор пункта договора
-Слова с близким значением и регистр | Маркетинг | Один текст в двух стилях
-Описание данных: тренды, доли, сравнения | Статистика | Отчёт по данным, 300 слов
-Пунктуация и редактура | Письменная работа | Правка трёх своих текстов
-Аудирование разных акцентов | Глобальная экономика | Конспекты трёх выступлений
-Обзор литературы и отчёт | Исследовательский проект | Мини-отчёт, 500 слов
-Итог C1: пробный экзамен целиком | Обобщение тем | Разбор ошибок и план поддержки` } ] };
+COURSE.en = { name: 'Англійська', levels: [
+{ id: 'B2', name: 'Іспит ESOL B2', dur: 1, words: 800, book: 'Destination B2 або Complete First', extra: 'збірник LanguageCert B2 Communicator Practice Tests', listen: 'BBC 6 Minute English, записи пробних тестів', read: 'BBC News, статті The Conversation, тексти пробних тестів',
+ check: 'Пробний іспит B2 на 75% і вище', skills: ['Пишу лист і есе за 60 хвилин без чернетки', 'Говорю 2 хвилини на незнайому тему без пауз', 'Роблю аудіювання з першого разу на 75%', 'Роблю читання на час на 75%', 'Склав три пробні іспити поспіль на 75%'],
+ units: `Diagnosis: mock B2 exam and weak points | Study and plans | An essay on why I need economics, 200 words
+Present tenses and state verbs | Everyday life | A letter to a friend about your week, 150 words
+Past tenses and used to, would | Experience and memories | A story from your childhood, 180 words
+Present Perfect and Past Simple | Work and career | A job application letter, 180 words
+The future: all the ways | Plans and technology | An article about life in 20 years
+Exam, reading: main idea and details | City and transport | A letter to the city council with a suggestion, 150 words
+Modal verbs: deduction, advice, obligation | Health and sport | A letter of advice to a friend
+The passive and the causative have something done | Home and services | A complaint about bad repairs, 150 words
+Conditionals 0, 1, 2 | Decisions and consequences | An essay: is it worth moving, 200 words
+Conditional 3 and mixed conditionals, wish | Regrets | A letter of apology and explanation
+Exam, listening: short dialogues and notes | Travel | A hotel review, 180 words
+Gerund and infinitive | Hobbies and free time | An article about your hobby
+Reported speech and reporting verbs | News and media | A report of an interview, 180 words
+Final check: mock exam 1 | Review of topics | A letter and an essay, timed
+Articles, countability, quantity | Food and shopping | A report on a shop, 150 words
+Relative and participle clauses | People and relationships | A portrait of a person, 180 words
+Exam, writing: the formal letter | Complaints and enquiries | Two formal letters
+Comparison: degrees, as, the more | Cities and countries | Compare London and Warsaw, 200 words
+Prepositions and fixed phrases | Education | An essay: online or in person, 200 words
+Phrasal verbs, part 1 | Daily life and communication | An informal letter with 8 phrasal verbs
+Exam, speaking: talking about yourself and situations | Meeting people, services | A script of 6 dialogues
+Linking words and paragraph structure | Society | A for and against essay, 220 words
+Word formation: prefixes and suffixes | Science | An article about an invention
+Final check: mock exam 2 | Review of topics | A letter and an essay, timed
+Phrasal verbs, part 2 | Money and work | A letter to a bank, 150 words
+Inversion and emphasis: so, such, too, enough | Nature and climate | An essay on climate, 220 words
+Exam, writing: essay and article | Controversial topics | An essay and an article, timed
+Collocations with make, do, take, get | Business | A project report, 180 words
+Exam, speaking: exchanging opinions and the long turn | Culture | A 2-minute talk on each of 5 topics
+Common B2 mistakes of Ukrainian speakers | Grammar review | Correct three of your own texts
+Exam, timed reading and listening | Strategy review | Analyse your mistakes by task type
+Final check: mock exam 3 | Review of topics | A letter and an essay, timed
+Your weakest topics from the mock exams | Review | Two pieces of writing on weak topics
+Final check: mock exam 4 and exam day plan | Review of topics | A letter and an essay, timed` },
+{ id: 'C1', sub: '', dur: 1, words: 2000, book: 'Complete Advanced або Destination C1&C2', extra: 'Academic Vocabulary in Use', listen: 'лекції Yale і LSE, подкасти The Economist, Planet Money', read: 'The Economist, Financial Times, розділи підручників з економіки',
+ check: 'IELTS 7.0+ або C1 Advanced', skills: ['Слухаю лекцію 45 хвилин і роблю зв’язний конспект', 'Пишу академічний текст із цитатами', 'Роблю презентацію на 10 хвилин і відповідаю на запитання', 'Сперечаюся ввічливо й точно на семінарі', 'Читаю розділ підручника за один підхід'],
+ units: `Inversion and emphasis | Leadership | A 2-minute speech
+Cleft sentences: It is... that, What... is | Priorities | An opinion essay, 250 words
+Mixed conditionals | Economic crises | What would have happened without the 2008 crisis
+Hedging: may, tend to, appear to | Research | A paragraph of conclusions from data
+Nominalisation and academic style | Growth and development | Rewrite an informal text in academic style
+Academic vocabulary: Academic Word List, part 1 | University | A summary of an article, 200 words
+Academic vocabulary: Academic Word List, part 2 | Research methods | A description of a method, 200 words
+Economics collocations: raise, cut, soar, plunge | Markets | A description of two graphs
+Lecture notes: the Cornell method | Microeconomics | Notes and a summary of a lecture
+Reading a textbook: finding the thesis and the argument | Macroeconomics | A chapter summary, 250 words
+Paraphrasing and citing without plagiarism | Academic integrity | Three paragraphs with APA sources
+The essay: thesis, argument, counterargument | State and market | An essay, 350 words
+Phrasal verbs in business English | Negotiation | A negotiation dialogue
+Formal emails to lecturers and the dean's office | University life | Four emails
+Presentations: structure and transitions | Business idea | A 7-minute presentation
+Seminars: agreeing, disagreeing, clarifying | Debates in economics | 15 phrases and a recorded discussion
+Pronunciation: stress, linking, intonation | Public speaking | A 3-minute recording and its analysis
+Idioms and metaphors in the press | Finance | A summary of an article from The Economist
+Complex prepositions and verb patterns | Law and contracts | Analyse a contract clause
+Near-synonyms and register | Marketing | One text in two styles
+Describing data: trends, shares, comparisons | Statistics | A data report, 300 words
+Punctuation and editing | Written work | Correct three of your own texts
+Listening to different accents | Global economy | Notes on three talks
+Literature review and report | Research project | A mini-report, 500 words
+Final check C1: a full mock exam | Review of topics | Analysis of mistakes and a maintenance plan` } ] };
 
 const AWL = `analyse:аналізувати;approach:підхід;assess:оцінювати;assume:припускати;available:доступний;benefit:користь, вигода;concept:поняття;consistent:послідовний;constitute:становити;context:контекст;derive:виводити, походити;distribute:розподіляти;estimate:оцінювати, оцінка;evidence:докази;factor:чинник;identify:визначати;imply:означати, передбачати;indicate:вказувати;involve:передбачати, залучати;issue:питання, проблема;major:основний;occur:траплятися;policy:політика (курс дій);principle:принцип;require:вимагати;significant:значущий;similar:подібний;source:джерело;structure:структура;vary:різнитися;affect:впливати на;achieve:досягати;acquire:набувати;appropriate:доречний;consequence:наслідок;considerable:значний;evaluate:оцінювати;maintain:підтримувати;obtain:отримувати;whereas:тоді як`;

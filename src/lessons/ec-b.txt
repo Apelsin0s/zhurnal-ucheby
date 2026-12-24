@@ -1,176 +1,176 @@
 @ec8
-G: Объясняешь любое решение через альтернативную стоимость и читаешь кривую производственных возможностей.
-P: Scarcity (обмеженість ресурсів) | Scarcity means that wants exceed available resources. Ресурсы: труд (labour), капитал (capital), земля (land), предпринимательство. Их всегда меньше, чем желаний, поэтому приходится выбирать. Экономика изучает именно этот выбор.
-P: Opportunity cost (альтернативна вартість) | Opportunity cost is the value of the next best alternative you give up. Не всё, от чего отказался, а только лучший из отвергнутых вариантов. Считай и деньги, и время. Стоимость года учёбы это плата плюс зарплата, которую ты не получил.
-P: Marginal thinking (граничне мислення) | Большинство решений не «всё или ничего», а «ещё чуть-чуть или нет». Делай ещё одну единицу, если marginal benefit (гранична вигода) не меньше marginal cost (граничні витрати).
-P: Sunk cost (незворотні витрати) | Деньги, которые уже не вернуть, не должны влиять на решение. Билет куплен, фильм скучный: вопрос только в том, как лучше провести следующий час.
-P: Production possibilities frontier, PPF (крива виробничих можливостей) | PPF shows the maximum combinations of two goods an economy can produce. Точка на кривой: ресурсы использованы эффективно (efficient). Внутри: часть простаивает. Снаружи: пока недостижимо. Наклон показывает альтернативную стоимость. Обычно кривая выгнута наружу, потому что ресурсы подходят для разных товаров неодинаково. Рост технологий сдвигает её наружу.
-E: One year of study: tuition 3000 EUR, lost salary 12 000 EUR, food 2500 EUR | Альтернативная стоимость 15 000. Еда не входит: есть нужно в любом случае.
-E: An economy makes either 100 cars or 400 tonnes of wheat, PPF is a straight line | Одна машина стоит 4 тонны пшеницы, одна тонна стоит 0.25 машины.
-E: You have two free hours: work for 30 EUR, study, or watch a film | Выбрал учёбу, лучшая из остальных работа. Альтернативная стоимость 30 EUR, а не работа плюс фильм.
-T: What is the difference between scarcity and shortage? | Scarcity есть всегда: желания больше ресурсов. Shortage (дефіцит) временный: при данной цене хотят купить больше, чем предлагают.
-T: Is a free concert free for you? | Нет. Ты платишь временем: альтернативная стоимость это лучшее, что можно было сделать за вечер.
-T: What does a point inside the PPF mean? | Ресурсы используются не полностью или неэффективно, например есть безработица.
-T: Name two things that shift the PPF outward. | Новые технологии и больше ресурсов: образование, капитал, рост населения.
-S: In one hour Anna writes 4 pages or solves 12 problems. What is the opportunity cost of one page? | 12 / 4 = 3 задачи.
-S: You paid 40 EUR for a course (no refund). It needs 10 more hours. The benefit is worth 60 EUR, your hour is worth 8 EUR. Continue? | 40 EUR уже невозвратны. Выгода 60, издержки 10 · 8 = 80. Продолжать не стоит.
-S: PPF points: (0 guns, 20 butter), (1, 18), (2, 14), (3, 8), (4, 0). Find the opportunity cost of each gun. | 2, 4, 6, 8 единиц масла. Стоимость растёт, поэтому кривая выгнута наружу.
-S: A factory can add a night shift: extra revenue 900, extra costs 750. Average cost of all shifts is higher than revenue per shift. What to do? | Сравнивай предельное: 900 > 750, смена добавляет 150. Средние издержки здесь не решают.
-S: A flat you own could be rented for 700 EUR a month. You live in it. What is your opportunity cost? | 700 EUR в месяц, хотя ты никому не платишь.
-W: Разбери три своих решения этой недели: что выбрал, какая была лучшая альтернатива, чего она стоила в деньгах или часах, выбрал бы ты так же снова. | Шаблон ответа: I chose … . The next best alternative was … . Its value was … . The benefit was higher/lower, so … .
-M: Складывать все отвергнутые варианты. Берётся только лучший.
-M: Учитывать sunk cost. Спроси: изменится ли эта сумма от моего решения? Если нет, забудь о ней.
-M: Считать точку внутри PPF недостижимой. Недостижимы точки снаружи.
+G: You explain any decision through opportunity cost and read a production possibilities frontier.
+P: Scarcity (обмеженість ресурсів) | Scarcity means that wants exceed available resources. The resources are labour (праця), capital (капітал), land (земля) and entrepreneurship (підприємництво). There is always less of them than we want, so we have to choose. Economics studies exactly this choice.
+P: Opportunity cost (альтернативна вартість) | Opportunity cost is the value of the next best alternative you give up. It is not everything you gave up, only the best of the rejected options. Count both money and time. The cost of a year of study is the tuition fee plus the salary you did not earn.
+P: Marginal thinking (граничне мислення) | Most decisions are not "all or nothing" but "a little more or not". Do one more unit if its marginal benefit (гранична вигода) is at least as large as its marginal cost (граничні витрати).
+P: Sunk cost (незворотні витрати) | Money that you can never get back should not affect your decision. You bought a ticket and the film is boring: the only question is how best to spend the next hour.
+P: Production possibilities frontier, PPF (крива виробничих можливостей) | The PPF shows the maximum combinations of two goods an economy can produce. A point on the curve: resources are used efficiently (ефективно). Inside: some resources are idle (простоюють). Outside: not reachable yet. The slope shows opportunity cost. The curve is usually bowed outwards (вигнута назовні), because resources are not equally good for every product. Better technology shifts it outwards.
+E: One year of study: tuition 3000 EUR, lost salary 12 000 EUR, food 2500 EUR | The opportunity cost is 15 000. Food is not included, because you need to eat in any case.
+E: An economy makes either 100 cars or 400 tonnes of wheat, PPF is a straight line | One car costs 4 tonnes of wheat, and one tonne costs 0.25 of a car.
+E: You have two free hours: work for 30 EUR, study, or watch a film | You chose study, and the best of the other options is work. The opportunity cost is 30 EUR, not work plus the film.
+T: What is the difference between scarcity and shortage? | Scarcity always exists: wants are larger than resources. A shortage (дефіцит) is temporary: at the given price people want to buy more than is offered.
+T: Is a free concert free for you? | No. You pay with time: the opportunity cost is the best thing you could have done that evening.
+T: What does a point inside the PPF mean? | Resources are not fully used or are used inefficiently, for example there is unemployment.
+T: Name two things that shift the PPF outward. | New technology and more resources: education, capital, population growth.
+S: In one hour Anna writes 4 pages or solves 12 problems. What is the opportunity cost of one page? | 12 / 4 = 3 problems.
+S: You paid 40 EUR for a course (no refund). It needs 10 more hours. The benefit is worth 60 EUR, your hour is worth 8 EUR. Continue? | The 40 EUR is already sunk. The benefit is 60, the cost is 10 · 8 = 80. You should not continue.
+S: PPF points: (0 guns, 20 butter), (1, 18), (2, 14), (3, 8), (4, 0). Find the opportunity cost of each gun. | 2, 4, 6, 8 units of butter. The cost keeps rising, so the curve is bowed outwards.
+S: A factory can add a night shift: extra revenue 900, extra costs 750. Average cost of all shifts is higher than revenue per shift. What to do? | Compare the marginal values: 900 > 750, so the shift adds 150. Average cost does not decide anything here.
+S: A flat you own could be rented for 700 EUR a month. You live in it. What is your opportunity cost? | 700 EUR a month, even though you do not pay anyone.
+W: Analyse three decisions you made this week: what you chose, what the best alternative was, what it was worth in money or hours, and whether you would choose the same again. | Answer frame: I chose … . The next best alternative was … . Its value was … . The benefit was higher/lower, so … .
+M: Adding up all the rejected options. Take only the best one.
+M: Counting sunk cost. Ask: will my decision change this amount? If not, forget about it.
+M: Thinking that a point inside the PPF is unreachable. It is the points outside that are unreachable.
 C: scarcity = обмеженість ресурсів; opportunity cost = альтернативна вартість; sunk cost = незворотні витрати; marginal benefit = гранична вигода; trade-off = компроміс; efficient = ефективний; shortage = дефіцит; resources = ресурси
 K: 12/4==3 and 10*8==80 and 3000+12000==15000 and [20-18,18-14,14-8,8-0]==[2,4,6,8]
 @ec9
-G: Находишь рыночное равновесие и предсказываешь, что будет с ценой и количеством после любого события.
-P: Demand (попит) | Law of demand: other things equal, when the price rises, quantity demanded falls. Кривая спроса идёт вниз. Причины: товар дороже заменителей (substitution effect) и на те же деньги можно купить меньше (income effect).
-P: Supply (пропозиція) | Law of supply: when the price rises, quantity supplied rises. Кривая идёт вверх: при высокой цене выгодно производить даже дорогие единицы.
-P: Equilibrium (рівновага) | В равновесии quantity demanded = quantity supplied. Цена выше равновесной: излишек (surplus, надлишок), продавцы снижают цену. Ниже: дефицит (shortage), цена растёт.
-P: Movement or shift (рух уздовж чи зсув) | Изменилась цена самого товара: движение вдоль кривой (change in quantity demanded). Изменилось что-то другое: сдвигается вся кривая (change in demand). Это самая частая ошибка на экзаменах.
-P: What shifts the curves | Спрос: доход, цены заменителей (substitutes, товари-замінники) и дополняющих товаров (complements, товари-доповнювачі), вкусы, ожидания, число покупателей. Предложение: цены ресурсов, технологии, налоги, погода, число продавцов.
-P: Four-step method | 1. Какая кривая сдвигается? 2. Вправо или влево? 3. Нарисуй новое пересечение. 4. Сравни P и Q. Если сдвигаются обе кривые, одно из двух, P или Q, без чисел определить нельзя.
-E: Coffee trees freeze. What happens in the coffee market? | Предложение влево: цена растёт, количество падает. На рынке чая спрос вправо, потому что чай заменяет кофе.
-E: Demand Q = 90 - 2P, supply Q = 10 + 2P | 90 - 2P = 10 + 2P, P = 20, Q = 50. При цене 25: спрос 40, предложение 60, излишек 20.
-E: Electric cars become popular and batteries become cheaper | Спрос вправо и предложение вправо. Q точно растёт, а P неизвестно без чисел.
-T: The price of pizza falls and people buy more pizza. Shift or movement? | Движение вдоль кривой спроса.
-T: Incomes rise. What happens to demand for a normal good and for an inferior good? | Обычный товар (normal good): спрос вправо. Товар низшей категории (inferior good): влево, люди переходят на лучший.
-T: Printers become cheaper. What happens to demand for ink? | Они дополняют друг друга, спрос на чернила вправо.
-T: The price is above equilibrium. What do you see in the shops? | Непроданный товар, излишек. Продавцы снижают цены.
+G: You find market equilibrium and predict what will happen to price and quantity after any event.
+P: Demand (попит) | Law of demand: other things equal, when the price rises, quantity demanded falls. The demand curve slopes down. The reasons: the good becomes more expensive than its substitutes (substitution effect, ефект заміщення), and the same money buys less (income effect, ефект доходу).
+P: Supply (пропозиція) | Law of supply: when the price rises, quantity supplied rises. The curve slopes up: at a high price it pays to produce even the units that cost more to make.
+P: Equilibrium (рівновага) | At equilibrium quantity demanded = quantity supplied. If the price is above equilibrium, there is a surplus (надлишок) and sellers cut the price. If it is below, there is a shortage (дефіцит) and the price rises.
+P: Movement or shift (рух уздовж чи зсув) | If the price of the good itself changes, we move along the curve (change in quantity demanded). If anything else changes, the whole curve shifts (change in demand). This is the most common mistake in exams.
+P: What shifts the curves | Demand: income, prices of substitutes (товари-замінники) and complements (товари-доповнювачі), tastes, expectations, the number of buyers. Supply: prices of resources, technology, taxes, weather, the number of sellers.
+P: Four-step method | 1. Which curve shifts? 2. To the right or to the left? 3. Draw the new crossing point. 4. Compare P and Q. If both curves shift, then either P or Q cannot be determined without numbers.
+E: Coffee trees freeze. What happens in the coffee market? | Supply shifts left: the price rises and the quantity falls. In the tea market demand shifts right, because tea replaces coffee.
+E: Demand Q = 90 - 2P, supply Q = 10 + 2P | 90 - 2P = 10 + 2P, P = 20, Q = 50. At a price of 25 demand is 40, supply is 60, and the surplus is 20.
+E: Electric cars become popular and batteries become cheaper | Demand shifts right and supply shifts right. Q definitely rises, but P is unknown without numbers.
+T: The price of pizza falls and people buy more pizza. Shift or movement? | A movement along the demand curve.
+T: Incomes rise. What happens to demand for a normal good and for an inferior good? | Normal good: demand shifts right. Inferior good (товар нижчої категорії): it shifts left, because people switch to something better.
+T: Printers become cheaper. What happens to demand for ink? | They are complements, so demand for ink shifts right.
+T: The price is above equilibrium. What do you see in the shops? | Unsold goods, a surplus. Sellers cut their prices.
 S: Demand Q = 200 - 5P, supply Q = 20 + 4P. Find the equilibrium. | 180 = 9P, P = 20, Q = 100.
-S: In the same market the price is fixed at 15. Find the shortage. | Спрос 125, предложение 80, дефицит 45.
-S: In the first market demand rises by 45 at every price. Find the new equilibrium. | 245 - 5P = 20 + 4P, P = 25, Q = 120. Выросли и цена, и количество.
-S: A new tax on producers and a health campaign against sugar happen together in the soda market. What do we know? | Предложение влево и спрос влево. Q точно падает, P без чисел неизвестно.
-S: Many Ukrainian students come to Warsaw in autumn. Describe the rental market. | Спрос вправо, предложение квартир за короткое время почти не меняется. Аренда растёт сильно, количество мало.
-W: Нарисуй 6 графиков: рост дохода и рестораны; неурожай пшеницы и хлеб; дешевле самолёты и поезда; новая технология и телефоны; слух о подорожании бензина завтра; подорожание молока и рынок сыра. | Спрос вправо; предложение влево; спрос на поезда влево; предложение вправо; спрос сегодня вправо; предложение сыра влево.
-M: Говорить «спрос вырос» из-за снижения цены этого же товара. Вырос объём спроса, а не спрос.
-M: Сдвигать обе кривые от одного события. Обычно событие двигает одну, вторая реагирует движением вдоль.
-M: Путать left/right с up/down. Предложение «вправо» значит больше товара при каждой цене.
+S: In the same market the price is fixed at 15. Find the shortage. | Demand is 125, supply is 80, so the shortage is 45.
+S: In the first market demand rises by 45 at every price. Find the new equilibrium. | 245 - 5P = 20 + 4P, P = 25, Q = 120. Both price and quantity went up.
+S: A new tax on producers and a health campaign against sugar happen together in the soda market. What do we know? | Supply shifts left and demand shifts left. Q definitely falls, P is unknown without numbers.
+S: Many Ukrainian students come to Warsaw in autumn. Describe the rental market. | Demand shifts right, while the supply of flats hardly changes in a short time. Rents rise a lot, the quantity only a little.
+W: Draw 6 graphs: income rises, restaurants; a poor wheat harvest (неврожай), bread; cheaper flights, trains; new technology, phones; a rumour that petrol will cost more tomorrow; dearer milk, the cheese market. | Demand right; supply left; demand for trains left; supply right; demand today right; supply of cheese left.
+M: Saying "demand rose" because the price of the same good fell. Quantity demanded rose, not demand.
+M: Shifting both curves after one event. Usually an event shifts one curve, and on the other we just move along it.
+M: Mixing up left/right with up/down. Supply "to the right" means more goods at every price.
 C: demand = попит; supply = пропозиція; equilibrium = рівновага; surplus = надлишок; substitute = товар-замінник; complement = товар-доповнювач; normal good = нормальний товар; inferior good = товар нижчої категорії
 K: 200-100==100==20+80 and 200-75==125 and 20+60==80 and 245-125==120==20+100 and 90-40==50==10+40 and 90-50==40 and 10+50==60
 @ec10
-G: Считаешь эластичность и объясняешь последствия потолка цены, пола цены и налога.
-P: Price elasticity of demand (цінова еластичність попиту) | PED = percentage change in quantity demanded / percentage change in price. Показывает, как сильно покупатели реагируют на цену. |PED| > 1: elastic (еластичний). |PED| < 1: inelastic (нееластичний). Знак обычно минус, его часто опускают.
-P: Midpoint formula (формула середньої точки) | Чтобы ответ не зависел от направления, дели на среднее: %ΔQ = (Q2 - Q1) / ((Q1 + Q2) / 2). То же для цены.
-P: What makes demand elastic | Есть заменители, товар дорогой относительно дохода, это не необходимость, прошло много времени. Соль и лекарства неэластичны, отпуск и один конкретный бренд эластичны.
-P: Elasticity and revenue (виручка) | Спрос эластичен: снижение цены увеличивает выручку. Неэластичен: выручку увеличивает повышение цены. При |PED| = 1 выручка максимальна.
-P: Price ceiling and price floor (стеля та підлога ціни) | Ceiling это максимальная разрешённая цена. Работает, только если ниже равновесия, и даёт дефицит: контроль аренды. Floor это минимальная цена. Работает, если выше равновесия, и даёт излишек: минимальная зарплата, закупочные цены.
-P: Tax incidence (розподіл податкового тягаря) | Неважно, кто по закону платит налог. Большую часть несёт та сторона, которая менее эластична. Сделок становится меньше, и общество теряет часть выгоды: deadweight loss (безповоротні втрати).
-E: Price rises from 4 to 6, quantity falls from 120 to 80 | %ΔQ = -40/100 = -40%, %ΔP = 2/5 = 40%. PED = -1, выручка не изменилась: 480 и 480.
-E: Demand Q = 100 - 2P, supply Q = 10 + P, ceiling 25 | Равновесие P = 30. Потолок ниже, он работает: спрос 50, предложение 35, дефицит 15.
-E: Demand Q = 100 - P, supply Q = P, tax 20 per unit on sellers | Q = P - 20, 100 - P = P - 20, P = 60, Q = 40. Было 50 и 50. Покупатель платит на 10 больше, продавец получает на 10 меньше. Доход бюджета 800, потери общества 20 · 10 / 2 = 100.
-T: PED for bread is -0.3. The price rises by 10%. What happens to quantity and revenue? | Количество падает на 3%, выручка растёт.
-T: Is a price ceiling of 40 effective if equilibrium is 30? | Нет, потолок выше равновесия ничего не меняет.
-T: Who pays most of a cigarette tax and why? | Покупатели: их спрос неэластичен.
-T: Which is more elastic: demand for food or demand for one brand of yoghurt? | Для одного бренда: заменителей много.
-S: Price falls from 10 to 8, quantity rises from 40 to 60. Find PED by the midpoint method. | %ΔQ = 20/50 = 40%, %ΔP = -2/9 ≈ -22.2%. PED ≈ -1.8, эластичный.
-S: Did revenue rise in the previous problem? | Было 400, стало 480. Да, так и должно быть при эластичном спросе и снижении цены.
-S: Labour demand L = 120 - 4w, supply L = 20 + 6w, minimum wage 14. Find employment and unemployment. | Равновесие w = 10, L = 80. При 14: спрос 64, предложение 104. Занято 64, безработных 40.
-S: Demand Q = 60 - P, supply Q = 2P, tax 6 per unit on sellers. Find the new buyer price, seller price and Q. | Q = 2(P - 6), 60 - P = 2P - 12, P = 24, продавец получает 18, Q = 36. Было 20 и 40. Покупатель несёт 4 из 6.
-S: Income rises by 5%, restaurant visits rise by 10%. Find income elasticity. What kind of good is it? | 10 / 5 = 2. Обычный товар, причём роскошь (luxury, товар розкоші), потому что больше 1.
-W: Посчитай PED по формуле середины для пяти случаев (P1→P2, Q1→Q2): 10→12, 100→90; 5→4, 50→80; 20→30, 60→40; 2→3, 200→190; 100→90, 10→14. | Ответы: ≈ -0.58; ≈ -2.08; -1; ≈ -0.13; ≈ -3.17. Подпиши, где спрос эластичен.
-M: Делить цену на количество. Сначала количество, потом цена.
-M: Путать наклон и эластичность. На прямой линии спроса наклон постоянный, а эластичность меняется.
-M: Ставить потолок над равновесием и ждать дефицита. Работающий потолок ниже равновесия, работающий пол выше.
+G: You calculate elasticity and explain what a price ceiling, a price floor and a tax lead to.
+P: Price elasticity of demand (цінова еластичність попиту) | PED = percentage change in quantity demanded / percentage change in price. It shows how strongly buyers react to the price. |PED| > 1: elastic (еластичний). |PED| < 1: inelastic (нееластичний). The sign is normally minus and is often left out.
+P: Midpoint formula (формула середньої точки) | To make the answer the same in both directions, divide by the average: %ΔQ = (Q2 - Q1) / ((Q1 + Q2) / 2). Do the same for the price.
+P: What makes demand elastic | There are substitutes, the good is expensive compared with income, it is not a necessity (предмет першої потреби), a lot of time has passed. Salt and medicine are inelastic, holidays and one particular brand are elastic.
+P: Elasticity and revenue (виручка) | Elastic demand: a lower price increases revenue. Inelastic demand: a higher price increases revenue. When |PED| = 1, revenue is at its maximum.
+P: Price ceiling and price floor (стеля та підлога ціни) | A ceiling is the highest price allowed. It works only if it is below equilibrium, and it creates a shortage: rent control, for example. A floor is the lowest price allowed. It works if it is above equilibrium, and it creates a surplus: minimum wages, guaranteed farm prices.
+P: Tax incidence (розподіл податкового тягаря) | It does not matter who pays the tax by law. The side that is less elastic carries most of the burden (тягар). There are fewer deals, and society loses part of the benefit: this is deadweight loss (безповоротні втрати).
+E: Price rises from 4 to 6, quantity falls from 120 to 80 | %ΔQ = -40/100 = -40%, %ΔP = 2/5 = 40%. PED = -1, and revenue did not change: 480 and 480.
+E: Demand Q = 100 - 2P, supply Q = 10 + P, ceiling 25 | The equilibrium is P = 30. The ceiling is lower, so it works: demand is 50, supply is 35, the shortage is 15.
+E: Demand Q = 100 - P, supply Q = P, tax 20 per unit on sellers | Q = P - 20, 100 - P = P - 20, P = 60, Q = 40. Before the tax both were 50. The buyer pays 10 more, the seller receives 10 less. Tax revenue is 800, deadweight loss is 20 · 10 / 2 = 100.
+T: PED for bread is -0.3. The price rises by 10%. What happens to quantity and revenue? | Quantity falls by 3%, revenue rises.
+T: Is a price ceiling of 40 effective if equilibrium is 30? | No, a ceiling above equilibrium changes nothing.
+T: Who pays most of a cigarette tax and why? | Buyers, because their demand is inelastic.
+T: Which is more elastic: demand for food or demand for one brand of yoghurt? | Demand for one brand, because there are many substitutes.
+S: Price falls from 10 to 8, quantity rises from 40 to 60. Find PED by the midpoint method. | %ΔQ = 20/50 = 40%, %ΔP = -2/9 ≈ -22.2%. PED ≈ -1.8, elastic.
+S: Did revenue rise in the previous problem? | It was 400 and became 480. Yes, and this is what we expect when demand is elastic and the price falls.
+S: Labour demand L = 120 - 4w, supply L = 20 + 6w, minimum wage 14. Find employment and unemployment. | Equilibrium: w = 10, L = 80. At 14 demand is 64 and supply is 104. 64 people have jobs and 40 are unemployed.
+S: Demand Q = 60 - P, supply Q = 2P, tax 6 per unit on sellers. Find the new buyer price, seller price and Q. | Q = 2(P - 6), 60 - P = 2P - 12, P = 24, the seller receives 18, Q = 36. Before it was 20 and 40. The buyer carries 4 out of 6.
+S: Income rises by 5%, restaurant visits rise by 10%. Find income elasticity. What kind of good is it? | 10 / 5 = 2. It is a normal good, and in fact a luxury (товар розкоші), because the number is greater than 1.
+W: Calculate PED by the midpoint formula for five cases (P1→P2, Q1→Q2): 10→12, 100→90; 5→4, 50→80; 20→30, 60→40; 2→3, 200→190; 100→90, 10→14. | Answers: ≈ -0.58; ≈ -2.08; -1; ≈ -0.13; ≈ -3.17. Mark where demand is elastic.
+M: Dividing price by quantity. Quantity goes first, then price.
+M: Mixing up slope and elasticity. On a straight demand line the slope is constant but elasticity changes.
+M: Putting a ceiling above equilibrium and expecting a shortage. A working ceiling is below equilibrium, a working floor is above it.
 C: elasticity = еластичність; inelastic = нееластичний; price ceiling = максимальна ціна; price floor = мінімальна ціна; tax burden = податковий тягар; deadweight loss = безповоротні втрати; minimum wage = мінімальна зарплата; revenue = виручка
 K: abs((20/50)/(-2/9)+1.8)<.001 and 120-56==64 and 20+84==104 and 60-24==36==2*18
 K: [round((b-a)/((a+b)/2)/((d-c)/((c+d)/2)),2) for c,d,a,b in [(10,12,100,90),(5,4,50,80),(20,30,60,40),(2,3,200,190),(100,90,10,14)]]==[-.58,-2.08,-1,-.13,-3.17]
 @ec11
-G: Определяешь, кому что выгодно производить, и считаешь выигрыш от обмена.
-P: Absolute advantage (абсолютна перевага) | Страна имеет абсолютное преимущество, если делает больше товара за тот же час. Это сравнение производительности. Для торговли оно не главное.
-P: Comparative advantage (порівняльна перевага) | A country has a comparative advantage in a good if its opportunity cost is lower. Сравнивай, от чего приходится отказаться. Даже если одна страна лучше во всём, у другой обязательно есть товар с меньшей альтернативной стоимостью (кроме случая, когда пропорции одинаковы).
-P: How to find it | 1. Таблица: сколько каждый делает за час. 2. Альтернативная стоимость товара A = сколько B потеряно / сколько A получено. 3. У кого она меньше, тот и специализируется. Стоимость B это перевёрнутая дробь.
-P: Terms of trade (умови торгівлі) | Обмен выгоден обоим, если цена лежит между двумя альтернативными стоимостями. Ближе к чужой стоимости, больше твоя выгода.
-P: Who loses | Страна в целом выигрывает, но не каждый человек. Работники отрасли, которая не выдержала импорта, теряют работу. Поэтому к торговле нужны переобучение и поддержка.
-E: Per hour Poland makes 6 tables or 12 chairs, Ukraine makes 2 tables or 8 chairs | Стол в Польше стоит 2 стула, в Украине 4 стула. Польша специализируется на столах, Украина на стульях. Стул в Украине стоит 0.25 стола, в Польше 0.5.
-E: At what price will they trade a table? | Между 2 и 4 стульями, например 3. Польша получит 3 стула вместо 2, Украина отдаст 3 вместо 4.
-T: Can one country have a comparative advantage in both goods? | Нет. Если стоимость A меньше, то стоимость B больше.
-T: A lawyer types faster than her assistant. Should she type? | Нет, если её час юридической работы стоит дороже. У помощника сравнительное преимущество в печати.
-T: One hour gives 10 kg of rice or 5 m of cloth. Find the opportunity cost of 1 m of cloth. | 2 кг риса.
-T: What does it mean that the gains from trade are not equal? | Обе страны выигрывают, но размер выигрыша зависит от цены обмена.
-S: Per hour: A makes 8 shirts or 4 shoes, B makes 3 shirts or 3 shoes. Who specialises in what? | Обувь в A стоит 2 рубашки, в B одну. B делает обувь, A рубашки.
-S: In the same problem name a price of one pair of shoes that suits both. | От 1 до 2 рубашек, например 1.5.
-S: Each country has 100 hours and splits them equally. Total output without trade? | A: 400 рубашек и 200 пар. B: 150 и 150. Всего 550 рубашек и 350 пар.
-S: Now B makes only shoes, A spends 87.5 hours on shirts and 12.5 on shoes. Total output? | Обувь: 300 + 50 = 350. Рубашки: 87.5 · 8 = 700. Столько же обуви и на 150 рубашек больше.
-S: Anna: 6 reports or 3 websites a day. Bob: 4 reports or 1 website a day. Who makes websites? | Сайт у Анны стоит 2 отчёта, у Боба 4. Сайты делает Анна, отчёты Боб.
-W: Придумай задачу про двух соседей по квартире и две домашние работы: время, альтернативная стоимость, кто что делает, сколько времени сэкономили. | План: таблица «штук за час», альтернативная стоимость, специализация, общий результат до и после.
-M: Определять специализацию по абсолютным числам. Всегда считай альтернативную стоимость.
-M: Путать «за час сделано 6» и «на одну штуку нужно 6 часов». Во втором случае сначала переведи в штуки за час.
+G: You work out who should produce what and calculate the gains from trade.
+P: Absolute advantage (абсолютна перевага) | A country has an absolute advantage if it makes more of a good in the same hour. This compares productivity (продуктивність). For trade it is not the main thing.
+P: Comparative advantage (порівняльна перевага) | A country has a comparative advantage in a good if its opportunity cost is lower. Compare what has to be given up. Even if one country is better at everything, the other one always has some good with a lower opportunity cost (unless the proportions are the same).
+P: How to find it | 1. Make a table: how much each side makes in an hour. 2. Opportunity cost of good A = how much B is lost / how much A is gained. 3. The one with the lower cost specialises in it. The cost of B is the same fraction turned upside down.
+P: Terms of trade (умови торгівлі) | Trade is good for both sides if the price lies between the two opportunity costs. The closer it is to the other side's cost, the more you gain.
+P: Who loses | The country as a whole wins, but not every person does. Workers in an industry that cannot compete with imports lose their jobs. That is why trade has to come with retraining (перекваліфікація) and support.
+E: Per hour Poland makes 6 tables or 12 chairs, Ukraine makes 2 tables or 8 chairs | A table costs 2 chairs in Poland and 4 chairs in Ukraine. Poland specialises in tables, Ukraine in chairs. A chair costs 0.25 of a table in Ukraine and 0.5 in Poland.
+E: At what price will they trade a table? | Between 2 and 4 chairs, for example 3. Poland gets 3 chairs instead of 2, Ukraine gives 3 instead of 4.
+T: Can one country have a comparative advantage in both goods? | No. If the cost of A is lower, the cost of B is higher.
+T: A lawyer types faster than her assistant. Should she type? | No, if an hour of her legal work is worth more. The assistant has a comparative advantage in typing.
+T: One hour gives 10 kg of rice or 5 m of cloth. Find the opportunity cost of 1 m of cloth. | 2 kg of rice.
+T: What does it mean that the gains from trade are not equal? | Both countries win, but how much each one wins depends on the price of the exchange.
+S: Per hour: A makes 8 shirts or 4 shoes, B makes 3 shirts or 3 shoes. Who specialises in what? | A pair of shoes costs 2 shirts in A and one shirt in B. B makes shoes, A makes shirts.
+S: In the same problem name a price of one pair of shoes that suits both. | From 1 to 2 shirts, for example 1.5.
+S: Each country has 100 hours and splits them equally. Total output without trade? | A: 400 shirts and 200 pairs. B: 150 and 150. In total 550 shirts and 350 pairs.
+S: Now B makes only shoes, A spends 87.5 hours on shirts and 12.5 on shoes. Total output? | Shoes: 300 + 50 = 350. Shirts: 87.5 · 8 = 700. The same number of shoes and 150 more shirts.
+S: Anna: 6 reports or 3 websites a day. Bob: 4 reports or 1 website a day. Who makes websites? | A website costs Anna 2 reports and Bob 4. Anna makes websites, Bob makes reports.
+W: Write a problem about two flatmates and two household jobs: time, opportunity cost, who does what, how much time is saved. | Plan: a table "units per hour", opportunity cost, specialisation, the total result before and after.
+M: Choosing specialisation from absolute numbers. Always calculate opportunity cost.
+M: Mixing up "6 made in one hour" and "one unit takes 6 hours". In the second case first convert to units per hour.
 C: comparative advantage = порівняльна перевага; absolute advantage = абсолютна перевага; specialisation = спеціалізація; gains from trade = виграш від торгівлі; terms of trade = умови торгівлі; import = імпорт; export = експорт; productivity = продуктивність
 K: 50*8+50*3==550 and 50*4+50*3==350 and 100*3+12.5*4==350 and 87.5*8==700
 @ec12
-G: Узнаёшь четыре провала рынка и подбираешь к каждому решение государства.
-P: Market failure (провал ринку) | Market failure is a situation in which free markets do not allocate resources efficiently. Это не «мне не нравится цена», а потеря выгоды для общества. Причины: внешние эффекты, общественные блага, рыночная власть, неравная информация.
-P: Externality (зовнішній ефект) | Externality is a cost or benefit for a third party. Отрицательный: дым завода. Рынок производит слишком много, потому что фирма не платит за вред. Положительный: прививка, образование. Рынок производит слишком мало.
-P: Solutions for externalities | Налог, равный вреду (Pigouvian tax, податок Пігу). Субсидия, равная пользе. Нормы и запреты. Торговля квотами на выбросы (cap and trade), как EU ETS в Евросоюзе. Теорема Коуза: если права ясны и договориться дёшево, стороны решат сами.
-P: Public goods (суспільні блага) | Non-rival (неконкурентне): моё потребление не мешает твоему. Non-excludable (невиключне): нельзя не пустить того, кто не заплатил. Оборона, уличный свет. Возникает free rider (безбілетник): все ждут, что заплатят другие. Поэтому платят через налоги.
-P: Four types of goods | Private: конкурентное и исключаемое, еда. Club: неконкурентное, но исключаемое, стриминг. Common resource: конкурентное, но неисключаемое, рыба в море, её вылавливают слишком быстро (tragedy of the commons). Public: ни то, ни другое.
-P: Market power and information | Монополия (monopoly) выпускает меньше и ставит цену выше. Ответ: антимонопольный контроль. Asymmetric information (асиметрична інформація): продавец старой машины знает больше покупателя. Ответ: гарантии, проверки, рейтинги. У государства тоже бывают провалы: плохая информация, лоббизм, бюрократия.
-E: A factory's private cost is 30 per unit, the damage to the river is 10 | Social cost = 40. Налог 10 заставит фирму учесть вред.
-E: Demand P = 100 - Q, private marginal cost P = 20 + Q, damage 20 per unit | Рынок: Q = 40, P = 60. Общество: 100 - Q = 40 + Q, Q = 30, P = 70. Без налога выпускают на 10 больше.
+G: You recognise four market failures and choose a government solution for each one.
+P: Market failure (провал ринку) | Market failure is a situation in which free markets do not allocate resources efficiently. It does not mean "I do not like the price"; it means that society loses some benefit. The causes: externalities, public goods, market power, unequal information.
+P: Externality (зовнішній ефект) | An externality is a cost or benefit for a third party. Negative: factory smoke. The market produces too much, because the firm does not pay for the damage. Positive: a vaccination, education. The market produces too little.
+P: Solutions for externalities | A tax equal to the damage (Pigouvian tax, податок Пігу). A subsidy equal to the benefit. Standards and bans. Trading emission permits (cap and trade), like the EU ETS. The Coase theorem: if rights are clear and it is cheap to negotiate, the two sides will solve the problem themselves.
+P: Public goods (суспільні блага) | Non-rival (неконкурентне): my use does not reduce yours. Non-excludable (невиключне): you cannot keep out a person who has not paid. National defence, street lights. This creates a free rider (безбілетник): everyone waits for others to pay. That is why such goods are paid for through taxes.
+P: Four types of goods | Private: rival and excludable, such as food. Club: non-rival but excludable, such as streaming. Common resource: rival but non-excludable, such as fish in the sea, which are caught too fast (tragedy of the commons, трагедія спільних ресурсів). Public: neither rival nor excludable.
+P: Market power and information | A monopoly (монополія) produces less and charges more. The answer is competition law. Asymmetric information (асиметрична інформація): the seller of an old car knows more than the buyer. The answer is guarantees, inspections, ratings. Governments fail too: poor information, lobbying, bureaucracy.
+E: A factory's private cost is 30 per unit, the damage to the river is 10 | Social cost = 40. A tax of 10 makes the firm take the damage into account.
+E: Demand P = 100 - Q, private marginal cost P = 20 + Q, damage 20 per unit | Market: Q = 40, P = 60. Society: 100 - Q = 40 + Q, Q = 30, P = 70. Without the tax, 10 units too many are produced.
 T: Classify: a crowded free beach, Netflix, national defence, an apple. | Common resource, club good, public good, private good.
-T: Your neighbour plants a beautiful garden. What kind of externality is it? | Положительный внешний эффект для тебя.
-T: Why does a private firm rarely build street lights? | Нельзя брать плату с каждого прохожего, проблема безбилетника.
-T: Is a high price of a phone a market failure? | Сама по себе нет. Нужна потеря эффективности, например из-за монополии.
-S: Demand P = 80 - Q, private cost P = 20 + Q, damage 10 per unit. Find the market Q and the best Q. | Рынок: Q = 30. Общество: 80 - Q = 30 + Q, Q = 25. Нужен налог 10.
-S: Vaccination costs 30, gives 25 to the person and 15 to others. What happens without help and what subsidy fixes it? | Сам человек не купит: 25 < 30. Общая польза 40 > 30. Достаточно субсидии от 5, субсидия, равная внешней пользе, 15.
-S: Firm A cuts a tonne of CO2 for 20, firm B for 50. Each must cut one tonne. How does quota trading help? | A сокращает 2 тонны за 40, B покупает право у A по цене между 20 и 50. Общие издержки 40 вместо 70.
-S: 100 residents each value a park at 30 EUR, the park costs 2000 EUR. Should it be built? Will volunteers pay? | Польза 3000 > 2000, строить стоит. Добровольно собрать трудно: выгодно ждать, что заплатят другие.
-S: A road is free and full of cars. What kind of problem is it and what could help? | Перегруженная дорога это common resource. Плата за въезд в часы пик.
-W: Опиши один провал рынка в своём городе, 200 слов на английском. | План: 1. What is the problem? 2. Which type of market failure is it and why? 3. Who pays the cost? 4. Which solution fits: tax, subsidy, rule or property rights? 5. One risk of government failure.
-M: Называть провалом рынка любую несправедливость. Объясни, где теряется эффективность.
-M: Считать, что public good это всё, что даёт государство. Проверяй два признака: неконкурентное и неисключаемое.
-M: Полностью запрещать производство с отрицательным эффектом. Обычно лучший объём меньше рыночного, но не ноль.
+T: Your neighbour plants a beautiful garden. What kind of externality is it? | A positive externality for you.
+T: Why does a private firm rarely build street lights? | It cannot charge every passer-by: this is the free rider problem.
+T: Is a high price of a phone a market failure? | Not by itself. There has to be a loss of efficiency, for example because of a monopoly.
+S: Demand P = 80 - Q, private cost P = 20 + Q, damage 10 per unit. Find the market Q and the best Q. | Market: Q = 30. Society: 80 - Q = 30 + Q, Q = 25. A tax of 10 is needed.
+S: Vaccination costs 30, gives 25 to the person and 15 to others. What happens without help and what subsidy fixes it? | The person will not buy it: 25 < 30. The total benefit is 40 > 30. A subsidy of 5 is already enough; a subsidy equal to the external benefit is 15.
+S: Firm A cuts a tonne of CO2 for 20, firm B for 50. Each must cut one tonne. How does quota trading help? | A cuts 2 tonnes for 40, and B buys the right from A at a price between 20 and 50. The total cost is 40 instead of 70.
+S: 100 residents each value a park at 30 EUR, the park costs 2000 EUR. Should it be built? Will volunteers pay? | The benefit is 3000 > 2000, so it is worth building. It is hard to collect the money voluntarily, because it pays to wait for others.
+S: A road is free and full of cars. What kind of problem is it and what could help? | A crowded road is a common resource. A charge for driving in at rush hour could help.
+W: Describe one market failure in your city, 200 words. | Plan: 1. What is the problem? 2. Which type of market failure is it and why? 3. Who pays the cost? 4. Which solution fits: tax, subsidy, rule or property rights? 5. One risk of government failure.
+M: Calling any injustice a market failure. Explain where efficiency is lost.
+M: Thinking that a public good is anything the government provides. Check two features: non-rival and non-excludable.
+M: Banning all production that has a negative effect. The best quantity is usually below the market one, but not zero.
 C: market failure = провал ринку; externality = зовнішній ефект; public good = суспільне благо; free rider = безбілетник; common resource = спільний ресурс; subsidy = субсидія; monopoly = монополія; asymmetric information = асиметрична інформація
 K: 100-40==20+40==60 and 100-30==40+30==70 and 80-30==20+30 and 80-25==30+25
 @ec13
-G: Считаешь ВВП, инфляцию и безработицу и понимаешь, что эти числа не показывают.
-P: GDP (ВВП, валовий внутрішній продукт) | GDP is the market value of all final goods and services produced in a country in a given period. Final: мука в пекарне не считается, считается хлеб. Produced: перепродажа старой машины не входит. In a country: важна территория, а не гражданство.
-P: Expenditure approach (метод витрат) | GDP = C + I + G + NX. C: потребление семей. I: инвестиции, то есть станки, здания, новые дома, запасы, но не акции. G: закупки государства без пенсий и пособий. NX: экспорт минус импорт.
-P: Nominal and real GDP (номінальний та реальний ВВП) | Номинальный считают в текущих ценах, реальный в ценах базового года. Рост экономики измеряют реальным. GDP deflator = nominal / real · 100. Чтобы сравнивать страны, смотри ВВП на человека (GDP per capita).
-P: CPI and inflation (індекс споживчих цін, інфляція) | CPI = cost of the basket now / cost of the basket in the base year · 100. Inflation rate = (CPI2 - CPI1) / CPI1 · 100%. Реальный рост дохода примерно равен номинальному росту минус инфляция.
-P: Unemployment (безробіття) | Labour force (робоча сила) = employed + unemployed. Безработный не работает, ищет работу и готов начать. Unemployment rate = unemployed / labour force · 100%. Студент, который не ищет работу, не входит в рабочую силу. Виды: фрикционная (ищет новое место), структурная (навыки не подходят), циклическая (спад).
-P: What GDP misses | Домашний труд, теневую экономику, экологию, свободное время, неравенство. Высокий ВВП не равен счастью, но связан со здоровьем и образованием.
+G: You calculate GDP, inflation and unemployment and understand what these numbers do not show.
+P: GDP (ВВП, валовий внутрішній продукт) | GDP is the market value of all final goods and services produced in a country in a given period. Final: flour in a bakery is not counted, bread is. Produced: reselling an old car is not included. In a country: the territory matters, not citizenship (громадянство).
+P: Expenditure approach (метод витрат) | GDP = C + I + G + NX. C: household consumption. I: investment, that is machines, buildings, new homes and stocks of goods (запаси), but not shares. G: government purchases, without pensions and benefits. NX: exports minus imports.
+P: Nominal and real GDP (номінальний та реальний ВВП) | Nominal GDP uses current prices, real GDP uses the prices of a base year. Economic growth is measured with real GDP. GDP deflator = nominal / real · 100. To compare countries, look at GDP per capita (на душу населення).
+P: CPI and inflation (індекс споживчих цін, інфляція) | CPI = cost of the basket now / cost of the basket in the base year · 100. Inflation rate = (CPI2 - CPI1) / CPI1 · 100%. Real income growth is roughly nominal growth minus inflation.
+P: Unemployment (безробіття) | Labour force (робоча сила) = employed + unemployed. An unemployed person has no job, is looking for one and is ready to start. Unemployment rate = unemployed / labour force · 100%. A student who is not looking for work is not in the labour force. Types: frictional (фрикційне, moving to a new job), structural (структурне, skills do not match), cyclical (циклічне, a downturn).
+P: What GDP misses | Housework, the shadow economy (тіньова економіка), the environment, free time, inequality. High GDP is not the same as happiness, but it goes together with health and education.
 E: C = 600, I = 200, G = 250, exports 150, imports 180 | NX = -30, GDP = 1020.
-E: Basket cost 500 last year and 540 this year | CPI = 108 при базе 100, инфляция 8%.
-E: 38 million employed, 2 million unemployed, 25 million outside the labour force | 2 / 40 = 5%. Люди вне рабочей силы не участвуют.
-T: Does your purchase of a used bike for 200 EUR enter GDP? | Нет, велосипед произведён раньше. Комиссия магазина войдёт.
-T: A pension is paid to your grandmother. Is it G? | Нет, это трансферт. Когда она купит еду, это войдёт в C.
-T: Nominal GDP grew by 6%, prices by 4%. How much did real GDP grow? | Примерно на 2%.
-T: A discouraged worker stops looking for a job. What happens to the unemployment rate? | Он выходит из рабочей силы, и уровень безработицы падает, хотя лучше не стало.
-S: C = 900, I = 300, G = 400, X = 250, M = 350. Find GDP and the share of consumption. | GDP = 1500, доля 60%.
-S: Year 1: 10 apples at 2 EUR. Year 2: 12 apples at 2.5 EUR. Find nominal and real GDP of year 2 and the deflator (base year 1). | Номинальный 30, реальный 24, дефлятор 125.
-S: CPI was 120 and became 126. Your salary rose from 1000 to 1030. Are you richer? | Инфляция 5%, зарплата +3%. Реально зарплата упала примерно на 1.9%.
-S: Population over 15 is 80, employed 45, unemployed 5. Find the unemployment and participation rates. | Рабочая сила 50. Безработица 10%, участие 50 / 80 = 62.5%.
-S: GDP per capita of A is 20 000 and grows by 3.5% a year. When will it double? | Правило 70: примерно через 20 лет.
-W: Сравни Польшу и Украину по трём показателям: реальный рост ВВП, инфляция, безработица. Возьми последний доступный год на сайте World Bank или Eurostat, запиши год и источник. | План: таблица 2 на 3, затем 5 предложений: у кого выше, на сколько, возможная причина, чего эти числа не показывают. Сравнивай один и тот же год.
-M: Включать акции и облигации в I. Это финансовые вложения, а не инвестиции в смысле ВВП.
-M: Считать безработицу от всего населения. Делить нужно на рабочую силу.
-M: Вычитать индексы вместо процентов. С 120 до 126 это 5%, а не 6%.
+E: Basket cost 500 last year and 540 this year | CPI = 108 with a base of 100, so inflation is 8%.
+E: 38 million employed, 2 million unemployed, 25 million outside the labour force | 2 / 40 = 5%. People outside the labour force are not counted.
+T: Does your purchase of a used bike for 200 EUR enter GDP? | No, the bike was produced earlier. The shop's fee is included.
+T: A pension is paid to your grandmother. Is it G? | No, it is a transfer (трансферт). When she buys food, that will be part of C.
+T: Nominal GDP grew by 6%, prices by 4%. How much did real GDP grow? | By about 2%.
+T: A discouraged worker stops looking for a job. What happens to the unemployment rate? | This person leaves the labour force, so the unemployment rate falls, although things have not got better.
+S: C = 900, I = 300, G = 400, X = 250, M = 350. Find GDP and the share of consumption. | GDP = 1500, the share is 60%.
+S: Year 1: 10 apples at 2 EUR. Year 2: 12 apples at 2.5 EUR. Find nominal and real GDP of year 2 and the deflator (base year 1). | Nominal 30, real 24, deflator 125.
+S: CPI was 120 and became 126. Your salary rose from 1000 to 1030. Are you richer? | Inflation is 5%, the salary grew by 3%. In real terms it fell by about 1.9%.
+S: Population over 15 is 80, employed 45, unemployed 5. Find the unemployment and participation rates. | The labour force is 50. Unemployment is 10%, participation is 50 / 80 = 62.5%.
+S: GDP per capita of A is 20 000 and grows by 3.5% a year. When will it double? | The rule of 70: in about 20 years.
+W: Compare Poland and Ukraine on three indicators: real GDP growth, inflation, unemployment. Take the latest year available on the World Bank or Eurostat website and write down the year and the source. | Plan: a 2 by 3 table, then 5 sentences: which country is higher, by how much, a possible reason, what these numbers do not show. Compare the same year.
+M: Including shares and bonds in I. They are financial investments, not investment in the GDP sense.
+M: Calculating unemployment from the whole population. Divide by the labour force.
+M: Subtracting indices instead of finding the percentage. From 120 to 126 is 5%, not 6%.
 C: gross domestic product = валовий внутрішній продукт; real GDP = реальний ВВП; consumer price index = індекс споживчих цін; inflation = інфляція; labour force = робоча сила; unemployment rate = рівень безробіття; per capita = на душу населення; government purchases = державні закупівлі
 K: 600+200+250-30==1020 and 900+300+400-100==1500 and 900/1500==.6 and 12*2.5/(12*2)*100==125 and round((1.03/1.05-1)*100,1)==-1.9
 @ec14
-G: Различаешь экономические системы и знаешь, что советует каждая школа во время кризиса.
-P: Three questions (три питання) | Любая экономика решает: what to produce, how to produce, for whom to produce. Системы отличаются тем, кто отвечает: рынок, государство или обычай.
-P: Economic systems (економічні системи) | Market economy: цены и частная собственность. Command economy (командна економіка): план государства, как в СССР. Проблема плана в том, что центру не хватает информации и стимулов. Mixed economy (змішана економіка): рынок плюс правила, налоги и социальная защита. Почти все страны сегодня смешанные.
-P: Classical school (класична школа) | Adam Smith, 1776, The Wealth of Nations: личный интерес и конкуренция ведут к общей пользе, invisible hand (невидима рука). Ricardo: сравнительное преимущество. Рынок сам возвращается к полной занятости, если цены гибкие.
-P: Keynesian school (кейнсіанство) | John Maynard Keynes, 1936. В кризис люди и фирмы меньше тратят, спроса не хватает, а зарплаты вниз не гибкие. Экономика может надолго застрять. Рецепт: государство увеличивает расходы или снижает налоги (fiscal policy, фіскальна політика).
-P: Monetarists (монетаристи) | Milton Friedman: inflation is always and everywhere a monetary phenomenon. Слишком быстрый рост денег даёт инфляцию. Рецепт: центральный банк растит денежную массу стабильно, государство вмешивается мало.
-P: Institutionalists (інституціоналісти) | Douglass North: важны правила игры, то есть суды, права собственности, доверие, обычаи. Acemoglu and Robinson: страны богатеют там, где институты открыты для многих. Рецепт: чинить правила, а не только тратить деньги.
-E: Sales fall, firms fire people, people buy even less | Кейнс: разорвать круг государственными расходами. Классик: подождать, пока цены и зарплаты подстроятся.
-E: Prices rise by 12% a year, money supply grows by 15% | Монетарист: замедлить рост денег, поднять ставку.
-E: A country receives aid for years but stays poor | Институционалист: посмотреть на коррупцию, суды и права собственности.
-T: Why did central planning produce shortages? | Цены не показывали дефицит, а заводы работали на план, а не на покупателя.
-T: Which school would support a public works programme in a recession? | Кейнсианцы.
-T: What is the invisible hand? | Идея, что люди, преследуя свою выгоду на конкурентном рынке, помогают обществу, не планируя этого.
-T: Name two institutions that help business. | Независимый суд и защита собственности.
-S: Match the policy: a) cut taxes, b) slow money growth, c) reform courts, d) do nothing and keep prices flexible. | a) Кейнс, b) монетаристы, c) институционалисты, d) классики.
-S: Money supply grows by 8%, velocity is stable, real output grows by 3%. Estimate inflation using MV = PQ. | В темпах роста: 8% + 0 ≈ инфляция + 3%, около 5%.
-S: Is Poland a market or a mixed economy? Give two arguments. | Смешанная: частные фирмы и цены, но также налоги, государственная медицина и правила ЕС.
-S: Which argument would a monetarist use against big public spending? | Рост расходов вытесняет частные инвестиции (crowding out) и может разогнать инфляцию.
-S: Poland and Ukraine had similar incomes around 1990 but different ones later. What would an institutionalist look at? | Скорость и качество реформ, права собственности, вступление в ЕС, коррупцию. Это объяснение, а не доказательство: были и другие причины.
-W: Составь таблицу: школа, главная идея, причина кризиса, рецепт, слабое место. | Классики: гибкие рынки, внешние помехи, не мешать, долго ждать. Кейнс: спрос, нехватка спроса, расходы, долг. Монетаристы: деньги, ошибки центрального банка, стабильный рост денег, связь денег и цен не всегда устойчива. Институционалисты: правила, плохие институты, реформы, медленно.
-M: Думать, что Смит был против любого государства. Он признавал суды, оборону и общественные работы.
-M: Считать школы врагами. Современная экономика берёт идеи у всех.
+G: You tell economic systems apart and know what each school of thought advises in a crisis.
+P: Three questions (три питання) | Every economy decides what to produce, how to produce and for whom to produce. Systems differ in who gives the answer: the market, the government or tradition.
+P: Economic systems (економічні системи) | Market economy: prices and private property. Command economy (командна економіка): a government plan, as in the USSR. The problem with a plan is that the centre lacks information and incentives (стимули). Mixed economy (змішана економіка): a market plus rules, taxes and social protection. Almost all countries today are mixed.
+P: Classical school (класична школа) | Adam Smith, 1776, The Wealth of Nations: self-interest and competition lead to the common good, the invisible hand (невидима рука). Ricardo: comparative advantage. The market returns to full employment by itself if prices are flexible.
+P: Keynesian school (кейнсіанство) | John Maynard Keynes, 1936. In a crisis people and firms spend less, there is not enough demand, and wages do not fall easily. The economy can get stuck for a long time. The remedy: the government spends more or cuts taxes (fiscal policy, фіскальна політика).
+P: Monetarists (монетаристи) | Milton Friedman: inflation is always and everywhere a monetary phenomenon. If money grows too fast, you get inflation. The remedy: the central bank lets the money supply grow steadily, and the government interferes little.
+P: Institutionalists (інституціоналісти) | Douglass North: the rules of the game matter, that is courts, property rights, trust and customs. Acemoglu and Robinson: countries become rich where institutions are open to many people. The remedy: fix the rules, do not just spend money.
+E: Sales fall, firms fire people, people buy even less | Keynes: break the circle with government spending. A classical economist: wait until prices and wages adjust.
+E: Prices rise by 12% a year, money supply grows by 15% | A monetarist: slow down money growth, raise the interest rate.
+E: A country receives aid for years but stays poor | An institutionalist: look at corruption, courts and property rights.
+T: Why did central planning produce shortages? | Prices did not show the shortage, and factories worked for the plan, not for the buyer.
+T: Which school would support a public works programme in a recession? | Keynesians.
+T: What is the invisible hand? | The idea that people who follow their own interest in a competitive market help society without planning to.
+T: Name two institutions that help business. | Independent courts and protection of property.
+S: Match the policy: a) cut taxes, b) slow money growth, c) reform courts, d) do nothing and keep prices flexible. | a) Keynes, b) monetarists, c) institutionalists, d) classical economists.
+S: Money supply grows by 8%, velocity is stable, real output grows by 3%. Estimate inflation using MV = PQ. | In growth rates: 8% + 0 ≈ inflation + 3%, so about 5%.
+S: Is Poland a market or a mixed economy? Give two arguments. | Mixed: there are private firms and prices, but also taxes, public health care and EU rules.
+S: Which argument would a monetarist use against big public spending? | More spending pushes out private investment (crowding out, витіснення) and can speed up inflation.
+S: Poland and Ukraine had similar incomes around 1990 but different ones later. What would an institutionalist look at? | At the speed and quality of reforms, property rights, joining the EU, corruption. This is an explanation, not a proof: there were other reasons too.
+W: Make a table: school, main idea, cause of a crisis, remedy, weak point. | Classical: flexible markets, outside obstacles, do not interfere, a long wait. Keynes: demand, lack of demand, spending, debt. Monetarists: money, central bank mistakes, steady money growth, the link between money and prices is not always stable. Institutionalists: rules, bad institutions, reforms, slow.
+M: Thinking that Smith was against any government. He accepted courts, defence and public works.
+M: Seeing the schools as enemies. Modern economics takes ideas from all of them.
 C: market economy = ринкова економіка; command economy = командна економіка; mixed economy = змішана економіка; invisible hand = невидима рука; recession = рецесія; fiscal policy = фіскальна політика; money supply = грошова маса; institution = інститут

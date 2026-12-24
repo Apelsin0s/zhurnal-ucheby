@@ -1,396 +1,396 @@
 @ec41
-G: Раскладываешь имущество и долги фирмы по группам и видишь, как любая операция сохраняет равенство.
-P: What accounting is for (бухгалтерський облік) | Accounting is the process of recording, classifying and reporting financial information. Financial accounting: отчёты для внешних людей, по общим правилам. Management accounting: для своих менеджеров, в любой удобной форме.
-P: Users of accounts (користувачі звітності) | Инвесторы смотрят на прибыль и риск, банки на способность вернуть кредит, поставщики на платёжеспособность, налоговая на базу налога, сотрудники на стабильность, менеджеры на всё сразу.
-P: The accounting equation (основне рівняння) | Assets = Liabilities + Equity. Assets (активи): чем фирма владеет или что ей должны. Liabilities (зобов'язання): что должна она. Equity (власний капітал): доля владельца, то есть остаток. Смысл: слева на что потратили, справа откуда взяли деньги.
-P: Current and non-current | Current assets (оборотні): деньги, запасы, долги клиентов, превратятся в деньги за год. Non-current (необоротні): здания, оборудование, лицензии. Current liabilities гасят в течение года: поставщики, зарплата. Non-current: кредит на пять лет.
-P: Every transaction has two sides | Купил компьютер за деньги: один актив вырос, другой упал. Взял кредит: выросли деньги и долг. Получил прибыль: выросли активы и капитал. Равенство никогда не нарушается.
-E: Owner puts 20 000 PLN into a new firm | Assets: деньги +20 000. Equity +20 000.
-E: The firm buys goods for 5000 on credit | Assets: запасы +5000. Liabilities: долг поставщику +5000.
-E: Assets 50 000, liabilities 20 000 | Equity = 30 000. Это не деньги в кассе, а доля владельца во всём имуществе.
-T: Asset, liability or equity: cash, bank loan, owner's capital, goods in stock, unpaid salary. | Актив, обязательство, капитал, актив, обязательство.
-T: Clients owe us 3000. What is it? | Accounts receivable (дебіторська заборгованість), актив.
+G: You sort a firm's property and debts into groups and see how every transaction keeps the equation in balance.
+P: What accounting is for (бухгалтерський облік) | Accounting is the process of recording, classifying and reporting financial information. Financial accounting: reports for people outside the firm, following common rules. Management accounting: for the firm's own managers, in any convenient form.
+P: Users of accounts (користувачі звітності) | Investors look at profit and risk, banks at the ability to repay a loan, suppliers at whether they will be paid, the tax office at the tax base, employees at stability, managers at everything at once.
+P: The accounting equation (основне рівняння) | Assets = Liabilities + Equity. Assets (активи): what the firm owns or is owed. Liabilities (зобов'язання): what the firm owes. Equity (власний капітал): the owner's share, that is what is left. The meaning: the left side shows what the money was spent on, the right side shows where it came from.
+P: Current and non-current | Current assets (оборотні): cash, stock (запаси), customers' debts; they will turn into money within a year. Non-current assets (необоротні): buildings, equipment, licences. Current liabilities are paid within a year: suppliers, wages. Non-current: a five-year loan.
+P: Every transaction has two sides | You buy a computer for cash: one asset goes up, another goes down. You take a loan: cash and debt both go up. You make a profit: assets and equity both go up. The equation always stays in balance.
+E: Owner puts 20 000 PLN into a new firm | Assets: cash +20 000. Equity +20 000.
+E: The firm buys goods for 5000 on credit | Assets: inventory +5000. Liabilities: debt to the supplier +5000.
+E: Assets 50 000, liabilities 20 000 | Equity = 30 000. This is not cash in the till but the owner's share in all the property.
+T: Asset, liability or equity: cash, bank loan, owner's capital, goods in stock, unpaid salary. | Asset, liability, equity, asset, liability.
+T: Clients owe us 3000. What is it? | Accounts receivable (дебіторська заборгованість), an asset.
 T: Equity is 40 000 and liabilities are 25 000. Find assets. | 65 000.
-T: Who cares most about whether the firm can repay a loan? | Банк.
-T: The firm repays 2000 of its loan. What changes? | Деньги -2000, кредит -2000.
-S: Current or non-current: a delivery van, coffee beans, a 5-year loan, wages due next week. | Необоротный актив, оборотный актив, долгосрочное обязательство, краткосрочное.
-S: Start: assets 30 000, liabilities 10 000. The firm earns a profit of 4000 in cash and the owner takes 1000. Find assets and equity. | Активы 33 000, капитал 23 000. Обязательства те же 10 000.
-S: The firm sells goods that cost 600 for 1000 in cash. Show all changes. | Деньги +1000, запасы -600, капитал +400 (прибыль).
-S: Is a good reputation of a café an asset in its balance sheet? | Обычно нет: созданную самим репутацию нельзя надёжно измерить. Goodwill появляется, когда покупают целую фирму.
-S: Is a famous chef an asset in the balance sheet? | Нет. Фирма не владеет человеком и не может надёжно оценить его в деньгах.
-W: Разнеси 15 статей по группам: cash, bank loan (6 years), trade payables, inventory, van, share capital, trade receivables, building, tax payable, software licence, retained earnings, overdraft, prepaid rent, wages payable, office furniture. | Current assets: cash, inventory, trade receivables, prepaid rent. Non-current assets: van, building, software licence, furniture. Current liabilities: trade payables, tax payable, overdraft, wages payable. Non-current: bank loan. Equity: share capital, retained earnings.
-M: Считать капитал деньгами на счёте. Он может быть вложен в станки.
-M: Путать receivables и payables. Receive: получим мы. Pay: заплатим мы.
+T: Who cares most about whether the firm can repay a loan? | The bank.
+T: The firm repays 2000 of its loan. What changes? | Cash -2000, loan -2000.
+S: Current or non-current: a delivery van, coffee beans, a 5-year loan, wages due next week. | Non-current asset, current asset, non-current liability, current liability.
+S: Start: assets 30 000, liabilities 10 000. The firm earns a profit of 4000 in cash and the owner takes 1000. Find assets and equity. | Assets 33 000, equity 23 000. Liabilities are still 10 000.
+S: The firm sells goods that cost 600 for 1000 in cash. Show all changes. | Cash +1000, inventory -600, equity +400 (profit).
+S: Is a good reputation of a café an asset in its balance sheet? | Usually not: a reputation you built yourself cannot be measured reliably. Goodwill (гудвіл) appears when a whole firm is bought.
+S: Is a famous chef an asset in the balance sheet? | No. The firm does not own a person and cannot reliably measure their value in money.
+W: Sort 15 items into groups: cash, bank loan (6 years), trade payables, inventory, van, share capital, trade receivables, building, tax payable, software licence, retained earnings, overdraft, prepaid rent, wages payable, office furniture. | Current assets: cash, inventory, trade receivables, prepaid rent. Non-current assets: van, building, software licence, furniture. Current liabilities: trade payables, tax payable, overdraft, wages payable. Non-current: bank loan. Equity: share capital, retained earnings.
+M: Thinking that equity is money in the account. It may be invested in machines.
+M: Mixing up receivables and payables. Receive: we will get it. Pay: we will pay it.
 C: assets = активи; liabilities = зобов'язання; equity = власний капітал; inventory = запаси; receivables = дебіторська заборгованість; payables = кредиторська заборгованість; balance = баланс; retained earnings = нерозподілений прибуток; transaction = операція
 K: 30000+4000-1000==33000 and 33000-10000==23000
 @ec42
-G: Записываешь любую операцию двойной записью и знаешь, где дебет, а где кредит.
-P: Double entry (подвійний запис) | Every transaction is recorded in at least two accounts, and total debits equal total credits. Debit (Dr) это просто левая сторона счёта, credit (Cr) правая. Слова «хорошо» и «плохо» тут ни при чём.
-P: The main rule | Растут по дебету: Assets, Expenses (витрати), Drawings или Dividends. Растут по кредиту: Liabilities, Equity, Revenue (доходи). Уменьшение записывают на противоположной стороне. Запомнить: DEA и LER. Dr: Drawings, Expenses, Assets. Cr: Liabilities, Equity, Revenue.
-P: Why the bank «credits» you | Твой вклад это обязательство банка. Когда ты кладёшь деньги, долг банка перед тобой растёт, а он растёт по кредиту. В твоём собственном учёте это дебет.
-P: Journal and ledger (журнал і головна книга) | Journal: операции по датам, строка дебета и строка кредита. Ledger: те же суммы по счетам. T-account рисуют буквой Т. Balance (сальдо) это разница сторон.
-P: Four questions for any entry | 1. Какие два счёта меняются? 2. Какого они типа? 3. Растут или падают? 4. Значит, дебет или кредит?
-E: Pay rent 1500 in cash | Dr Rent expense 1500, Cr Cash 1500. Расход вырос, актив упал.
+G: You record any transaction with double entry and know where the debit and the credit go.
+P: Double entry (подвійний запис) | Every transaction is recorded in at least two accounts, and total debits equal total credits. Debit (Dr, дебет) is simply the left side of an account, credit (Cr, кредит) is the right side. The words "good" and "bad" have nothing to do with it.
+P: The main rule | Increase on the debit side: Assets, Expenses (витрати), Drawings or Dividends. Increase on the credit side: Liabilities, Equity, Revenue (доходи). A decrease goes on the opposite side. To remember: DEA and LER. Dr: Drawings, Expenses, Assets. Cr: Liabilities, Equity, Revenue.
+P: Why the bank «credits» you | Your deposit is a liability of the bank. When you pay money in, the bank's debt to you grows, and a debt grows on the credit side. In your own accounts it is a debit.
+P: Journal and ledger (журнал і головна книга) | Journal: transactions by date, a debit line and a credit line. Ledger: the same amounts sorted by account. A T-account is drawn like the letter T. The balance (сальдо) is the difference between the two sides.
+P: Four questions for any entry | 1. Which two accounts change? 2. What type are they? 3. Do they go up or down? 4. So is it a debit or a credit?
+E: Pay rent 1500 in cash | Dr Rent expense 1500, Cr Cash 1500. An expense went up, an asset went down.
 E: Buy goods for 5000 on credit | Dr Inventory 5000, Cr Accounts payable 5000.
-E: Sell services for 2000, the client will pay later | Dr Accounts receivable 2000, Cr Revenue 2000. Выручка есть, хотя денег ещё нет.
+E: Sell services for 2000, the client will pay later | Dr Accounts receivable 2000, Cr Revenue 2000. There is revenue even though there is no money yet.
 T: The owner invests 20 000 in cash. | Dr Cash 20 000, Cr Capital 20 000.
 T: The firm takes a bank loan of 10 000. | Dr Cash 10 000, Cr Loan 10 000.
-T: The client pays his debt of 2000. | Dr Cash 2000, Cr Accounts receivable 2000. Выручку второй раз не записываем.
-T: On which side does an expense increase? | По дебету.
+T: The client pays his debt of 2000. | Dr Cash 2000, Cr Accounts receivable 2000. We do not record the revenue a second time.
+T: On which side does an expense increase? | On the debit side.
 T: The firm pays 3000 to the supplier. | Dr Accounts payable 3000, Cr Cash 3000.
 S: Goods that cost 600 are sold for 1000 in cash. Two entries. | Dr Cash 1000, Cr Revenue 1000. Dr Cost of goods sold 600, Cr Inventory 600.
 S: A computer for 4000: 1000 in cash, the rest later. | Dr Equipment 4000, Cr Cash 1000, Cr Accounts payable 3000.
-S: Cash account: Dr 20 000, 10 000, 2000; Cr 1500, 3000, 1000. Find the balance. | 32 000 - 5500 = 26 500 по дебету.
-S: Find the mistake: wages of 800 paid: Dr Cash 800, Cr Wages expense 800. | Перевёрнуто. Dr Wages expense, Cr Cash.
-S: A client pays 500 in advance for a service next month. | Dr Cash 500, Cr Unearned revenue 500. Это обязательство: услугу мы ещё должны.
-W: Сделай 15 проводок для своей кофейни: вклад владельца, кредит, оборудование, товар в долг, наличные продажи, себестоимость, продажа в долг, себестоимость, аренда, зарплата, оплата поставщику, получение долга, проценты, реклама, изъятие владельца. | Проверь каждую четырьмя вопросами. Сумма дебетов по всему журналу должна совпасть с суммой кредитов. Затем посчитай остаток счёта Cash.
-M: Переводить debit как «минус» и credit как «плюс» по банковской карте.
-M: Записывать выручку в момент оплаты, а не в момент продажи.
+S: Cash account: Dr 20 000, 10 000, 2000; Cr 1500, 3000, 1000. Find the balance. | 32 000 - 5500 = 26 500 on the debit side.
+S: Find the mistake: wages of 800 paid: Dr Cash 800, Cr Wages expense 800. | It is the wrong way round. Dr Wages expense, Cr Cash.
+S: A client pays 500 in advance for a service next month. | Dr Cash 500, Cr Unearned revenue 500. This is a liability: we still owe the service.
+W: Make 15 journal entries for your own coffee shop: owner's capital, loan, equipment, goods on credit, cash sales, cost of goods sold, sale on credit, cost of goods sold, rent, wages, payment to a supplier, money received from a customer, interest, advertising, owner's drawings. | Check each one with the four questions. The total of debits in the journal must equal the total of credits. Then find the balance of the Cash account.
+M: Reading debit as "minus" and credit as "plus" because of your bank card.
+M: Recording revenue when the money arrives instead of when the sale is made.
 C: double entry = подвійний запис; debit = дебет; credit = кредит; journal entry = проведення; ledger = головна книга; expense = витрата; revenue = дохід від реалізації; balance = сальдо; unearned revenue = доходи майбутніх періодів; supplier = постачальник
 K: 20000+10000+2000-1500-3000-1000==26500
 @ec43
-G: Делаешь корректировки в конце периода, считаешь амортизацию и собираешь оборотную ведомость.
-P: Accrual basis (принцип нарахування) | Доход записывают, когда он заработан, расход, когда он понесён, а не когда прошли деньги. Matching principle: расходы ставят в тот же период, что и доходы, которые они помогли получить. Поэтому прибыль и деньги на счёте это разные числа.
-P: Four types of adjustments (коригування) | Prepaid expense: заплатили вперёд, страховка. Accrued expense: уже потратили, но не заплатили, зарплата за последнюю неделю. Unearned revenue: получили вперёд. Accrued revenue: заработали, но ещё не выставили счёт.
-P: Depreciation (амортизація) | Станок служит много лет, поэтому его цену распределяют. Straight-line: (cost - residual value) / useful life. Запись: Dr Depreciation expense, Cr Accumulated depreciation. Carrying amount = cost - accumulated depreciation. Это не потеря денег и не рыночная цена.
-P: Declining balance (зменшуваний залишок) | Фиксированный процент от остатка: в первые годы больше. Подходит технике, которая быстро устаревает.
-P: Trial balance (оборотна відомість) | Список всех счетов с остатками: дебеты слева, кредиты справа, суммы равны. Равенство ещё не гарантия: пропущенная операция или неверный счёт его не нарушат.
-E: Machine 12 000, residual value 2000, 5 years | 10 000 / 5 = 2000 в год. Через 3 года carrying amount 12 000 - 6000 = 6000.
-E: Insurance of 1200 paid on 1 October for 12 months. Report on 31 December | Расход 3 месяца: 300. Остаток 900 это prepaid expense, актив.
-E: Wages for the last week of December, 700, will be paid on 5 January | Dr Wages expense 700, Cr Wages payable 700 в декабре.
-T: You sell in May and get the money in July. When is the revenue? | В мае.
-T: Is accumulated depreciation an expense of this year? | Нет, это сумма за все годы, она уменьшает актив.
-T: Rent for January is paid in December. What is it in December? | Prepaid expense, актив.
+G: You make adjustments at the end of a period, calculate depreciation and prepare a trial balance.
+P: Accrual basis (принцип нарахування) | Revenue is recorded when it is earned and an expense when it is incurred (понесено), not when money moves. Matching principle: expenses go into the same period as the revenue they helped to earn. That is why profit and cash in the bank are different numbers.
+P: Four types of adjustments (коригування) | Prepaid expense: paid in advance, such as insurance. Accrued expense: already used but not yet paid, such as wages for the last week. Unearned revenue: received in advance. Accrued revenue: earned but not yet invoiced.
+P: Depreciation (амортизація) | A machine works for many years, so its cost is spread over them. Straight-line: (cost - residual value) / useful life. Entry: Dr Depreciation expense, Cr Accumulated depreciation. Carrying amount = cost - accumulated depreciation. This is neither a loss of cash nor the market price.
+P: Declining balance (зменшуваний залишок) | A fixed percentage of the remaining value: more in the first years. It suits equipment that goes out of date quickly.
+P: Trial balance (оборотна відомість) | A list of all accounts with their balances: debits on the left, credits on the right, equal totals. Equal totals are not a guarantee: a missing transaction or a wrong account does not break the balance.
+E: Machine 12 000, residual value 2000, 5 years | 10 000 / 5 = 2000 a year. After 3 years the carrying amount is 12 000 - 6000 = 6000.
+E: Insurance of 1200 paid on 1 October for 12 months. Report on 31 December | Expense for 3 months: 300. The remaining 900 is a prepaid expense, an asset.
+E: Wages for the last week of December, 700, will be paid on 5 January | Dr Wages expense 700, Cr Wages payable 700 in December.
+T: You sell in May and get the money in July. When is the revenue? | In May.
+T: Is accumulated depreciation an expense of this year? | No, it is the total for all years, and it reduces the asset.
+T: Rent for January is paid in December. What is it in December? | A prepaid expense, an asset.
 T: A car costs 60 000, residual 10 000, 5 years. Yearly depreciation? | 10 000.
-T: The trial balance is equal. Is everything correct? | Не обязательно: могли пропустить операцию или выбрать не тот счёт.
-S: Cost 10 000, declining balance 20% a year. Find depreciation in years 1, 2 and 3. | 2000, 1600, 1280. Остаток 5120.
-S: A student pays 1800 on 1 November for a 6-month course. How much revenue on 31 December? | 2 месяца: 600. Остальные 1200 обязательство.
+T: The trial balance is equal. Is everything correct? | Not necessarily: a transaction may be missing or the wrong account may have been used.
+S: Cost 10 000, declining balance 20% a year. Find depreciation in years 1, 2 and 3. | 2000, 1600, 1280. The remaining value is 5120.
+S: A student pays 1800 on 1 November for a 6-month course. How much revenue on 31 December? | 2 months: 600. The other 1200 is a liability.
 S: Profit before adjustments is 9000. Depreciation 1000, unpaid wages 700, accrued interest income 200. Find the profit. | 9000 - 1000 - 700 + 200 = 7500.
-S: A machine: cost 12 000, accumulated depreciation 6000. It is sold for 5000. Gain or loss? | Carrying amount 6000, убыток 1000.
+S: A machine: cost 12 000, accumulated depreciation 6000. It is sold for 5000. Gain or loss? | Carrying amount 6000, a loss of 1000.
 S: Debits: cash 8000, equipment 12 000, wages 3000, rent 2000. Credits: capital 15 000, revenue ? Find revenue. | 25 000 - 15 000 = 10 000.
-W: Составь оборотную ведомость фирмы: cash 20 400; receivables 2000; inventory 1400; equipment 12 000; accumulated depreciation 200; payables 2000; loan 10 000; capital 20 000; revenue 11 000; cost of goods sold 3600; rent 1500; wages 2000; depreciation 200; interest 100. | Дебет: 20 400 + 2000 + 1400 + 12 000 + 3600 + 1500 + 2000 + 200 + 100 = 43 200. Кредит: 200 + 2000 + 10 000 + 20 000 + 11 000 = 43 200.
-M: Ставить весь платёж за год в один месяц.
-M: Амортизировать землю: у неё нет срока службы.
+W: Prepare a trial balance for a firm: cash 20 400; receivables 2000; inventory 1400; equipment 12 000; accumulated depreciation 200; payables 2000; loan 10 000; capital 20 000; revenue 11 000; cost of goods sold 3600; rent 1500; wages 2000; depreciation 200; interest 100. | Debit: 20 400 + 2000 + 1400 + 12 000 + 3600 + 1500 + 2000 + 200 + 100 = 43 200. Credit: 200 + 2000 + 10 000 + 20 000 + 11 000 = 43 200.
+M: Putting the whole yearly payment into one month.
+M: Depreciating land: it has no useful life.
 C: accrual = нарахування; prepaid expense = витрати майбутніх періодів; depreciation = амортизація; residual value = ліквідаційна вартість; useful life = строк корисного використання; carrying amount = балансова вартість; trial balance = оборотна відомість; adjustment = коригування
 K: 20400+2000+1400+12000+3600+1500+2000+200+100==43200==200+2000+10000+20000+11000 and 10000*.8**3==5120.000000000001 or round(10000*.8**3)==5120
 @ec44
-G: Из списка операций составляешь отчёт о прибыли и баланс и проверяешь, что они сходятся.
-P: Income statement (звіт про прибутки та збитки) | За период, как фильм. Revenue - Cost of goods sold = Gross profit (валовий прибуток). Минус операционные расходы = Operating profit. Минус проценты и налог = Net profit (чистий прибуток).
-P: Balance sheet (баланс) | На дату, как фото: Assets = Liabilities + Equity. Активы обычно делят на необоротные и оборотные, обязательства на долгие и короткие.
-P: How they are connected | Чистая прибыль увеличивает retained earnings в капитале. Капитал на конец = капитал на начало + вклады + прибыль - дивиденды. Если баланс не сошёлся, сначала проверь эту связку.
-P: Cost of goods sold (собівартість реалізації) | Запасы на начало + закупки - запасы на конец. Товар становится расходом в день продажи, а не покупки. До продажи он актив.
-P: What the reports do not show | Качество команды, репутацию, планы. Многие активы стоят по цене покупки, а не по рыночной. Поэтому читают ещё и notes (примітки).
-E: Revenue 11 000, cost of goods sold 3600, rent 1500, wages 2000, depreciation 200, interest 100 | Gross profit 7400, operating profit 3700, прибыль 3600 до налога.
-E: Opening equity 20 000, profit 3600, no dividends | Капитал на конец 23 600.
+G: You turn a list of transactions into an income statement and a balance sheet and check that they agree.
+P: Income statement (звіт про прибутки та збитки) | For a period, like a film. Revenue - Cost of goods sold = Gross profit (валовий прибуток). Minus operating expenses = Operating profit. Minus interest and tax = Net profit (чистий прибуток).
+P: Balance sheet (баланс) | At a date, like a photo: Assets = Liabilities + Equity. Assets are usually divided into non-current and current, liabilities into long-term and short-term.
+P: How they are connected | Net profit increases retained earnings (нерозподілений прибуток) inside equity. Closing equity = opening equity + new capital + profit - dividends. If the balance sheet does not balance, check this link first.
+P: Cost of goods sold (собівартість реалізації) | Opening inventory + purchases - closing inventory. Goods become an expense on the day they are sold, not on the day they are bought. Until then they are an asset.
+P: What the reports do not show | The quality of the team, reputation, plans. Many assets are shown at the price paid, not at the market price. That is why people also read the notes (примітки).
+E: Revenue 11 000, cost of goods sold 3600, rent 1500, wages 2000, depreciation 200, interest 100 | Gross profit 7400, operating profit 3700, profit before tax 3600.
+E: Opening equity 20 000, profit 3600, no dividends | Closing equity is 23 600.
 E: Opening inventory 800, purchases 5000, closing inventory 1400 | COGS = 800 + 5000 - 1400 = 4400.
-T: Which report: cash at 31 December, sales for the year, bank loan, rent expense? | Баланс, прибыли, баланс, прибыли.
+T: Which report: cash at 31 December, sales for the year, bank loan, rent expense? | Balance sheet, income statement, balance sheet, income statement.
 T: Revenue 500, gross profit 200. Find COGS. | 300.
-T: Where do dividends appear: in expenses or in equity? | В капитале. Это не расход, а раздача прибыли.
-T: Can a firm have a profit and no cash? | Да: продала в долг или купила много запасов.
-T: Is a loan received a revenue? | Нет, это обязательство.
-S: Revenue 80, COGS 35, wages 20, rent 8, depreciation 4, interest 3, tax 19% of profit before tax. Find net profit. | До налога 10, налог 1.9, чистая 8.1.
+T: Where do dividends appear: in expenses or in equity? | In equity. It is not an expense but a payout of profit.
+T: Can a firm have a profit and no cash? | Yes: it sold on credit or bought a lot of stock.
+T: Is a loan received a revenue? | No, it is a liability.
+S: Revenue 80, COGS 35, wages 20, rent 8, depreciation 4, interest 3, tax 19% of profit before tax. Find net profit. | Before tax 10, tax 1.9, net profit 8.1.
 S: Equity at start 50, at end 62, dividends 5, no new capital. Find profit. | 62 - 50 + 5 = 17.
-S: Assets rose by 30, liabilities by 12. The owner added 10. Find the profit without dividends. | Капитал вырос на 18, из них прибыль 8.
-S: The closing inventory was overstated by 500 by mistake. What happened to profit? | COGS занижена, прибыль завышена на 500.
-S: A firm bought a 60 000 machine in cash. How do both reports change on this day? | В балансе деньги превратились в оборудование. В отчёте о прибыли ничего, пока нет амортизации.
-W: Составь два отчёта по 12 операциям: 1) вклад владельца 20 000; 2) кредит 10 000; 3) оборудование 12 000 за деньги; 4) товар 5000 в долг; 5) продажи за деньги 9000; 6) их себестоимость 3000; 7) аренда 1500; 8) зарплата 2000; 9) продажи в долг 2000, себестоимость 600; 10) поставщику 3000; 11) проценты 100; 12) амортизация 200. | Прибыль: 11 000 - 3600 - 1500 - 2000 - 200 - 100 = 3600. Активы: cash 20 400, receivables 2000, inventory 1400, equipment 11 800, всего 35 600. Обязательства: payables 2000, loan 10 000. Капитал 23 600. 12 000 + 23 600 = 35 600, сошлось.
-M: Включать покупку товара сразу в расходы. Сначала он запас.
-M: Писать в балансе «за год». Баланс всегда на дату.
+S: Assets rose by 30, liabilities by 12. The owner added 10. Find the profit without dividends. | Equity rose by 18, and 8 of this is profit.
+S: The closing inventory was overstated by 500 by mistake. What happened to profit? | COGS is too low, profit is too high by 500.
+S: A firm bought a 60 000 machine in cash. How do both reports change on this day? | In the balance sheet cash turned into equipment. In the income statement nothing changes until there is depreciation.
+W: Prepare two statements from 12 transactions: 1) owner's capital 20 000; 2) loan 10 000; 3) equipment 12 000 for cash; 4) goods 5000 on credit; 5) cash sales 9000; 6) their cost 3000; 7) rent 1500; 8) wages 2000; 9) sales on credit 2000, their cost 600; 10) paid to the supplier 3000; 11) interest 100; 12) depreciation 200. | Profit: 11 000 - 3600 - 1500 - 2000 - 200 - 100 = 3600. Assets: cash 20 400, receivables 2000, inventory 1400, equipment 11 800, in total 35 600. Liabilities: payables 2000, loan 10 000. Equity 23 600. 12 000 + 23 600 = 35 600, it balances.
+M: Treating goods as an expense as soon as you buy them. First they are inventory.
+M: Writing "for the year" on a balance sheet. A balance sheet is always at a date.
 C: income statement = звіт про прибутки та збитки; balance sheet = баланс; gross profit = валовий прибуток; operating profit = операційний прибуток; net profit = чистий прибуток; cost of goods sold = собівартість реалізації; purchases = закупівлі; dividends = дивіденди; notes = примітки
 K: 20000+10000-12000+9000-1500-2000-3000-100==20400 and 5000-3600==1400 and 20400+2000+1400+11800==35600==12000+23600 and round((80-35-20-8-4-3)*.81,1)==8.1
 @ec45
-G: Объясняешь, куда ушли деньги фирмы, и считаешь её главные коэффициенты.
-P: Cash flow statement (звіт про рух грошових коштів) | Три части. Operating: от обычной работы, оплаты клиентов и поставщикам. Investing: покупка и продажа оборудования, других фирм. Financing: кредиты, акции, дивиденды. Сумма равна изменению денег за период.
-P: Profit is not cash (прибуток не гроші) | Indirect method: начни с прибыли, прибавь амортизацию (денег она не тратит), вычти рост запасов и дебиторской задолженности, прибавь рост долга поставщикам. Прибыльная фирма может обанкротиться, если клиенты платят медленно.
-P: Liquidity (ліквідність) | Хватит ли денег на ближайшие долги. Current ratio = current assets / current liabilities. Quick ratio то же без запасов: их ещё надо продать. Меньше 1 это повод спросить, но у супермаркетов это норма.
-P: Profitability (рентабельність) | Net margin = net profit / revenue. ROA = net profit / assets. ROE = net profit / equity: сколько зарабатывает злотый владельца.
-P: Leverage (фінансовий важіль) | Debt to equity = liabilities / equity. Долг поднимает ROE в хорошие годы и усиливает потери в плохие. Коэффициенты имеют смысл только в сравнении: с прошлым годом или с фирмами той же отрасли.
+G: You explain where a firm's money went and calculate its main ratios.
+P: Cash flow statement (звіт про рух грошових коштів) | Three parts. Operating: from normal work, money from customers and payments to suppliers. Investing: buying and selling equipment and other firms. Financing: loans, shares, dividends. The total equals the change in cash over the period.
+P: Profit is not cash (прибуток не гроші) | Indirect method: start with profit, add back depreciation (it uses no cash), subtract the increase in inventory and receivables, add the increase in debt to suppliers. A profitable firm can go bankrupt if its customers pay slowly.
+P: Liquidity (ліквідність) | Is there enough money for debts that are due soon? Current ratio = current assets / current liabilities. The quick ratio is the same without inventory, which still has to be sold. Below 1 is a reason to ask questions, but for supermarkets it is normal.
+P: Profitability (рентабельність) | Net margin = net profit / revenue. ROA = net profit / assets. ROE = net profit / equity: how much each zloty of the owner earns.
+P: Leverage (фінансовий важіль) | Debt to equity = liabilities / equity. Debt raises ROE in good years and makes losses larger in bad ones. Ratios make sense only in comparison: with last year or with firms in the same industry.
 E: Profit 3600, depreciation 200, receivables +2000, inventory +1400, payables +2000 | Operating cash flow = 3600 + 200 - 2000 - 1400 + 2000 = 2400.
-E: The same firm: equipment -12 000, loan +10 000, owner +20 000 | Investing -12 000, financing +30 000. Всего 2400 - 12 000 + 30 000 = 20 400.
+E: The same firm: equipment -12 000, loan +10 000, owner +20 000 | Investing -12 000, financing +30 000. In total 2400 - 12 000 + 30 000 = 20 400.
 E: Current assets 60 (inventory 20), current liabilities 40 | Current ratio 1.5, quick ratio 1.0.
 T: Operating, investing or financing: dividends paid, new machine, payment from a client. | Financing, investing, operating.
-T: Why do we add depreciation back? | Она уменьшила прибыль, но деньги не ушли.
+T: Why do we add depreciation back? | It reduced profit, but no money left the firm.
 T: Revenue 200, net profit 16. Find the net margin. | 8%.
 T: Net profit 16, equity 80. Find ROE. | 20%.
-T: Inventory grew by 50. How does it affect operating cash flow? | Минус 50: деньги превратились в товар.
+T: Inventory grew by 50. How does it affect operating cash flow? | Minus 50: cash turned into goods.
 S: Profit 100, depreciation 30, receivables -10, inventory +25, payables -5. Find operating cash flow. | 100 + 30 + 10 - 25 - 5 = 110.
-S: A and B have the same profit 10 and assets 100. Equity of A is 100, of B is 25. Find ROE and compare the risk. | 10% и 40%. У B долг 75, поэтому выше и доходность, и риск.
-S: A young firm: operating -20, investing -50, financing +90. What do you see? | Растёт на деньги инвесторов: пока не зарабатывает, вкладывает. Нормально для старта, но надо следить, на сколько хватит денег.
-S: Current ratio fell from 2.0 to 0.9 in a year. What two questions do you ask? | Чем гасить короткие долги? Почему изменилось: новый кредит, потери, покупка оборудования за оборотные деньги?
-S: Margin is 2% in a supermarket and 15% in a software firm. Is the supermarket worse? | Нет, отрасли разные: супермаркет берёт оборотом. Сравнивай с другими супермаркетами.
-W: Возьми годовой отчёт реальной компании (например, CD Projekt или Allegro, раздел Investor Relations) и посчитай 6 коэффициентов. | Current ratio, quick ratio, net margin, ROA, ROE, debt to equity за два года. К каждому: формула, числа, результат, стало лучше или хуже. В конце 5 предложений: дал бы ты фирме кредит? Укажи страницу отчёта.
-M: Называть прибыль деньгами.
-M: Сравнивать коэффициенты фирм из разных отраслей.
+S: A and B have the same profit 10 and assets 100. Equity of A is 100, of B is 25. Find ROE and compare the risk. | 10% and 40%. B has debt of 75, so both its return and its risk are higher.
+S: A young firm: operating -20, investing -50, financing +90. What do you see? | It is growing on investors' money: it does not earn yet, it invests. This is normal for a start-up, but watch how long the money will last.
+S: Current ratio fell from 2.0 to 0.9 in a year. What two questions do you ask? | How will it pay its short-term debts? Why did the ratio change: a new loan, losses, or buying equipment with working money?
+S: Margin is 2% in a supermarket and 15% in a software firm. Is the supermarket worse? | No, the industries are different: a supermarket earns through high turnover. Compare it with other supermarkets.
+W: Take the annual report of a real company (for example CD Projekt or Allegro, the Investor Relations section) and calculate 6 ratios. | Current ratio, quick ratio, net margin, ROA, ROE, debt to equity for two years. For each: the formula, the numbers, the result, better or worse. At the end 5 sentences: would you give the firm a loan? Name the page of the report.
+M: Calling profit "cash".
+M: Comparing the ratios of firms from different industries.
 C: cash flow = грошовий потік; liquidity = ліквідність; profitability = рентабельність; return on equity = рентабельність власного капіталу; leverage = фінансовий важіль; ratio = коефіцієнт; solvency = платоспроможність; bankruptcy = банкрутство
 K: 3600+200-2000-1400+2000==2400 and 2400-12000+30000==20400 and 100+30+10-25-5==110 and 60/40==1.5
 @ec46
-G: Находишь точку безубыточности и решаешь, брать ли заказ, делать самому или покупать.
-P: Contribution margin (маржинальний дохід) | Contribution = цена - переменные издержки на единицу. Это то, что каждая чашка кофе приносит на покрытие постоянных расходов, а после них в прибыль.
-P: Break-even point (точка беззбитковості) | BEP в штуках = Fixed costs / contribution. В деньгах = Fixed costs / contribution margin ratio, где ratio = contribution / цена. Для целевой прибыли: (Fixed costs + target profit) / contribution.
-P: Margin of safety (запас міцності) | (продажи - BEP) / продажи: на сколько процентов могут упасть продажи до убытка.
-P: Relevant costs (релевантні витрати) | Для решения важны только будущие издержки, которые отличаются между вариантами. Sunk costs и общие расходы, которые останутся в любом случае, не учитывай. Opportunity cost учитывай.
-P: Typical decisions | Special order: бери, если цена выше переменных издержек и есть свободная мощность. Make or buy: сравни цену покупки с издержками, которые исчезнут. Drop a product: убирай, если он не покрывает даже свои устранимые расходы.
-E: A café: price 12 PLN, variable cost 4 PLN, fixed costs 16 000 PLN a month | Contribution 8, BEP = 2000 чашек, это около 67 в день. Для прибыли 8000: 24 000 / 8 = 3000.
-E: The café sells 2500 cups | Прибыль 500 · 8 = 4000. Margin of safety 500 / 2500 = 20%.
-E: Special order: 500 units at 35, variable cost 30, full cost 42, spare capacity | +5 · 500 = 2500. Брать, хотя цена ниже полной себестоимости.
-T: Price 50, variable cost 30, fixed 40 000. Find the BEP. | 2000 штук, выручка 100 000.
+G: You find the break-even point and decide whether to accept an order and whether to make or buy.
+P: Contribution margin (маржинальний дохід) | Contribution = price - variable cost per unit. This is what each cup of coffee brings towards covering fixed costs and, after that, towards profit.
+P: Break-even point (точка беззбитковості) | BEP in units = Fixed costs / contribution. In money = Fixed costs / contribution margin ratio, where ratio = contribution / price. For a target profit: (Fixed costs + target profit) / contribution.
+P: Margin of safety (запас міцності) | (sales - BEP) / sales: by what percentage sales can fall before there is a loss.
+P: Relevant costs (релевантні витрати) | Only future costs that differ between the options matter for a decision. Ignore sunk costs and shared costs that will stay in any case. Include opportunity cost.
+P: Typical decisions | Special order: accept it if the price is above variable cost and there is spare capacity. Make or buy: compare the purchase price with the costs that will disappear. Drop a product: remove it if it does not cover even its own avoidable costs (уникні витрати).
+E: A café: price 12 PLN, variable cost 4 PLN, fixed costs 16 000 PLN a month | Contribution 8, BEP = 2000 cups, about 67 a day. For a profit of 8000: 24 000 / 8 = 3000.
+E: The café sells 2500 cups | Profit is 500 · 8 = 4000. Margin of safety is 500 / 2500 = 20%.
+E: Special order: 500 units at 35, variable cost 30, full cost 42, spare capacity | +5 · 500 = 2500. Accept it, although the price is below full cost.
+T: Price 50, variable cost 30, fixed 40 000. Find the BEP. | 2000 units, revenue 100 000.
 T: What is the contribution margin ratio there? | 20 / 50 = 40%.
-T: Fixed costs rise. What happens to the BEP? | Растёт.
-T: You paid 10 000 for market research. Does it matter for launching the product now? | Нет, sunk cost.
+T: Fixed costs rise. What happens to the BEP? | It rises.
+T: You paid 10 000 for market research. Does it matter for launching the product now? | No, it is a sunk cost.
 T: Sales are 3000 units in the first task. Find profit. | 1000 · 20 = 20 000.
 S: The price falls from 50 to 45, other numbers are the same. Find the new BEP. | 40 000 / 15 ≈ 2667.
-S: Make: variable 8 per unit plus 10 000 avoidable fixed costs for 5000 units. Buy: 9.50. What is better? | Сделать: 8 + 2 = 10. Купить дешевле на 0.50, экономия 2500.
-S: Sales grow by 10% from 3000 units (contribution 20, fixed 40 000). How much does profit grow? | Было 20 000, стало 26 000: +30%. Это operating leverage.
-S: A product: revenue 50 000, variable costs 35 000, own avoidable fixed costs 8000, shared rent 10 000. Drop it? | Вклад 15 000 - 8000 = 7000 помогает платить аренду. Если убрать, прибыль упадёт на 7000. Оставить.
-S: No spare capacity: one special unit at 35 replaces a normal sale at 50. Take it? | Нет: потеряешь вклад 20 ради вклада 5.
-W: Найди точку безубыточности своей кофейни. Возьми реальные цены: аренда, зарплата, кофе, молоко, стаканчики, средний чек. | План: таблица постоянных и переменных издержек, contribution, BEP в день, прибыль при 80, 100 и 150 чашках. Проверка чувствительности: что будет, если молоко подорожает на 20% и если цена упадёт на 1 PLN. Вывод 5 предложений.
-M: Включать постоянные издержки на единицу в решение о дополнительном заказе.
-M: Делить постоянные издержки на цену, а не на contribution.
+S: Make: variable 8 per unit plus 10 000 avoidable fixed costs for 5000 units. Buy: 9.50. What is better? | Making costs 8 + 2 = 10. Buying is cheaper by 0.50, a saving of 2500.
+S: Sales grow by 10% from 3000 units (contribution 20, fixed 40 000). How much does profit grow? | It was 20 000 and became 26 000: +30%. This is operating leverage.
+S: A product: revenue 50 000, variable costs 35 000, own avoidable fixed costs 8000, shared rent 10 000. Drop it? | A contribution of 15 000 - 8000 = 7000 helps to pay the rent. If you drop it, profit falls by 7000. Keep it.
+S: No spare capacity: one special unit at 35 replaces a normal sale at 50. Take it? | No: you lose a contribution of 20 to get a contribution of 5.
+W: Find the break-even point of your own coffee shop. Use real prices: rent, wages, coffee, milk, cups, average bill. | Plan: a table of fixed and variable costs, contribution, BEP per day, profit at 80, 100 and 150 cups. Sensitivity check: what happens if milk becomes 20% more expensive and if the price falls by 1 PLN. A conclusion in 5 sentences.
+M: Including fixed cost per unit in a decision about an extra order.
+M: Dividing fixed costs by the price instead of by contribution.
 C: break-even point = точка беззбитковості; contribution margin = маржинальний дохід; margin of safety = запас міцності; relevant cost = релевантні витрати; special order = спеціальне замовлення; make or buy = робити чи купувати; capacity = потужність; target profit = цільовий прибуток
 K: 16000/8==2000 and 24000/8==3000 and 500*8==4000 and 40000/20==2000 and round(40000/15)==2667 and (10-9.5)*5000==2500 and (3300*20-40000)/(3000*20-40000)==1.3
 @ec47
-G: Объясняешь, кто управляет компанией, как защититься от ошибок и обмана и как решить этическую дилемму.
-P: Corporate governance (корпоративне управління) | Владельцы (shareholders) не управляют фирмой сами, это делают директора. Интересы расходятся: agency problem. Governance это правила, которые заставляют директоров работать на владельцев: совет директоров, независимые члены, аудит, прозрачность. В польской spółka akcyjna есть zarząd (правление) и rada nadzorcza (наблюдательный совет).
-P: Internal control (внутрішній контроль) | Процедуры против ошибок и воровства. Segregation of duties: один заказывает, другой платит, третий записывает. Authorisation: крупные суммы подписывает руководитель. Сверка с банком, доступ по паролям, инвентаризация.
-P: External and internal audit | External auditor независим от фирмы и говорит, верно ли отчёты показывают её положение. Он даёт reasonable assurance, а не полную гарантию. Internal auditor работает внутри и проверяет процессы.
-P: Fraud triangle (трикутник шахрайства) | Обман вероятен, когда сошлись три условия: pressure (долги, план), opportunity (слабый контроль), rationalisation («мне недоплачивают»). Фирма сильнее всего влияет на opportunity.
-P: Five ethical principles (етичні принципи) | Integrity (чесність), objectivity, professional competence and due care, confidentiality, professional behaviour. Порядок действий при дилемме: факты, чьи интересы, какой принцип нарушен, варианты, совет старшего или профессиональной организации, решение и запись. Крайний случай: отказаться и уйти.
-E: One person orders goods, receives them and pays | Нарушено разделение обязанностей: легко оплатить несуществующий товар.
-E: A director asks the accountant to record January sales in December | Угроза integrity и objectivity. Факт: выручка не того периода. Откажись письменно, объясни правило, обратись выше.
-E: A client offers the auditor a holiday | Угроза независимости. Отказаться и сообщить.
-T: Who appoints the external auditor formally: shareholders or the accounting department? | Обычно акционеры или наблюдательный совет, но не те, кого проверяют.
-T: Name the principle: telling a friend about a client's losses. | Нарушена confidentiality.
+G: You explain who governs a company, how to protect it from mistakes and fraud, and how to solve an ethical dilemma.
+P: Corporate governance (корпоративне управління) | The owners (shareholders) do not run the firm themselves; directors do. Their interests differ: the agency problem. Governance is the set of rules that make directors work for the owners: a board of directors, independent members, an audit, transparency. A Polish spółka akcyjna has a zarząd (management board) and a rada nadzorcza (supervisory board).
+P: Internal control (внутрішній контроль) | Procedures against mistakes and theft. Segregation of duties: one person orders, another pays, a third records. Authorisation: a manager signs large amounts. Bank reconciliation (звірка з банком), passwords, stock counts.
+P: External and internal audit | An external auditor is independent of the firm and says whether its statements give a true picture. The auditor gives reasonable assurance, not a full guarantee. An internal auditor works inside the firm and checks its processes.
+P: Fraud triangle (трикутник шахрайства) | Fraud is likely when three conditions meet: pressure (debts, targets), opportunity (weak control), rationalisation ("they underpay me"). A firm has the most influence over opportunity.
+P: Five ethical principles (етичні принципи) | Integrity (чесність), objectivity, professional competence and due care (належна ретельність), confidentiality, professional behaviour. Steps in a dilemma: the facts, whose interests are involved, which principle is broken, the options, advice from a senior or a professional body, a decision and a written record. The last resort: refuse and leave.
+E: One person orders goods, receives them and pays | Segregation of duties is broken: it is easy to pay for goods that do not exist.
+E: A director asks the accountant to record January sales in December | A threat to integrity and objectivity. The fact: the revenue belongs to another period. Refuse in writing, explain the rule, go to someone higher.
+E: A client offers the auditor a holiday | A threat to independence. Refuse and report it.
+T: Who appoints the external auditor formally: shareholders or the accounting department? | Usually the shareholders or the supervisory board, but not the people who are being checked.
+T: Name the principle: telling a friend about a client's losses. | Confidentiality is broken.
 T: Name the element of the triangle: «Nobody checks the cash box». | Opportunity.
-T: Does a clean audit opinion mean that there is no fraud at all? | Нет, это разумная, а не абсолютная уверенность.
-T: What is the agency problem in one sentence? | Менеджер распоряжается чужими деньгами и может действовать в свою пользу.
-S: A small shop has only two employees. How can the owner get control without segregation of duties? | Владелец сам смотрит банковскую выписку, подписывает платежи, делает внезапный пересчёт кассы.
-S: Directors get a bonus only for this year's profit. Which risk appears and how to fix it? | Завысят прибыль и сократят обучение и ремонт. Часть премии платить акциями или через несколько лет.
-S: You found an old mistake of your own that nobody noticed. What do you do? | Сообщить и исправить: integrity и due care. Скрытая ошибка превращается в обман.
-S: Stakeholders of a factory that wants to close: name four and their interests. | Сотрудники: работа. Акционеры: прибыль. Город: налоги и занятость. Поставщики: заказы.
-S: Which control prevents and which detects: a password, a bank reconciliation, a double signature, a stock count? | Предотвращают пароль и две подписи; обнаруживают сверка и инвентаризация.
-W: Кейс, 200 слов на английском. Начальник просит бухгалтера не показывать банку большой долг, «иначе 40 человек потеряют работу». Что делать? | План: 1. Facts. 2. Who is affected: bank, employees, owners, the accountant. 3. Principles: integrity, objectivity. 4. Options: hide, disclose, disclose with a rescue plan. 5. Decision and the next steps if the boss refuses.
-M: Считать этикой только соблюдение закона. Законное действие тоже может вводить в заблуждение.
-M: Решать дилемму в одиночку и без записи.
+T: Does a clean audit opinion mean that there is no fraud at all? | No, it is reasonable assurance, not absolute certainty.
+T: What is the agency problem in one sentence? | A manager controls other people's money and may act in their own interest.
+S: A small shop has only two employees. How can the owner get control without segregation of duties? | The owner checks the bank statement personally, signs payments and makes surprise cash counts.
+S: Directors get a bonus only for this year's profit. Which risk appears and how to fix it? | They will overstate profit and cut training and repairs. Pay part of the bonus in shares or after several years.
+S: You found an old mistake of your own that nobody noticed. What do you do? | Report it and correct it: integrity and due care. A hidden mistake turns into a deception.
+S: Stakeholders of a factory that wants to close: name four and their interests. | Employees: jobs. Shareholders: profit. The city: taxes and employment. Suppliers: orders.
+S: Which control prevents and which detects: a password, a bank reconciliation, a double signature, a stock count? | A password and two signatures prevent; a reconciliation and a stock count detect.
+W: Case, 200 words. A boss asks the accountant not to show the bank a large debt, "otherwise 40 people will lose their jobs". What should the accountant do? | Plan: 1. Facts. 2. Who is affected: bank, employees, owners, the accountant. 3. Principles: integrity, objectivity. 4. Options: hide, disclose, disclose with a rescue plan. 5. Decision and the next steps if the boss refuses.
+M: Thinking that ethics means only obeying the law. A legal action can also mislead people.
+M: Solving a dilemma alone and without a written record.
 C: corporate governance = корпоративне управління; shareholder = акціонер; stakeholder = зацікавлена сторона; internal control = внутрішній контроль; audit = аудит; fraud = шахрайство; segregation of duties = розподіл обов'язків; integrity = доброчесність; confidentiality = конфіденційність; supervisory board = наглядова рада
 @ec48
-G: Знаешь, какой закон главнее, и находишь нужную норму в праве Польши и ЕС.
-P: What law is (право) | Law is a system of rules enforced by the state. Civil law system (континентальне право), как в Польше и Украине: главное это кодексы. Common law, как в Англии: большую роль играют решения судов (precedent, прецедент).
-P: Public and private law | Public: отношения с государством, где стороны не равны: налоги, уголовное, административное право. Private (цивільне): равные стороны: договоры, собственность, семья. Коммерческое право это часть частного.
-P: Sources in Poland (джерела права) | Иерархия сверху вниз: Konstytucja (1997), ратифицированные договоры, ustawa (закон парламента), rozporządzenie (постановление на основании закона), акты местного права. Нижний акт не может противоречить верхнему. Соответствие конституции проверяет Trybunał Konstytucyjny.
-P: EU law (право ЄС) | Primary: договоры о ЕС. Regulation (регламент) действует прямо во всех странах, как GDPR. Directive (директива) задаёт цель, а каждая страна принимает свой закон в срок. Право ЕС имеет приоритет над национальными законами.
-P: Reading a legal rule | Три части: hypothesis (когда), disposition (что надо делать), sanction (что будет иначе). Ссылки: art. 5 ust. 2 pkt 1. Официальные тексты в базе ISAP (Польша) и EUR-Lex (ЕС). Всегда смотри действующую редакцию.
-E: GDPR and a Polish shop | Регламент: применяется прямо, отдельный польский закон для этого не нужен.
-E: A directive on consumer rights | Польша перенесла её в свой закон. Потребитель обычно ссылается на польский закон.
-E: A ministry issues a rozporządzenie that contradicts an ustawa | Действует ustawa: она выше.
-T: Order from the highest: ustawa, Konstytucja, local act, rozporządzenie. | Konstytucja, ustawa, rozporządzenie, местный акт.
-T: Public or private law: a tax fine, a flat rental, a speeding ticket, a sale of a car. | Публичное, частное, публичное, частное.
-T: What is the difference between a regulation and a directive? | Регламент действует сразу и одинаково, директиву страна переносит в свой закон.
-T: Is a court decision a source of law in Poland as in England? | Формально нет, но решения высших судов сильно влияют на практику.
-T: Where can you read the current text of a Polish act for free? | ISAP, база Сейма.
-S: Split into three parts: «A seller who hides a defect must compensate the damage». | Гипотеза: продавец скрыл дефект. Диспозиция и санкция: возместить ущерб. Часто две части сливаются.
-S: A Polish act contradicts an EU regulation. Which one does the court apply? | Регламент ЕС, из-за приоритета права ЕС.
-S: Poland missed the deadline for a directive. Who can start a case? | Европейская комиссия в Суде ЕС.
-S: Which court or branch: an unpaid invoice, theft, dispute with the tax office? | Гражданский (хозяйственный) суд, уголовный суд, административный суд.
-S: Why is stable law important for business? | Фирма считает инвестиции на годы. Если правила непредсказуемы, растёт риск и падают вложения.
-W: Нарисуй схему источников права: Польша и ЕС рядом, со стрелкой приоритета. | К каждому уровню пример: Konstytucja RP, договор о ЕС, GDPR, Kodeks cywilny, распоряжение министра, решение гмины. Под схемой 5 предложений на английском: how EU law affects a small shop in Poland.
-M: Переводить regulation как «любое правило». В праве ЕС это конкретный вид акта.
-M: Пользоваться старой редакцией закона из случайного сайта.
+G: You know which law comes first and can find the rule you need in Polish and EU law.
+P: What law is (право) | Law is a system of rules enforced by the state. Civil law system (континентальне право), as in Poland and Ukraine: codes are the main thing. Common law, as in England: court decisions play a large role (precedent, прецедент).
+P: Public and private law | Public: relations with the state, where the sides are not equal, such as tax, criminal and administrative law. Private (цивільне): equal sides, such as contracts, property, family. Commercial law is part of private law.
+P: Sources in Poland (джерела права) | The hierarchy from top to bottom: Konstytucja (1997), ratified treaties, ustawa (an act of parliament), rozporządzenie (a regulation issued under an act), local acts. A lower act must not contradict a higher one. The Trybunał Konstytucyjny checks whether acts agree with the constitution.
+P: EU law (право ЄС) | Primary law: the EU treaties. A regulation (регламент) applies directly in all countries, like GDPR. A directive (директива) sets a goal, and each country passes its own law by a deadline. EU law has priority over national laws.
+P: Reading a legal rule | Three parts: hypothesis (when), disposition (what must be done), sanction (what happens otherwise). References look like this: art. 5 ust. 2 pkt 1. Official texts are in the ISAP database (Poland) and EUR-Lex (EU). Always read the version in force (чинна редакція).
+E: GDPR and a Polish shop | A regulation: it applies directly, and no separate Polish act is needed for this.
+E: A directive on consumer rights | Poland has moved it into its own act. A consumer normally relies on the Polish act.
+E: A ministry issues a rozporządzenie that contradicts an ustawa | The ustawa applies: it stands higher.
+T: Order from the highest: ustawa, Konstytucja, local act, rozporządzenie. | Konstytucja, ustawa, rozporządzenie, local act.
+T: Public or private law: a tax fine, a flat rental, a speeding ticket, a sale of a car. | Public, private, public, private.
+T: What is the difference between a regulation and a directive? | A regulation works at once and in the same way everywhere; a directive has to be moved into each country's own law.
+T: Is a court decision a source of law in Poland as in England? | Formally no, but decisions of the highest courts strongly influence practice.
+T: Where can you read the current text of a Polish act for free? | ISAP, the database of the Sejm.
+S: Split into three parts: «A seller who hides a defect must compensate the damage». | Hypothesis: the seller hid a defect. Disposition and sanction: compensate the damage. Often two parts merge into one.
+S: A Polish act contradicts an EU regulation. Which one does the court apply? | The EU regulation, because EU law has priority.
+S: Poland missed the deadline for a directive. Who can start a case? | The European Commission, in the Court of Justice of the EU.
+S: Which court or branch: an unpaid invoice, theft, dispute with the tax office? | A civil (commercial) court, a criminal court, an administrative court.
+S: Why is stable law important for business? | A firm plans investment for years ahead. If the rules are unpredictable, risk grows and investment falls.
+W: Draw a diagram of the sources of law: Poland and the EU side by side, with an arrow showing priority. | An example for each level: Konstytucja RP, the EU treaty, GDPR, Kodeks cywilny, a minister's rozporządzenie, a decision of a gmina. Under the diagram write 5 sentences: how EU law affects a small shop in Poland.
+M: Reading "regulation" as "any rule". In EU law it is a specific type of act.
+M: Using an old version of an act from a random website.
 C: law = право; act = закон; source of law = джерело права; constitution = конституція; regulation = регламент; directive = директива; precedent = прецедент; court = суд; civil code = цивільний кодекс; sanction = санкція
 @ec49
-G: Определяешь, заключён ли договор, действителен ли он и что будет, если его нарушить.
-P: How a contract is made (укладення договору) | Contract is an agreement that creates obligations. Offer (оферта): точное предложение. Acceptance (акцепт): согласие без изменений. Ответ с изменениями обычно считается новой офертой. Реклама и цена без деталей чаще приглашение к переговорам, но в магазине товар с ценой на полке по польскому праву это оферта.
-P: Form (форма) | Большинство договоров действует и устно, но доказать условия трудно. Для некоторых нужна особая форма: продажа недвижимости в Польше только у нотариуса. Обычные формы: письменная, документальная (email, SMS), электронная с квалифицированной подписью.
-P: Capacity (дієздатність) | Полная дееспособность в Польше с 18 лет. С 13 до 18 ограниченная: нужны согласие родителей, кроме мелких бытовых покупок. За компанию подписывает тот, кто указан в реестре KRS.
-P: Void and voidable (нікчемний і оспорюваний) | Void (nieważna): договора как будто нет: противоречит закону, нарушена обязательная форма, притворная сделка. Voidable: можно отменить из-за ошибки, обмана (deceit) или угрозы, но надо заявить об этом в срок.
-P: Breach and remedies (порушення та наслідки) | Не выполнил: должник возмещает ущерб, если не докажет, что не виноват. Варианты: требовать исполнения, снизить цену, расторгнуть, взять damages (збитки). Contractual penalty (kara umowna): заранее записанная сумма. Force majeure: чрезвычайное внешнее событие, пункт о нём пишут в договоре.
-E: «I sell you my bike for 800 PLN.» «OK, but for 700.» | Договора нет: ответ это новая оферта.
-E: A 16-year-old buys a car for 20 000 PLN without the parents | Без согласия родителей сделка не действует: это не мелкая покупка.
+G: You decide whether there is a contract, whether it is valid and what happens if someone breaks it.
+P: How a contract is made (укладення договору) | A contract is an agreement that creates obligations. Offer (оферта): an exact proposal. Acceptance (акцепт): agreement without changes. An answer with changes normally counts as a new offer. Advertising and prices without details are usually an invitation to negotiate, but in a shop goods on the shelf with a price are an offer under Polish law.
+P: Form (форма) | Most contracts are valid even when they are spoken, but it is hard to prove the terms. Some need a special form: in Poland real estate (нерухомість) can be sold only before a notary. Common forms: written, documentary (email, SMS), electronic with a qualified signature.
+P: Capacity (дієздатність) | In Poland full capacity starts at 18. From 13 to 18 it is limited: parents must agree, except for small everyday purchases. A person listed in the KRS register signs for a company.
+P: Void and voidable (нікчемний і оспорюваний) | Void (nieważna): it is as if there were no contract, because it breaks the law, lacks the required form or is a sham (удаваний правочин). Voidable: it can be cancelled because of a mistake, deceit (обман) or a threat, but you have to say so in time.
+P: Breach and remedies (порушення та наслідки) | If a party does not perform, it pays for the damage unless it proves that it was not at fault. The options: demand performance, reduce the price, end the contract, claim damages (збитки). Contractual penalty (kara umowna): an amount agreed in advance. Force majeure: an extraordinary outside event; a clause about it is written into the contract.
+E: «I sell you my bike for 800 PLN.» «OK, but for 700.» | There is no contract: the answer is a new offer.
+E: A 16-year-old buys a car for 20 000 PLN without the parents | Without the parents' consent the deal has no effect: it is not a small purchase.
 E: A builder is 20 days late, the contract says 200 PLN a day | Kara umowna 4000 PLN.
-T: Is a WhatsApp agreement to repair a laptop a contract? | Да, если ясны предмет и цена. Сообщения помогут доказать.
-T: Is an oral sale of a flat valid in Poland? | Нет, нужен нотариальный акт.
-T: What is the difference between an offer and an invitation to negotiate? | Оферта точна, и достаточно сказать «да». Приглашение только начинает разговор.
-T: Someone signs under threat. Void or voidable? | Voidable: можно отменить.
-T: What does «breach» mean? | Нарушение договора.
-S: An offer is valid until Friday. The acceptance arrives on Monday. Is there a contract? | По общему правилу нет: срок прошёл. Продавец может согласиться заново.
-S: The seller of a used car hid an accident. What can the buyer do? | Уступка в цене, ремонт, расторжение или отмена из-за обмана, плюс возмещение. Сначала собрать доказательства.
-S: Find the problem: «The contractor will do the work quickly and well». | Нет срока и критерия качества. Нужны дата, описание результата, порядок приёмки.
-S: Who can sign for Alfa sp. z o.o.? Where do you check? | Представители, указанные в KRS. Проверить бесплатно онлайн в реестре.
-S: The contract limits liability for intentional damage to zero. Does it work? | Нет: заранее исключить ответственность за умышленный вред в Польше нельзя.
-W: Найди 5 рисков в этом договоре: «Firma Beta wykona stronę internetową dla Jana. Cena około 5000 zł. Termin: jak najszybciej. Prawa autorskie: do ustalenia. Za opóźnienie klient płaci karę 500 zł dziennie.» | 1) Нет описания сайта. 2) «Около» вместо точной цены. 3) Нет даты. 4) Авторские права не переданы. 5) Штраф за опоздание платит не та сторона. Перепиши каждый пункт правильно на английском.
-M: Думать, что без бумаги нет договора.
-M: Подписывать с человеком, чьё право подписи не проверено.
+T: Is a WhatsApp agreement to repair a laptop a contract? | Yes, if the subject and the price are clear. The messages will help to prove it.
+T: Is an oral sale of a flat valid in Poland? | No, a notarial deed is required.
+T: What is the difference between an offer and an invitation to negotiate? | An offer is exact, and "yes" is enough. An invitation only starts the conversation.
+T: Someone signs under threat. Void or voidable? | Voidable: it can be cancelled.
+T: What does «breach» mean? | Breaking the contract.
+S: An offer is valid until Friday. The acceptance arrives on Monday. Is there a contract? | As a general rule, no: the deadline has passed. The seller may agree again.
+S: The seller of a used car hid an accident. What can the buyer do? | A price reduction, repair, ending the contract or cancelling it because of deceit, plus compensation. First collect evidence.
+S: Find the problem: «The contractor will do the work quickly and well». | There is no deadline and no standard of quality. You need a date, a description of the result and a way to accept the work.
+S: Who can sign for Alfa sp. z o.o.? Where do you check? | The representatives listed in KRS. You can check the register online for free.
+S: The contract limits liability for intentional damage to zero. Does it work? | No: in Poland you cannot exclude liability for intentional damage in advance.
+W: Find 5 risks in this contract: "Firma Beta wykona stronę internetową dla Jana. Cena około 5000 zł. Termin: jak najszybciej. Prawa autorskie: do ustalenia. Za opóźnienie klient płaci karę 500 zł dziennie." | 1) The website is not described. 2) "Około" (about) instead of an exact price. 3) There is no date. 4) Copyright is not transferred. 5) The wrong side pays the penalty for being late. Rewrite each clause correctly in English.
+M: Thinking that there is no contract without paper.
+M: Signing with a person whose right to sign has not been checked.
 C: contract = договір; offer = оферта, пропозиція; acceptance = акцепт; void = нікчемний; breach of contract = порушення договору; damages = відшкодування збитків; contractual penalty = договірна неустойка; party = сторона договору; obligation = зобов'язання; notary = нотаріус
 K: 20*200==4000
 @ec50
-G: Сравниваешь формы бизнеса в Польше и выбираешь подходящую для своей идеи.
-P: Main question: liability (відповідальність) | Unlimited liability: за долги бизнеса отвечаешь личным имуществом. Limited liability: рискуешь вложенным. За ограничение платят формальностями: полная бухгалтерия, отчёты, реестр.
-P: JDG, jednoosobowa działalność gospodarcza (ФОП) | Один человек, регистрация в CEIDG бесплатно и онлайн. Нет минимального капитала, простой учёт, прибыль сразу твоя. Минусы: отвечаешь всем имуществом, взносы ZUS платишь даже без прибыли, хотя для новичков есть льготы.
-P: Spółka z o.o. (ТОВ) | Limited liability company. Минимальный капитал 5000 PLN, один или несколько учредителей, регистрация в KRS, можно онлайн через систему S24. Полная бухгалтерия. Прибыль облагается CIT, а затем налогом на дивиденды. Члены правления иногда всё же отвечают лично, если вовремя не заявили о банкротстве.
-P: Other companies | Spółka akcyjna: капитал от 100 000 PLN, может выйти на биржу. Prosta spółka akcyjna: от 1 PLN, придумана для стартапов. Partnerships (особові товариства): spółka jawna, где партнёры отвечают лично, и spółka komandytowa, где один отвечает полностью, другой в пределах суммы.
-P: How to choose | Пять вопросов: какой риск долгов? сколько основателей? нужны ли инвесторы? сколько формальностей готов нести? как выгоднее по налогам? Многие начинают с JDG и потом преобразуются. Суммы и льготы меняются, проверяй на biznes.gov.pl. Иностранцу ещё нужно проверить, какие формы разрешает его вид на жительство.
-E: A translator works from home alone | JDG: риск мал, учёт простой.
-E: Two friends open a restaurant with a loan | Sp. z o.o.: высокие долги и риск, два владельца. Но банк может попросить личное поручительство.
-E: A startup looks for investors | Prosta spółka akcyjna или sp. z o.o.: инвестору нужны доли.
-T: Which register: JDG and sp. z o.o.? | CEIDG и KRS.
-T: Minimum capital of sp. z o.o. and S.A.? | 5000 и 100 000 PLN.
-T: Who is liable for the debts of a JDG? | Владелец всем имуществом.
-T: What is double taxation of a company? | Сначала налог на прибыль фирмы, затем на дивиденды владельца.
-T: Can one person own a sp. z o.o.? | Да.
-S: The company earned 100 000, CIT is 9%, dividend tax 19%. How much does the owner receive? | После CIT 91 000, налог 17 290, на руки 73 710.
-S: A sp. z o.o. owes 200 000 and has 50 000 of assets. What does a shareholder lose? | Обычно только вложенное. Но правление могут привлечь, если оно вовремя не подало на банкротство.
-S: Why do banks often ask the owner of a new sp. z o.o. for a personal guarantee? | У фирмы мало имущества, и банк возвращает себе защиту, которую убрала ограниченная ответственность.
-S: Give two reasons to move from a JDG to a company. | Выросли риски и долги; появился партнёр или инвестор; выгоднее налоги.
-S: Choose a form: online shop with toys, two founders, risk of product complaints. | Скорее sp. z o.o.: двое и риск претензий. Можно начать меньшим масштабом, но с партнёром JDG неудобна.
-W: Выбери форму для своего стартапа и обоснуй, 200 слов на английском. | План: 1. The idea and the founders. 2. Main risks. 3. Two forms compared: liability, costs, taxes, investors. 4. Decision. 5. What would make you change the form later. Цифры возьми с biznes.gov.pl и укажи дату.
-M: Думать, что ограниченная ответственность защищает всегда. Поручительство и ошибки правления её снимают.
-M: Выбирать форму только по налогам.
+G: You compare forms of business in Poland and choose one that suits your idea.
+P: Main question: liability (відповідальність) | Unlimited liability: you answer for business debts with your personal property. Limited liability: you risk what you have invested. The price for this limit is paperwork: full accounting, reports, a register.
+P: JDG, jednoosobowa działalność gospodarcza (ФОП) | One person, registration in CEIDG, free and online. No minimum capital, simple accounting, the profit is yours at once. The minuses: you are liable with all your property, and you pay ZUS contributions even without a profit, although there are reliefs for beginners.
+P: Spółka z o.o. (ТОВ) | A limited liability company. Minimum capital 5000 PLN, one or more founders, registration in KRS, possible online through the S24 system. Full accounting. Profit is taxed with CIT and then with tax on dividends. Members of the management board can sometimes be personally liable if they do not file for bankruptcy in time.
+P: Other companies | Spółka akcyjna: capital from 100 000 PLN, it can enter the stock exchange. Prosta spółka akcyjna: from 1 PLN, designed for start-ups. Partnerships (особові товариства): spółka jawna, where the partners are personally liable, and spółka komandytowa, where one is fully liable and the other up to a fixed amount.
+P: How to choose | Five questions: how large is the risk of debts? How many founders are there? Do you need investors? How much paperwork are you ready for? Which taxes are lower? Many people start with a JDG and change the form later. The amounts and reliefs change, so check biznes.gov.pl. A foreigner should also check which forms their residence permit allows.
+E: A translator works from home alone | A JDG: the risk is small and the accounting is simple.
+E: Two friends open a restaurant with a loan | Sp. z o.o.: high debts and risk, two owners. But the bank may ask for a personal guarantee.
+E: A startup looks for investors | Prosta spółka akcyjna or sp. z o.o.: an investor needs shares.
+T: Which register: JDG and sp. z o.o.? | CEIDG and KRS.
+T: Minimum capital of sp. z o.o. and S.A.? | 5000 and 100 000 PLN.
+T: Who is liable for the debts of a JDG? | The owner, with all their property.
+T: What is double taxation of a company? | First tax on the firm's profit, then on the owner's dividends.
+T: Can one person own a sp. z o.o.? | Yes.
+S: The company earned 100 000, CIT is 9%, dividend tax 19%. How much does the owner receive? | After CIT 91 000, tax 17 290, the owner gets 73 710.
+S: A sp. z o.o. owes 200 000 and has 50 000 of assets. What does a shareholder lose? | Usually only what was invested. But the management board may be held liable if it did not file for bankruptcy in time.
+S: Why do banks often ask the owner of a new sp. z o.o. for a personal guarantee? | The firm has little property, and the bank gets back the protection that limited liability removed.
+S: Give two reasons to move from a JDG to a company. | Risks and debts have grown; a partner or an investor has appeared; the taxes are lower.
+S: Choose a form: online shop with toys, two founders, risk of product complaints. | Probably sp. z o.o.: there are two founders and a risk of claims. You can start on a smaller scale, but a JDG is awkward with a partner.
+W: Choose a form for your start-up and justify it, 200 words. | Plan: 1. The idea and the founders. 2. Main risks. 3. Two forms compared: liability, costs, taxes, investors. 4. Decision. 5. What would make you change the form later. Take the figures from biznes.gov.pl and give the date.
+M: Thinking that limited liability always protects you. Guarantees and mistakes of the board remove it.
+M: Choosing a form only because of taxes.
 C: sole proprietorship = фізична особа-підприємець; limited liability company = товариство з обмеженою відповідальністю; joint-stock company = акціонерне товариство; partnership = товариство партнерів; liability = відповідальність; share capital = статутний капітал; to register = реєструвати; founder = засновник; guarantee = порука
 K: 91000*.19==17290 and 91000-17290==73710
 @ec51
-G: Сравниваешь трудовой договор и zlecenie, знаешь права покупателя и правила честной конкуренции.
-P: Umowa o pracę (трудовий договір) | По Kodeks pracy: работа под руководством, в указанное время и место, за зарплату. Даёт минимальную зарплату, оплачиваемый отпуск 20 или 26 дней в год, больничный, защиту от увольнения. Норма 8 часов в день и в среднем 40 в неделю. Испытательный договор до 3 месяцев, срочный в сумме до 33 месяцев.
-P: Umowa zlecenie (договір доручення) | Гражданский договор: ты обязан старательно выполнять услугу. Есть минимальная почасовая ставка, но обычно нет отпуска и защиты от увольнения. Студентам до 26 лет на zlecenie обычно не начисляют ZUS, поэтому на руки больше, но нет и страхового стажа. Umowa o dzieło: платят за конкретный результат.
-P: Substance over name | Если ты работаешь как сотрудник, под руководством и по графику, договор трудовой, как бы его ни назвали. Жалобу можно подать в Państwowa Inspekcja Pracy (PIP), признание через суд.
-P: Consumer rights (права споживача) | Consumer: физическое лицо, покупает не для бизнеса. Покупка онлайн: 14 дней на возврат без причины. Исключения: сделанное на заказ, скоропортящееся, распечатанная гигиена. Товар не соответствует договору: продавец отвечает 2 года, сначала ремонт или замена, потом скидка или возврат денег. В обычном магазине возврат «передумал» это добрая воля продавца.
-P: Competition law (конкурентне право) | Запрещены картели: сговор о ценах, раздел рынка. Запрещено злоупотреблять доминирующим положением: навязывать условия, занижать цены, чтобы убить конкурента. Большие слияния проверяют. В Польше это UOKiK, в ЕС Еврокомиссия. Штраф до 10% годового оборота.
-E: A courier works 9 to 17 with a boss and a uniform on zlecenie | Признаки трудового договора: руководство, время, место.
-E: You bought shoes online, they do not fit | Заявление в течение 14 дней, потом ещё 14 дней на отправку. Примерить можно, носить на улице нет.
-E: Three petrol stations agree on one price | Картель. Первый, кто признается, может избежать штрафа (leniency).
+G: You compare an employment contract with zlecenie and know the buyer's rights and the rules of fair competition.
+P: Umowa o pracę (трудовий договір) | Under Kodeks pracy: work under supervision, at a set time and place, for a wage. It gives you the minimum wage, 20 or 26 days of paid holiday a year, sick pay and protection against dismissal. The norm is 8 hours a day and on average 40 a week. A trial contract lasts up to 3 months, fixed-term contracts up to 33 months in total.
+P: Umowa zlecenie (договір доручення) | A civil contract: you must perform a service with care. There is a minimum hourly rate, but usually no holiday and no protection against dismissal. For students under 26 ZUS is usually not charged on zlecenie, so the take-home pay is higher, but no insurance record (страховий стаж) builds up. Umowa o dzieło: you are paid for a specific result.
+P: Substance over name | If you work like an employee, under supervision and to a schedule, it is an employment contract whatever it is called. You can complain to the Państwowa Inspekcja Pracy (PIP); recognition goes through a court.
+P: Consumer rights (права споживача) | Consumer: a private person who buys not for business. Buying online: 14 days to return goods without a reason. Exceptions: goods made to order, goods that spoil quickly, unsealed hygiene products. If goods do not match the contract, the seller is liable for 2 years: first repair or replacement, then a discount or a refund. In an ordinary shop, returning something because you changed your mind depends on the seller's goodwill.
+P: Competition law (конкурентне право) | Cartels are banned: agreeing on prices, dividing the market. Abusing a dominant position is banned: forcing terms on others, cutting prices to kill a competitor. Large mergers (злиття) are checked. In Poland this is done by UOKiK, in the EU by the European Commission. The fine is up to 10% of yearly turnover.
+E: A courier works 9 to 17 with a boss and a uniform on zlecenie | Signs of an employment contract: supervision, time, place.
+E: You bought shoes online, they do not fit | Tell the shop within 14 days, then you have another 14 days to send them back. You may try them on, but not wear them outside.
+E: Three petrol stations agree on one price | A cartel. The first one to confess may avoid the fine (leniency).
 T: Which contract gives paid holiday by law? | Umowa o pracę.
-T: You bought a jacket in a shop and changed your mind. Must the shop take it back? | Нет, если правила магазина этого не обещают.
-T: The phone broke after 10 months without your fault. Who do you go to? | К продавцу: несоответствие договору. Гарантия производителя это отдельное право.
-T: Is it illegal to have 60% of the market? | Нет. Незаконно злоупотреблять этим.
+T: You bought a jacket in a shop and changed your mind. Must the shop take it back? | No, unless the shop's own rules promise it.
+T: The phone broke after 10 months without your fault. Who do you go to? | To the seller: the goods do not match the contract. The manufacturer's guarantee is a separate right.
+T: Is it illegal to have 60% of the market? | No. It is illegal to abuse this position.
 T: Which contract pays for a finished logo? | Umowa o dzieło.
-S: Name four signs of an employment relationship. | Личная работа, руководство, указанное время и место, регулярная оплата, риск на работодателе.
-S: A student of 22 is offered zlecenie or umowa o pracę with the same gross pay. Compare. | Zlecenie: больше на руки, гибкость. Umowa o pracę: отпуск, больничный, стаж, защита. Выбор зависит от целей.
+S: Name four signs of an employment relationship. | Personal work, supervision, a set time and place, regular pay, the employer carries the risk.
+S: A student of 22 is offered zlecenie or umowa o pracę with the same gross pay. Compare. | Zlecenie: more take-home pay, flexibility. Umowa o pracę: holiday, sick pay, an insurance record, protection. The choice depends on your goals.
 S: A dominant firm sells below cost until rivals leave. Name it. | Predatory pricing (хижацьке ціноутворення).
-S: You bought a customised cup online. Can you return it in 14 days? | Нет, сделана на заказ. Но если надпись с ошибкой продавца, это несоответствие договору.
-S: Why do competition authorities check mergers before they happen? | Разделить фирмы потом трудно, а цены для людей уже вырастут.
-W: Сравни umowa o pracę и zlecenie, таблица и 150 слов на английском. | Строки: время и место, руководство, отпуск, больничный, увольнение, минимальная оплата, взносы, кому подходит. Вывод: что выберешь на время учёбы и почему. Текущие ставки проверь на gov.pl.
-M: Подписывать zlecenie, не спросив об отпуске, почасовой ставке и страховке.
-M: Думать, что 14 дней действуют и в обычном магазине.
+S: You bought a customised cup online. Can you return it in 14 days? | No, it was made to order. But if the seller made a mistake in the text, the goods do not match the contract.
+S: Why do competition authorities check mergers before they happen? | It is hard to split the firms later, and prices for people will already have risen.
+W: Compare umowa o pracę and zlecenie: a table and 150 words. | Rows: time and place, supervision, holiday, sick pay, dismissal, minimum pay, contributions, who it suits. Conclusion: which one you would choose while studying and why. Check the current rates on gov.pl.
+M: Signing zlecenie without asking about holiday, the hourly rate and insurance.
+M: Thinking that the 14 days also apply in an ordinary shop.
 C: employment contract = трудовий договір; employee = працівник; employer = роботодавець; paid leave = оплачувана відпустка; dismissal = звільнення; consumer = споживач; refund = повернення коштів; cartel = картель; merger = злиття; to abuse = зловживати; fine = штраф
 @ec52
-G: Узнаёшь ловушки мышления в своих решениях и знаешь, как их ослабить.
-P: Bounded rationality (обмежена раціональність) | Herbert Simon: у людей мало времени, внимания и информации. Поэтому мы не ищем лучший вариант, а берём достаточно хороший: satisficing. Это не глупость, а экономия сил.
-P: System 1 and System 2 | Kahneman: System 1 быстрая, автоматическая, работает всегда. System 2 медленная, считает и проверяет, но ленива. Пример: бита и мяч стоят 1.10, бита дороже мяча на 1.00. Быстрый ответ 0.10. Верный 0.05: 0.05 + 1.05 = 1.10.
-P: Three heuristics (евристики) | Anchoring (якорний ефект): первое число тянет оценку к себе. Availability: легко вспомнить, значит кажется частым, как авиакатастрофы. Representativeness: похож на типичного, значит относится к группе, и мы забываем о базовой частоте.
-P: More biases (упередження) | Confirmation bias: ищем то, что подтверждает наше мнение. Overconfidence: переоцениваем точность знаний. Status quo bias: оставляем как есть. Hindsight bias: «я так и знал».
-P: How to protect yourself | Запиши критерии до выбора. Спроси: «что должно быть правдой, чтобы я ошибался?» Посмотри на базовую частоту. Подожди сутки перед дорогой покупкой. Оцени вещь до того, как увидел цену.
-E: «Was 899, now 499» | Якорь 899. Спроси, купил бы ты это за 499 без первой цифры.
-E: Quiet man who likes books: librarian or farmer? | Репрезентативность говорит о библиотекаре, но фермеров во много раз больше.
-E: After news about a plane crash people choose cars | Availability. На километр пути автомобиль опаснее.
+G: You recognise thinking traps in your own decisions and know how to weaken them.
+P: Bounded rationality (обмежена раціональність) | Herbert Simon: people have little time, attention and information. So we do not look for the best option but take one that is good enough: satisficing. This is not stupidity but a way to save effort.
+P: System 1 and System 2 | Kahneman: System 1 is fast, automatic and always on. System 2 is slow, it calculates and checks, but it is lazy. Example: a bat and a ball cost 1.10, and the bat costs 1.00 more than the ball. The quick answer is 0.10. The right one is 0.05: 0.05 + 1.05 = 1.10.
+P: Three heuristics (евристики) | Anchoring (якорний ефект): the first number pulls your estimate towards itself. Availability: if something is easy to remember, it seems frequent, like plane crashes. Representativeness: if a person looks like a typical member of a group, we decide they belong to it and forget the base rate (базова частота).
+P: More biases (упередження) | Confirmation bias: we look for things that support our opinion. Overconfidence: we overestimate how exact our knowledge is. Status quo bias: we leave things as they are. Hindsight bias: "I knew it all along".
+P: How to protect yourself | Write down your criteria before you choose. Ask: "what would have to be true for me to be wrong?" Look at the base rate. Wait a day before an expensive purchase. Decide what a thing is worth before you see its price.
+E: «Was 899, now 499» | The anchor is 899. Ask whether you would buy it for 499 without seeing the first number.
+E: Quiet man who likes books: librarian or farmer? | Representativeness says a librarian, but there are many times more farmers.
+E: After news about a plane crash people choose cars | Availability. Per kilometre a car is more dangerous.
 T: Name the bias: you read only articles that support your opinion. | Confirmation bias.
 T: Name it: you keep an expensive mobile plan for years. | Status quo bias.
-T: Which system solves 17 · 24? | System 2. Ответ 408.
-T: Why does a menu show a very expensive dish first? | Якорь: остальное кажется дешёвым.
-T: Are heuristics always bad? | Нет, обычно они быстры и полезны. Ошибаются в особых условиях.
-S: 5 machines make 5 items in 5 minutes. How long do 100 machines need for 100 items? | 5 минут: каждая машина делает одну вещь за 5 минут. Быстрый ответ 100 неверен.
-S: Linda is active in social protests. What is more probable: she is a bank teller, or a bank teller and a feminist? | Первое: пересечение не бывает вероятнее целого. Это conjunction fallacy.
-S: 90% of new founders say they will succeed, but only about half of firms live 5 years. Name the bias. | Overconfidence и забытая базовая частота.
-S: You sell a used bike. How can you use anchoring honestly? | Назвать первую цену самому, обоснованную: ссылки на похожие объявления.
-S: Design a small experiment to test anchoring. | Две случайные группы. Одной: «Больше или меньше 100?», второй: «Больше или меньше 1000?» Затем обе оценивают одно и то же. Сравнить средние.
-W: Найди 5 искажений в своих покупках за месяц, на английском. | Таблица: what I bought, which bias, how the shop used it, what I would do now. Возьми anchoring, status quo, availability, confirmation и ещё одно. Вывод: одно правило для себя.
-M: Объяснять искажениями любое чужое решение. Возможно, у человека другие цели.
-M: Думать, что знание об искажении уже защищает. Нужна процедура.
+T: Which system solves 17 · 24? | System 2. The answer is 408.
+T: Why does a menu show a very expensive dish first? | It is an anchor: everything else seems cheap.
+T: Are heuristics always bad? | No, usually they are fast and useful. They go wrong in special conditions.
+S: 5 machines make 5 items in 5 minutes. How long do 100 machines need for 100 items? | 5 minutes: each machine makes one item in 5 minutes. The quick answer, 100, is wrong.
+S: Linda is active in social protests. What is more probable: she is a bank teller, or a bank teller and a feminist? | The first: an overlap is never more probable than the whole. This is the conjunction fallacy (помилка кон'юнкції).
+S: 90% of new founders say they will succeed, but only about half of firms live 5 years. Name the bias. | Overconfidence and a forgotten base rate.
+S: You sell a used bike. How can you use anchoring honestly? | Name the first price yourself and support it with links to similar adverts.
+S: Design a small experiment to test anchoring. | Two random groups. The first is asked: "More or less than 100?", the second: "More or less than 1000?" Then both estimate the same thing. Compare the averages.
+W: Find 5 biases in your purchases this month. | A table: what I bought, which bias, how the shop used it, what I would do now. Use anchoring, status quo, availability, confirmation and one more. Conclusion: one rule for yourself.
+M: Explaining every decision of other people by biases. Perhaps the person has different goals.
+M: Thinking that knowing about a bias already protects you. You need a procedure.
 C: bias = упередження; heuristic = евристика; anchoring = якорний ефект; bounded rationality = обмежена раціональність; overconfidence = надмірна впевненість; base rate = базова частота; status quo = наявний стан; judgement = судження; intuition = інтуїція
 K: 17*24==408 and round(.05+1.05,2)==1.1
 @ec53
-G: Объясняешь, почему потеря болит сильнее выигрыша и как формулировка меняет выбор.
-P: Expected utility and its problem | Классика: человек взвешивает полезность итогового богатства по вероятностям. Kahneman and Tversky (1979) показали, что реальные люди систематически ведут себя иначе. Их модель называется prospect theory (теорія перспектив).
-P: Reference point (точка відліку) | Мы оцениваем не итог, а изменение от точки отсчёта. Зарплата 6000 радует, если было 5000, и злит, если обещали 7000. Точкой бывает прошлое, ожидание или зарплата соседа.
-P: Loss aversion (неприйняття втрат) | Потеря 100 ощущается примерно вдвое сильнее, чем выигрыш 100. В известной оценке коэффициент около 2.25, но он меняется от опыта к опыту. Отсюда endowment effect: своё кажется ценнее, чем такое же чужое.
-P: Risk attitude flips | В выигрышах люди осторожны: лучше верные 3000, чем 80% шанса на 4000. В потерях рискуют: лучше 80% шанса потерять 4000, чем точно потерять 3000. Поэтому инвесторы держат падающие акции и рано продают растущие: disposition effect.
-P: Framing and probability weighting | Framing (фреймінг): «90% выживают» и «10% умирают» это один факт, но решения разные. Маленькие вероятности переоценивают, поэтому покупают и лотерею, и лишнюю страховку. Большие вероятности, наоборот, недооценивают.
-E: Sure 3000 or 80% of 4000 | Ожидаемое 3200 больше, но большинство берёт 3000: certainty effect.
-E: v(x) = x^0.88 for gains, -2.25 · (-x)^0.88 for losses, x = 100 | v(100) ≈ 57.5, v(-100) ≈ -129.5. Выиграть и проиграть 100 в сумме неприятно.
-E: Discount for cash or surcharge for card | Экономически одно и то же. Надбавка это потеря и злит больше.
+G: You explain why a loss hurts more than a gain pleases and how wording changes a choice.
+P: Expected utility and its problem | The classical view: people weigh the utility of their final wealth by probabilities. Kahneman and Tversky (1979) showed that real people systematically behave differently. Their model is called prospect theory (теорія перспектив).
+P: Reference point (точка відліку) | We judge not the final result but the change from a reference point. A salary of 6000 makes you happy if it was 5000 and angry if you were promised 7000. The point may be the past, an expectation or a neighbour's salary.
+P: Loss aversion (неприйняття втрат) | Losing 100 feels about twice as strong as winning 100. In a well-known estimate the coefficient is about 2.25, but it changes from experiment to experiment. This leads to the endowment effect (ефект володіння): something you own seems more valuable than the same thing that is not yours.
+P: Risk attitude flips | With gains people are careful: a sure 3000 is better than an 80% chance of 4000. With losses they take risks: an 80% chance of losing 4000 is better than surely losing 3000. That is why investors keep falling shares and sell rising ones too early: the disposition effect.
+P: Framing and probability weighting | Framing (фреймінг): "90% survive" and "10% die" are the same fact, but people decide differently. Small probabilities are overestimated, so people buy both lottery tickets and unnecessary insurance. Large probabilities, on the contrary, are underestimated.
+E: Sure 3000 or 80% of 4000 | The expected value of 3200 is higher, but most people take 3000: the certainty effect.
+E: v(x) = x^0.88 for gains, -2.25 · (-x)^0.88 for losses, x = 100 | v(100) ≈ 57.5, v(-100) ≈ -129.5. Winning 100 and losing 100 together feels bad.
+E: Discount for cash or surcharge for card | Economically they are the same. A surcharge is a loss and makes people angrier.
 T: You will not sell a concert ticket for 300, but you would not buy it for more than 150. Name the effect. | Endowment effect.
-T: Is «save 20 PLN» or «do not lose 20 PLN» usually stronger? | Второе, из-за неприятия потерь.
-T: Two workers get 5000. One expected 4500, the other 5500. Who is happier? | Первый: разные точки отсчёта.
-T: Why do people buy both insurance and lottery tickets? | Переоценивают маленькие вероятности.
+T: Is «save 20 PLN» or «do not lose 20 PLN» usually stronger? | The second, because of loss aversion.
+T: Two workers get 5000. One expected 4500, the other 5500. Who is happier? | The first: they have different reference points.
+T: Why do people buy both insurance and lottery tickets? | They overestimate small probabilities.
 T: An investor sells winners and keeps losers. Name it. | Disposition effect.
-S: A coin: win 150 or lose 100. Expected value? Will most people play? | +25, но многие откажутся: потеря 100 весит около 200-225.
-S: Rewrite in a gain frame: «If you skip class, you will lose 10 points». | «If you attend, you will earn 10 points». Для мотивации потеря обычно сильнее, но давит на людей.
+S: A coin: win 150 or lose 100. Expected value? Will most people play? | +25, but many will refuse: a loss of 100 weighs about 200-225.
+S: Rewrite in a gain frame: «If you skip class, you will lose 10 points». | "If you attend, you will earn 10 points". A loss usually motivates more, but it puts pressure on people.
 S: What minimum win makes a 50/50 bet with a loss of 100 acceptable, if λ = 2 and value is linear? | 200.
-S: A shop gives a 30-day free trial. Which effect does it use? | Endowment: вещь уже твоя, возврат ощущается потерей.
-S: How can an investor protect himself from the disposition effect? | Заранее записать правило продажи и спросить: купил бы я эту акцию сегодня по этой цене?
-W: Мини-опрос на 10 человек. Пятерым вопрос A: «Программа спасёт 200 из 600 человек точно или с шансом 1/3 спасёт всех». Пятерым B: «400 из 600 умрут точно или с шансом 2/3 умрут все». | A и B математически одинаковы. Ожидается: в A выбирают надёжное, в B рискуют. Запиши доли, сравни, 100 слов на английском. Отметь, что 10 человек мало для вывода.
-M: Называть любую нелюбовь к риску неприятием потерь. Неприятие потерь касается точки отсчёта.
-M: Считать коэффициент 2.25 законом природы.
+S: A shop gives a 30-day free trial. Which effect does it use? | Endowment: the thing is already yours, so returning it feels like a loss.
+S: How can an investor protect himself from the disposition effect? | Write down a selling rule in advance and ask: would I buy this share today at this price?
+W: A mini-survey of 10 people. Ask five of them question A: "A programme will save 200 out of 600 people for sure, or save everyone with a chance of 1/3". Ask the other five question B: "400 out of 600 will die for sure, or everyone will die with a chance of 2/3". | A and B are mathematically the same. The expected result: in A people choose the safe option, in B they take the risk. Write down the shares and compare them in 100 words. Note that 10 people are too few for a conclusion.
+M: Calling any dislike of risk loss aversion. Loss aversion is about the reference point.
+M: Treating the coefficient 2.25 as a law of nature.
 C: prospect theory = теорія перспектив; loss aversion = неприйняття втрат; reference point = точка відліку; framing = фреймінг; endowment effect = ефект володіння; gain = виграш; certainty = певність; risk-averse = не схильний до ризику; to gamble = ризикувати
 K: round(100**.88,1)==57.5 and round(-2.25*100**.88,1) in(-129.4,-129.5) and .8*4000==3200 and .5*150-.5*100==25
 @ec54
-G: Придумываешь честный nudge и объясняешь, почему люди копят, тратят и делятся не так, как в учебнике.
-P: Nudge (підштовхування) | Thaler and Sunstein: nudge меняет поведение предсказуемо, не запрещая вариантов и не меняя заметно деньги. Запрет сахара или налог это не nudge. Фрукты на уровне глаз это nudge. Default (варіант за замовчуванням) обычно самый сильный: большинство ничего не меняет.
-P: EAST | Простая схема: Easy (убери лишний шаг), Attractive (привлеки внимание), Social (покажи, что делают другие), Timely (в нужный момент). В среднем эффекты есть, но часто небольшие, поэтому проверяй экспериментом.
-P: Mental accounting (ментальний облік) | Мы раскладываем деньги по мысленным конвертам. Премию тратим легче, чем зарплату, хотя злотый одинаковый. Это ошибка, когда держишь вклад под 3% и долг под 20%. И помощь, когда «конверт на учёбу» не даёт потратить лишнее.
-P: Present bias and self-control (схильність до теперішнього) | Сегодняшнее удовольствие весит слишком много: «с понедельника». Помогают commitment devices (зобов'язання наперед): автоматический перевод в день зарплаты, учёба с другом, удалённое приложение.
-P: Fairness (справедливість) | Ultimatum game: один делит 100, второй принимает или отвергает, и тогда оба получают ноль. Теория: предложи 1. На деле чаще дают 40-50, а предложения ниже 20 часто отвергают. Люди готовы платить, чтобы наказать несправедливость.
-E: Pension plan: you must sign up, or you are in unless you leave | Во втором случае участвует намного больше людей. В Польше так устроены PPK: автоматическая запись с правом отказаться.
-E: «9 out of 10 people in your town pay taxes on time» | Социальная норма. Работает, только если это правда.
-E: Umbrella prices double during a storm | Рынок объяснит, но покупатели сочтут нечестным и запомнят.
-T: Nudge or not: a tax on cigarettes, a small plate in the canteen, a ban on straws, a reminder SMS. | Нет, да, нет, да.
+G: You design an honest nudge and explain why people save, spend and share differently from the textbook.
+P: Nudge (підштовхування) | Thaler and Sunstein: a nudge changes behaviour in a predictable way without banning any options or noticeably changing the money involved. A sugar ban or a tax is not a nudge. Fruit at eye level is. A default (варіант за замовчуванням) is usually the strongest: most people change nothing.
+P: EAST | A simple scheme: Easy (remove an extra step), Attractive (catch attention), Social (show what others do), Timely (at the right moment). On average there are effects, but they are often small, so test them with an experiment.
+P: Mental accounting (ментальний облік) | We put money into envelopes in our mind. We spend a bonus more easily than a salary, although the zloty is the same. This is a mistake when you keep a deposit at 3% and a debt at 20%. It helps when a "study envelope" stops you from spending too much.
+P: Present bias and self-control (схильність до теперішнього) | Today's pleasure weighs too much: "I will start on Monday". Commitment devices (зобов'язання наперед) help: an automatic transfer on payday, studying with a friend, a deleted app.
+P: Fairness (справедливість) | Ultimatum game: one person divides 100, the other accepts or rejects, and after a rejection both get zero. The theory says: offer 1. In reality people usually offer 40-50, and offers below 20 are often rejected. People are ready to pay in order to punish unfairness.
+E: Pension plan: you must sign up, or you are in unless you leave | In the second case far more people take part. In Poland the PPK plans work this way: automatic enrolment with the right to leave.
+E: «9 out of 10 people in your town pay taxes on time» | A social norm. It works only if it is true.
+E: Umbrella prices double during a storm | The market explains it, but customers will find it unfair and will remember.
+T: Nudge or not: a tax on cigarettes, a small plate in the canteen, a ban on straws, a reminder SMS. | No, yes, no, yes.
 T: Name the letter of EAST: a form with one field instead of ten. | Easy.
 T: You found 100 PLN and spent it on sweets at once. Name the effect. | Mental accounting.
-T: Give one commitment device for language learning. | Например, пари с другом: пропустил день, платишь 20 PLN.
-T: What offer does the simple theory predict in the ultimatum game? | Минимальное: второй возьмёт любую сумму больше нуля.
+T: Give one commitment device for language learning. | For example, a bet with a friend: you pay 20 PLN for every day you miss.
+T: What offer does the simple theory predict in the ultimatum game? | The smallest one: the second person will take any amount above zero.
 S: Debt 2000 at 20%, savings 2000 at 3%. What does mental accounting cost a year? | 400 - 60 = 340.
-S: A site hides the «unsubscribe» button. Is it a nudge? | Это sludge или dark pattern: лишнее трение против интересов человека.
-S: In the ultimatum game you get an offer of 15 out of 100. What do people often do and why? | Отвергают: наказать нечестность важнее, чем 15.
-S: How would you test a nudge that reminds students about deadlines? | Случайно разделить на две группы, одной SMS, сравнить долю сдавших вовремя.
-S: Give one argument against nudges. | Манипуляция без ведома человека; кто решает, что для него лучше? Ответ: прозрачность и лёгкий отказ.
-W: Придумай nudge для кампуса, 200 слов на английском. | План: 1. Problem with a number, for example food waste in the canteen. 2. Why people do it (bias). 3. The nudge, using EAST. 4. How to test it: two groups, what you measure. 5. Ethics: is it transparent, can people opt out?
-M: Называть nudge любой штраф или скидку.
-M: Обещать огромный эффект без проверки.
+S: A site hides the «unsubscribe» button. Is it a nudge? | It is sludge or a dark pattern: extra friction (перешкоди) against the person's interests.
+S: In the ultimatum game you get an offer of 15 out of 100. What do people often do and why? | They reject it: punishing unfairness matters more than 15.
+S: How would you test a nudge that reminds students about deadlines? | Divide students into two groups at random, send SMS to one of them, compare the share who submitted on time.
+S: Give one argument against nudges. | Manipulating people without their knowledge; who decides what is better for them? The answer: transparency and an easy way out.
+W: Design a nudge for the campus, 200 words. | Plan: 1. Problem with a number, for example food waste in the canteen. 2. Why people do it (bias). 3. The nudge, using EAST. 4. How to test it: two groups, what you measure. 5. Ethics: is it transparent, can people opt out?
+M: Calling any fine or discount a nudge.
+M: Promising a huge effect without testing.
 C: nudge = підштовхування; default option = варіант за замовчуванням; mental accounting = ментальний облік; self-control = самоконтроль; present bias = схильність до теперішнього; commitment = зобов'язання; fairness = справедливість; social norm = соціальна норма; to opt out = відмовитися від участі
 K: 2000*.2-2000*.03==340
 @ec55
-G: Превращаешь размытую идею в устав проекта, цели SMART и дерево работ.
-P: What a project is (проєкт) | Project is a temporary effort to create a unique result. Есть начало, конец и результат, которого раньше не было. Открыть кафе это проект, работать в нём каждый день это operations (операційна діяльність).
-P: Life cycle (життєвий цикл) | Initiation: зачем и стоит ли. Planning: что, когда, за сколько. Execution: делаем. Monitoring and control: сравниваем с планом. Closing: сдаём результат и записываем уроки. Чем позже изменение, тем оно дороже.
-P: Triple constraint (трикутник обмежень) | Scope (обсяг), time, cost связаны. Добавил работу, значит нужно больше времени или денег, иначе страдает качество. Scope creep: объём растёт понемногу и без решения. Лекарство: каждое изменение записывают и одобряют.
-P: Charter and stakeholders (статут і зацікавлені сторони) | Project charter: 1-2 страницы: цель, результат, границы (что НЕ входит), сроки, бюджет, руководитель, риски. Цель по SMART: specific, measurable, achievable, relevant, time-bound. Stakeholders ставят на карту power и interest: высокие оба, управляй вплотную; много власти и мало интереса, держи довольными; мало власти и много интереса, информируй.
-P: WBS, work breakdown structure (структура робіт) | Дерево: результат делят на части, части на пакеты работ, которые можно оценить и поручить одному человеку. Правило 100%: нижний уровень вместе даёт весь верхний, без лишнего. Называй результаты существительными: «Menu», а не «think about food».
-E: «Improve my English» | Не SMART. Лучше: pass the B2 exam by 30 June with at least 60% in every part.
+G: You turn a vague idea into a project charter, SMART goals and a work breakdown structure.
+P: What a project is (проєкт) | A project is a temporary effort to create a unique result. It has a beginning, an end and a result that did not exist before. Opening a café is a project; working in it every day is operations (операційна діяльність).
+P: Life cycle (життєвий цикл) | Initiation: why, and is it worth it? Planning: what, when, for how much. Execution: doing the work. Monitoring and control: comparing with the plan. Closing: handing over the result and writing down the lessons. The later a change comes, the more it costs.
+P: Triple constraint (трикутник обмежень) | Scope (обсяг), time and cost are linked. If you add work, you need more time or money, otherwise quality suffers. Scope creep: the work grows little by little without any decision. The cure: every change is written down and approved.
+P: Charter and stakeholders (статут і зацікавлені сторони) | Project charter: 1-2 pages with the goal, the result, the limits (what is NOT included), the schedule, the budget, the manager, the risks. A SMART goal: specific, measurable, achievable, relevant, time-bound. Stakeholders are placed on a map of power and interest: both high, manage closely; high power and low interest, keep satisfied; low power and high interest, keep informed.
+P: WBS, work breakdown structure (структура робіт) | A tree: the result is divided into parts, and the parts into work packages that can be estimated and given to one person. The 100% rule: the lower level together makes up the whole upper level, with nothing extra. Name results with nouns: "Menu", not "think about food".
+E: «Improve my English» | Not SMART. Better: pass the B2 exam by 30 June with at least 60% in every part.
 E: WBS for a student party | 1 Place: 1.1 booking, 1.2 decoration. 2 Food: 2.1 menu, 2.2 purchase. 3 Guests: 3.1 list, 3.2 invitations.
-E: The client asks for one more page on the site a week before the deadline | Scope change: оцени время и цену, согласуй письменно, потом делай.
-T: Project or operations: building a bridge, monthly salary payments, a wedding, cleaning an office every day? | Проект, операции, проект, операции.
+E: The client asks for one more page on the site a week before the deadline | A scope change: estimate the time and the price, agree in writing, then do it.
+T: Project or operations: building a bridge, monthly salary payments, a wedding, cleaning an office every day? | Project, operations, project, operations.
 T: Name the five phases of the life cycle. | Initiation, planning, execution, monitoring and control, closing.
-T: What does the charter say about «out of scope»? | Что в проект не входит. Это защищает от споров.
-T: Which SMART letters are missing: «Sell more coffee»? | Почти все: нет числа, срока, конкретики.
-T: What is the 100% rule? | WBS содержит всю работу проекта и ничего лишнего.
+T: What does the charter say about «out of scope»? | What the project does not include. This protects you from arguments.
+T: Which SMART letters are missing: «Sell more coffee»? | Almost all of them: there is no number, no deadline, nothing specific.
+T: What is the 100% rule? | The WBS contains all the work of the project and nothing extra.
 S: Rewrite as SMART: «Get more students to the club». | «Increase active members from 20 to 40 by 31 May».
-S: The deadline is moved two weeks earlier, scope and quality are fixed. What must change? | Стоимость: больше людей или сверхурочные. Если и бюджет закреплён, цель нереальна, надо договариваться.
-S: Put on the power-interest map: the dean, students of the course, the canteen, for a campus food project. | Декан: много власти, мало интереса: держать довольным. Студенты: интерес высокий, власти мало: информировать. Столовая: оба высокие: работать вплотную.
-S: Find the mistake in a WBS: 1 Website; 1.1 Design; 1.2 Texts; 1.3 Buy a new laptop for myself. | 1.3 не часть результата, нарушено правило 100%. Не хватает разработки и проверки.
-S: Why do teams write «lessons learned» at the end? | Чтобы не повторить ошибки и точнее оценивать следующий проект.
-W: Устав проекта «подготовка к университету», 1 страница на английском. | Разделы: Purpose. SMART goals (English B2, Polish A2, 20 courses). Deliverables. Out of scope. Milestones by month. Budget. Stakeholders. Top 5 risks. Затем WBS на 3 уровня.
-M: Писать план до того, как ясна цель.
-M: Включать в WBS действия без результата.
+S: The deadline is moved two weeks earlier, scope and quality are fixed. What must change? | The cost: more people or overtime. If the budget is fixed too, the goal is unrealistic and you have to negotiate.
+S: Put on the power-interest map: the dean, students of the course, the canteen, for a campus food project. | The dean: high power, low interest: keep satisfied. Students: high interest, low power: keep informed. The canteen: both high: manage closely.
+S: Find the mistake in a WBS: 1 Website; 1.1 Design; 1.2 Texts; 1.3 Buy a new laptop for myself. | 1.3 is not part of the result, so the 100% rule is broken. Development and testing are missing.
+S: Why do teams write «lessons learned» at the end? | So as not to repeat mistakes and to estimate the next project more exactly.
+W: A charter for the project "getting ready for university", 1 page. | Sections: Purpose. SMART goals (English B2, Polish A2, 20 courses). Deliverables. Out of scope. Milestones by month. Budget. Stakeholders. Top 5 risks. Then a WBS with 3 levels.
+M: Writing a plan before the goal is clear.
+M: Including actions without a result in a WBS.
 C: project charter = статут проєкту; scope = обсяг робіт; deliverable = результат проєкту; milestone = контрольна точка; stakeholder = зацікавлена сторона; work package = пакет робіт; deadline = кінцевий термін; constraint = обмеження; execution = виконання
 @ec56
-G: Находишь критический путь, строишь план по времени и бюджету и готовишь ответы на риски.
-P: Network and critical path (критичний шлях) | Для каждой задачи запиши длительность и предшественников. Critical path это самая длинная цепочка от начала до конца. Она равна самому короткому сроку проекта. Задержка на ней сдвигает весь проект.
-P: Forward and backward pass | Вперёд: ES (earliest start) = наибольший EF предшественников, EF = ES + длительность. Назад: LF (latest finish) = наименьший LS следующих, LS = LF - длительность. Slack (запас часу) = LS - ES. На критическом пути запас 0.
-P: Gantt chart (діаграма Ганта) | Задачи по строкам, время по горизонтали, полосы показывают начало и длительность. Удобно для команды: видно, что идёт параллельно. Milestones рисуют ромбом.
-P: Shorten the project | Crashing: добавь ресурсы на критические задачи, начиная с самых дешёвых за день. Fast tracking: делай параллельно то, что планировали подряд, но риск ошибок выше. Ускорять некритические задачи бессмысленно.
-P: Budget and risk (бюджет і ризик) | Снизу вверх: сумма пакетов плюс резерв (contingency). Risk register: риск, вероятность, влияние, владелец, ответ. Expected monetary value = вероятность · ущерб. Ответы: avoid, reduce, transfer (страховка), accept.
-E: A 3 days; B 4 after A; C 2 after A; D 5 after B; E 6 after C; F 2 after D and E | A-B-D-F = 14, A-C-E-F = 13. Критический путь A-B-D-F, срок 14 дней, запас C и E 1 день.
-E: Shorten by 1 day: B costs 300 per day, D costs 200 | Выбери D: 200. Теперь оба пути по 13 дней и оба критические.
-E: Risk: supplier is late, probability 20%, loss 5000 | EMV = 1000. Если запасной поставщик стоит 400, его стоит держать.
-T: Task X has slack of 3 days and is 2 days late. Does the project move? | Нет.
+G: You find the critical path, make a schedule and a budget, and prepare responses to risks.
+P: Network and critical path (критичний шлях) | For each task write down its duration and the tasks that must come before it (predecessors, попередники). The critical path is the longest chain from start to finish. It equals the shortest possible time for the project. A delay on it moves the whole project.
+P: Forward and backward pass | Forward: ES (earliest start) = the largest EF of the predecessors, EF = ES + duration. Backward: LF (latest finish) = the smallest LS of the tasks that follow, LS = LF - duration. Slack (запас часу) = LS - ES. On the critical path the slack is 0.
+P: Gantt chart (діаграма Ганта) | Tasks in rows, time along the horizontal axis, bars show the start and the duration. It is convenient for a team: you can see what runs in parallel. Milestones (контрольні точки) are drawn as diamonds.
+P: Shorten the project | Crashing: add resources to critical tasks, starting with those that cost least per day. Fast tracking: do in parallel what was planned one after another, but the risk of mistakes is higher. There is no point in speeding up tasks that are not critical.
+P: Budget and risk (бюджет і ризик) | Bottom up: the sum of the work packages plus a reserve (contingency). Risk register (реєстр ризиків): risk, probability, impact, owner, response. Expected monetary value = probability · loss. Responses: avoid, reduce, transfer (insurance), accept.
+E: A 3 days; B 4 after A; C 2 after A; D 5 after B; E 6 after C; F 2 after D and E | A-B-D-F = 14, A-C-E-F = 13. The critical path is A-B-D-F, the time is 14 days, the slack of C and E is 1 day.
+E: Shorten by 1 day: B costs 300 per day, D costs 200 | Choose D: 200. Now both paths take 13 days and both are critical.
+E: Risk: supplier is late, probability 20%, loss 5000 | EMV = 1000. If a backup supplier costs 400, it is worth having one.
+T: Task X has slack of 3 days and is 2 days late. Does the project move? | No.
 T: What is the slack of a critical task? | 0.
 T: A house is insured. Which risk response is it? | Transfer.
 T: Probability 10%, loss 20 000. Find EMV. | 2000.
-T: What does a diamond on a Gantt chart show? | Milestone, контрольную точку.
-S: P 2; Q 5 after P; R 3 after P; S 4 after R; T 1 after Q and S. Find the critical path and the time. | P-Q-T = 8, P-R-S-T = 10. Критический P-R-S-T, 10 дней.
-S: Find the slack of Q in the previous task. | 2 дня.
-S: Q is 3 days late. What is the new time? | Q становится 8 дней: путь 2 + 8 + 1 = 11 дней.
+T: What does a diamond on a Gantt chart show? | A milestone, a checkpoint.
+S: P 2; Q 5 after P; R 3 after P; S 4 after R; T 1 after Q and S. Find the critical path and the time. | P-Q-T = 8, P-R-S-T = 10. The critical path is P-R-S-T, 10 days.
+S: Find the slack of Q in the previous task. | 2 days.
+S: Q is 3 days late. What is the new time? | Q now takes 8 days: the path is 2 + 8 + 1 = 11 days.
 S: Work packages cost 4000, 6500 and 9500. Contingency 10%. Find the budget. | 20 000 + 2000 = 22 000.
-S: After 5 weeks you planned 50% of the work, did 40% and spent 60% of the money. What do you tell the client? | Отстаём и перерасходуем: сделано меньше плана, а потрачено больше. Назвать причину, новый прогноз и варианты: меньше объём, больше денег или срок.
-W: Гант в Excel и реестр из 8 рисков для проекта «подготовка к университету». | Гант: строки задачи, столбцы недели, закрась условным форматированием. Риски: болезнь, переработка на работе, потеря мотивации, перенос экзамена, документы и виза, деньги, жильё, поломка ноутбука. К каждому вероятность, влияние от 1 до 5, ответ и владелец.
-M: Считать критическим самый важный путь. Он самый длинный по времени.
-M: Забыть проверить, не появился ли новый критический путь после ускорения.
+S: After 5 weeks you planned 50% of the work, did 40% and spent 60% of the money. What do you tell the client? | We are behind schedule and over budget: less is done than planned, and more is spent. Name the cause, give a new forecast and the options: less scope, more money or more time.
+W: A Gantt chart in Excel and a register of 8 risks for the project "getting ready for university". | Gantt: tasks in rows, weeks in columns, shaded with conditional formatting. Risks: illness, overtime at work, loss of motivation, the exam is moved, documents and a visa, money, housing, a broken laptop. For each one: probability, impact from 1 to 5, response and owner.
+M: Thinking that the critical path is the most important one. It is the longest one in time.
+M: Forgetting to check whether a new critical path has appeared after speeding up.
 C: critical path = критичний шлях; slack = запас часу; schedule = графік; predecessor = попередник; contingency = резерв; risk register = реєстр ризиків; probability = ймовірність; impact = вплив; to mitigate = зменшувати ризик; delay = затримка
 K: 3+4+5+2==14 and 3+2+6+2==13 and 2+3+4+1==10 and 2+5+1==8 and 2+8+1==11 and 20000*1.1==22000.000000000004 or 20000+2000==22000

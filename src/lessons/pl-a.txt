@@ -1,87 +1,87 @@
 @pl1
-G: Читаешь вслух любое польское слово и здороваешься правильно.
-P: Ударение | Почти всегда на предпоследнем слоге: ka-WA, dzię-KU-ję, Uk-ra-I-na. Не так, как в украинском, где оно прыгает. Читай с ударением на второй слог с конца, и половина акцента исчезнет.
-P: Твёрдые шипящие: sz, cz, ż, rz, dż | sz как ш: szkoła. cz как твёрдое ч: czas. ż и rz звучат одинаково, как ж: żona, rzeka. После p, t, k, ch буквы rz читаются как sz: trzy [тши], przepraszam [пшепрашам].
-P: Мягкие: ś, ć, ź, dź | Мягче украинских, язык ближе к зубам: ś как сь, ć как ць с призвуком ч, ź как зь, dź как дзь. Перед гласной пишут si, ci, zi, dzi: siostra, ciocia, zima, dzień. Буква i там только смягчает.
-P: Носовые ą, ę | ą как «он»: są [сон]. ę как «эн». Перед b, p звучат как om, em: ząb [зомп]. Перед d, t, c, cz как on, en: ręce [рэнцэ]. На конце слова ę обычно звучит просто как э: dziękuję [дженкуе].
-P: Ещё пять букв | ł как английское w: mały [мауы]. w как в: woda. ó как у: góra. ch и h как х. y как украинское и: ty, syn. j как й. c как ц: co [цо].
-P: Приветствия | Dzień dobry: добрый день, с утра до вечера. Dobry wieczór: вечером. Cześć: привет и пока, на «ты». Do widzenia: до свидания. К незнакомым обращайся Pan (пан), Pani (пані).
-E: Cześć! Mam na imię Oksana. Jestem z Ukrainy. | Привет! Меня зовут Оксана. Я из Украины. Mam na imię дословно «имею на имя».
-E: Miło mi. Skąd pan jest? | Очень приятно. Откуда вы (мужчине)? Женщине: Skąd pani jest?
-X: Dzień dobry! Mam na imię Andrij. Jestem z Ukrainy, z miasta Dnipro. Mówię po ukraińsku i trochę po angielsku. Uczę się polskiego. A pani? Dzień dobry. Nazywam się Ewa Wójcik. Jestem z Polski, z Warszawy. Miło mi. Mnie również. Do widzenia! | Добрый день! Меня зовут Андрий. Я из Украины, из города Днепр. Говорю по-украински и немного по-английски. Учу польский. А вы? Добрый день. Меня зовут Эва Вуйчик. Я из Польши, из Варшавы. Очень приятно. Мне тоже. До свидания!
+G: Читаєш уголос будь-яке польське слово і правильно вітаєшся.
+P: Наголос | Майже завжди на передостанньому складі: ka-WA, dzię-KU-ję, Uk-ra-I-na. Не так, як в українській, де він рухомий. Читай з наголосом на другому складі з кінця, і половина акценту зникне.
+P: Тверді шиплячі: sz, cz, ż, rz, dż | sz як ш: szkoła. cz як тверде ч: czas. ż і rz звучать однаково, як ж: żona, rzeka. Після p, t, k, ch букви rz читаються як sz: trzy [тши], przepraszam [пшепрашам].
+P: М'які: ś, ć, ź, dź | М'якші за українські, язик ближче до зубів: ś як сь, ć як ць із призвуком ч, ź як зь, dź як дзь. Перед голосною пишуть si, ci, zi, dzi: siostra, ciocia, zima, dzień. Буква i там лише пом'якшує.
+P: Носові ą, ę | ą як «он»: są [сон]. ę як «ен». Перед b, p звучать як om, em: ząb [зомп]. Перед d, t, c, cz як on, en: ręce [ренце]. У кінці слова ę зазвичай звучить просто як е: dziękuję [дженкує].
+P: Ще п'ять букв | ł як англійське w: mały [мауи]. w як в: woda. ó як у: góra. ch і h як х. y як українське и: ty, syn. j як й. c як ц: co [цо].
+P: Привітання | Dzień dobry: добрий день, з ранку до вечора. Dobry wieczór: увечері. Cześć: привіт і бувай, на «ти». Do widzenia: до побачення. До незнайомих звертайся Pan (пан), Pani (пані).
+E: Cześć! Mam na imię Oksana. Jestem z Ukrainy. | Привіт! Мене звати Оксана. Я з України. Mam na imię дослівно «маю на ім'я».
+E: Miło mi. Skąd pan jest? | Дуже приємно. Звідки ви (до чоловіка)? До жінки: Skąd pani jest?
+X: Dzień dobry! Mam na imię Andrij. Jestem z Ukrainy, z miasta Dnipro. Mówię po ukraińsku i trochę po angielsku. Uczę się polskiego. A pani? Dzień dobry. Nazywam się Ewa Wójcik. Jestem z Polski, z Warszawy. Miło mi. Mnie również. Do widzenia! | Добрий день! Мене звати Андрій. Я з України, з міста Дніпро. Розмовляю українською і трохи англійською. Вчу польську. А ви? Добрий день. Мене звати Ева Вуйцік. Я з Польщі, з Варшави. Дуже приємно. Мені теж. До побачення!
 Q: Skąd jest Andrij? | Z Ukrainy, z miasta Dnipro.
-Q: Jak mówi po angielsku? | Trochę, немного.
+Q: Jak mówi po angielsku? | Trochę, трохи.
 Q: Jak ma na imię pani z Warszawy? | Ewa.
-Y: Поздоровайся и представься: имя, страна, город. | Dzień dobry! Mam na imię … Jestem z … Mówię po …
-Y: Спроси незнакомого человека, как его зовут и откуда он. | Jak się pan nazywa? Jak się pani nazywa? Skąd pan jest?
-Y: Попрощайся вежливо и по-дружески. | Do widzenia. Cześć! Na razie!
-T: Где ударение: dziękuję, telefon, herbata? | dzięKUję, teLEfon, herBAta.
-T: Как читается rz в trzy и в morze? | В trzy как ш, в morze как ж.
-T: Какие слова начинаются с мягкого звука: szkoła, siostra, śnieg, czas? | siostra, śnieg.
-T: Как прочитать mały, Łódź, łóżko? | мауы, вудьчь (ł как w, ó как у), вушко.
-T: Переведи: «Привет! Я из Украины». | Cześć! Jestem z Ukrainy.
-T: Какое приветствие для продавца утром? | Dzień dobry.
-T: Прочитай и переведи: przepraszam. | Извините. Читается пшэпрашам.
-T: Впиши: M_m na im_ę Ola. | Mam na imię Ola.
-S: Прочитай вслух по 3 раза: kasza и kasia, czy и ci, żona и ziemia. Запиши себя на телефон. | Сравни с кнопкой «Слушать»: в первых словах пары звук твёрдый, во вторых мягкий.
-S: Напиши под диктовку: szkoła, cześć, dziękuję, rzeka, góra, są. | Проверь диакритику: ł, ś, ć, ę, ó, ą.
-S: Переведи: «Я говорю по-украински и немного по-польски». | Mówię po ukraińsku i trochę po polsku.
-S: Ответь: Miło mi! | Mnie również. / Mi też miło.
-W: 5 фраз о себе. К трудным словам подпиши чтение русскими буквами. | Образец: Dzień dobry! Mam na imię … . Jestem z Ukrainy, z miasta … . Mieszkam w … . Mówię po ukraińsku i po angielsku. Uczę się polskiego. Проверь ударение и ą, ę, ł.
-M: Читать ł как русское л. Это английское w.
-M: Говорить cześć преподавателю или чиновнику. Им dzień dobry.
+Y: Привітайся і назви себе: ім'я, країна, місто. | Dzień dobry! Mam na imię … Jestem z … Mówię po …
+Y: Спитай незнайому людину, як її звати і звідки вона. | Jak się pan nazywa? Jak się pani nazywa? Skąd pan jest?
+Y: Попрощайся ввічливо і по-дружньому. | Do widzenia. Cześć! Na razie!
+T: Де наголос: dziękuję, telefon, herbata? | dzięKUję, teLEfon, herBAta.
+T: Як читається rz у trzy і в morze? | У trzy як ш, у morze як ж.
+T: Які слова починаються з м'якого звука: szkoła, siostra, śnieg, czas? | siostra, śnieg.
+T: Як прочитати mały, Łódź, łóżko? | мауи, вуць (ł як w, ó як у), вушко.
+T: Переклади: «Привіт! Я з України». | Cześć! Jestem z Ukrainy.
+T: Яке привітання для продавця вранці? | Dzień dobry.
+T: Прочитай і переклади: przepraszam. | Вибачте. Читається пшепрашам.
+T: Встав букви: M_m na im_ę Ola. | Mam na imię Ola.
+S: Прочитай уголос по 3 рази: kasza і kasia, czy і ci, żona і ziemia. Запиши себе на телефон. | Порівняй із кнопкою «Слухати»: у перших словах пари звук твердий, у других м'який.
+S: Напиши під диктовку: szkoła, cześć, dziękuję, rzeka, góra, są. | Перевір діакритику: ł, ś, ć, ę, ó, ą.
+S: Переклади: «Я розмовляю українською і трохи польською». | Mówię po ukraińsku i trochę po polsku.
+S: Дай відповідь: Miło mi! | Mnie również. / Mi też miło.
+W: 5 фраз про себе. До важких слів підпиши вимову українськими буквами. | Зразок: Dzień dobry! Mam na imię … . Jestem z Ukrainy, z miasta … . Mieszkam w … . Mówię po ukraińsku i po angielsku. Uczę się polskiego. Перевір наголос і ą, ę, ł.
+M: Читати ł як українське л. Це англійське w.
+M: Казати cześć викладачеві або чиновнику. Їм dzień dobry.
 C: dzień dobry = добрий день; cześć = привіт; do widzenia = до побачення; dziękuję = дякую; proszę = прошу, будь ласка; przepraszam = перепрошую; tak = так; nie = ні; imię = ім'я; miasto = місто; miło mi = дуже приємно; trochę = трохи
 @pl2
-G: Говоришь, кто ты и кто другие люди, и определяешь род слова.
-P: Глагол być | ja jestem, ty jesteś, on/ona/ono jest, my jesteśmy, wy jesteście, oni/one są. В украинском «я студент» без глагола, в польском глагол обязателен: Jestem studentem. Местоимение ja обычно опускают: форма и так всё показывает.
-P: Род существительных | Мужской: обычно согласная: dom, student, stół. Женский: обычно -a: kawa, szkoła, ещё -i: pani. Средний: -o, -e, -ę, -um: okno, morze, imię, muzeum. Исключения: kolega, kierowca, tata мужского рода; noc, sól женского.
-P: To jest, to są | To jest dom: это дом. To są Polacy: это поляки. Вопрос о человеке: Kto to jest? О предмете: Co to jest? После to jest слово стоит в именительном, как в словаре.
-P: Вопрос и отрицание | Вопрос с ответом «да или нет» начинается со слова czy: Czy jesteś z Polski? Отрицание nie перед глаголом: Nie jestem z Polski. Пишется отдельно.
-P: Национальности и профессии | Мужчина и женщина: Polak, Polka; Ukrainiec, Ukrainka; Niemiec, Niemka. Национальность с большой буквы. Профессии: nauczyciel, nauczycielka; lekarz, lekarka; student, studentka.
-E: To jest Marek. On jest z Krakowa. | Это Марек. Он из Кракова.
-E: Czy pani jest lekarką? Nie, jestem nauczycielką. | Вы врач? Нет, я учительница. Окончание -ą разберём в теме 4, пока запомни как готовую фразу.
-E: To nie jest kawa, to jest herbata. | Это не кофе, это чай.
-X: To jest moja grupa. To jest Olena. Ona jest z Ukrainy, jest Ukrainką. A to jest Tomas. On jest z Litwy. Tomas i Olena są w Warszawie od roku. Kto to jest? To jest pani Nowak, nasza nauczycielka. Czy ona jest z Warszawy? Nie, jest z Gdańska. A ja? Jestem nowy w grupie. | Это моя группа. Это Олена. Она из Украины, она украинка. А это Томас. Он из Литвы. Томас и Олена в Варшаве уже год. Кто это? Это пани Новак, наша учительница. Она из Варшавы? Нет, из Гданьска. А я? Я новенький в группе.
+G: Кажеш, хто ти і хто інші люди, і визначаєш рід слова.
+P: Дієслово być | ja jestem, ty jesteś, on/ona/ono jest, my jesteśmy, wy jesteście, oni/one są. В українській «я студент» без дієслова, у польській дієслово обов'язкове: Jestem studentem. Займенник ja зазвичай опускають: форма і так усе показує.
+P: Рід іменників | Чоловічий: зазвичай приголосна: dom, student, stół. Жіночий: зазвичай -a: kawa, szkoła, ще -i: pani. Середній: -o, -e, -ę, -um: okno, morze, imię, muzeum. Винятки: kolega, kierowca, tata чоловічого роду; noc, sól жіночого.
+P: To jest, to są | To jest dom: це будинок. To są Polacy: це поляки. Питання про людину: Kto to jest? Про предмет: Co to jest? Після to jest слово стоїть у називному, як у словнику.
+P: Питання і заперечення | Питання з відповіддю «так чи ні» починається зі слова czy: Czy jesteś z Polski? Заперечення nie перед дієсловом: Nie jestem z Polski. Пишеться окремо.
+P: Національності та професії | Чоловік і жінка: Polak, Polka; Ukrainiec, Ukrainka; Niemiec, Niemka. Національність з великої букви. Професії: nauczyciel, nauczycielka; lekarz, lekarka; student, studentka.
+E: To jest Marek. On jest z Krakowa. | Це Марек. Він із Кракова.
+E: Czy pani jest lekarką? Nie, jestem nauczycielką. | Ви лікарка? Ні, я вчителька. Закінчення -ą розберемо в темі 4, поки запам'ятай як готову фразу.
+E: To nie jest kawa, to jest herbata. | Це не кава, це чай.
+X: To jest moja grupa. To jest Olena. Ona jest z Ukrainy, jest Ukrainką. A to jest Tomas. On jest z Litwy. Tomas i Olena są w Warszawie od roku. Kto to jest? To jest pani Nowak, nasza nauczycielka. Czy ona jest z Warszawy? Nie, jest z Gdańska. A ja? Jestem nowy w grupie. | Це моя група. Це Олена. Вона з України, вона українка. А це Томас. Він із Литви. Томас і Олена у Варшаві вже рік. Хто це? Це пані Новак, наша вчителька. Вона з Варшави? Ні, з Гданська. А я? Я новенький у групі.
 Q: Skąd jest Tomas? | Z Litwy.
 Q: Kto jest z Gdańska? | Pani Nowak, nauczycielka.
 Q: Od kiedy Olena jest w Warszawie? | Od roku.
-Y: Представь трёх знакомых: имя, страна, профессия. | To jest … Ona jest z … To jest mój kolega, …
-Y: Задай 4 вопроса с czy. | Czy jesteś …? Czy to jest …? Czy oni są …?
-Y: Ответь отрицательно и поправь: Czy jesteś z Niemiec? | Nie, nie jestem z Niemiec. Jestem z …
+Y: Представ трьох знайомих: ім'я, країна, професія. | To jest … Ona jest z … To jest mój kolega, …
+Y: Постав 4 питання з czy. | Czy jesteś …? Czy to jest …? Czy oni są …?
+Y: Заперечи і виправ: Czy jesteś z Niemiec? | Nie, nie jestem z Niemiec. Jestem z …
 T: My ___ z Ukrainy. (być) | jesteśmy.
 T: Oni ___ w domu. | są.
 T: Czy ty ___ studentem? | jesteś.
-T: Какой род: okno, kawa, stół, noc, kolega? | Средний, женский, мужской, женский, мужской.
-T: Спроси «Что это?» и «Кто это?». | Co to jest? Kto to jest?
-T: Сделай женскую форму: Polak, student, nauczyciel. | Polka, studentka, nauczycielka.
-T: Скажи отрицательно: To jest szkoła. | To nie jest szkoła.
+T: Який рід: okno, kawa, stół, noc, kolega? | Середній, жіночий, чоловічий, жіночий, чоловічий.
+T: Спитай «Що це?» і «Хто це?». | Co to jest? Kto to jest?
+T: Утвори жіночу форму: Polak, student, nauczyciel. | Polka, studentka, nauczycielka.
+T: Скажи із запереченням: To jest szkoła. | To nie jest szkoła.
 T: Wy ___ nowi? | jesteście.
-S: Переведи: «Мы не из Польши, мы из Украины». | Nie jesteśmy z Polski, jesteśmy z Ukrainy.
-S: Исправь: «On student». | On jest studentem.
-S: Переведи: «Это Анна и Пётр. Они врачи». | To są Anna i Piotr. Oni są lekarzami. (Форму lekarzami пока просто запомни.)
-S: Составь вопрос к ответу: «Nie, to jest muzeum». | Czy to jest szkoła?
-W: Представь трёх знакомых, по 3 предложения на каждого. | Образец: To jest Maksym. On jest z Ukrainy, z Charkowa. Nie jest studentem, jest kierowcą. Проверь: в каждом предложении есть глагол, национальность с большой буквы.
-M: Пропускать jest: «On z Polski». Верно: On jest z Polski.
-M: Начинать вопрос без czy и с ровной интонацией. Czy спасает от непонимания.
+S: Переклади: «Ми не з Польщі, ми з України». | Nie jesteśmy z Polski, jesteśmy z Ukrainy.
+S: Виправ: «On student». | On jest studentem.
+S: Переклади: «Це Анна і Петро. Вони лікарі». | To są Anna i Piotr. Oni są lekarzami. (Форму lekarzami поки просто запам'ятай.)
+S: Склади питання до відповіді: «Nie, to jest muzeum». | Czy to jest szkoła?
+W: Представ трьох знайомих, по 3 речення про кожного. | Зразок: To jest Maksym. On jest z Ukrainy, z Charkowa. Nie jest studentem, jest kierowcą. Перевір: у кожному реченні є дієслово, національність з великої букви.
+M: Пропускати jest: «On z Polski». Правильно: On jest z Polski.
+M: Починати питання без czy і з рівною інтонацією. Czy рятує від непорозуміння.
 C: kto = хто; co = що; mężczyzna = чоловік; kobieta = жінка; nauczyciel = вчитель; lekarz = лікар; kierowca = водій; Ukrainiec = українець; Ukrainka = українка; Polak = поляк; kolega = приятель; okno = вікно
 @pl3
-G: Спрягаешь глаголы в настоящем времени и рассказываешь о своём дне.
-P: Группа -ę, -esz | pracować: pracuję, pracujesz, pracuje, pracujemy, pracujecie, pracują. Глаголы на -ować меняют -owa- на -uj-, как украинское «працювати, працюю». Так же: gotować, kupować, studiować. Ещё pić: piję; myć: myję.
-P: Группа -ę, -isz или -ysz | robić: robię, robisz, robi, robimy, robicie, robią. uczyć się: uczę się, uczysz się. mówić: mówię, mówisz.
-P: Группа -am, -asz | czytać: czytam, czytasz, czyta, czytamy, czytacie, czytają. mieszkać: mieszkam. mieć: mam, masz, ma, mamy, macie, mają. Окончание -m в «я» для украинца непривычно, повторяй вслух.
-P: Группа -em, -esz | rozumieć: rozumiem, rozumiesz, rozumie, rozumiemy, rozumiecie, rozumieją. Так же umieć. wiedzieć: wiem, wiesz, wie, wiemy, wiecie, wiedzą. jeść: jem, jesz, je, jemy, jecie, jedzą.
-P: Слово się и слова частоты | Się гуляет по предложению и не любит стоять в начале: Uczę się polskiego. Gdzie się uczysz? Частота: zawsze, często, czasami, rzadko, nigdy. С nigdy нужно второе отрицание: Nigdy nie piję kawy.
-E: Rano wstaję o szóstej i piję kawę. | Утром встаю в шесть и пью кофе. wstawać: wstaję, wstajesz.
-E: Co robisz? Czytam książkę. | Что делаешь? Читаю книгу.
-E: Nie rozumiem. Czy może pani powtórzyć? | Не понимаю. Можете повторить? Главная фраза первых месяцев.
-X: Mam na imię Iwan. Mieszkam w Lublinie i pracuję w magazynie. Wstaję o piątej, myję się i jem śniadanie. Zawsze piję czarną kawę. Pracuję od szóstej do czternastej. Po pracy gotuję obiad i trochę odpoczywam. Wieczorem uczę się polskiego. Czytam krótkie teksty i słucham radia. Nie wszystko rozumiem, ale codziennie rozumiem więcej. Rzadko oglądam telewizję. O dwudziestej drugiej idę spać. | Меня зовут Иван. Живу в Люблине и работаю на складе. Встаю в пять, моюсь и завтракаю. Всегда пью чёрный кофе. Работаю с шести до двух. После работы готовлю обед и немного отдыхаю. Вечером учу польский. Читаю короткие тексты и слушаю радио. Не всё понимаю, но каждый день понимаю больше. Редко смотрю телевизор. В десять вечера иду спать.
+G: Відмінюєш дієслова в теперішньому часі і розповідаєш про свій день.
+P: Група -ę, -esz | pracować: pracuję, pracujesz, pracuje, pracujemy, pracujecie, pracują. Дієслова на -ować міняють -owa- на -uj-, як українське «працювати, працюю». Так само: gotować, kupować, studiować. Ще pić: piję; myć: myję.
+P: Група -ę, -isz або -ysz | robić: robię, robisz, robi, robimy, robicie, robią. uczyć się: uczę się, uczysz się. mówić: mówię, mówisz.
+P: Група -am, -asz | czytać: czytam, czytasz, czyta, czytamy, czytacie, czytają. mieszkać: mieszkam. mieć: mam, masz, ma, mamy, macie, mają. Закінчення -m в «я» для українця незвичне, повторюй уголос.
+P: Група -em, -esz | rozumieć: rozumiem, rozumiesz, rozumie, rozumiemy, rozumiecie, rozumieją. Так само umieć. wiedzieć: wiem, wiesz, wie, wiemy, wiecie, wiedzą. jeść: jem, jesz, je, jemy, jecie, jedzą.
+P: Слово się і слова частоти | Się гуляє реченням і не любить стояти на початку: Uczę się polskiego. Gdzie się uczysz? Частота: zawsze, często, czasami, rzadko, nigdy. З nigdy потрібне друге заперечення: Nigdy nie piję kawy.
+E: Rano wstaję o szóstej i piję kawę. | Вранці встаю о шостій і п'ю каву. wstawać: wstaję, wstajesz.
+E: Co robisz? Czytam książkę. | Що робиш? Читаю книжку.
+E: Nie rozumiem. Czy może pani powtórzyć? | Не розумію. Можете повторити? Головна фраза перших місяців.
+X: Mam na imię Iwan. Mieszkam w Lublinie i pracuję w magazynie. Wstaję o piątej, myję się i jem śniadanie. Zawsze piję czarną kawę. Pracuję od szóstej do czternastej. Po pracy gotuję obiad i trochę odpoczywam. Wieczorem uczę się polskiego. Czytam krótkie teksty i słucham radia. Nie wszystko rozumiem, ale codziennie rozumiem więcej. Rzadko oglądam telewizję. O dwudziestej drugiej idę spać. | Мене звати Іван. Живу в Любліні і працюю на складі. Встаю о п'ятій, вмиваюся і снідаю. Завжди п'ю чорну каву. Працюю з шостої до чотирнадцятої. Після роботи готую обід і трохи відпочиваю. Увечері вчу польську. Читаю короткі тексти і слухаю радіо. Не все розумію, але щодня розумію більше. Рідко дивлюся телевізор. О двадцять другій іду спати.
 Q: Gdzie pracuje Iwan? | W magazynie w Lublinie.
 Q: O której wstaje? | O piątej.
 Q: Co robi wieczorem? | Uczy się polskiego, czyta i słucha radia.
 Q: Czy często ogląda telewizję? | Nie, rzadko.
-Y: Расскажи о своём обычном дне: 8 фраз. | Wstaję o … Potem … Pracuję od … do … Wieczorem …
-Y: Спроси друга о его дне: 4 вопроса. | O której wstajesz? Co jesz na śniadanie? Gdzie pracujesz? Co robisz wieczorem?
-Y: Что ты делаешь всегда, часто, редко, никогда? | Zawsze … Często … Rzadko … Nigdy nie …
+Y: Розкажи про свій звичайний день: 8 фраз. | Wstaję o … Potem … Pracuję od … do … Wieczorem …
+Y: Спитай друга про його день: 4 питання. | O której wstajesz? Co jesz na śniadanie? Gdzie pracujesz? Co robisz wieczorem?
+Y: Що ти робиш завжди, часто, рідко, ніколи? | Zawsze … Często … Rzadko … Nigdy nie …
 T: Ja ___ (mieszkać) w Polsce. | mieszkam.
 T: Oni ___ (pracować) w sklepie. | pracują.
 T: Co ty ___ (robić)? | robisz.
@@ -90,32 +90,32 @@ T: Ona ___ (jeść) śniadanie o ósmej. | je.
 T: Wy ___ (mówić) po angielsku? | mówicie.
 T: Oni nie ___ (wiedzieć). | wiedzą.
 T: Ja ___ (kupować) chleb codziennie. | kupuję.
-S: Переведи: «Я никогда не пью чай». | Nigdy nie piję herbaty.
-S: Переведи: «Где ты учишь польский?» | Gdzie uczysz się polskiego?
-S: Исправь: «Ja czytaję książkę». | Czytam książkę.
-S: Проспрягай gotować во всех лицах. | gotuję, gotujesz, gotuje, gotujemy, gotujecie, gotują.
-W: Мой обычный день, 8 предложений. | План: утро, работа или учёба, обед, вечер, сон. Возьми 8 разных глаголов, 2 слова частоты и время: o szóstej, od … do … . Начни с Zwykle wstaję o …
-M: Переносить украинское «я читаю»: czytaję. Верно czytam.
-M: Ставить Się в начало фразы. Верно: Uczę się.
+S: Переклади: «Я ніколи не п'ю чай». | Nigdy nie piję herbaty.
+S: Переклади: «Де ти вчиш польську?» | Gdzie uczysz się polskiego?
+S: Виправ: «Ja czytaję książkę». | Czytam książkę.
+S: Провідміняй gotować у всіх особах. | gotuję, gotujesz, gotuje, gotujemy, gotujecie, gotują.
+W: Мій звичайний день, 8 речень. | План: ранок, робота або навчання, обід, вечір, сон. Візьми 8 різних дієслів, 2 слова частоти і час: o szóstej, od … do … . Почни з Zwykle wstaję o …
+M: Переносити українське «я читаю»: czytaję. Правильно czytam.
+M: Ставити Się на початок фрази. Правильно: Uczę się.
 C: wstawać = вставати; pracować = працювати; mieszkać = жити, мешкати; jeść = їсти; pić = пити; rozumieć = розуміти; wiedzieć = знати; śniadanie = сніданок; codziennie = щодня; rzadko = рідко; odpoczywać = відпочивати; zwykle = зазвичай
 @pl4
-G: Говоришь, кем ты работаешь и чем интересуешься, через творительный падеж.
-P: Зачем нужен narzędnik | Ответ на kim? czym? После być, когда называешь профессию, роль, национальность: Jestem studentem. Украинцу логика знакома: «працюю вчителем». Но после to jest остаётся именительный: To jest student.
-P: Окончания единственного числа | Мужской и средний: -em: studentem, oknem. После k, g: -iem: Polakiem, kolegiem нельзя, потому что kolega меняется как женский: kolegą. Женский на -a: -ą: studentką, kawą. Женский на согласную тоже -ą: nocą.
-P: Множественное число | Для всех родов -ami: studentami, kobietami, oknami. Исключения: ludźmi, dziećmi, pieniędzmi, braćmi.
-P: Прилагательное | Мужской и средний -ym, -im: dobrym lekarzem, wysokim mężczyzną. Женский -ą: dobrą lekarką. Множественное -ymi, -imi: dobrymi kolegami.
-P: После предлогов и глаголов | z (вместе с): z mlekiem, z siostrą. Ещё nad, pod, przed, za, między, когда говорим «где». Глаголы: interesować się czymś, zajmować się czymś. Транспорт: jadę autobusem, tramwajem, но иду pieszo.
-E: Jestem inżynierem, a moja żona jest pielęgniarką. | Я инженер, а моя жена медсестра.
-E: Interesuję się historią i sportem. | Интересуюсь историей и спортом.
-E: Poproszę kawę z mlekiem i bez cukru. | Кофе с молоком и без сахара, пожалуйста.
-X: Mój sąsiad Paweł jest kierowcą autobusu, ale w weekendy jest fotografem. Interesuje się przyrodą, a szczególnie ptakami. W sobotę rano jedzie rowerem nad jezioro z dużym aparatem i termosem z herbatą. Czasami jadę z nim. Ja nie jestem dobrym fotografem, ale lubię spacery. Paweł rozmawia ze mną o ptakach, a ja uczę go ukraińskich słów. Jego żona Beata jest nauczycielką muzyki. Mówi, że mieszka z mężem i z tysiącem zdjęć. | Мой сосед Павел водитель автобуса, но по выходным он фотограф. Интересуется природой, а особенно птицами. В субботу утром едет на велосипеде к озеру с большим фотоаппаратом и термосом с чаем. Иногда я еду с ним. Я не очень хороший фотограф, но люблю прогулки. Павел говорит со мной о птицах, а я учу его украинским словам. Его жена Беата учительница музыки. Говорит, что живёт с мужем и с тысячей фотографий.
+G: Кажеш, ким ти працюєш і чим цікавишся, через орудний відмінок.
+P: Навіщо потрібен narzędnik | Відповідь на kim? czym? Після być, коли називаєш професію, роль, національність: Jestem studentem. Українцю логіка знайома: «працюю вчителем». Але після to jest залишається називний: To jest student.
+P: Закінчення однини | Чоловічий і середній: -em: studentem, oknem. Після k, g: -iem: Polakiem. Форми kolegiem не існує, бо kolega змінюється як жіночий: kolegą. Жіночий на -a: -ą: studentką, kawą. Жіночий на приголосну теж -ą: nocą.
+P: Множина | Для всіх родів -ami: studentami, kobietami, oknami. Винятки: ludźmi, dziećmi, pieniędzmi, braćmi.
+P: Прикметник | Чоловічий і середній -ym, -im: dobrym lekarzem, wysokim mężczyzną. Жіночий -ą: dobrą lekarką. Множина -ymi, -imi: dobrymi kolegami.
+P: Після прийменників і дієслів | z (разом з): z mlekiem, z siostrą. Ще nad, pod, przed, za, między, коли кажемо «де». Дієслова: interesować się czymś, zajmować się czymś. Транспорт: jadę autobusem, tramwajem, але йду pieszo.
+E: Jestem inżynierem, a moja żona jest pielęgniarką. | Я інженер, а моя дружина медсестра.
+E: Interesuję się historią i sportem. | Цікавлюся історією і спортом.
+E: Poproszę kawę z mlekiem i bez cukru. | Каву з молоком і без цукру, будь ласка.
+X: Mój sąsiad Paweł jest kierowcą autobusu, ale w weekendy jest fotografem. Interesuje się przyrodą, a szczególnie ptakami. W sobotę rano jedzie rowerem nad jezioro z dużym aparatem i termosem z herbatą. Czasami jadę z nim. Ja nie jestem dobrym fotografem, ale lubię spacery. Paweł rozmawia ze mną o ptakach, a ja uczę go ukraińskich słów. Jego żona Beata jest nauczycielką muzyki. Mówi, że mieszka z mężem i z tysiącem zdjęć. | Мій сусід Павел водій автобуса, але на вихідних він фотограф. Цікавиться природою, а особливо птахами. У суботу вранці їде велосипедом до озера з великим фотоапаратом і термосом із чаєм. Іноді я їду з ним. Я не дуже добрий фотограф, але люблю прогулянки. Павел розмовляє зі мною про птахів, а я вчу його українських слів. Його дружина Беата вчителька музики. Каже, що живе з чоловіком і з тисячею фотографій.
 Q: Kim jest Paweł? | Kierowcą autobusu, a w weekendy fotografem.
 Q: Czym się interesuje? | Przyrodą, szczególnie ptakami.
 Q: Czym jedzie nad jezioro? | Rowerem.
 Q: Kim jest Beata? | Nauczycielką muzyki.
-Y: Кто ты по профессии и чем увлекаешься? | Jestem … Zajmuję się … Interesuję się … W wolnym czasie …
-Y: Спроси знакомого о работе и хобби. | Kim jesteś z zawodu? Czym się interesujesz? Z kim …?
-Y: Закажи напитки для троих, у каждого с чем-то своим. | Poproszę herbatę z cytryną, kawę z …, wodę …
+Y: Хто ти за професією і чим захоплюєшся? | Jestem … Zajmuję się … Interesuję się … W wolnym czasie …
+Y: Спитай знайомого про роботу і хобі. | Kim jesteś z zawodu? Czym się interesujesz? Z kim …?
+Y: Замов напої для трьох, у кожного з чимось своїм. | Poproszę herbatę z cytryną, kawę z …, wodę …
 T: Jestem ___ (student). | studentem.
 T: Ona jest ___ (lekarka). | lekarką.
 T: Mój brat jest ___ (Polak). | Polakiem.
@@ -124,32 +124,32 @@ T: Interesujemy się ___ (muzyka). | muzyką.
 T: Mieszkam z ___ (dobra koleżanka). | dobrą koleżanką.
 T: Rozmawiam z ___ (sąsiedzi). | sąsiadami.
 T: Poproszę bułkę z ___ (ser). | serem.
-S: Верно или нет: «To jest lekarzem». | Нет. To jest lekarz, но On jest lekarzem.
-S: Переведи: «Мой отец хороший повар». | Mój ojciec jest dobrym kucharzem.
-S: Переведи: «Стол стоит перед окном». | Stół stoi przed oknem.
-S: Ответь полной фразой: Czym jedziesz do pracy? | Jadę do pracy tramwajem / rowerem / samochodem.
-W: Кто я и чем увлекаюсь, 8 предложений. | План: профессия и национальность (Jestem …), с кем живёшь (z …), два увлечения (Interesuję się …), на чём ездишь. Проверь: все слова после jestem и z имеют окончание -em или -ą.
-M: Говорить Jestem student. Нужен творительный: studentem.
-M: Ставить z перед транспортом: jadę z autobusem. Верно: jadę autobusem.
+S: Правильно чи ні: «To jest lekarzem». | Ні. To jest lekarz, але On jest lekarzem.
+S: Переклади: «Мій батько добрий кухар». | Mój ojciec jest dobrym kucharzem.
+S: Переклади: «Стіл стоїть перед вікном». | Stół stoi przed oknem.
+S: Дай відповідь повною фразою: Czym jedziesz do pracy? | Jadę do pracy tramwajem / rowerem / samochodem.
+W: Хто я і чим захоплююся, 8 речень. | План: професія і національність (Jestem …), з ким живеш (z …), два захоплення (Interesuję się …), чим їздиш. Перевір: усі слова після jestem і z мають закінчення -em або -ą.
+M: Казати Jestem student. Потрібен орудний: studentem.
+M: Ставити z перед транспортом: jadę z autobusem. Правильно: jadę autobusem.
 C: zawód = професія; kucharz = кухар; pielęgniarka = медсестра; sąsiad = сусід; żona = дружина; mąż = чоловік (подружжя); rower = велосипед; samochód = автомобіль; mleko = молоко; cukier = цукор; interesować się = цікавитися; wolny czas = вільний час
 @pl5
-G: Покупаешь в магазине и говоришь, что имеешь, любишь и видишь.
-P: Когда нужен biernik | Прямой объект, kogo? co?: после mieć, lubić, kupować, czytać, widzieć, znać, jeść, pić, prosić o. Mam brata. Lubię kawę.
-P: Женский и средний род | Женский на -a: -ę: kawa: kawę, woda: wodę. Прилагательное -ą: czarną kawę. Женский на согласную не меняется: sól, noc. Средний не меняется: mam mleko.
-P: Мужской род: живое и неживое | Неживое как в именительном: mam telefon, kupuję chleb. Живое получает -a: mam brata, psa, znam studenta. Прилагательное: dobry telefon, но dobrego brata. Так же, как в украинском: «бачу стіл», «бачу брата».
+G: Купуєш у магазині і кажеш, що маєш, любиш і бачиш.
+P: Коли потрібен biernik | Прямий об'єкт, kogo? co?: після mieć, lubić, kupować, czytać, widzieć, znać, jeść, pić, prosić o. Mam brata. Lubię kawę.
+P: Жіночий і середній рід | Жіночий на -a: -ę: kawa: kawę, woda: wodę. Прикметник -ą: czarną kawę. Жіночий на приголосну не змінюється: sól, noc. Середній не змінюється: mam mleko.
+P: Чоловічий рід: живе і неживе | Неживе як у називному: mam telefon, kupuję chleb. Живе отримує -a: mam brata, psa, znam studenta. Прикметник: dobry telefon, але dobrego brata. Так само, як в українській: «бачу стіл», «бачу брата».
 P: Числа | 1-10: jeden, dwa, trzy, cztery, pięć, sześć, siedem, osiem, dziewięć, dziesięć. 11-19: jedenaście, dwanaście, trzynaście … на -naście. 20, 30, 40: dwadzieścia, trzydzieści, czterdzieści. 50-90: -dziesiąt. 100: sto, 200: dwieście, 500: pięćset, 1000: tysiąc.
-P: Деньги | 1 złoty. 2, 3, 4 и 22, 23, 24: złote. 5-21 и остальные: złotych. Так же grosz, grosze, groszy. 12,50 zł: dwanaście złotych pięćdziesiąt groszy.
-E: Poproszę chleb, wodę i pół kilo sera. | Хлеб, воду и полкило сыра, пожалуйста. Poproszę это самый полезный глагол в магазине.
-E: Ile kosztuje ta kurtka? Dwieście czterdzieści złotych. | Сколько стоит эта куртка? 240 злотых.
-E: Mam psa i kota. | У меня собака и кот. Оба живые, поэтому -a.
-X: Dzień dobry! Dzień dobry, co podać? Poproszę ciemny chleb i cztery bułki. Coś jeszcze? Tak, poproszę żółty ser, wodę i czekoladę. Jaką wodę? Niegazowaną. Czy są świeże pomidory? Tak, są bardzo dobre, z Polski. Kilo kosztuje dwanaście złotych. Poproszę kilo. To wszystko? Tak, dziękuję. Razem czterdzieści siedem złotych. Płaci pan kartą czy gotówką? Kartą. Dziękuję, paragon i miłego dnia! Nawzajem! | Добрый день! Добрый день, что подать? Тёмный хлеб и четыре булочки, пожалуйста. Что-нибудь ещё? Да, жёлтый сыр, воду и шоколад. Какую воду? Негазированную. Есть свежие помидоры? Да, очень хорошие, из Польши. Кило стоит двенадцать злотых. Кило, пожалуйста. Это всё? Да, спасибо. Всего сорок семь злотых. Платите картой или наличными? Картой. Спасибо, чек и хорошего дня! Взаимно!
+P: Гроші | 1 złoty. 2, 3, 4 і 22, 23, 24: złote. 5-21 та решта: złotych. Так само grosz, grosze, groszy. 12,50 zł: dwanaście złotych pięćdziesiąt groszy.
+E: Poproszę chleb, wodę i pół kilo sera. | Хліб, воду і пів кілограма сиру, будь ласка. Poproszę це найкорисніше дієслово в магазині.
+E: Ile kosztuje ta kurtka? Dwieście czterdzieści złotych. | Скільки коштує ця куртка? 240 злотих.
+E: Mam psa i kota. | У мене собака і кіт. Обидва живі, тому -a.
+X: Dzień dobry! Dzień dobry, co podać? Poproszę ciemny chleb i cztery bułki. Coś jeszcze? Tak, poproszę żółty ser, wodę i czekoladę. Jaką wodę? Niegazowaną. Czy są świeże pomidory? Tak, są bardzo dobre, z Polski. Kilo kosztuje dwanaście złotych. Poproszę kilo. To wszystko? Tak, dziękuję. Razem czterdzieści siedem złotych. Płaci pan kartą czy gotówką? Kartą. Dziękuję, paragon i miłego dnia! Nawzajem! | Добрий день! Добрий день, що подати? Темний хліб і чотири булочки, будь ласка. Щось іще? Так, жовтий сир, воду і шоколад. Яку воду? Негазовану. Є свіжі помідори? Так, дуже добрі, з Польщі. Кілограм коштує дванадцять злотих. Кілограм, будь ласка. Це все? Так, дякую. Разом сорок сім злотих. Платите карткою чи готівкою? Карткою. Дякую, чек, і гарного дня! Навзаєм!
 Q: Jaki chleb kupuje klient? | Ciemny.
 Q: Jaką wodę wybiera? | Niegazowaną.
 Q: Ile kosztuje kilo pomidorów? | Dwanaście złotych.
 Q: Jak płaci klient? | Kartą.
-Y: Разыграй покупку пяти продуктов. | Poproszę … Ile kosztuje …? To wszystko. Zapłacę kartą.
-Y: Что ты любишь и чего не любишь есть? | Lubię … Bardzo lubię … Nie lubię … (после отрицания другой падеж, он в следующей теме)
-Y: Что у тебя есть: семья, животные, техника? | Mam brata … Mam psa … Mam nowy …
+Y: Розіграй купівлю п'яти продуктів. | Poproszę … Ile kosztuje …? To wszystko. Zapłacę kartą.
+Y: Що ти любиш і чого не любиш їсти? | Lubię … Bardzo lubię … Nie lubię … (після заперечення інший відмінок, він у наступній темі)
+Y: Що в тебе є: родина, тварини, техніка? | Mam brata … Mam psa … Mam nowy …
 T: Lubię ___ (herbata). | herbatę.
 T: Mam ___ (brat) i ___ (siostra). | brata, siostrę.
 T: Kupuję ___ (nowy telefon). | nowy telefon.
@@ -158,32 +158,32 @@ T: Znam ___ (ten student). | tego studenta.
 T: Напиши словами: 16, 48, 350. | szesnaście, czterdzieści osiem, trzysta pięćdziesiąt.
 T: 3 ___, 7 ___, 24 ___ (złoty). | złote, złotych, złote.
 T: Widzę ___ (morze). | morze.
-S: Переведи: «Чёрный кофе и булочку с сыром, пожалуйста». | Poproszę czarną kawę i bułkę z serem.
-S: Переведи: «Сколько стоит этот хлеб?» | Ile kosztuje ten chleb?
-S: Исправь: «Mam pies i kot». | Mam psa i kota.
-S: Скажи цену: 19,99 zł и 132 zł. | dziewiętnaście złotych dziewięćdziesiąt dziewięć groszy; sto trzydzieści dwa złote.
-W: Список из 10 покупок и диалог в магазине на 10 реплик. | Начни список с Kupuję: kawę, chleb, … Диалог: приветствие, просьба, цена, уточнение (Jaki? Jaką?), оплата, прощание. Подчеркни все -ę.
-M: Оставлять женский род без изменений: Lubię kawa.
-M: Говорить 5 złote. С пяти до двадцати одного: złotych.
+S: Переклади: «Чорну каву і булочку з сиром, будь ласка». | Poproszę czarną kawę i bułkę z serem.
+S: Переклади: «Скільки коштує цей хліб?» | Ile kosztuje ten chleb?
+S: Виправ: «Mam pies i kot». | Mam psa i kota.
+S: Скажи ціну: 19,99 zł і 132 zł. | dziewiętnaście złotych dziewięćdziesiąt dziewięć groszy; sto trzydzieści dwa złote.
+W: Список із 10 покупок і діалог у магазині на 10 реплік. | Почни список з Kupuję: kawę, chleb, … Діалог: привітання, прохання, ціна, уточнення (Jaki? Jaką?), оплата, прощання. Підкресли всі -ę.
+M: Залишати жіночий рід без змін: Lubię kawa.
+M: Казати 5 złote. Від п'яти до двадцяти одного: złotych.
 C: chleb = хліб; bułka = булочка; ser = сир; woda = вода; świeży = свіжий; ile kosztuje = скільки коштує; płacić = платити; gotówka = готівка; paragon = чек; tysiąc = тисяча; lubić = любити, подобатися; wszystko = усе
 @pl6
-G: Отказываешься, говоришь «нет чего-то» и заказываешь еду в кафе.
-P: Когда нужен dopełniacz | Отрицание прямого объекта: Mam czas, но Nie mam czasu. Отсутствие: Nie ma chleba. Количество: kilo ziemniaków, dużo pracy. Принадлежность: dom brata. Предлоги: do, z (из), od, bez, dla, u, obok, koło.
-P: Женский род | На -a: -y: kawa: kawy, woda: wody. После k, g и мягких: -i: matka: matki, pani: pani. Прилагательное: -ej: czarnej kawy.
-P: Средний и мужской одушевлённый | -a: mleko: mleka, brat: brata, student: studenta. Прилагательное: -ego: dobrego brata.
-P: Мужской неодушевлённый | -u или -a. Обычно -u у абстрактных, веществ, многих заимствованных: czasu, cukru, soku, telefonu, domu. -a у многих предметов, частей тела, месяцев: noża, zęba, stycznia, chleba, sera. Правила нет, поэтому учи слово сразу в форме nie ma ….
-P: Jest и nie ma | Есть: jest, są. Нет: nie ma для любого числа: Nie ma mleka. Nie ma Anny. Это отдельная конструкция, не путай с «он не имеет»: On nie ma czasu, форма та же.
-E: Nie jem mięsa i nie piję kawy. | Не ем мяса и не пью кофе.
-E: Poproszę rachunek. Czy można zapłacić kartą? | Счёт, пожалуйста. Можно картой?
-E: To jest prezent dla siostry od brata. | Подарок для сестры от брата.
-X: Dzień dobry, czy jest wolny stolik dla dwóch osób? Tak, proszę bardzo, obok okna. Oto karta. Dziękuję. Czy jest zupa pomidorowa? Niestety, dzisiaj nie ma pomidorowej, jest żurek. Nie jem mięsa. Czy jest coś bez mięsa? Tak, pierogi z serem albo sałatka. To poproszę pierogi i sok. Nie ma soku pomarańczowego, jest jabłkowy. Dobrze, może być. A dla mnie żurek i woda bez gazu. Coś na deser? Dziękuję, nie mam już miejsca! Poproszę rachunek. | Добрый день, есть свободный столик на двоих? Да, пожалуйста, у окна. Вот меню. Спасибо. Есть томатный суп? К сожалению, сегодня нет томатного, есть журек. Я не ем мяса. Есть что-нибудь без мяса? Да, вареники с творогом или салат. Тогда вареники и сок. Апельсинового сока нет, есть яблочный. Хорошо, подойдёт. А мне журек и воду без газа. Что-нибудь на десерт? Спасибо, уже нет места! Счёт, пожалуйста.
+G: Відмовляєшся, кажеш «немає чогось» і замовляєш їжу в кафе.
+P: Коли потрібен dopełniacz | Заперечення прямого об'єкта: Mam czas, але Nie mam czasu. Відсутність: Nie ma chleba. Кількість: kilo ziemniaków, dużo pracy. Належність: dom brata. Прийменники: do, z (з), od, bez, dla, u, obok, koło.
+P: Жіночий рід | На -a: -y: kawa: kawy, woda: wody. Після k, g і м'яких: -i: matka: matki, pani: pani. Прикметник: -ej: czarnej kawy.
+P: Середній і чоловічий живий | -a: mleko: mleka, brat: brata, student: studenta. Прикметник: -ego: dobrego brata.
+P: Чоловічий неживий | -u або -a. Зазвичай -u в абстрактних, речовин, багатьох запозичених: czasu, cukru, soku, telefonu, domu. -a в багатьох предметів, частин тіла, місяців: noża, zęba, stycznia, chleba, sera. Правила немає, тому вчи слово одразу у формі nie ma ….
+P: Jest і nie ma | Є: jest, są. Немає: nie ma для будь-якого числа: Nie ma mleka. Nie ma Anny. Це окрема конструкція, не плутай із «він не має»: On nie ma czasu, форма та сама.
+E: Nie jem mięsa i nie piję kawy. | Не їм м'яса і не п'ю кави.
+E: Poproszę rachunek. Czy można zapłacić kartą? | Рахунок, будь ласка. Можна карткою?
+E: To jest prezent dla siostry od brata. | Подарунок для сестри від брата.
+X: Dzień dobry, czy jest wolny stolik dla dwóch osób? Tak, proszę bardzo, obok okna. Oto karta. Dziękuję. Czy jest zupa pomidorowa? Niestety, dzisiaj nie ma pomidorowej, jest żurek. Nie jem mięsa. Czy jest coś bez mięsa? Tak, pierogi z serem albo sałatka. To poproszę pierogi i sok. Nie ma soku pomarańczowego, jest jabłkowy. Dobrze, może być. A dla mnie żurek i woda bez gazu. Coś na deser? Dziękuję, nie mam już miejsca! Poproszę rachunek. | Добрий день, є вільний столик на двох? Так, прошу, біля вікна. Ось меню. Дякую. Є томатний суп? На жаль, сьогодні томатного немає, є журек. Я не їм м'яса. Є щось без м'яса? Так, вареники з сиром або салат. Тоді вареники і сік. Апельсинового соку немає, є яблучний. Добре, підійде. А мені журек і воду без газу. Щось на десерт? Дякую, вже немає місця! Рахунок, будь ласка.
 Q: Gdzie jest stolik? | Obok okna.
 Q: Czego dzisiaj nie ma? | Zupy pomidorowej i soku pomarańczowego.
 Q: Co jest bez mięsa? | Pierogi z serem i sałatka.
 Q: Dlaczego nie zamawiają deseru? | Nie mają już miejsca.
-Y: Закажи обед из трёх блюд и попроси счёт. | Poproszę … Dla mnie … bez … Poproszę rachunek.
-Y: Скажи, чего ты не ешь и чего у тебя нет дома. | Nie jem … Nie piję … W domu nie ma …
-Y: Официант: того, что ты хочешь, нет. Найди замену. | Szkoda. A czy jest …? To poproszę …
+Y: Замов обід із трьох страв і попроси рахунок. | Poproszę … Dla mnie … bez … Poproszę rachunek.
+Y: Скажи, чого ти не їси і чого в тебе немає вдома. | Nie jem … Nie piję … W domu nie ma …
+Y: Офіціант: того, що ти хочеш, немає. Знайди заміну. | Szkoda. A czy jest …? To poproszę …
 T: Nie mam ___ (czas). | czasu.
 T: Nie lubię ___ (kawa). | kawy.
 T: W lodówce nie ma ___ (mleko). | mleka.
@@ -192,66 +192,66 @@ T: To jest samochód ___ (mój brat). | mojego brata.
 T: Herbata bez ___ (cukier). | cukru.
 T: Nie znam ___ (ten student). | tego studenta.
 T: Poproszę szklankę ___ (woda). | wody.
-S: Скажи отрицательно: Mam siostrę. Lubię ser. Czytam gazetę. | Nie mam siostry. Nie lubię sera. Nie czytam gazety.
-S: Переведи: «Сегодня Анны нет на работе». | Dzisiaj nie ma Anny w pracy.
-S: Переведи: «Я еду из Киева в Варшаву». | Jadę z Kijowa do Warszawy.
-S: Исправь: «Nie mam kawę». | Nie mam kawy.
-W: Диалог с официантом, 12 реплик. | План: свободный столик, меню, вопрос о блюде, его нет (nie ma + родительный), замена, напиток bez …, счёт. Проверь все формы после nie ma, bez, dla.
-M: Оставлять винительный после отрицания: nie mam siostrę. После nie прямой объект в родительном.
-M: Говорить nie jest chleb. Отсутствие это nie ma chleba.
+S: Скажи із запереченням: Mam siostrę. Lubię ser. Czytam gazetę. | Nie mam siostry. Nie lubię sera. Nie czytam gazety.
+S: Переклади: «Сьогодні Анни немає на роботі». | Dzisiaj nie ma Anny w pracy.
+S: Переклади: «Я їду з Києва до Варшави». | Jadę z Kijowa do Warszawy.
+S: Виправ: «Nie mam kawę». | Nie mam kawy.
+W: Діалог з офіціантом, 12 реплік. | План: вільний столик, меню, питання про страву, її немає (nie ma + родовий), заміна, напій bez …, рахунок. Перевір усі форми після nie ma, bez, dla.
+M: Залишати знахідний після заперечення: nie mam siostrę. Після nie прямий об'єкт у родовому.
+M: Казати nie jest chleb. Відсутність це nie ma chleba.
 C: rachunek = рахунок; stolik = столик; zupa = суп; mięso = м'ясо; sok = сік; bez = без; dla = для; obok = поруч; niestety = на жаль; zamawiać = замовляти; smacznego = смачного; lodówka = холодильник
 @pl7
-G: Описываешь людей: чьи они, как выглядят и какой у них характер.
-P: Прилагательное | Мужской -y, после k, g: -i: młody, wysoki. Женский -a: młoda, wysoka. Средний -e, после k, g: -ie: młode, wysokie. Вопросы: jaki? jaka? jakie? Обычно стоит перед существительным: dobry film.
-P: Если это вид или категория | Прилагательное идёт после: język polski, kuchnia włoska, dworzec centralny. Перед существительным оно описывает качество: ładny język.
-P: Притяжательные | mój, moja, moje; twój, twoja, twoje; nasz, nasza, nasze; wasz, wasza, wasze. Jego (его), jej (её), ich (их) не меняются: jej brat, jej siostra. К незнакомому: pana samochód, pani dom.
-P: Множественное число: две группы | Если среди людей есть хоть один мужчина: moi, młodzi, wysocy: moi bracia. Всё остальное: moje, młode, wysokie: moje siostry, moje książki. Подробно позже, пока выучи семью.
-P: Семья и описание | rodzice: родители; rodzeństwo: братья и сёстры вместе. On ma niebieskie oczy i krótkie włosy: у него голубые глаза и короткие волосы. Ma trzydzieści lat: ему 30 лет, дословно «имеет».
-E: To jest moja starsza siostra. Ma dwadzieścia osiem lat. | Это моя старшая сестра. Ей 28 лет.
-E: Mój dziadek jest wysoki i bardzo spokojny. | Мой дедушка высокий и очень спокойный.
-E: Znam jej brata. Lubię twoją mamę. | Знаю её брата. Мне нравится твоя мама. Twoją: винительный женского.
-X: Mam małą rodzinę. Moja mama ma na imię Halyna i ma pięćdziesiąt dwa lata. Jest niska, ma ciemne włosy i zielone oczy. Jest wesoła i bardzo pracowita. Mój tata jest wysoki i spokojny. Mało mówi, ale ma dobre serce. Mam też młodszego brata. Jego imię to Taras. Ma siedemnaście lat, jest zdolny, ale trochę leniwy. Nasza babcia mieszka z nami. Jej pokój jest najcieplejszy w domu, a jej pierogi są najlepsze na świecie. Mamy też starego kota. On jest w naszej rodzinie najważniejszy. | У меня маленькая семья. Маму зовут Галина, ей 52 года. Она невысокая, у неё тёмные волосы и зелёные глаза. Весёлая и очень трудолюбивая. Папа высокий и спокойный. Мало говорит, но у него доброе сердце. Ещё у меня младший брат. Его имя Тарас. Ему 17 лет, он способный, но немного ленивый. Наша бабушка живёт с нами. Её комната самая тёплая в доме, а её вареники лучшие в мире. Ещё у нас старый кот. Он в нашей семье самый главный.
+G: Описуєш людей: чиї вони, як виглядають і який у них характер.
+P: Прикметник | Чоловічий -y, після k, g: -i: młody, wysoki. Жіночий -a: młoda, wysoka. Середній -e, після k, g: -ie: młode, wysokie. Питання: jaki? jaka? jakie? Зазвичай стоїть перед іменником: dobry film.
+P: Якщо це вид або категорія | Прикметник іде після: język polski, kuchnia włoska, dworzec centralny. Перед іменником він описує якість: ładny język.
+P: Присвійні | mój, moja, moje; twój, twoja, twoje; nasz, nasza, nasze; wasz, wasza, wasze. Jego (його), jej (її), ich (їхній) не змінюються: jej brat, jej siostra. До незнайомого: pana samochód, pani dom.
+P: Множина: дві групи | Якщо серед людей є хоч один чоловік: moi, młodzi, wysocy: moi bracia. Усе інше: moje, młode, wysokie: moje siostry, moje książki. Докладно пізніше, поки вивчи родину.
+P: Родина і опис | rodzice: батьки; rodzeństwo: брати і сестри разом. On ma niebieskie oczy i krótkie włosy: у нього блакитні очі і коротке волосся. Ma trzydzieści lat: йому 30 років, дослівно «має».
+E: To jest moja starsza siostra. Ma dwadzieścia osiem lat. | Це моя старша сестра. Їй 28 років.
+E: Mój dziadek jest wysoki i bardzo spokojny. | Мій дідусь високий і дуже спокійний.
+E: Znam jej brata. Lubię twoją mamę. | Знаю її брата. Мені подобається твоя мама. Twoją: знахідний жіночого.
+X: Mam małą rodzinę. Moja mama ma na imię Halyna i ma pięćdziesiąt dwa lata. Jest niska, ma ciemne włosy i zielone oczy. Jest wesoła i bardzo pracowita. Mój tata jest wysoki i spokojny. Mało mówi, ale ma dobre serce. Mam też młodszego brata. Jego imię to Taras. Ma siedemnaście lat, jest zdolny, ale trochę leniwy. Nasza babcia mieszka z nami. Jej pokój jest najcieplejszy w domu, a jej pierogi są najlepsze na świecie. Mamy też starego kota. On jest w naszej rodzinie najważniejszy. | У мене маленька родина. Маму звати Галина, їй 52 роки. Вона невисока, у неї темне волосся і зелені очі. Весела і дуже працьовита. Тато високий і спокійний. Мало говорить, але має добре серце. Ще в мене є молодший брат. Його ім'я Тарас. Йому 17 років, він здібний, але трохи лінивий. Наша бабуся живе з нами. Її кімната найтепліша в домі, а її вареники найкращі у світі. Ще в нас є старий кіт. Він у нашій родині найголовніший.
 Q: Jaka jest mama? | Niska, wesoła i pracowita.
 Q: Ile lat ma Taras i jaki jest? | Ma siedemnaście lat, jest zdolny, ale trochę leniwy.
 Q: Kto mieszka z rodziną? | Babcia i kot.
 Q: Co mówi autor o pierogach? | Że są najlepsze na świecie.
-Y: Опиши одного члена семьи: внешность, характер, возраст. | To jest … Ma … lat. Jest … Ma … włosy i … oczy.
-Y: Опиши друга так, чтобы его узнали в толпе. | Jest wysoki / niski, nosi …, ma …
-Y: Какой ты по характеру? | Jestem raczej … Czasami jestem … Moja rodzina mówi, że …
+Y: Опиши одного члена родини: зовнішність, характер, вік. | To jest … Ma … lat. Jest … Ma … włosy i … oczy.
+Y: Опиши друга так, щоб його впізнали в натовпі. | Jest wysoki / niski, nosi …, ma …
+Y: Який ти за характером? | Jestem raczej … Czasami jestem … Moja rodzina mówi, że …
 T: ___ (mój) siostra jest lekarką. | Moja.
 T: To jest ___ (nowy) mieszkanie. | nowe.
 T: Czy to jest ___ (twój) telefon? | twój.
-T: Скажи «её муж» и «его жена». | jej mąż, jego żona.
+T: Скажи «її чоловік» і «його дружина». | jej mąż, jego żona.
 T: Ona ma ___ (długi) włosy. | długie.
-T: Ile masz lat? Ответь: 25. | Mam dwadzieścia pięć lat.
-T: Противоположное: wysoki, młody, wesoły, pracowity. | niski, stary, smutny, leniwy.
+T: Ile masz lat? Дай відповідь: 25. | Mam dwadzieścia pięć lat.
+T: Протилежне: wysoki, młody, wesoły, pracowity. | niski, stary, smutny, leniwy.
 T: Uczę się języka ___ (polski). | polskiego.
-S: Переведи: «У моего брата голубые глаза». | Mój brat ma niebieskie oczy.
-S: Переведи: «Наши родители живут в Одессе». | Nasi rodzice mieszkają w Odessie.
-S: Исправь: «Mi jest 30 lat». | Mam 30 lat.
-S: Почему język polski, но ładny język? | Первое категория языка, второе оценка.
-W: Опиши свою семью, 10 предложений. | План: сколько человек, каждый: имя, возраст (ma … lat), внешность, характер, одна привычка. Проверь окончания прилагательных по роду.
-M: Говорить o возрасте без mieć. Только Mam … lat.
-M: Менять jego и jej. Они неизменны.
+S: Переклади: «У мого брата блакитні очі». | Mój brat ma niebieskie oczy.
+S: Переклади: «Наші батьки живуть в Одесі». | Nasi rodzice mieszkają w Odessie.
+S: Виправ: «Mi jest 30 lat». | Mam 30 lat.
+S: Чому język polski, але ładny język? | Перше категорія мови, друге оцінка.
+W: Опиши свою родину, 10 речень. | План: скільки людей, кожен: ім'я, вік (ma … lat), зовнішність, характер, одна звичка. Перевір закінчення прикметників за родом.
+M: Говорити про вік без mieć. Лише Mam … lat.
+M: Змінювати jego і jej. Вони незмінні.
 C: rodzice = батьки; rodzeństwo = брати й сестри; starszy = старший; młodszy = молодший; włosy = волосся; oczy = очі; wysoki = високий; niski = низький; wesoły = веселий; pracowity = працьовитий; leniwy = ледачий; zdolny = здібний
 @pl8
-G: Говоришь, где что находится, и объясняешь дорогу.
-P: Когда нужен miejscownik | Только после предлогов: w (в), na (на), o (о), po (по, после), przy (при, возле). Отвечает на gdzie? и o czym?: w domu, na ulicy, o filmie, po pracy.
-P: Окончание -e со смягчением | Большинство слов: -e и смена согласной: miasto: w mieście, Warszawa: w Warszawie, szkoła: w szkole, sklep: w sklepie, lato: w lecie. t: ci, d: dzi, ł: l, r: rz, k: c, g: dz: Polska: w Polsce, droga: na drodze.
-P: Окончания -u и -i | -u у мужского и среднего после k, g, ch и мягких: w parku, w banku, na lotnisku, w hotelu, в исключениях: w domu, w kinie нет, там -e. -i, -y у женского после мягких: na stacji, w kuchni, na ulicy.
-P: W или na | Na: открытые места, события, учреждения: na ulicy, na poczcie, na lotnisku, na dworcu, na uniwersytecie, na Ukrainie или w Ukrainie. W: внутри: w sklepie, w biurze. «Куда» это другое: do sklepu, na pocztę.
-P: Дорога | Proszę iść prosto: идите прямо. skręcić w lewo, w prawo: повернуть. przejść przez ulicę: перейти улицу. na rogu: на углу. naprzeciwko + родительный: напротив. Jak dojść do …? пешком, Jak dojechać do …? транспортом.
-E: Przepraszam, gdzie jest najbliższa apteka? | Извините, где ближайшая аптека?
-E: Proszę iść prosto, a potem skręcić w lewo. Apteka jest obok banku. | Идите прямо, потом налево. Аптека рядом с банком.
-E: Mieszkam w Polsce, w małym mieście. Myślę o domu. | Живу в Польше, в маленьком городе. Думаю о доме.
-X: Przepraszam pana, jak dojść do muzeum? To nie jest daleko. Jest pani na ulicy Długiej. Proszę iść prosto do parku. W parku jest pomnik, przy pomniku proszę skręcić w prawo. Potem trzeba przejść przez most. Muzeum jest zaraz za mostem, naprzeciwko poczty. Czy to daleko? Piechotą jakieś piętnaście minut. Można też jechać tramwajem numer pięć. Przystanek jest na rogu, przy aptece. Trzeba wysiąść na trzecim przystanku. Dziękuję bardzo! Nie ma za co. A w poniedziałek muzeum jest zamknięte. Ojej, przecież dzisiaj jest poniedziałek! | Извините, как пройти к музею? Это недалеко. Вы на улице Длугой. Идите прямо до парка. В парке памятник, у памятника поверните направо. Потом надо перейти через мост. Музей сразу за мостом, напротив почты. Это далеко? Пешком минут пятнадцать. Можно ехать трамваем номер пять. Остановка на углу, у аптеки. Выйти надо на третьей остановке. Большое спасибо! Не за что. А в понедельник музей закрыт. Ой, так сегодня же понедельник!
+G: Кажеш, де що розташовано, і пояснюєш дорогу.
+P: Коли потрібен miejscownik | Лише після прийменників: w (в), na (на), o (про), po (по, після), przy (при, біля). Відповідає на gdzie? і o czym?: w domu, na ulicy, o filmie, po pracy.
+P: Закінчення -e з пом'якшенням | Більшість слів: -e і зміна приголосної: miasto: w mieście, Warszawa: w Warszawie, szkoła: w szkole, sklep: w sklepie, lato: w lecie. t: ci, d: dzi, ł: l, r: rz, k: c, g: dz: Polska: w Polsce, droga: na drodze.
+P: Закінчення -u і -i | -u в чоловічого і середнього після k, g, ch і м'яких: w parku, w banku, na lotnisku, w hotelu, а також у винятку w domu. Але w kinie: там -e. -i, -y в жіночого після м'яких: na stacji, w kuchni, na ulicy.
+P: W чи na | Na: відкриті місця, події, установи: na ulicy, na poczcie, na lotnisku, na dworcu, na uniwersytecie. Про Україну кажуть w Ukrainie, у старіших текстах na Ukrainie. W: усередині: w sklepie, w biurze. «Куди» це інше: do sklepu, na pocztę.
+P: Дорога | Proszę iść prosto: ідіть прямо. skręcić w lewo, w prawo: повернути. przejść przez ulicę: перейти вулицю. na rogu: на розі. naprzeciwko + родовий: навпроти. Jak dojść do …? пішки, Jak dojechać do …? транспортом.
+E: Przepraszam, gdzie jest najbliższa apteka? | Вибачте, де найближча аптека?
+E: Proszę iść prosto, a potem skręcić w lewo. Apteka jest obok banku. | Ідіть прямо, потім ліворуч. Аптека поруч із банком.
+E: Mieszkam w Polsce, w małym mieście. Myślę o domu. | Живу в Польщі, у маленькому місті. Думаю про дім.
+X: Przepraszam pana, jak dojść do muzeum? To nie jest daleko. Jest pani na ulicy Długiej. Proszę iść prosto do parku. W parku jest pomnik, przy pomniku proszę skręcić w prawo. Potem trzeba przejść przez most. Muzeum jest zaraz za mostem, naprzeciwko poczty. Czy to daleko? Piechotą jakieś piętnaście minut. Można też jechać tramwajem numer pięć. Przystanek jest na rogu, przy aptece. Trzeba wysiąść na trzecim przystanku. Dziękuję bardzo! Nie ma za co. A w poniedziałek muzeum jest zamknięte. Ojej, przecież dzisiaj jest poniedziałek! | Вибачте, як пройти до музею? Це недалеко. Ви на вулиці Длугій. Ідіть прямо до парку. У парку пам'ятник, біля пам'ятника поверніть праворуч. Потім треба перейти через міст. Музей одразу за мостом, навпроти пошти. Це далеко? Пішки хвилин п'ятнадцять. Можна їхати трамваєм номер п'ять. Зупинка на розі, біля аптеки. Вийти треба на третій зупинці. Дуже дякую! Нема за що. А в понеділок музей зачинено. Ой, так сьогодні ж понеділок!
 Q: Gdzie trzeba skręcić w prawo? | Przy pomniku w parku.
 Q: Co jest naprzeciwko muzeum? | Poczta.
 Q: Ile trwa droga piechotą? | Około piętnastu minut.
 Q: Jaki jest problem? | Jest poniedziałek i muzeum jest zamknięte.
-Y: Объясни дорогу от дома до магазина. | Proszę iść … skręcić … przejść przez … Sklep jest …
-Y: Спроси дорогу к вокзалу и уточни два момента. | Przepraszam, jak dojść do …? Czy to daleko? Który tramwaj …?
-Y: Где находятся вещи в твоей комнате? | Komputer jest na … Lampa stoi przy … Książki są w …
+Y: Поясни дорогу від дому до магазину. | Proszę iść … skręcić … przejść przez … Sklep jest …
+Y: Спитай дорогу до вокзалу і уточни дві речі. | Przepraszam, jak dojść do …? Czy to daleko? Który tramwaj …?
+Y: Де розташовані речі у твоїй кімнаті? | Komputer jest na … Lampa stoi przy … Książki są w …
 T: Mieszkam w ___ (Warszawa). | Warszawie.
 T: Pracuję w ___ (bank). | banku.
 T: Dzieci są w ___ (szkoła). | szkole.
@@ -259,203 +259,203 @@ T: Czekam na ___ (przystanek). | przystanku.
 T: Rozmawiamy o ___ (praca). | pracy.
 T: Książka jest na ___ (stół). | stole.
 T: Studiuję w ___ (Polska). | Polsce.
-T: W или na: Jestem ___ poczcie, potem będę ___ sklepie. | na, w.
-S: Где и куда: «Я в магазине» и «Я иду в магазин». | Jestem w sklepie. Idę do sklepu.
-S: Переведи: «Банк находится напротив школы». | Bank znajduje się naprzeciwko szkoły.
-S: Переведи: «После работы я в парке». | Po pracy jestem w parku.
-S: Исправь: «Mieszkam w Kraków». | Mieszkam w Krakowie.
-W: Как дойти от дома до работы, 8 предложений. | План: где дом (Mieszkam na ulicy …), 4-5 шагов (Najpierw … Potem … Na końcu …), ориентиры (obok, naprzeciwko, przy), сколько времени занимает.
-M: Смешивать «где» и «куда»: idę w sklepie. Куда это do sklepu.
-M: Забывать чередование: w Warszawe, w miaste. Верно w Warszawie, w mieście.
+T: W чи na: Jestem ___ poczcie, potem będę ___ sklepie. | na, w.
+S: Де і куди: «Я в магазині» і «Я йду в магазин». | Jestem w sklepie. Idę do sklepu.
+S: Переклади: «Банк розташований навпроти школи». | Bank znajduje się naprzeciwko szkoły.
+S: Переклади: «Після роботи я в парку». | Po pracy jestem w parku.
+S: Виправ: «Mieszkam w Kraków». | Mieszkam w Krakowie.
+W: Як дійти від дому до роботи, 8 речень. | План: де дім (Mieszkam na ulicy …), 4-5 кроків (Najpierw … Potem … Na końcu …), орієнтири (obok, naprzeciwko, przy), скільки часу це займає.
+M: Змішувати «де» і «куди»: idę w sklepie. Куди це do sklepu.
+M: Забувати чергування: w Warszawe, w miaste. Правильно w Warszawie, w mieście.
 C: prosto = прямо; w lewo = ліворуч; w prawo = праворуч; przystanek = зупинка; ulica = вулиця; dworzec = вокзал; poczta = пошта; naprzeciwko = навпроти; róg = ріг; daleko = далеко; most = міст; zamknięty = зачинений
 @pl9
-G: Называешь время, назначаешь встречу и говоришь, что можешь, хочешь и должен.
-P: Который час | Która jest godzina? Час это порядковое числительное женского рода: pierwsza, druga, trzecia, czwarta, piąta, szósta, siódma, ósma, dziewiąta, dziesiąta, jedenasta, dwunasta. В расписании: osiemnasta trzydzieści.
-P: Во сколько | O + предложный: o piątej, o ósmej. От и до: od ósmej do szesnastej. Разговорно: wpół do szóstej это 5.30 (половина к шести, как в украинском «пів на шосту»). Dziesięć po piątej: 5.10. Za dziesięć piąta: 4.50.
-P: Дни недели | poniedziałek, wtorek, środa, czwartek, piątek, sobota, niedziela. Когда: w + винительный: w poniedziałek, w środę, w sobotę, we wtorek. Каждый: co wtorek или we wtorki.
-P: Móc, chcieć, musieć | móc: mogę, możesz, może, możemy, możecie, mogą. chcieć: chcę, chcesz, chce, chcemy, chcecie, chcą. musieć: muszę, musisz, musi, musimy, musicie, muszą. После них инфинитив: Muszę iść.
-P: Безличные слова | można: можно, nie można: нельзя, trzeba: надо, warto: стоит. Без лица, для всех: Tu nie można palić. Вежливая просьба: Czy mógłby pan …? женщине: Czy mogłaby pani …?
-E: Czy możesz w piątek o siedemnastej? Niestety nie mogę, pracuję do osiemnastej. | Можешь в пятницу в пять? К сожалению, нет, работаю до шести.
-E: Spotkajmy się o wpół do ósmej przed kinem. | Встретимся в 7.30 перед кинотеатром.
-E: Chciałbym umówić się na wizytę. | Я хотел бы записаться на приём. Женщина скажет: Chciałabym.
-X: Halo? Cześć, Marta, tu Oleh. Cześć! Co słychać? Dobrze. Słuchaj, chcesz iść w sobotę do kina? Chętnie, ale w sobotę muszę pracować do piętnastej. To może wieczorem? Film jest o osiemnastej i o dwudziestej piętnaście. O osiemnastej mogę. Gdzie się spotkamy? Przed kinem, za piętnaście szósta? Świetnie. A możemy potem zjeść pizzę? Jasne. Muszę tylko wrócić przed jedenastą, bo w niedzielę rano mam pociąg. Nie ma problemu. To do soboty! Na razie! | Алло? Привет, Марта, это Олег. Привет! Как дела? Хорошо. Слушай, хочешь в субботу в кино? С удовольствием, но в субботу надо работать до трёх. Тогда, может, вечером? Фильм в шесть и в 20.15. В шесть могу. Где встретимся? Перед кино, без пятнадцати шесть? Отлично. А потом можем съесть пиццу? Конечно. Мне только надо вернуться до одиннадцати, потому что в воскресенье утром поезд. Без проблем. Тогда до субботы! Пока!
+G: Називаєш час, призначаєш зустріч і кажеш, що можеш, хочеш і мусиш.
+P: Котра година | Która jest godzina? Година це порядковий числівник жіночого роду: pierwsza, druga, trzecia, czwarta, piąta, szósta, siódma, ósma, dziewiąta, dziesiąta, jedenasta, dwunasta. У розкладі: osiemnasta trzydzieści.
+P: О котрій | O + місцевий: o piątej, o ósmej. Від і до: od ósmej do szesnastej. Розмовно: wpół do szóstej це 5.30 (як в українській «пів на шосту»). Dziesięć po piątej: 5.10. Za dziesięć piąta: 4.50.
+P: Дні тижня | poniedziałek, wtorek, środa, czwartek, piątek, sobota, niedziela. Коли: w + знахідний: w poniedziałek, w środę, w sobotę, we wtorek. Щоразу: co wtorek або we wtorki.
+P: Móc, chcieć, musieć | móc: mogę, możesz, może, możemy, możecie, mogą. chcieć: chcę, chcesz, chce, chcemy, chcecie, chcą. musieć: muszę, musisz, musi, musimy, musicie, muszą. Після них інфінітив: Muszę iść.
+P: Безособові слова | można: можна, nie można: не можна, trzeba: треба, warto: варто. Без особи, для всіх: Tu nie można palić. Ввічливе прохання: Czy mógłby pan …? до жінки: Czy mogłaby pani …?
+E: Czy możesz w piątek o siedemnastej? Niestety nie mogę, pracuję do osiemnastej. | Можеш у п'ятницю о сімнадцятій? На жаль, ні, працюю до вісімнадцятої.
+E: Spotkajmy się o wpół do ósmej przed kinem. | Зустріньмося о 7.30 перед кінотеатром.
+E: Chciałbym umówić się na wizytę. | Я хотів би записатися на прийом. Жінка скаже: Chciałabym.
+X: Halo? Cześć, Marta, tu Oleh. Cześć! Co słychać? Dobrze. Słuchaj, chcesz iść w sobotę do kina? Chętnie, ale w sobotę muszę pracować do piętnastej. To może wieczorem? Film jest o osiemnastej i o dwudziestej piętnaście. O osiemnastej mogę. Gdzie się spotkamy? Przed kinem, za piętnaście szósta? Świetnie. A możemy potem zjeść pizzę? Jasne. Muszę tylko wrócić przed jedenastą, bo w niedzielę rano mam pociąg. Nie ma problemu. To do soboty! Na razie! | Алло? Привіт, Марто, це Олег. Привіт! Як справи? Добре. Слухай, хочеш у суботу в кіно? Залюбки, але в суботу мушу працювати до п'ятнадцятої. То, може, увечері? Фільм о вісімнадцятій і о 20.15. О вісімнадцятій можу. Де зустрінемося? Перед кінотеатром, за п'ятнадцять шоста? Чудово. А потім можемо з'їсти піцу? Звісно. Мені лише треба повернутися до одинадцятої, бо в неділю вранці маю потяг. Без проблем. Тоді до суботи! Бувай!
 Q: Do której Marta pracuje w sobotę? | Do piętnastej.
 Q: O której się spotykają? | Za piętnaście szósta (17.45).
 Q: Co chcą robić po filmie? | Zjeść pizzę.
 Q: Dlaczego jedna osoba musi wrócić przed jedenastą? | W niedzielę rano ma pociąg.
-Y: Позвони другу и договорись о встрече. | Halo, tu … Masz czas w …? Mogę o … Gdzie się spotkamy?
-Y: Что ты должен, хочешь и можешь сделать на этой неделе? | W poniedziałek muszę … W środę chcę … W weekend mogę …
-Y: Запишись к врачу по телефону. | Dzień dobry, chciałbym umówić się … Czy jest termin we …?
-T: Скажи: 7.00, 8.30 (разговорно), 4.50 (разговорно). | siódma; wpół do dziewiątej; za dziesięć piąta.
-T: Lekcja jest ___ (во вторник) ___ (в 10). | we wtorek o dziesiątej.
+Y: Подзвони другу і домовся про зустріч. | Halo, tu … Masz czas w …? Mogę o … Gdzie się spotkamy?
+Y: Що ти мусиш, хочеш і можеш зробити цього тижня? | W poniedziałek muszę … W środę chcę … W weekend mogę …
+Y: Запишися до лікаря телефоном. | Dzień dobry, chciałbym umówić się … Czy jest termin we …?
+T: Скажи: 7.00, 8.30 (розмовно), 4.50 (розмовно). | siódma; wpół do dziewiątej; za dziesięć piąta.
+T: Lekcja jest ___ (у вівторок) ___ (о 10). | we wtorek o dziesiątej.
 T: Ja ___ (musieć) iść. | muszę.
 T: Oni nie ___ (móc) dzisiaj. | mogą.
 T: Czy ty ___ (chcieć) kawę? | chcesz.
 T: Pracuję od ___ (8) do ___ (16). | ósmej, szesnastej.
-T: Скажи «Здесь нельзя парковаться». | Tu nie można parkować.
-T: Какой день после środa и перед niedziela? | czwartek; sobota.
-S: Переведи: «В среду я не могу, я должен работать». | W środę nie mogę, muszę pracować.
-S: Переведи: «Во сколько отходит поезд?» | O której odjeżdża pociąg?
-S: Попроси вежливо женщину повторить. | Czy mogłaby pani powtórzyć?
-S: Исправь: «Musze że iść», «Chcę idę». | Muszę iść. Chcę iść.
-W: Сообщение другу с приглашением, 8 предложений. | План: привет, приглашение (Chcesz …?), день и время, место, что взять, что ты должен сделать раньше, просьба ответить (Daj znać!), прощание.
-M: Понимать wpół do szóstej как 6.30. Это 5.30.
-M: Говорить o piąta. После o нужна форма piątej.
+T: Скажи «Тут не можна паркуватися». | Tu nie można parkować.
+T: Який день після środa і перед niedziela? | czwartek; sobota.
+S: Переклади: «У середу я не можу, я мушу працювати». | W środę nie mogę, muszę pracować.
+S: Переклади: «О котрій відходить потяг?» | O której odjeżdża pociąg?
+S: Попроси ввічливо жінку повторити. | Czy mogłaby pani powtórzyć?
+S: Виправ: «Musze że iść», «Chcę idę». | Muszę iść. Chcę iść.
+W: Повідомлення другу із запрошенням, 8 речень. | План: привіт, запрошення (Chcesz …?), день і час, місце, що взяти, що ти мусиш зробити раніше, прохання відповісти (Daj znać!), прощання.
+M: Розуміти wpół do szóstej як 6.30. Це 5.30.
+M: Казати o piąta. Після o потрібна форма piątej.
 C: godzina = година; poniedziałek = понеділок; środa = середа; czwartek = четвер; niedziela = неділя; umówić się = домовитися; spotkanie = зустріч; muszę = мушу; mogę = можу; trzeba = треба; chętnie = охоче; na razie = бувай
 @pl10
-G: Рассказываешь о вчерашнем дне в единственном числе.
-P: Как строится | Убери -ć, добавь -ł и личное окончание: robić: robiłem, robiłeś, robił. Женский: robiłam, robiłaś, robiła. Средний: robiło. Местоимение не нужно: окончание показывает и лицо, и пол. В украинском «я робив» лица не видно, поэтому следи за -em, -am.
-P: Być и mieć | byłem, byłam; byłeś, byłaś; był, była, było. miałem, miałam; miałeś, miałaś; miał, miała, miało.
-P: Глаголы на -eć | В единственном числе перед ł буква e меняется на a: chcieć: chciałem, chciałam; widzieć: widziałem; musieć: musiałem; wiedzieć: wiedziałem.
-P: Особые | iść: szedłem, szłam, szedł, szła. jeść: jadłem, jadłam. móc: mogłem, mogłam, mógł, mogła. Ударение остаётся перед окончанием: roBIłem.
-P: Слова прошлого | wczoraj: вчера, przedwczoraj: позавчера, w zeszłym tygodniu: на прошлой неделе, w zeszły piątek, dwa dni temu: два дня назад, rano, wieczorem.
-E: Wczoraj byłem w pracy, a potem oglądałem film. | Говорит мужчина. Женщина: byłam, oglądałam.
-E: Nie mogłem zadzwonić, nie miałem telefonu. | Не мог позвонить, не было телефона.
-E: Co robiłaś w sobotę? Spałam do dziesiątej. | Вопрос женщине и ответ.
-X: W zeszłą sobotę miałem wolny dzień. Rano spałem do dziewiątej, a potem piłem kawę na balkonie. Pogoda była piękna. O jedenastej poszedłem do parku i czytałem tam książkę. Nagle zobaczyłem kolegę z pracy. Biegał z psem. Chciałem powiedzieć «cześć», ale pies był szybszy: zjadł moją kanapkę! Kolega przepraszał, a ja się śmiałem. Potem kupił mi lody. Wieczorem byłem zmęczony, ale szczęśliwy. Moja siostra dzwoniła i pytała, co robiłem. Powiedziałem, że jadłem obiad z psem. | В прошлую субботу у меня был выходной. Утром спал до девяти, потом пил кофе на балконе. Погода была прекрасная. В одиннадцать пошёл в парк и читал там книгу. Вдруг увидел коллегу с работы. Он бегал с собакой. Я хотел сказать «привет», но собака была быстрее: съела мой бутерброд! Коллега извинялся, а я смеялся. Потом он купил мне мороженое. Вечером я был уставший, но счастливый. Сестра звонила и спрашивала, что я делал. Я сказал, что обедал с собакой.
+G: Розповідаєш про вчорашній день в однині.
+P: Як будується | Забери -ć, додай -ł і особове закінчення: robić: robiłem, robiłeś, robił. Жіночий: robiłam, robiłaś, robiła. Середній: robiło. Займенник не потрібен: закінчення показує і особу, і стать. В українській «я робив» особи не видно, тому стеж за -em, -am.
+P: Być і mieć | byłem, byłam; byłeś, byłaś; był, była, było. miałem, miałam; miałeś, miałaś; miał, miała, miało.
+P: Дієслова на -eć | В однині перед ł буква e змінюється на a: chcieć: chciałem, chciałam; widzieć: widziałem; musieć: musiałem; wiedzieć: wiedziałem.
+P: Особливі | iść: szedłem, szłam, szedł, szła. jeść: jadłem, jadłam. móc: mogłem, mogłam, mógł, mogła. Наголос залишається перед закінченням: roBIłem.
+P: Слова минулого | wczoraj: вчора, przedwczoraj: позавчора, w zeszłym tygodniu: минулого тижня, w zeszły piątek, dwa dni temu: два дні тому, rano, wieczorem.
+E: Wczoraj byłem w pracy, a potem oglądałem film. | Говорить чоловік. Жінка: byłam, oglądałam.
+E: Nie mogłem zadzwonić, nie miałem telefonu. | Не міг подзвонити, не було телефону.
+E: Co robiłaś w sobotę? Spałam do dziesiątej. | Питання до жінки і відповідь.
+X: W zeszłą sobotę miałem wolny dzień. Rano spałem do dziewiątej, a potem piłem kawę na balkonie. Pogoda była piękna. O jedenastej poszedłem do parku i czytałem tam książkę. Nagle zobaczyłem kolegę z pracy. Biegał z psem. Chciałem powiedzieć «cześć», ale pies był szybszy: zjadł moją kanapkę! Kolega przepraszał, a ja się śmiałem. Potem kupił mi lody. Wieczorem byłem zmęczony, ale szczęśliwy. Moja siostra dzwoniła i pytała, co robiłem. Powiedziałem, że jadłem obiad z psem. | Минулої суботи в мене був вихідний. Вранці спав до дев'ятої, а потім пив каву на балконі. Погода була чудова. Об одинадцятій пішов у парк і читав там книжку. Раптом побачив колегу з роботи. Він бігав із собакою. Я хотів сказати «привіт», але собака був швидший: з'їв мій бутерброд! Колега вибачався, а я сміявся. Потім він купив мені морозиво. Увечері я був утомлений, але щасливий. Сестра дзвонила і питала, що я робив. Я сказав, що обідав із собакою.
 Q: Do której spał autor? | Do dziewiątej.
 Q: Kogo zobaczył w parku? | Kolegę z pracy z psem.
 Q: Co zrobił pies? | Zjadł kanapkę.
 Q: Kto dzwonił wieczorem? | Siostra.
-Y: Что ты делал вчера: 8 фраз. | Wczoraj wstałem / wstałam o … Potem … Wieczorem …
-Y: Спроси подругу о прошлых выходных. | Co robiłaś …? Gdzie byłaś? Z kim …? Podobało ci się?
-Y: Расскажи о смешном случае. | Kiedyś … Nagle … Na szczęście …
-T: Мужчина: Wczoraj ___ (być) w kinie. | byłem.
-T: Женщина: ___ (czytać) książkę. | Czytałam.
+Y: Що ти робив учора: 8 фраз. | Wczoraj wstałem / wstałam o … Potem … Wieczorem …
+Y: Спитай подругу про минулі вихідні. | Co robiłaś …? Gdzie byłaś? Z kim …? Podobało ci się?
+Y: Розкажи про смішний випадок. | Kiedyś … Nagle … Na szczęście …
+T: Чоловік: Wczoraj ___ (być) w kinie. | byłem.
+T: Жінка: ___ (czytać) książkę. | Czytałam.
 T: Ona ___ (mieć) dużo pracy. | miała.
-T: Он: ___ (iść) do domu. Она: ___ (iść) do domu. | szedł; szła.
-T: Женщина: Nie ___ (móc) spać. | mogłam.
+T: Він: ___ (iść) do domu. Вона: ___ (iść) do domu. | szedł; szła.
+T: Жінка: Nie ___ (móc) spać. | mogłam.
 T: Dziecko ___ (jeść) zupę. | jadło.
-T: Вопрос мужчине: Co ___ (robić) wczoraj? | robiłeś.
-T: Женщина: ___ (chcieć) kupić chleb. | Chciałam.
-S: Поставь в прошедшее от своего лица: Pracuję i uczę się. | Pracowałem i uczyłem się. / Pracowałam i uczyłam się.
-S: Переведи: «Два дня назад я был у врача». | Dwa dni temu byłem u lekarza. (женщина: byłam)
-S: Исправь: «Ja robił obiad». | Robiłem obiad. / Robiłam obiad.
-S: Переведи: «Мама не знала, где я был». | Mama nie wiedziała, gdzie byłem.
-W: Что я делал вчера, 8 предложений. | План: утро, день, вечер, один неожиданный момент, настроение. Пиши только в своём роде: -łem или -łam. Возьми 8 разных глаголов и слова rano, potem, nagle, wieczorem.
-M: Говорить ja był, ja robiła. Окончание лица обязательно: byłem, robiłam.
-M: Говорить szedłam. Женская форма szłam.
+T: Питання до чоловіка: Co ___ (robić) wczoraj? | robiłeś.
+T: Жінка: ___ (chcieć) kupić chleb. | Chciałam.
+S: Постав у минулий час від себе: Pracuję i uczę się. | Pracowałem i uczyłem się. / Pracowałam i uczyłam się.
+S: Переклади: «Два дні тому я був у лікаря». | Dwa dni temu byłem u lekarza. (жінка: byłam)
+S: Виправ: «Ja robił obiad». | Robiłem obiad. / Robiłam obiad.
+S: Переклади: «Мама не знала, де я був». | Mama nie wiedziała, gdzie byłem.
+W: Що я робив учора, 8 речень. | План: ранок, день, вечір, один несподіваний момент, настрій. Пиши лише у своєму роді: -łem або -łam. Візьми 8 різних дієслів і слова rano, potem, nagle, wieczorem.
+M: Казати ja był, ja robiła. Закінчення особи обов'язкове: byłem, robiłam.
+M: Казати szedłam. Жіноча форма szłam.
 C: wczoraj = вчора; przedwczoraj = позавчора; w zeszłym tygodniu = минулого тижня; dwa dni temu = два дні тому; nagle = раптом; zmęczony = втомлений; pogoda = погода; spać = спати; śmiać się = сміятися; dzwonić = телефонувати; kanapka = бутерброд; szczęśliwy = щасливий
 @pl11
-G: Рассказываешь о поездке компании и не путаешь byli и były.
-P: Две формы «они» | Лично-мужская: если в группе есть хотя бы один мужчина: oni byli, robili. Нелично-мужская: женщины, дети, животные, вещи: one były, robiły. В украинском «вони були» одно на всех, поэтому сначала спроси себя: кто в группе?
-P: Все лица | С мужчиной: byliśmy, byliście, byli. Без мужчин: byłyśmy, byłyście, były. Robić: robiliśmy, robiłyśmy; robili, robiły.
-P: Глаголы на -eć | Перед -li остаётся e: chcieć: chcieli, но chciały. widzieć: widzieli, widziały. mieć: mieli, miały. musieć: musieli, musiały.
-P: Особые | iść: szliśmy, szłyśmy; szli, szły. jeść: jedliśmy, jadłyśmy; jedli, jadły. móc: mogli, mogły.
-P: Ударение и слова пути | По норме ударение на третьем слоге с конца: roBIliśmy. Полезно: pociągiem, samolotem, w góry (куда), w górach (где), nad morze (куда), nad morzem (где), wynająć mieszkanie: снять жильё.
-E: Anna i Marek byli w górach. Anna i Ewa były nad morzem. | В первой паре есть мужчина, во второй нет.
-E: Dzieci spały, a rodzice rozmawiali. | Dzieci это «не мужчины», rodzice это лично-мужская группа.
-E: Chcieliśmy zwiedzić zamek, ale był zamknięty. | Хотели осмотреть замок, но он был закрыт.
-X: W maju byliśmy w Gdańsku: ja, moja siostra i nasz kuzyn Denys. Jechaliśmy pociągiem prawie trzy godziny. Wynajęliśmy małe mieszkanie obok starego miasta. Pierwszego dnia zwiedzaliśmy muzeum, a potem jedliśmy ryby w porcie. Drugiego dnia padał deszcz. Dziewczyny z sąsiedniego pokoju grały na gitarze i śpiewały, a my piliśmy herbatę i słuchaliśmy. Trzeciego dnia wreszcie świeciło słońce. Poszliśmy na plażę, ale woda była bardzo zimna. Denys i siostra weszli do wody, a ja pilnowałem rzeczy. Tak przynajmniej mówiłem. | В мае мы были в Гданьске: я, моя сестра и наш двоюродный брат Денис. Ехали поездом почти три часа. Сняли маленькую квартиру у старого города. В первый день осматривали музей, потом ели рыбу в порту. На второй день шёл дождь. Девушки из соседней комнаты играли на гитаре и пели, а мы пили чай и слушали. На третий день наконец светило солнце. Пошли на пляж, но вода была очень холодной. Денис и сестра вошли в воду, а я сторожил вещи. По крайней мере, я так говорил.
+G: Розповідаєш про поїздку компанії і не плутаєш byli та były.
+P: Дві форми «вони» | Чоловічо-особова: якщо в групі є хоча б один чоловік: oni byli, robili. Нечоловічо-особова: жінки, діти, тварини, речі: one były, robiły. В українській «вони були» одне на всіх, тому спочатку спитай себе: хто в групі?
+P: Усі особи | З чоловіком: byliśmy, byliście, byli. Без чоловіків: byłyśmy, byłyście, były. Robić: robiliśmy, robiłyśmy; robili, robiły.
+P: Дієслова на -eć | Перед -li залишається e: chcieć: chcieli, але chciały. widzieć: widzieli, widziały. mieć: mieli, miały. musieć: musieli, musiały.
+P: Особливі | iść: szliśmy, szłyśmy; szli, szły. jeść: jedliśmy, jadłyśmy; jedli, jadły. móc: mogli, mogły.
+P: Наголос і слова подорожі | За нормою наголос на третьому складі з кінця: roBIliśmy. Корисно: pociągiem, samolotem, w góry (куди), w górach (де), nad morze (куди), nad morzem (де), wynająć mieszkanie: винайняти житло.
+E: Anna i Marek byli w górach. Anna i Ewa były nad morzem. | У першій парі є чоловік, у другій немає.
+E: Dzieci spały, a rodzice rozmawiali. | Dzieci це «не чоловіки», rodzice це чоловічо-особова група.
+E: Chcieliśmy zwiedzić zamek, ale był zamknięty. | Хотіли оглянути замок, але він був зачинений.
+X: W maju byliśmy w Gdańsku: ja, moja siostra i nasz kuzyn Denys. Jechaliśmy pociągiem prawie trzy godziny. Wynajęliśmy małe mieszkanie obok starego miasta. Pierwszego dnia zwiedzaliśmy muzeum, a potem jedliśmy ryby w porcie. Drugiego dnia padał deszcz. Dziewczyny z sąsiedniego pokoju grały na gitarze i śpiewały, a my piliśmy herbatę i słuchaliśmy. Trzeciego dnia wreszcie świeciło słońce. Poszliśmy na plażę, ale woda była bardzo zimna. Denys i siostra weszli do wody, a ja pilnowałem rzeczy. Tak przynajmniej mówiłem. | У травні ми були в Гданську: я, моя сестра і наш двоюрідний брат Денис. Їхали потягом майже три години. Винайняли маленьку квартиру біля старого міста. Першого дня оглядали музей, а потім їли рибу в порту. Другого дня йшов дощ. Дівчата із сусідньої кімнати грали на гітарі і співали, а ми пили чай і слухали. Третього дня нарешті світило сонце. Пішли на пляж, але вода була дуже холодна. Денис і сестра зайшли у воду, а я стеріг речі. Принаймні так я казав.
 Q: Czym jechali do Gdańska? | Pociągiem.
 Q: Co robili pierwszego dnia? | Zwiedzali muzeum i jedli ryby.
 Q: Dlaczego jest «dziewczyny grały», a nie «grali»? | W grupie nie ma mężczyzny.
 Q: Kto nie wszedł do wody? | Autor, pilnował rzeczy.
-Y: Расскажи о поездке: куда, с кем, что делали. | Byliśmy w … Jechaliśmy … Zwiedzaliśmy … Najbardziej podobało mi się …
-Y: Расспроси друзей об отпуске. | Gdzie byliście? Co jedliście? Jaka była pogoda?
-Y: Что пошло не так в поездке? | Niestety … Musieliśmy … Na szczęście …
+Y: Розкажи про поїздку: куди, з ким, що робили. | Byliśmy w … Jechaliśmy … Zwiedzaliśmy … Najbardziej podobało mi się …
+Y: Розпитай друзів про відпустку. | Gdzie byliście? Co jedliście? Jaka była pogoda?
+Y: Що пішло не так у поїздці? | Niestety … Musieliśmy … Na szczęście …
 T: Koledzy ___ (być) w domu. | byli.
 T: Koleżanki ___ (być) w domu. | były.
-T: My (мужчины) ___ (robić) obiad. | robiliśmy.
-T: My (женщины) ___ (czytać). | czytałyśmy.
+T: My (чоловіки) ___ (robić) obiad. | robiliśmy.
+T: My (жінки) ___ (czytać). | czytałyśmy.
 T: Dzieci ___ (jeść) lody. | jadły.
 T: Rodzice ___ (chcieć) spać. | chcieli.
 T: Psy ___ (biegać) w parku. | biegały.
-T: Co wy ___ (robić) wczoraj? (смешанная группа) | robiliście.
-S: Поставь во множественное: Student czytał. Studentka czytała. | Studenci czytali. Studentki czytały.
-S: Переведи: «Мы с женой ездили на море». | Byliśmy z żoną nad morzem.
-S: Исправь: «Dziewczyny byli zmęczone». | Dziewczyny były zmęczone.
-S: Переведи: «Они не могли найти гостиницу» (мужчины). | Nie mogli znaleźć hotelu.
-W: Рассказ о поездке, 10 предложений. | План: когда, куда, с кем; транспорт; жильё; день первый; день второй; проблема; что понравилось. Подчеркни каждый глагол и проверь, есть ли в группе мужчина.
-M: Говорить o dzieciach byli. Dzieci były.
-M: Писать chciali. Верно chcieli, но chciały.
+T: Co wy ___ (robić) wczoraj? (змішана група) | robiliście.
+S: Постав у множину: Student czytał. Studentka czytała. | Studenci czytali. Studentki czytały.
+S: Переклади: «Ми з дружиною їздили на море». | Byliśmy z żoną nad morzem.
+S: Виправ: «Dziewczyny byli zmęczone». | Dziewczyny były zmęczone.
+S: Переклади: «Вони не могли знайти готель» (чоловіки). | Nie mogli znaleźć hotelu.
+W: Розповідь про поїздку, 10 речень. | План: коли, куди, з ким; транспорт; житло; день перший; день другий; проблема; що сподобалося. Підкресли кожне дієслово і перевір, чи є в групі чоловік.
+M: Казати про dzieci byli. Dzieci były.
+M: Писати chciali. Правильно chcieli, але chciały.
 C: podróż = подорож; pociąg = потяг; samolot = літак; zwiedzać = оглядати, відвідувати; morze = море; góry = гори; wynająć = винайняти; deszcz = дощ; słońce = сонце; wakacje = канікули, відпустка; bagaż = багаж; zamek = замок
 @pl12
-G: Выбираешь между robić и zrobić.
-P: Идея вида | Несовершенный (niedokonany): процесс, повторение, факт занятия: robiłem obiad godzinę. Совершенный (dokonany): один раз и есть результат: zrobiłem obiad. Система та же, что в украинском «робити, зробити», тебе нужно выучить только пары.
-P: Как образуются пары | Приставка: robić, zrobić; pisać, napisać; czytać, przeczytać; gotować, ugotować; pić, wypić; jeść, zjeść. Суффикс: kupować, kupić; dawać, dać; otwierać, otworzyć; zamykać, zamknąć; sprzątać, sprzątnąć или posprzątać.
-P: Разные корни | mówić, powiedzieć: говорить, сказать. brać, wziąć: брать, взять. widzieć, zobaczyć. kłaść, położyć: класть, положить. oglądać, obejrzeć.
-P: Какое время возможно | Несовершенный: настоящее, прошлое, будущее. Совершенный: прошлое и будущее, настоящего нет: zrobię значит «сделаю».
-P: Подсказки | Несовершенный: codziennie, często, zawsze, długo, godzinę, и после zaczynać, kończyć, lubić. Совершенный: już, nagle, w końcu, w godzinę (за час), jeszcze nie часто с прошедшим.
-E: Pisałem list dwie godziny, ale go nie napisałem. | Писал два часа, но не написал.
-E: Codziennie kupuję chleb. Dzisiaj kupiłem dwa. | Привычка и один результат.
-E: Wzięłam parasol i wyszłam. | Взяла зонт и вышла. wziąć: wziąłem, wzięłam.
-X: Przez cały tydzień sprzątałam mieszkanie, bo w sobotę przyjeżdżali rodzice. W poniedziałek myłam okna. Umyłam tylko dwa, potem zadzwoniła Kasia i rozmawiałyśmy godzinę. We wtorek prałam i prasowałam. W środę zrobiłam duże zakupy, ale zapomniałam o mleku. W czwartek gotowałam barszcz. Nigdy wcześniej go nie gotowałam, więc czytałam przepis trzy razy. W końcu ugotowałam i spróbowałam: był dobry! W piątek posprzątałam łazienkę i wyrzuciłam śmieci. W sobotę rano wszystko było gotowe. O dziesiątej mama napisała: «Kochanie, pomyliliśmy datę. Będziemy za tydzień». | Всю неделю я убирала квартиру, потому что в субботу приезжали родители. В понедельник мыла окна. Помыла только два, потом позвонила Кася, и мы говорили час. Во вторник стирала и гладила. В среду сделала большие покупки, но забыла о молоке. В четверг варила борщ. Никогда раньше его не варила, поэтому читала рецепт три раза. Наконец сварила и попробовала: вкусно! В пятницу убрала ванную и выбросила мусор. В субботу утром всё было готово. В десять мама написала: «Дорогая, мы перепутали дату. Будем через неделю».
+G: Вибираєш між robić і zrobić.
+P: Ідея виду | Недоконаний (niedokonany): процес, повторення, факт заняття: robiłem obiad godzinę. Доконаний (dokonany): один раз і є результат: zrobiłem obiad. Система та сама, що в українській «робити, зробити», тобі треба вивчити лише пари.
+P: Як утворюються пари | Префікс: robić, zrobić; pisać, napisać; czytać, przeczytać; gotować, ugotować; pić, wypić; jeść, zjeść. Суфікс: kupować, kupić; dawać, dać; otwierać, otworzyć; zamykać, zamknąć; sprzątać, sprzątnąć або posprzątać.
+P: Різні корені | mówić, powiedzieć: говорити, сказати. brać, wziąć: брати, взяти. widzieć, zobaczyć. kłaść, położyć: класти, покласти. oglądać, obejrzeć.
+P: Який час можливий | Недоконаний: теперішній, минулий, майбутній. Доконаний: минулий і майбутній, теперішнього немає: zrobię означає «зроблю».
+P: Підказки | Недоконаний: codziennie, często, zawsze, długo, godzinę, і після zaczynać, kończyć, lubić. Доконаний: już, nagle, w końcu, w godzinę (за годину), jeszcze nie часто з минулим.
+E: Pisałem list dwie godziny, ale go nie napisałem. | Писав дві години, але не написав.
+E: Codziennie kupuję chleb. Dzisiaj kupiłem dwa. | Звичка і один результат.
+E: Wzięłam parasol i wyszłam. | Взяла парасольку і вийшла. wziąć: wziąłem, wzięłam.
+X: Przez cały tydzień sprzątałam mieszkanie, bo w sobotę przyjeżdżali rodzice. W poniedziałek myłam okna. Umyłam tylko dwa, potem zadzwoniła Kasia i rozmawiałyśmy godzinę. We wtorek prałam i prasowałam. W środę zrobiłam duże zakupy, ale zapomniałam o mleku. W czwartek gotowałam barszcz. Nigdy wcześniej go nie gotowałam, więc czytałam przepis trzy razy. W końcu ugotowałam i spróbowałam: był dobry! W piątek posprzątałam łazienkę i wyrzuciłam śmieci. W sobotę rano wszystko było gotowe. O dziesiątej mama napisała: «Kochanie, pomyliliśmy datę. Będziemy za tydzień». | Увесь тиждень я прибирала квартиру, бо в суботу приїжджали батьки. У понеділок мила вікна. Помила лише два, потім подзвонила Кася, і ми розмовляли годину. У вівторок прала і прасувала. У середу зробила великі покупки, але забула про молоко. У четвер варила борщ. Ніколи раніше його не варила, тому читала рецепт три рази. Нарешті зварила і скуштувала: смачний! У п'ятницю прибрала ванну і викинула сміття. У суботу вранці все було готове. О десятій мама написала: «Люба, ми переплутали дату. Будемо за тиждень».
 Q: Ile okien umyła w poniedziałek? | Dwa.
 Q: O czym zapomniała? | O mleku.
 Q: Dlaczego czytała przepis trzy razy? | Nigdy wcześniej nie gotowała barszczu.
 Q: Kiedy przyjadą rodzice? | Za tydzień.
-Y: Что ты делал и что сделал за неделю? | W poniedziałek sprzątałem … i posprzątałem … Nie zdążyłem …
-Y: Договорись с соседом о домашних делах. | Czy już wyrzuciłeś …? Jeszcze nie. Zrobię to …
-Y: Расскажи, как готовил новое блюдо. | Najpierw … Potem … W końcu …
-T: Подбери пару: robić, pisać, czytać, kupować. | zrobić, napisać, przeczytać, kupić.
-T: Подбери пару: mówić, brać, widzieć. | powiedzieć, wziąć, zobaczyć.
+Y: Що ти робив і що зробив за тиждень? | W poniedziałek sprzątałem … i posprzątałem … Nie zdążyłem …
+Y: Домовся із сусідом про хатні справи. | Czy już wyrzuciłeś …? Jeszcze nie. Zrobię to …
+Y: Розкажи, як готував нову страву. | Najpierw … Potem … W końcu …
+T: Добери пару: robić, pisać, czytać, kupować. | zrobić, napisać, przeczytać, kupić.
+T: Добери пару: mówić, brać, widzieć. | powiedzieć, wziąć, zobaczyć.
 T: Wczoraj cały dzień ___ (czytałem / przeczytałem). | czytałem.
 T: Już ___ (piłem / wypiłem) kawę, możemy iść. | wypiłem.
 T: Zawsze ___ (zamykam / zamknę) drzwi. | zamykam.
 T: Nagle ktoś ___ (otwierał / otworzył) okno. | otworzył.
 T: Lubię ___ (gotować / ugotować). | gotować.
-T: Można ли сказать «Teraz zrobię» в смысле «сейчас делаю»? | Нет. Zrobię это будущее. Нужно: Teraz robię.
-S: Переведи: «Я писал письмо и наконец написал». | Pisałem list i w końcu go napisałem.
-S: Переведи: «Она сказала, что купила билеты». | Powiedziała, że kupiła bilety.
-S: Исправь: «Zacząłem napisać raport». | Zacząłem pisać raport.
-S: Объясни разницу: uczyłem się i nauczyłem się. | Учил (процесс) и выучил (результат).
-W: Что я делал и что сделал за неделю, 10 предложений. | План: на каждый день одна пара: процесс и результат: Czytałem książkę, przeczytałem 40 stron. Используй 5 пар из урока и слова już, jeszcze nie, w końcu.
-M: Ставить совершенный вид после zaczynać, kończyć, lubić.
-M: Говорить brałem о разовом результате. Взял: wziąłem.
+T: Чи можна сказати «Teraz zrobię» у значенні «зараз роблю»? | Ні. Zrobię це майбутній. Потрібно: Teraz robię.
+S: Переклади: «Я писав листа і нарешті написав». | Pisałem list i w końcu go napisałem.
+S: Переклади: «Вона сказала, що купила квитки». | Powiedziała, że kupiła bilety.
+S: Виправ: «Zacząłem napisać raport». | Zacząłem pisać raport.
+S: Поясни різницю: uczyłem się і nauczyłem się. | Вчив (процес) і вивчив (результат).
+W: Що я робив і що зробив за тиждень, 10 речень. | План: на кожен день одна пара: процес і результат: Czytałem książkę, przeczytałem 40 stron. Використай 5 пар з уроку і слова już, jeszcze nie, w końcu.
+M: Ставити доконаний вид після zaczynać, kończyć, lubić.
+M: Казати brałem про разовий результат. Взяв: wziąłem.
 C: sprzątać = прибирати; ugotować = зварити; wziąć = взяти; powiedzieć = сказати; zobaczyć = побачити; zapomnieć = забути; śmieci = сміття; prać = прати; pranie = прання; już = вже; jeszcze nie = ще ні; w końcu = нарешті
 @pl13
-G: Говоришь о планах и обещаниях двумя видами будущего времени.
-P: Простое будущее | Совершенный вид с окончаниями настоящего: zrobię, zrobisz, zrobi, zrobimy, zrobicie, zrobią. Результат, один раз: Jutro napiszę do ciebie. kupić: kupię, kupisz. zadzwonić: zadzwonię.
-P: Сложное будущее | być в будущем + несовершенный вид: będę, będziesz, będzie, będziemy, będziecie, będą. Два варианта: będę robić или będę robił, robiła. Процесс и повторение: Będę się uczyć codziennie.
-P: Только несовершенный | Нельзя będę zrobić и będę napisał. Либо napiszę, либо będę pisać.
-P: С móc, chcieć, musieć | Здесь нужна форма на -ł: będę mógł, mogła; będę chciał, chciała; będę musiał, musiała: Jutro będę musiał pracować. Będę musieć звучит неестественно.
-P: Jeśli, kiedy, jak | После них будущее тоже ставят в будущее, как в украинском: Kiedy wrócę, zadzwonię. Jeśli będę miał czas, przyjdę. В английском было бы настоящее, не переноси.
-E: Jutro kupię bilet i zadzwonię do mamy. | Два результата.
-E: W przyszłym roku będę studiować ekonomię. | Длительное занятие.
-E: Obiecuję, że nie zapomnę. | Обещаю, что не забуду.
-X: Mój plan na ten miesiąc jest prosty. W pierwszym tygodniu zapiszę się na siłownię i kupię dobre buty. Potem będę ćwiczyć trzy razy w tygodniu. Codziennie będę powtarzał dwadzieścia polskich słów. W połowie miesiąca pojadę do Krakowa, bo kolega będzie miał urodziny. Upiekę dla niego ciasto, jeśli znajdę przepis. Pod koniec miesiąca będę musiał zapłacić za mieszkanie i oddać książki do biblioteki. Obiecałem też babci, że będę dzwonił w każdą niedzielę. Czy wszystko się uda? Nie wiem. Ale jeśli zrobię chociaż połowę, będę zadowolony. | Мой план на этот месяц прост. В первую неделю запишусь в спортзал и куплю хорошие кроссовки. Потом буду тренироваться три раза в неделю. Каждый день буду повторять двадцать польских слов. В середине месяца поеду в Краков, потому что у приятеля будет день рождения. Испеку ему торт, если найду рецепт. В конце месяца придётся заплатить за квартиру и отдать книги в библиотеку. Ещё я обещал бабушке, что буду звонить каждое воскресенье. Всё ли получится? Не знаю. Но если сделаю хотя бы половину, буду доволен.
+G: Говориш про плани та обіцянки двома видами майбутнього часу.
+P: Просте майбутнє | Доконаний вид із закінченнями теперішнього: zrobię, zrobisz, zrobi, zrobimy, zrobicie, zrobią. Результат, один раз: Jutro napiszę do ciebie. kupić: kupię, kupisz. zadzwonić: zadzwonię.
+P: Складне майбутнє | być у майбутньому + недоконаний вид: będę, będziesz, będzie, będziemy, będziecie, będą. Два варіанти: będę robić або będę robił, robiła. Процес і повторення: Będę się uczyć codziennie.
+P: Лише недоконаний | Не можна będę zrobić і będę napisał. Або napiszę, або będę pisać.
+P: З móc, chcieć, musieć | Тут потрібна форма на -ł: będę mógł, mogła; będę chciał, chciała; będę musiał, musiała: Jutro będę musiał pracować. Będę musieć звучить неприродно.
+P: Jeśli, kiedy, jak | Після них майбутнє теж ставлять у майбутній, як в українській: Kiedy wrócę, zadzwonię. Jeśli będę miał czas, przyjdę. В англійській був би теперішній, не перенось.
+E: Jutro kupię bilet i zadzwonię do mamy. | Два результати.
+E: W przyszłym roku będę studiować ekonomię. | Тривале заняття.
+E: Obiecuję, że nie zapomnę. | Обіцяю, що не забуду.
+X: Mój plan na ten miesiąc jest prosty. W pierwszym tygodniu zapiszę się na siłownię i kupię dobre buty. Potem będę ćwiczyć trzy razy w tygodniu. Codziennie będę powtarzał dwadzieścia polskich słów. W połowie miesiąca pojadę do Krakowa, bo kolega będzie miał urodziny. Upiekę dla niego ciasto, jeśli znajdę przepis. Pod koniec miesiąca będę musiał zapłacić za mieszkanie i oddać książki do biblioteki. Obiecałem też babci, że będę dzwonił w każdą niedzielę. Czy wszystko się uda? Nie wiem. Ale jeśli zrobię chociaż połowę, będę zadowolony. | Мій план на цей місяць простий. Першого тижня запишуся у спортзал і куплю добрі кросівки. Потім тренуватимуся тричі на тиждень. Щодня повторюватиму двадцять польських слів. У середині місяця поїду до Кракова, бо в приятеля буде день народження. Спечу йому торт, якщо знайду рецепт. Наприкінці місяця муситиму заплатити за квартиру і віддати книжки до бібліотеки. Ще я пообіцяв бабусі, що дзвонитиму щонеділі. Чи все вдасться? Не знаю. Але якщо зроблю хоча б половину, буду задоволений.
 Q: Ile razy w tygodniu będzie ćwiczyć? | Trzy razy.
 Q: Dlaczego pojedzie do Krakowa? | Kolega będzie miał urodziny.
 Q: Co będzie musiał zrobić pod koniec miesiąca? | Zapłacić za mieszkanie i oddać książki.
 Q: Kiedy będzie zadowolony? | Jeśli zrobi chociaż połowę.
-Y: Расскажи о планах на месяц. | W pierwszym tygodniu … Potem będę … Pod koniec miesiąca …
-Y: Дай другу три обещания. | Obiecuję, że … Na pewno … Nie zapomnę …
-Y: Что ты сделаешь, если завтра будет свободный день? | Jeśli będę miał / miała wolne, to …
+Y: Розкажи про плани на місяць. | W pierwszym tygodniu … Potem będę … Pod koniec miesiąca …
+Y: Дай другові три обіцянки. | Obiecuję, że … Na pewno … Nie zapomnę …
+Y: Що ти зробиш, якщо завтра буде вільний день? | Jeśli będę miał / miała wolne, to …
 T: Jutro ___ (zrobić, ja) zakupy. | zrobię.
 T: Cały wieczór ___ (ja, oglądać) filmy. | będę oglądać / oglądał / oglądała.
 T: Oni ___ (przyjechać) o piątej. | przyjadą.
 T: My ___ (uczyć się) codziennie. | będziemy się uczyć.
-T: Женщина: Jutro ___ (musieć) wstać wcześnie. | będę musiała.
+T: Жінка: Jutro ___ (musieć) wstać wcześnie. | będę musiała.
 T: Kiedy ___ (wrócić, ty)? | wrócisz.
-T: Верно ли «będę napisać»? | Нет: napiszę или będę pisać.
+T: Чи правильно «będę napisać»? | Ні: napiszę або będę pisać.
 T: Zadzwonię, kiedy ___ (skończyć, ja) pracę. | skończę.
-S: Переведи: «Завтра я прочитаю эту книгу». | Jutro przeczytam tę książkę.
-S: Переведи: «Завтра я буду читать весь день». | Jutro będę czytać cały dzień.
-S: Поставь в будущее: Piszę list. Kupuję chleb. (разовый результат) | Napiszę list. Kupię chleb.
-S: Исправь: «Jeśli mam jutro czas, przyjdę». Говоришь о завтра. | Jeśli będę miał / miała jutro czas, przyjdę.
-W: Мои планы на месяц, 10 предложений. | План: 5 результатов (zapiszę się, kupię, …), 3 регулярных дела (będę + …), 1 обязанность (będę musiał / musiała), 1 условие с jeśli.
-M: Соединять będę с совершенным видом.
-M: Переносить английское правило и ставить настоящее после kiedy.
+S: Переклади: «Завтра я прочитаю цю книжку». | Jutro przeczytam tę książkę.
+S: Переклади: «Завтра я читатиму весь день». | Jutro będę czytać cały dzień.
+S: Постав у майбутній: Piszę list. Kupuję chleb. (разовий результат) | Napiszę list. Kupię chleb.
+S: Виправ: «Jeśli mam jutro czas, przyjdę». Говориш про завтра. | Jeśli będę miał / miała jutro czas, przyjdę.
+W: Мої плани на місяць, 10 речень. | План: 5 результатів (zapiszę się, kupię, …), 3 регулярні справи (będę + …), 1 обов'язок (będę musiał / musiała), 1 умова з jeśli.
+M: Поєднувати będę з доконаним видом.
+M: Переносити англійське правило і ставити теперішній після kiedy.
 C: jutro = завтра; pojutrze = післязавтра; w przyszłym roku = наступного року; obiecywać = обіцяти; na pewno = напевно, точно; urodziny = день народження; siłownia = тренажерна зала; jeśli = якщо; kiedy = коли; zapisać się = записатися; udać się = вдатися; połowa = половина
 @pl14
-G: Говоришь, кому даришь, помогаешь и что тебе нравится.
-P: Когда нужен celownik | Komu? czemu?: дарить, давать, помогать, рассказывать, спасибо кому: dać, kupić, pomagać, dziękować, wierzyć, ufać, przeszkadzać + кому. Предлоги dzięki (благодаря), przeciwko (против), ku.
-P: Окончания существительных | Мужской -owi: bratu это исключение, bratowi нет; studentowi, Tomkowi, mężowi. Исключения на -u: bratu, ojcu, psu, kotu, panu, chłopcu, Bogu. Средний -u: dziecku. Женский как в предложном: mamie, siostrze, koleżance, pani. Множественное -om: rodzicom, dzieciom, kolegom.
-P: Местоимения | Краткие: mi, ci, mu, jej, nam, wam, im. Полные под ударением и в начале: mnie, tobie, jemu, jej: Daj mi! Но: Mnie to nie przeszkadza. После предлога: dzięki niemu, dzięki niej.
-P: Podobać się | Предмет, который нравится, это подлежащее: Podoba mi się ten film. Podobają mi się te buty. Lubię это постоянное «люблю», podoba mi się это впечатление, часто о виде.
-P: Состояния | Zimno mi: мне холодно. Smutno mi: грустно. Chce mi się spać: хочется спать. Jest mi przykro: мне жаль. Nudzi mi się: скучно. Почти как в украинском «мені холодно».
-E: Kupiłem mamie kwiaty, a tacie książkę. | Маме цветы, папе книгу.
-E: Czy podoba ci się moje mieszkanie? Bardzo mi się podoba! | Тебе нравится моя квартира? Очень!
-E: Pomagam koledze w nauce. Dziękuję pani za pomoc. | Помогаю приятелю в учёбе. Спасибо вам за помощь.
-X: Za tydzień Wigilia, a ja nie mam jeszcze prezentów. Mamie kupię ciepły szalik, bo zawsze jest jej zimno. Tacie dam książkę o górach. Mojej siostrze Zosi podobają się duże kolczyki, więc to będzie łatwe. Trudniej jest z bratem. Jemu nic się nie podoba! W zeszłym roku podarowałam mu sweter i ani razu go nie nosił. Koleżanka poradziła mi, żeby zapytać go wprost. Zapytałam. Powiedział: «Upiecz mi ciasto i pomóż mi naprawić rower». To najlepszy pomysł na prezent, jaki słyszałam. Dziadkom wyślę kartkę i zadzwonię do nich w pierwszy dzień świąt. | Через неделю сочельник, а у меня ещё нет подарков. Маме куплю тёплый шарф, ей всегда холодно. Папе подарю книгу о горах. Моей сестре Зосе нравятся большие серёжки, так что это будет легко. С братом труднее. Ему ничего не нравится! В прошлом году подарила ему свитер, и он ни разу его не носил. Подруга посоветовала спросить его прямо. Я спросила. Он сказал: «Испеки мне торт и помоги починить велосипед». Это лучшая идея подарка, что я слышала. Бабушке и дедушке отправлю открытку и позвоню им в первый день праздников.
+G: Кажеш, кому даруєш, допомагаєш і що тобі подобається.
+P: Коли потрібен celownik | Komu? czemu?: дарувати, давати, допомагати, розповідати, дякувати кому: dać, kupić, pomagać, dziękować, wierzyć, ufać, przeszkadzać + кому. Прийменники dzięki (завдяки), przeciwko (проти), ku.
+P: Закінчення іменників | Чоловічий -owi: studentowi, Tomkowi, mężowi. Винятки на -u: bratu (форми bratowi немає), ojcu, psu, kotu, panu, chłopcu, Bogu. Середній -u: dziecku. Жіночий як у місцевому: mamie, siostrze, koleżance, pani. Множина -om: rodzicom, dzieciom, kolegom.
+P: Займенники | Короткі: mi, ci, mu, jej, nam, wam, im. Повні під наголосом і на початку: mnie, tobie, jemu, jej: Daj mi! Але: Mnie to nie przeszkadza. Після прийменника: dzięki niemu, dzięki niej.
+P: Podobać się | Предмет, який подобається, це підмет: Podoba mi się ten film. Podobają mi się te buty. Lubię це постійне «люблю», podoba mi się це враження, часто про вигляд.
+P: Стани | Zimno mi: мені холодно. Smutno mi: сумно. Chce mi się spać: хочеться спати. Jest mi przykro: мені прикро. Nudzi mi się: нудно. Майже як в українській «мені холодно».
+E: Kupiłem mamie kwiaty, a tacie książkę. | Мамі квіти, а татові книжку.
+E: Czy podoba ci się moje mieszkanie? Bardzo mi się podoba! | Тобі подобається моя квартира? Дуже!
+E: Pomagam koledze w nauce. Dziękuję pani za pomoc. | Допомагаю приятелеві в навчанні. Дякую вам за допомогу.
+X: Za tydzień Wigilia, a ja nie mam jeszcze prezentów. Mamie kupię ciepły szalik, bo zawsze jest jej zimno. Tacie dam książkę o górach. Mojej siostrze Zosi podobają się duże kolczyki, więc to będzie łatwe. Trudniej jest z bratem. Jemu nic się nie podoba! W zeszłym roku podarowałam mu sweter i ani razu go nie nosił. Koleżanka poradziła mi, żeby zapytać go wprost. Zapytałam. Powiedział: «Upiecz mi ciasto i pomóż mi naprawić rower». To najlepszy pomysł na prezent, jaki słyszałam. Dziadkom wyślę kartkę i zadzwonię do nich w pierwszy dzień świąt. | За тиждень Святвечір, а я ще не маю подарунків. Мамі куплю теплий шарф, бо їй завжди холодно. Татові подарую книжку про гори. Моїй сестрі Зосі подобаються великі сережки, тож це буде легко. Важче з братом. Йому нічого не подобається! Торік я подарувала йому светр, і він жодного разу його не носив. Подруга порадила мені спитати його прямо. Я спитала. Він сказав: «Спечи мені торт і допоможи полагодити велосипед». Це найкраща ідея подарунка, яку я чула. Бабусі й дідусеві надішлю листівку і подзвоню їм першого дня свят.
 Q: Komu zawsze jest zimno? | Mamie.
 Q: Co podoba się Zosi? | Duże kolczyki.
 Q: Dlaczego trudno kupić coś bratu? | Nic mu się nie podoba.
 Q: O co poprosił brat? | O ciasto i pomoc w naprawie roweru.
-Y: Кому и что ты подаришь на праздники? | Mamie kupię … Bratu dam … Koleżance …
-Y: Что тебе нравится в твоём городе, а что нет? | Podoba mi się … Podobają mi się … Nie podoba mi się …
-Y: Поблагодари трёх людей и объясни, за что. | Dziękuję panu za … Dzięki tobie …
+Y: Кому і що ти подаруєш на свята? | Mamie kupię … Bratu dam … Koleżance …
+Y: Що тобі подобається у твоєму місті, а що ні? | Podoba mi się … Podobają mi się … Nie podoba mi się …
+Y: Подякуй трьом людям і поясни, за що. | Dziękuję panu za … Dzięki tobie …
 T: Daję prezent ___ (siostra). | siostrze.
 T: Pomagam ___ (brat). | bratu.
 T: Dziękuję ___ (pani) za pomoc. | pani.
@@ -463,12 +463,12 @@ T: Kupię coś ___ (dzieci). | dzieciom.
 T: ___ (ja) zimno. | Zimno mi. / Jest mi zimno.
 T: Podoba czy podobają: ___ mi się te kolory. | Podobają.
 T: Powiedziałem ___ (Tomek) prawdę. | Tomkowi.
-T: Замени местоимением: Daj książkę Annie. | Daj jej książkę.
-S: Переведи: «Мне нравится этот город». | Podoba mi się to miasto.
-S: Переведи: «Благодаря ему я выучил польский». | Dzięki niemu nauczyłem się polskiego. (женщина: nauczyłam)
-S: Исправь: «Pomagam mamę». | Pomagam mamie.
-S: Исправь: «Ja podobam się ten film». | Podoba mi się ten film.
-W: Кому и что я подарю, 10 предложений. | План: 5 человек, каждому подарок и причина: Mamie kupię …, bo … . Добавь podoba się, podobają się, zimno jej, dzięki. Проверь окончания: -owi, -u, -e, -om.
-M: Говорить bratowi, ojcowi, psowi. Верно bratu, ojcu, psu.
-M: Делать подлежащим себя в podobać się. Подлежащее это предмет.
+T: Заміни займенником: Daj książkę Annie. | Daj jej książkę.
+S: Переклади: «Мені подобається це місто». | Podoba mi się to miasto.
+S: Переклади: «Завдяки йому я вивчив польську». | Dzięki niemu nauczyłem się polskiego. (жінка: nauczyłam)
+S: Виправ: «Pomagam mamę». | Pomagam mamie.
+S: Виправ: «Ja podobam się ten film». | Podoba mi się ten film.
+W: Кому і що я подарую, 10 речень. | План: 5 людей, кожному подарунок і причина: Mamie kupię …, bo … . Додай podoba się, podobają się, zimno jej, dzięki. Перевір закінчення: -owi, -u, -e, -om.
+M: Казати bratowi, ojcowi, psowi. Правильно bratu, ojcu, psu.
+M: Робити підметом себе в podobać się. Підмет це предмет.
 C: prezent = подарунок; komu = кому; podobać się = подобатися; pomagać = допомагати; dziękować = дякувати; święta = свята; Wigilia = Святвечір; kwiaty = квіти; pomysł = ідея; zimno mi = мені холодно; życzyć = бажати; dzięki = завдяки

@@ -1,341 +1,341 @@
 @ec28
-G: Различаешь типы данных и шкалы и видишь, когда выборке нельзя верить.
-P: Population and sample (генеральна сукупність і вибірка) | Population is the whole group we want to study. Sample is the part we actually measure. Параметр (parameter) описывает всю совокупность, например средний доход всех студентов Варшавы. Статистика (statistic) это то же число, но по выборке. По ней мы оцениваем параметр, поэтому ошибка есть всегда.
-P: Types of data (типи даних) | Categorical (якісні): цвет, страна, ответ «да или нет». Numerical (кількісні): discrete (дискретні) считают, это число детей; continuous (неперервні) измеряют, это рост и время. От типа зависит всё дальнейшее: среднее по странам посчитать нельзя.
-P: Scales (шкали) | Nominal: только названия, город. Ordinal: есть порядок, но расстояния неизвестны, оценка сервиса от 1 до 5. Interval: расстояния равны, но нуль условный, температура в °C. Ratio: есть настоящий нуль, доход, вес. Только на шкале ratio можно сказать «в два раза больше».
-P: Sampling methods (методи відбору) | Simple random: у каждого одинаковый шанс. Stratified: делим на группы (курс, пол) и берём из каждой пропорционально. Cluster: случайно выбираем целые группы, например 5 общежитий, и опрашиваем там всех. Systematic: каждый k-й из списка. Convenience: кто попался под руку, это слабый метод.
-P: Bias (зміщення) | Selection bias: выборка не похожа на совокупность. Non-response bias: отвечают только те, кому не всё равно. Response bias: вопрос подталкивает к ответу. Большая выборка не лечит смещение: миллион неправильно отобранных ответов хуже тысячи случайных.
-P: Data by time | Cross-sectional: много объектов в один момент. Time series (часовий ряд): один объект во времени, ВВП Польши по годам. Panel data: много объектов во времени.
-E: A survey asks 200 of 8000 students about their rent. The average is 1400 PLN | Совокупность 8000 студентов, выборка 200. Число 1400 это статистика, а не параметр.
-E: An online poll on a gym's website shows that 90% of people love sport | Selection bias: на сайт зала заходят те, кто уже занимается.
-E: 60% of students are women. You need a stratified sample of 50 | 30 женщин и 20 мужчин, внутри групп случайно.
-T: Name the scale: shoe size, phone number, exam grade (2 to 5), income. | Размер обуви: интервальная (нуль условный). Телефон: номинальная. Оценка: порядковая. Доход: отношений (ratio).
-T: Discrete or continuous: number of cafés, time in a queue, number of sick days. | Дискретная, непрерывная, дискретная.
-T: Is 20 °C twice as warm as 10 °C? | Нет: на интервальной шкале нуль условный, делить нельзя.
+G: You tell types of data and scales apart and see when a sample cannot be trusted.
+P: Population and sample (генеральна сукупність і вибірка) | The population is the whole group we want to study. A sample is the part we actually measure. A parameter (параметр) describes the whole population, for example the average income of all students in Warsaw. A statistic (статистика) is the same number, but from a sample. We use it to estimate the parameter, so there is always some error.
+P: Types of data (типи даних) | Categorical (якісні): colour, country, a yes/no answer. Numerical (кількісні): discrete (дискретні) data are counted, such as the number of children; continuous (неперервні) data are measured, such as height and time. Everything else depends on the type: you cannot calculate the mean of countries.
+P: Scales (шкали) | Nominal: names only, such as a city. Ordinal: there is an order but the distances are unknown, such as rating a service from 1 to 5. Interval: equal distances but an agreed zero, such as temperature in °C. Ratio: there is a true zero, such as income or weight. Only on a ratio scale can you say "twice as much".
+P: Sampling methods (методи відбору) | Simple random: everyone has the same chance. Stratified: divide people into groups (year of study, gender) and take from each in proportion. Cluster: choose whole groups at random, for example 5 dormitories, and ask everyone there. Systematic: every k-th person on a list. Convenience: whoever is easy to reach; this is a weak method.
+P: Bias (зміщення) | Selection bias: the sample does not look like the population. Non-response bias: only people who care answer. Response bias: the question pushes people towards an answer. A large sample does not cure bias: a million badly chosen answers are worse than a thousand random ones.
+P: Data by time | Cross-sectional: many objects at one moment. Time series (часовий ряд): one object over time, such as Poland's GDP by year. Panel data: many objects over time.
+E: A survey asks 200 of 8000 students about their rent. The average is 1400 PLN | The population is 8000 students, the sample is 200. The number 1400 is a statistic, not a parameter.
+E: An online poll on a gym's website shows that 90% of people love sport | Selection bias: people who visit a gym's website already do sport.
+E: 60% of students are women. You need a stratified sample of 50 | 30 women and 20 men, chosen at random inside each group.
+T: Name the scale: shoe size, phone number, exam grade (2 to 5), income. | Shoe size: interval (the zero is agreed). Phone number: nominal. Grade: ordinal. Income: ratio.
+T: Discrete or continuous: number of cafés, time in a queue, number of sick days. | Discrete, continuous, discrete.
+T: Is 20 °C twice as warm as 10 °C? | No: on an interval scale the zero is only agreed, so you cannot divide.
 T: GDP of 27 EU countries in 2023: which type of data by time? | Cross-sectional.
-T: What is the difference between a parameter and a statistic? | Параметр описывает всю совокупность, статистика выборку.
-S: You stand at the metro at 8 a.m. and ask 300 people about working hours in Warsaw. Find two problems. | Нет тех, кто работает ночью, дома или ездит на машине (selection bias); спешащие отказываются (non-response). Это convenience sample.
-S: A faculty has 500 first-year, 300 second-year and 200 third-year students. Make a stratified sample of 80. | Доля 80 / 1000 = 8%: 40, 24 и 16.
-S: Improve the question: «Do you agree that the terrible food in the canteen should be changed?» | Нейтрально: «How would you rate the food in the canteen from 1 to 5?» Слово terrible подталкивает к ответу.
-S: A list has 1200 clients, you need 60. Describe systematic sampling. | Шаг 1200 / 60 = 20. Случайно выбери старт от 1 до 20 и бери каждого двадцатого.
-S: Which is better for estimating average rent: 100 random students or 5000 volunteers? Why? | 100 случайных: ошибка больше, но нет смещения. У добровольцев её размер неизвестен.
-W: Возьми реальный набор данных (World Bank, Eurostat или GUS) и опиши 6 переменных. | План таблицы: переменная, что измеряет, тип, шкала, единица, кто собрал данные. В конце 3 предложения: какая это совокупность, есть ли выборка, какое смещение возможно.
-M: Считать, что большая выборка всегда хорошая. Сначала спроси, как её отбирали.
-M: Вычислять среднее для номинальных данных. Для них есть доли и мода.
+T: What is the difference between a parameter and a statistic? | A parameter describes the whole population, a statistic describes a sample.
+S: You stand at the metro at 8 a.m. and ask 300 people about working hours in Warsaw. Find two problems. | There are no people who work at night or at home or who drive (selection bias); people in a hurry refuse (non-response). This is a convenience sample.
+S: A faculty has 500 first-year, 300 second-year and 200 third-year students. Make a stratified sample of 80. | The share is 80 / 1000 = 8%: 40, 24 and 16.
+S: Improve the question: «Do you agree that the terrible food in the canteen should be changed?» | Neutral: "How would you rate the food in the canteen from 1 to 5?" The word "terrible" pushes people towards an answer.
+S: A list has 1200 clients, you need 60. Describe systematic sampling. | The step is 1200 / 60 = 20. Choose a random start from 1 to 20 and take every twentieth client.
+S: Which is better for estimating average rent: 100 random students or 5000 volunteers? Why? | 100 random students: the error is larger, but there is no bias. With volunteers the size of the bias is unknown.
+W: Take a real data set (World Bank, Eurostat or GUS) and describe 6 variables. | Plan of the table: variable, what it measures, type, scale, unit, who collected the data. At the end 3 sentences: what the population is, whether there is a sample, what bias is possible.
+M: Thinking that a large sample is always good. First ask how it was chosen.
+M: Calculating a mean for nominal data. For such data you have shares and the mode.
 C: population = генеральна сукупність; sample = вибірка; parameter = параметр сукупності; bias = зміщення; categorical data = якісні дані; ordinal scale = порядкова шкала; stratified sampling = стратифікований відбір; time series = часовий ряд
 K: 80/1000*500==40 and 1200/60==20
 @ec29
-G: Описываешь любой набор чисел центром, разбросом и графиком и замечаешь выбросы.
-P: Centre (центр розподілу) | Mean (середнє): сумма, делённая на количество. Median (медіана): середина упорядоченного ряда, при чётном числе берут среднее двух центральных. Mode (мода): самое частое значение. Если есть очень большие значения, как в доходах, медиана честнее: она не боится выбросов.
-P: Spread (розкид) | Range = максимум минус минимум. Variance (дисперсія): средний квадрат отклонения от среднего. Для выборки дели на n - 1: s^2 = Σ(x - среднее)^2 / (n - 1). Standard deviation s это корень из дисперсии, в тех же единицах, что и данные.
-P: Quartiles (квартилі) | Q1: ниже него 25% данных, Q3: ниже 75%. IQR = Q3 - Q1 содержит среднюю половину. Правило выброса (outlier, викид): значение ниже Q1 - 1.5 · IQR или выше Q3 + 1.5 · IQR.
-P: Coefficient of variation (коефіцієнт варіації) | CV = s / среднее · 100%. Нужен, чтобы сравнить разброс вещей разного масштаба: акций по 10 и по 1000 злотых.
-P: Graphs (графіки) | Histogram: форма распределения числовых данных. Box plot (коробкова діаграма): медиана, квартили, выбросы. Bar chart: категории. Если длинный хвост справа (right-skewed), среднее больше медианы.
-E: Data 2, 4, 4, 6, 9 | Среднее 25 / 5 = 5, медиана 4, мода 4. Отклонения: -3, -1, -1, 1, 4, квадраты в сумме 28. s^2 = 28 / 4 = 7, s ≈ 2.65.
-E: Salaries in thousands: 3, 3, 4, 4, 5, 31 | Среднее ≈ 8.33, медиана 4. Почти никто не получает 8.33, поэтому говори о медиане.
-E: Share A: mean 100, s = 10. Share B: mean 20, s = 4 | CV 10% и 20%. Относительно своей цены B колеблется вдвое сильнее.
-T: Find the mean and median of 7, 3, 9, 5, 6. | Среднее 6, медиана 6.
-T: Find the median of 10, 2, 8, 4. | Порядок 2, 4, 8, 10, медиана (4 + 8) / 2 = 6.
-T: The largest number 9 changes to 90. Which changes more: mean or median? | Среднее. Медиана может не измениться совсем.
-T: Why do we take the square root of variance? | Чтобы вернуться к обычным единицам: из «злотых в квадрате» в злотые.
-T: Which graph shows ages of 500 clients best? | Гистограмма.
-S: Find the sample variance and standard deviation of 10, 12, 14, 16, 18. | Среднее 14, сумма квадратов 40, s^2 = 40 / 4 = 10, s ≈ 3.16.
-S: Marks: 5 students got 60, 3 got 80, 2 got 90. Find the mean. | (300 + 240 + 180) / 10 = 72. Это взвешенное среднее.
-S: Q1 = 20, Q3 = 32. Is 52 an outlier? | IQR = 12, граница 32 + 18 = 50. Да, 52 выше.
-S: Mean income is 7000, median 5200. What does the distribution look like? | Длинный хвост справа: немногие с очень высоким доходом тянут среднее вверх.
-S: Every value in the data grows by 10. What happens to the mean and to s? And if everything is multiplied by 2? | Плюс 10: среднее растёт на 10, s не меняется. Умножение на 2: оба удваиваются.
-W: Полное описание 30 чисел в Excel. Продажи кофе по дням: 42, 38, 45, 50, 47, 39, 41, 44, 52, 48, 46, 43, 40, 49, 51, 37, 45, 47, 44, 42, 46, 53, 48, 45, 41, 39, 50, 44, 46, 60. | Формулы: AVERAGE, MEDIAN, STDEV.S, QUARTILE.INC. Ответы: среднее 45.4, медиана 45, s ≈ 5.02, Q1 = 42, Q3 = 48, IQR = 6. Верхняя граница 57, значит 60 это выброс. Построй гистограмму и напиши 3 вывода на английском.
-M: Делить на n вместо n - 1 для выборки. В Excel это STDEV.P и STDEV.S.
-M: Искать медиану, не упорядочив ряд.
-M: Молча удалять выброс. Сначала проверь: ошибка это или важное событие.
+G: You describe any set of numbers by its centre, spread and a graph, and notice outliers.
+P: Centre (центр розподілу) | Mean (середнє): the sum divided by how many numbers there are. Median (медіана): the middle of the ordered list; if the count is even, take the mean of the two middle numbers. Mode (мода): the most frequent value. When there are some very large values, as with incomes, the median is more honest: outliers do not affect it.
+P: Spread (розкид) | Range = maximum minus minimum. Variance (дисперсія): the average squared distance from the mean. For a sample divide by n - 1: s^2 = Σ(x - mean)^2 / (n - 1). The standard deviation s is the square root of the variance and has the same units as the data.
+P: Quartiles (квартилі) | Q1: 25% of the data lie below it. Q3: 75% lie below it. IQR = Q3 - Q1 contains the middle half. The rule for an outlier (викид): a value below Q1 - 1.5 · IQR or above Q3 + 1.5 · IQR.
+P: Coefficient of variation (коефіцієнт варіації) | CV = s / mean · 100%. You need it to compare the spread of things on a different scale, such as shares priced at 10 and at 1000 zlotys.
+P: Graphs (графіки) | Histogram: the shape of the distribution of numerical data. Box plot (коробкова діаграма): the median, quartiles and outliers. Bar chart: categories. If there is a long tail on the right (right-skewed), the mean is larger than the median.
+E: Data 2, 4, 4, 6, 9 | The mean is 25 / 5 = 5, the median is 4, the mode is 4. The deviations are -3, -1, -1, 1, 4, and their squares add up to 28. s^2 = 28 / 4 = 7, s ≈ 2.65.
+E: Salaries in thousands: 3, 3, 4, 4, 5, 31 | The mean is ≈ 8.33, the median is 4. Almost nobody earns 8.33, so report the median.
+E: Share A: mean 100, s = 10. Share B: mean 20, s = 4 | CV is 10% and 20%. Compared with its own price, B moves twice as much.
+T: Find the mean and median of 7, 3, 9, 5, 6. | The mean is 6, the median is 6.
+T: Find the median of 10, 2, 8, 4. | In order: 2, 4, 8, 10, so the median is (4 + 8) / 2 = 6.
+T: The largest number 9 changes to 90. Which changes more: mean or median? | The mean. The median may not change at all.
+T: Why do we take the square root of variance? | To return to ordinary units: from "zlotys squared" to zlotys.
+T: Which graph shows ages of 500 clients best? | A histogram.
+S: Find the sample variance and standard deviation of 10, 12, 14, 16, 18. | The mean is 14, the sum of squares is 40, s^2 = 40 / 4 = 10, s ≈ 3.16.
+S: Marks: 5 students got 60, 3 got 80, 2 got 90. Find the mean. | (300 + 240 + 180) / 10 = 72. This is a weighted mean (зважене середнє).
+S: Q1 = 20, Q3 = 32. Is 52 an outlier? | IQR = 12, the limit is 32 + 18 = 50. Yes, 52 is above it.
+S: Mean income is 7000, median 5200. What does the distribution look like? | There is a long tail on the right: a few people with very high incomes pull the mean up.
+S: Every value in the data grows by 10. What happens to the mean and to s? And if everything is multiplied by 2? | Plus 10: the mean rises by 10, s does not change. Multiplying by 2: both double.
+W: A full description of 30 numbers in Excel. Coffee sales by day: 42, 38, 45, 50, 47, 39, 41, 44, 52, 48, 46, 43, 40, 49, 51, 37, 45, 47, 44, 42, 46, 53, 48, 45, 41, 39, 50, 44, 46, 60. | Formulas: AVERAGE, MEDIAN, STDEV.S, QUARTILE.INC. Answers: mean 45.4, median 45, s ≈ 5.02, Q1 = 42, Q3 = 48, IQR = 6. The upper limit is 57, so 60 is an outlier. Draw a histogram and write 3 conclusions.
+M: Dividing a sample by n instead of n - 1. In Excel these are STDEV.P and STDEV.S.
+M: Looking for the median without putting the numbers in order.
+M: Deleting an outlier silently. First check whether it is an error or an important event.
 C: mean = середнє; median = медіана; mode = мода; variance = дисперсія; standard deviation = стандартне відхилення; quartile = квартиль; outlier = викид; skewed = асиметричний; histogram = гістограма
 K: st.variance([2,4,4,6,9])==7 and round(st.mean([3,3,4,4,5,31]),2)==8.33 and st.variance([10,12,14,16,18])==10
 K: (lambda d:(len(d),round(st.mean(d),1),st.median(d),round(st.stdev(d),2),st.quantiles(d,n=4,method='inclusive')[0],st.quantiles(d,n=4,method='inclusive')[2]))([42,38,45,50,47,39,41,44,52,48,46,43,40,49,51,37,45,47,44,42,46,53,48,45,41,39,50,44,46,60])==(30,45.4,45,5.02,42,48)
 @ec30
-G: Считаешь вероятность событий, условную вероятность и применяешь формулу Байеса.
-P: Basics (основи) | Probability (ймовірність) is a number from 0 to 1. Если исходы одинаково возможны: P = подходящие / все. Complement (протилежна подія): P(not A) = 1 - P(A). Фразу «хотя бы один» почти всегда проще считать через противоположное событие.
-P: Addition rule (правило додавання) | P(A or B) = P(A) + P(B) - P(A and B). Пересечение вычитают, потому что посчитали его дважды. Если события несовместны (mutually exclusive), пересечения нет.
-P: Conditional probability (умовна ймовірність) | P(A|B) = P(A and B) / P(B): шанс A, если уже известно, что B случилось. Мысленно выбрось всё, где B нет, и считай внутри остатка.
-P: Independence and multiplication (незалежність) | P(A and B) = P(A) · P(B|A). Если события независимы, P(A and B) = P(A) · P(B). Монета не помнит прошлых бросков: после пяти орлов шанс орла по-прежнему 0.5.
-P: Bayes' theorem (формула Баєса) | Переворачивает условие: P(A|B) = P(B|A) · P(A) / P(B). Удобнее всего через таблицу на 10 000 человек: раздели их по A, внутри каждой группы по B, потом сравни нужные клетки. Если болезнь редкая, большинство положительных тестов может быть ложным.
-E: Two dice. P(sum = 7) | Всего 36 исходов, подходят 6. P = 1/6.
+G: You calculate the probability of events and conditional probability, and apply Bayes' theorem.
+P: Basics (основи) | Probability is a number from 0 to 1. If all outcomes are equally likely, P = favourable outcomes / all outcomes. Complement (протилежна подія): P(not A) = 1 - P(A). "At least one" is almost always easier to calculate through the complement.
+P: Addition rule (правило додавання) | P(A or B) = P(A) + P(B) - P(A and B). You subtract the overlap because it was counted twice. If the events are mutually exclusive (несумісні), there is no overlap.
+P: Conditional probability (умовна ймовірність) | P(A|B) = P(A and B) / P(B): the chance of A if you already know that B has happened. In your mind, throw away everything without B and count only within what is left.
+P: Independence and multiplication (незалежність) | P(A and B) = P(A) · P(B|A). If the events are independent, P(A and B) = P(A) · P(B). A coin does not remember earlier throws: after five heads the chance of heads is still 0.5.
+P: Bayes' theorem (формула Баєса) | It turns the condition around: P(A|B) = P(B|A) · P(A) / P(B). The easiest way is a table for 10 000 people: divide them by A, then divide each group by B, then compare the cells you need. If a disease is rare, most positive tests may be false.
+E: Two dice. P(sum = 7) | There are 36 outcomes and 6 of them fit. P = 1/6.
 E: P(at least one six in 4 rolls) | 1 - (5/6)^4 ≈ 0.518.
-E: A disease affects 1% of people. The test finds 95% of the sick and wrongly alarms 5% of the healthy. The test is positive. P(sick)? | Из 10 000: больных 100, тест нашёл 95. Здоровых 9900, ложных тревог 495. P = 95 / 590 ≈ 16%. Интуиция обычно говорит 95%.
+E: A disease affects 1% of people. The test finds 95% of the sick and wrongly alarms 5% of the healthy. The test is positive. P(sick)? | Out of 10 000: 100 are sick and the test finds 95 of them. 9900 are healthy, with 495 false alarms. P = 95 / 590 ≈ 16%. Intuition usually says 95%.
 T: P(rain) = 0.3. Find P(no rain). | 0.7.
 T: One card from 52. P(ace or heart)? | 4/52 + 13/52 - 1/52 = 16/52 ≈ 0.308.
-T: A coin shows heads five times. P(heads) on the sixth throw? | 0.5, броски независимы.
+T: A coin shows heads five times. P(heads) on the sixth throw? | 0.5, the throws are independent.
 T: P(A) = 0.7, P(B) = 0.8, independent. P(both)? | 0.56.
 T: The same A and B. P(at least one)? | 1 - 0.3 · 0.2 = 0.94.
 S: 5 red and 3 blue balls. Two are taken without replacement. P(both red)? | 5/8 · 4/7 = 20/56 ≈ 0.357.
-S: 40 students: 25 women, 15 men. 10 women and 6 men study economics. Find P(economics given woman) and P(woman given economics). | 10/25 = 0.4 и 10/16 = 0.625. Порядок условия меняет ответ.
+S: 40 students: 25 women, 15 men. 10 women and 6 men study economics. Find P(economics given woman) and P(woman given economics). | 10/25 = 0.4 and 10/16 = 0.625. The order of the condition changes the answer.
 S: Factory A makes 60% of phones with 2% defective, factory B makes 40% with 5% defective. Find P(defective). | 0.012 + 0.020 = 0.032.
 S: A phone from the previous problem is defective. P(it is from B)? | 0.020 / 0.032 = 0.625.
 S: 20% of emails are spam. The word «free» appears in 60% of spam and 5% of normal emails. An email has «free». P(spam)? | 0.12 / (0.12 + 0.04) = 0.75.
-W: Реши ещё 5 задач. 1) Кубик, P(чётное и больше 3). 2) P(хотя бы один брак из трёх), брак 10%. 3) В группе 30 человек 18 знают польский, 12 немецкий, 6 оба: P(хотя бы один язык). 4) Там же P(немецкий при условии польского). 5) Тест: больных 2%, находит 90%, ложных 10%. P(болен при положительном). | Ответы: 1/3; 1 - 0.9^3 = 0.271; 24/30 = 0.8; 6/18 ≈ 0.333; 0.018 / 0.116 ≈ 0.155.
-M: Путать P(A|B) и P(B|A). Прочитай вслух: «если уже известно, что …».
-M: Складывать вероятности и забывать пересечение.
-M: Умножать без проверки независимости, например когда шары не возвращают.
+W: Solve 5 more problems. 1) A die, P(even and greater than 3). 2) P(at least one defective out of three), 10% are defective. 3) In a group of 30 people 18 know Polish, 12 know German, 6 know both: P(at least one language). 4) In the same group, P(German given Polish). 5) A test: 2% are sick, it finds 90% of them, false alarms 10%. P(sick given positive). | Answers: 1/3; 1 - 0.9^3 = 0.271; 24/30 = 0.8; 6/18 ≈ 0.333; 0.018 / 0.116 ≈ 0.155.
+M: Mixing up P(A|B) and P(B|A). Read it aloud: "if we already know that …".
+M: Adding probabilities and forgetting the overlap.
+M: Multiplying without checking independence, for example when balls are not put back.
 C: probability = ймовірність; event = подія; mutually exclusive = несумісні; independent = незалежні; conditional probability = умовна ймовірність; complement = протилежна подія; without replacement = без повернення; false positive = хибнопозитивний результат
 K: round(1-(5/6)**4,3)==.518 and round(95/590,2)==.16 and round(20/56,3)==.357 and round(.02/.032,3)==.625 and round(.12/.16,2)==.75
 K: round(1-.9**3,3)==.271 and round(.018/(.018+.098),3)==.155 and 18+12-6==24
 @ec31
-G: Находишь ожидаемое значение случайной величины и вероятности по биномиальному закону и закону Пуассона.
-P: Random variable (випадкова величина) | Random variable assigns a number to each outcome. Распределение это таблица: значения и вероятности, сумма вероятностей равна 1. Пример: число клиентов за час.
-P: Expected value and variance (математичне сподівання) | E(X) = Σ x · P(x): среднее, если повторять очень много раз. Var(X) = E(X^2) - (E(X))^2. Ожидаемое значение может быть числом, которого никогда не бывает: 3.5 на кубике.
-P: Binomial distribution (біноміальний розподіл) | Нужны четыре условия: n одинаковых попыток, два исхода, постоянная вероятность p, независимость. P(X = k) = C(n, k) · p^k · (1 - p)^(n-k). Среднее np, дисперсия np(1 - p). C(n, k) это число способов выбрать k мест из n.
-P: Poisson distribution (розподіл Пуассона) | Число редких событий за промежуток времени или на площади: звонки за час, ошибки на странице. P(X = k) = λ^k · e^(-λ) / k!, где λ среднее число событий. Среднее и дисперсия равны λ. Если промежуток вдвое короче, λ тоже вдвое меньше.
-P: Which one to choose | Есть «k из n» и известно n: биномиальное. Есть только среднее за время, а верхней границы нет: Пуассон. В Excel: =BINOM.DIST(k,n,p,FALSE) и =POISSON.DIST(k,λ,FALSE). TRUE даёт вероятность «не больше k».
+G: You find the expected value of a random variable and probabilities with the binomial and Poisson distributions.
+P: Random variable (випадкова величина) | A random variable assigns a number to each outcome. Its distribution (розподіл) is a table of values and probabilities, and the probabilities add up to 1. Example: the number of customers in an hour.
+P: Expected value and variance (математичне сподівання) | E(X) = Σ x · P(x): the average if you repeat it very many times. Var(X) = E(X^2) - (E(X))^2. The expected value may be a number that never actually happens: 3.5 on a die.
+P: Binomial distribution (біноміальний розподіл) | Four conditions: n identical trials, two outcomes, a constant probability p, independence. P(X = k) = C(n, k) · p^k · (1 - p)^(n-k). The mean is np, the variance is np(1 - p). C(n, k) is the number of ways to choose k places out of n.
+P: Poisson distribution (розподіл Пуассона) | The number of rare events in a period of time or in an area: calls per hour, mistakes per page. P(X = k) = λ^k · e^(-λ) / k!, where λ is the average number of events. The mean and the variance both equal λ. If the period is half as long, λ is half as large.
+P: Which one to choose | If you have "k out of n" and know n, use the binomial. If you only have an average per period and no upper limit, use Poisson. In Excel: =BINOM.DIST(k,n,p,FALSE) and =POISSON.DIST(k,λ,FALSE). TRUE gives the probability of "at most k".
 E: 30% of clients buy a dessert. 5 clients. P(exactly 2 buy) | C(5, 2) = 10. 10 · 0.3^2 · 0.7^3 = 0.3087.
 E: 3 calls per hour on average. P(no calls in an hour) | e^(-3) ≈ 0.0498.
-E: A ticket costs 2 EUR. Win 100 with probability 0.01 and 10 with probability 0.05 | E = 1 + 0.5 - 2 = -0.5 EUR. В среднем ты теряешь 50 центов.
+E: A ticket costs 2 EUR. Win 100 with probability 0.01 and 10 with probability 0.05 | E = 1 + 0.5 - 2 = -0.5 EUR. On average you lose 50 cents.
 T: X is 0, 1, 2 with probabilities 0.5, 0.3, 0.2. Find E(X). | 0.3 + 0.4 = 0.7.
-T: Find Var(X) for the same X. | E(X^2) = 0.3 + 0.8 = 1.1, минус 0.49 = 0.61.
+T: Find Var(X) for the same X. | E(X^2) = 0.3 + 0.8 = 1.1, minus 0.49 = 0.61.
 T: Four coins. P(exactly 3 heads)? | C(4, 3) · 0.5^4 = 4 / 16 = 0.25.
 T: n = 20, p = 0.05. Find the mean number of successes. | 1.
-T: Binomial or Poisson: a) accidents per month, b) correct answers in 10 guesses. | a) Пуассон, b) биномиальное.
+T: Binomial or Poisson: a) accidents per month, b) correct answers in 10 guesses. | a) Poisson, b) binomial.
 S: 10 products, 10% are defective. P(at least one defective)? | 1 - 0.9^10 ≈ 0.651.
 S: 3 calls per hour. P(exactly 2 calls in an hour)? | 9 · e^(-3) / 2 ≈ 0.224.
 S: 4 clients per hour. P(exactly 3 clients in half an hour)? | λ = 2: 8 · e^(-2) / 6 ≈ 0.180.
 S: A test has 5 questions with 4 options each. You guess. P(at least 4 correct)? | 5 · 0.25^4 · 0.75 + 0.25^5 ≈ 0.0156.
 S: An insurance costs 300. With probability 0.02 the company pays 10 000. Find its expected profit per client. | 300 - 200 = 100.
-W: Посчитай 6 вероятностей вручную и в Excel. Биномиальное n = 8, p = 0.25: P(0), P(2), P(не больше 1). Пуассон λ = 2.5: P(0), P(3), P(хотя бы 1). | Ответы: 0.1001; 0.3115; 0.3671; 0.0821; 0.2138; 0.9179. Для «не больше» поставь TRUE.
-M: Применять биномиальное, когда попытки зависимы, например без возвращения из маленькой группы.
-M: Не пересчитать λ под другой промежуток.
-M: Читать «at least 1» как «ровно 1».
+W: Calculate 6 probabilities by hand and in Excel. Binomial n = 8, p = 0.25: P(0), P(2), P(at most 1). Poisson λ = 2.5: P(0), P(3), P(at least 1). | Answers: 0.1001; 0.3115; 0.3671; 0.0821; 0.2138; 0.9179. For "at most" use TRUE.
+M: Using the binomial when the trials are dependent, for example when you draw from a small group without replacement.
+M: Not adjusting λ to a different period.
+M: Reading "at least 1" as "exactly 1".
 C: random variable = випадкова величина; expected value = математичне сподівання; distribution = розподіл; trial = випробування; success = успіх; binomial = біноміальний; factorial = факторіал; at least = щонайменше; at most = щонайбільше
 K: round(10*.09*.343,4)==.3087 and round(math.exp(-3),4)==.0498 and round(1-.9**10,3)==.651 and round(4.5*math.exp(-3),3)==.224 and round(8*math.exp(-2)/6,3)==.180
 K: round(5*.25**4*.75+.25**5,4)==.0156 and round(.75**8,4)==.1001 and round(28*.25**2*.75**6,4)==.3115 and round(.75**8+8*.25*.75**7,4)==.3671
 K: round(math.exp(-2.5),4)==.0821 and round(2.5**3*math.exp(-2.5)/6,4)==.2138 and round(1-math.exp(-2.5),4)==.9179
 @ec32
-G: Переводишь любое значение в z-оценку и находишь вероятность по нормальному распределению.
-P: Normal distribution (нормальний розподіл) | Симметричный «колокол»: рост, ошибки измерения, многие средние. Его полностью задают среднее μ и стандартное отклонение σ. Вероятность это площадь под кривой, вся площадь равна 1. Половина данных ниже среднего.
-P: The 68-95-99.7 rule (правило трьох сигм) | В пределах одной σ от среднего лежит около 68% данных, двух σ около 95%, трёх σ около 99.7%. Значение дальше трёх σ почти не встречается.
-P: z-score (z-оцінка) | z = (x - μ) / σ: на сколько стандартных отклонений значение выше или ниже среднего. Позволяет сравнивать разные шкалы и пользоваться одной таблицей. Минус означает «ниже среднего».
-P: How to find probability | Таблица обычно даёт площадь слева, P(Z < z). Справа: 1 - таблица. Между a и b: таблица(b) - таблица(a). Всегда рисуй колокол и закрашивай нужную часть. В Excel: =NORM.DIST(x,μ,σ,TRUE), обратная задача: =NORM.INV(доля,μ,σ).
-P: Sampling distribution (розподіл вибіркового середнього) | Среднее из n наблюдений колеблется слабее, чем одно наблюдение: standard error (стандартна похибка) = σ / √n. По центральной предельной теореме (central limit theorem) при большом n средние распределены примерно нормально, даже если сами данные нет. На этом стоит вся следующая статистика.
-E: IQ: μ = 100, σ = 15. P(IQ > 130) | z = 2, P(Z < 2) = 0.9772, справа 0.0228. Около 2.3% людей.
-E: P(90 < IQ < 120) | z = -0.67 и 1.33. 0.9082 - 0.2514 ≈ 0.657.
-E: What IQ do the top 10% have? | z = 1.28 (площадь слева 0.90). x = 100 + 1.28 · 15 ≈ 119.2.
+G: You turn any value into a z-score and find a probability with the normal distribution.
+P: Normal distribution (нормальний розподіл) | A symmetric "bell": heights, measurement errors, many averages. It is fully described by the mean μ and the standard deviation σ. Probability is the area under the curve, and the whole area equals 1. Half of the data lie below the mean.
+P: The 68-95-99.7 rule (правило трьох сигм) | About 68% of the data lie within one σ of the mean, about 95% within two σ and about 99.7% within three σ. A value further than three σ away is very rare.
+P: z-score (z-оцінка) | z = (x - μ) / σ: how many standard deviations the value is above or below the mean. It lets you compare different scales and use one table. A minus means "below the mean".
+P: How to find probability | A table usually gives the area on the left, P(Z < z). On the right: 1 - table. Between a and b: table(b) - table(a). Always draw the bell and shade the part you need. In Excel: =NORM.DIST(x,μ,σ,TRUE); the reverse task: =NORM.INV(share,μ,σ).
+P: Sampling distribution (розподіл вибіркового середнього) | The mean of n observations varies less than one observation does: standard error (стандартна похибка) = σ / √n. By the central limit theorem (центральна гранична теорема), when n is large, sample means are roughly normal even if the data themselves are not. All the statistics that follow are built on this.
+E: IQ: μ = 100, σ = 15. P(IQ > 130) | z = 2, P(Z < 2) = 0.9772, on the right 0.0228. About 2.3% of people.
+E: P(90 < IQ < 120) | z = -0.67 and 1.33. 0.9082 - 0.2514 ≈ 0.657.
+E: What IQ do the top 10% have? | z = 1.28 (the area on the left is 0.90). x = 100 + 1.28 · 15 ≈ 119.2.
 T: μ = 50, σ = 5. Find z for x = 60. | 2.
 T: z = -1.5, μ = 200, σ = 20. Find x. | 170.
-T: What share of data lies between μ - σ and μ + σ? | Около 68%.
+T: What share of data lies between μ - σ and μ + σ? | About 68%.
 T: P(Z < 1) = 0.8413. Find P(Z > 1). | 0.1587.
-T: What does a negative z mean? | Значение ниже среднего.
-S: Heights: μ = 178, σ = 7. What share is taller than 185? | z = 1, около 15.9%.
+T: What does a negative z mean? | The value is below the mean.
+S: Heights: μ = 178, σ = 7. What share is taller than 185? | z = 1, about 15.9%.
 S: Bottles: μ = 500 ml, σ = 4. P(less than 494 ml)? | z = -1.5, 0.0668.
-S: The same bottles. P(between 496 and 506)? | z от -1 до 1.5: 0.9332 - 0.1587 = 0.7745.
-S: You got 80 in maths (μ = 70, σ = 8) and 75 in English (μ = 60, σ = 10). Where are you better compared with others? | z = 1.25 и 1.5. В английском.
+S: The same bottles. P(between 496 and 506)? | z from -1 to 1.5: 0.9332 - 0.1587 = 0.7745.
+S: You got 80 in maths (μ = 70, σ = 8) and 75 in English (μ = 60, σ = 10). Where are you better compared with others? | z = 1.25 and 1.5. In English.
 S: σ = 10, μ = 50, n = 25. P(sample mean > 53)? | SE = 10 / 5 = 2, z = 1.5, P = 0.0668.
-W: Реши 4 задачи. Доставка: μ = 30 минут, σ = 6. 1) P(дольше 39). 2) P(меньше 24). 3) P(от 27 до 36). 4) Какое время обещать, чтобы уложиться в 95% случаев? | z = 1.5: 0.0668. z = -1: 0.1587. z от -0.5 до 1: 0.8413 - 0.3085 = 0.5328. z = 1.645: 30 + 9.87 ≈ 39.9 минуты.
-M: Забывать вычесть из 1, когда нужна площадь справа. Рисунок сразу показывает ошибку.
-M: Делить на σ, когда речь о среднем выборки. Там σ / √n.
-M: Считать нормальными любые данные. Доходы, например, сильно скошены.
+W: Solve 4 problems. Delivery: μ = 30 minutes, σ = 6. 1) P(longer than 39). 2) P(less than 24). 3) P(from 27 to 36). 4) What time should you promise in order to be on time in 95% of cases? | z = 1.5: 0.0668. z = -1: 0.1587. z from -0.5 to 1: 0.8413 - 0.3085 = 0.5328. z = 1.645: 30 + 9.87 ≈ 39.9 minutes.
+M: Forgetting to subtract from 1 when you need the area on the right. A drawing shows the mistake at once.
+M: Dividing by σ when the question is about a sample mean. Use σ / √n there.
+M: Treating any data as normal. Incomes, for example, are strongly skewed.
 C: normal distribution = нормальний розподіл; z-score = z-оцінка; bell curve = дзвоноподібна крива; standard error = стандартна похибка; central limit theorem = центральна гранична теорема; area = площа; percentile = процентиль; symmetric = симетричний
 K: (lambda F:(round(1-F(2),4),round(F(1.33)-F(-.67),3),round(1-F(1),4),round(F(-1.5),4),round(F(1.5)-F(-1),4),round(F(1)-F(-.5),4)))(st.NormalDist().cdf)==(.0228,.657,.1587,.0668,.7745,.5328)
 K: round(100+1.28*15,1)==119.2 and round(30+1.645*6,1)==39.9
 @ec33
-G: Считаешь и объясняешь корреляцию, индексы цен и средний темп роста.
-P: Correlation (кореляція) | r показывает силу и направление линейной связи, от -1 до 1. Знак: вместе или в разные стороны. Модуль: около 0.1 слабая, около 0.5 заметная, выше 0.8 сильная, но границы зависят от области. r = Σ(x - x̄)(y - ȳ) / √(Σ(x - x̄)^2 · Σ(y - ȳ)^2). В Excel: =CORREL(A:A,B:B).
-P: Correlation is not causation (кореляція не означає причинності) | Возможны четыре объяснения: x влияет на y; y влияет на x; третья причина влияет на оба; случайность. Продажи мороженого и число утонувших растут вместе из-за жары. Сначала построй scatter plot (точкова діаграма): r не видит кривых связей.
-P: Simple index (простий індекс) | Index = значение сейчас / значение в базовом году · 100. Индекс 125 означает «на 25% больше базы». Чтобы сменить базу, раздели все индексы на индекс нового базового года и умножь на 100.
-P: Price indices (індекси цін) | Laspeyres: корзина базового года, Σp1·q0 / Σp0·q0. Обычно завышает рост цен, потому что люди переходят на дешёвое. Paasche: корзина текущего года, Σp1·q1 / Σp0·q1. Fisher: корень из их произведения.
-P: Time series (часові ряди) | Состоит из тренда (trend), сезонности (seasonality), циклов и случайного шума. Moving average (ковзне середнє) сглаживает шум. Средний темп роста: (конец / начало)^(1/n) - 1, где n число периодов, а не простое среднее процентов.
-E: x: 1, 2, 3, 4, 5; y: 2, 4, 5, 4, 5 | Средние 3 и 4. Σ произведений отклонений 6, суммы квадратов 10 и 6. r = 6 / √60 ≈ 0.77.
+G: You calculate and explain correlation, price indices and the average growth rate.
+P: Correlation (кореляція) | r shows the strength and direction of a linear relationship, from -1 to 1. The sign: together or in opposite directions. The size: about 0.1 is weak, about 0.5 is noticeable, above 0.8 is strong, but the limits depend on the field. r = Σ(x - x̄)(y - ȳ) / √(Σ(x - x̄)^2 · Σ(y - ȳ)^2). In Excel: =CORREL(A:A,B:B).
+P: Correlation is not causation (кореляція не означає причинності) | There are four possible explanations: x affects y; y affects x; a third cause affects both; chance. Ice cream sales and the number of drownings rise together because of hot weather. First draw a scatter plot (точкова діаграма): r does not see curved relationships.
+P: Simple index (простий індекс) | Index = value now / value in the base year · 100. An index of 125 means "25% above the base". To change the base, divide all the indices by the index of the new base year and multiply by 100.
+P: Price indices (індекси цін) | Laspeyres: the basket of the base year, Σp1·q0 / Σp0·q0. It usually overstates price growth, because people switch to cheaper goods. Paasche: the basket of the current year, Σp1·q1 / Σp0·q1. Fisher: the square root of their product.
+P: Time series (часові ряди) | It consists of a trend (тренд), seasonality (сезонність), cycles and random noise. A moving average (ковзне середнє) smooths the noise. Average growth rate: (end / start)^(1/n) - 1, where n is the number of periods; do not take the simple mean of the percentages.
+E: x: 1, 2, 3, 4, 5; y: 2, 4, 5, 4, 5 | The means are 3 and 4. The products of deviations add up to 6, the squares add up to 10 and 6. r = 6 / √60 ≈ 0.77.
 E: Bread: 2 PLN, 10 pcs; then 3 PLN, 8 pcs. Tea: 5 PLN, 4 pcs; then 6 PLN, 5 pcs | Laspeyres: (30 + 24) / (20 + 20) = 135. Paasche: (24 + 30) / (16 + 25) ≈ 131.7.
-E: Sales grew from 100 to 133.1 in 3 years | 1.331^(1/3) - 1 = 10% в год.
-T: r = -0.9 between price and sales. Explain. | Сильная обратная связь: выше цена, меньше продажи.
-T: An index is 92. What does it mean? | На 8% ниже базового года.
-T: Shops with more staff have more thefts. Does staff cause thefts? | Не обязательно: больше магазин, значит больше и персонала, и краж.
-T: Three-period moving average of 10, 13, 16, 13. | 13 и 14.
+E: Sales grew from 100 to 133.1 in 3 years | 1.331^(1/3) - 1 = 10% a year.
+T: r = -0.9 between price and sales. Explain. | A strong negative relationship: the higher the price, the lower the sales.
+T: An index is 92. What does it mean? | 8% below the base year.
+T: Shops with more staff have more thefts. Does staff cause thefts? | Not necessarily: a larger shop has both more staff and more thefts.
+T: Three-period moving average of 10, 13, 16, 13. | 13 and 14.
 T: The CPI was 120 and is 150. Find the inflation for the period. | 150 / 120 = 1.25, 25%.
-S: Ads: 2, 4, 6, 8. Sales: 10, 14, 16, 20. Find r. | Средние 5 и 15, Σ произведений 32, квадраты 20 и 52. r = 32 / √1040 ≈ 0.99.
+S: Ads: 2, 4, 6, 8. Sales: 10, 14, 16, 20. Find r. | The means are 5 and 15, the products add up to 32, the squares to 20 and 52. r = 32 / √1040 ≈ 0.99.
 S: Index: 2020 = 100, 2021 = 104, 2022 = 118, 2023 = 130. Change the base to 2022. | 84.7; 88.1; 100; 110.2.
-S: r between x and y = x^2 for x from -3 to 3 is 0. Is there no relationship? | Есть, но не линейная. r видит только прямую.
-S: Growth was +50% and then -50%. Find the average growth per year. | 1.5 · 0.5 = 0.75, √0.75 ≈ 0.866, то есть -13.4% в год, а не 0.
+S: r between x and y = x^2 for x from -3 to 3 is 0. Is there no relationship? | There is one, but it is not linear. r sees only a straight line.
+S: Growth was +50% and then -50%. Find the average growth per year. | 1.5 · 0.5 = 0.75, √0.75 ≈ 0.866, that is -13.4% a year, not 0.
 S: Find the Fisher index for the bread and tea example. | √(135 · 131.7) ≈ 133.3.
-W: Посчитай корреляцию двух реальных показателей и объясни её, 150 слов на английском. | План: возьми 10 стран на World Bank, например ВВП на человека и продолжительность жизни. CORREL, точечная диаграмма. Напиши: 1. Direction and strength. 2. Two possible explanations. 3. What we cannot conclude. 4. Any outlier.
-M: Делать вывод о причине из одной корреляции.
-M: Усреднять проценты роста арифметически. Нужен корень из произведения множителей.
-M: Путать пункты индекса и проценты: с 104 до 118 это 14 пунктов, но 13.5%.
+W: Calculate the correlation of two real indicators and explain it in 150 words. | Plan: take 10 countries from the World Bank, for example GDP per capita and life expectancy. CORREL, a scatter plot. Write: 1. Direction and strength. 2. Two possible explanations. 3. What we cannot conclude. 4. Any outlier.
+M: Drawing a conclusion about the cause from correlation alone.
+M: Taking the arithmetic mean of growth percentages. You need the root of the product of the multipliers.
+M: Mixing up index points and percent: from 104 to 118 is 14 points but 13.5%.
 C: correlation coefficient = коефіцієнт кореляції; causation = причинність; scatter plot = точкова діаграма; base year = базовий рік; price index = індекс цін; trend = тренд; seasonality = сезонність; moving average = ковзне середнє; growth rate = темп зростання
 K: round(st.correlation([1,2,3,4,5],[2,4,5,4,5]),2)==.77 and round(st.correlation([2,4,6,8],[10,14,16,20]),2)==.99 and round(54/41*100,1)==131.7 and round((135*54/41*100)**.5,1)==133.3
 K: [round(x/118*100,1) for x in(100,104,118,130)]==[84.7,88.1,100,110.2] and round((.75**.5-1)*100,1)==-13.4 and round((118/104-1)*100,1)==13.5
 @ec34
-G: Находишь лучший набор товаров при данном бюджете и объясняешь его на графике.
-P: Utility (корисність) | Utility measures satisfaction from consumption. Total utility растёт, а marginal utility (гранична корисність, MU) каждой следующей единицы обычно падает: первый кусок пиццы радует больше четвёртого. Это закон diminishing marginal utility.
-P: Budget constraint (бюджетне обмеження) | Px · x + Py · y = I. Наклон линии: -Px / Py, это цена x, выраженная в y. Доход вырос: линия сдвигается параллельно. Подорожал x: линия поворачивается внутрь вокруг точки на оси y.
-P: Indifference curves (криві байдужості) | Кривая соединяет наборы с одинаковой полезностью. Чем дальше от начала координат, тем лучше. Кривые не пересекаются и обычно выгнуты к началу координат. MRS (гранична норма заміщення) = MUx / MUy: сколько y ты готов отдать за ещё одну единицу x.
-P: Optimal choice (оптимальний вибір) | Оптимум там, где кривая безразличия касается бюджетной линии: MRS = Px / Py, то есть MUx / Px = MUy / Py. Последний злотый в каждом товаре приносит одинаковую пользу. Если нет, переложи деньги туда, где отдача больше.
-P: Special cases | Perfect substitutes (досконалі замінники): U = ax + by, покупаешь только тот товар, у которого MU / P больше. Perfect complements (досконалі доповнювачі): U = min(x, y), покупаешь парами. Cobb-Douglas U = x^a · y^b: на x идёт доля дохода a / (a + b).
-E: U = x^2 · y, Px = 4, Py = 2, I = 120 | На x идёт 2/3 дохода: 80 / 4 = 20. На y 40 / 2 = 20. Проверка: MRS = 2y / x = 2 = Px / Py.
-E: U = 2x + y, Px = 3, Py = 2, I = 60 | На злотый: 2/3 против 1/2. Всё в x: 20 единиц.
-E: Left and right shoes, U = min(x, y), Px = 2, Py = 3, I = 50 | Пара стоит 5, значит x = y = 10.
-T: I = 100, Px = 5, Py = 10. Write the budget line and its slope. | 5x + 10y = 100, наклон -0.5.
-T: MUx = 30, Px = 6, MUy = 20, Py = 5. What should you buy more of? | 5 против 4. Больше x.
-T: Income doubles and both prices double. What happens to the budget line? | Ничего, она та же.
-T: Why can't two indifference curves cross? | В точке пересечения один набор имел бы две разные полезности, это противоречие.
-T: What does MRS = 3 mean? | За единицу x готов отдать 3 единицы y.
-S: U = xy, Px = 3, Py = 6, I = 180. Find the best bundle. | По половине дохода: x = 30, y = 15.
-S: MU of x: 20, 16, 12, 8 (price 4). MU of y: 12, 9, 6, 3 (price 3). Budget 21. Find the best bundle. | На злотый x: 5, 4, 3, 2; y: 4, 3, 2, 1. Берём x = 3 и y = 3, потрачено 21, полезность 48 + 27 = 75.
-S: U = x · y^3, Px = 2, Py = 5, I = 80. Find x and y. | На x четверть: 20 / 2 = 10. На y 60 / 5 = 12.
+G: You find the best bundle of goods for a given budget and explain it on a graph.
+P: Utility (корисність) | Utility measures satisfaction from consumption. Total utility rises, but the marginal utility (гранична корисність, MU) of each next unit usually falls: the first slice of pizza gives more pleasure than the fourth. This is the law of diminishing marginal utility.
+P: Budget constraint (бюджетне обмеження) | Px · x + Py · y = I. The slope of the line is -Px / Py, the price of x measured in y. If income rises, the line shifts out in parallel. If x becomes more expensive, the line turns inwards around the point on the y axis.
+P: Indifference curves (криві байдужості) | A curve connects bundles (набори) with the same utility. The further from the origin, the better. The curves never cross and are usually bent towards the origin. MRS (гранична норма заміщення) = MUx / MUy: how much y you are ready to give up for one more unit of x.
+P: Optimal choice (оптимальний вибір) | The best point is where an indifference curve touches the budget line: MRS = Px / Py, that is MUx / Px = MUy / Py. The last zloty brings the same benefit in each good. If not, move money to where it brings more.
+P: Special cases | Perfect substitutes (досконалі замінники): U = ax + by, you buy only the good with the higher MU / P. Perfect complements (досконалі доповнювачі): U = min(x, y), you buy in pairs. Cobb-Douglas U = x^a · y^b: the share a / (a + b) of income goes to x.
+E: U = x^2 · y, Px = 4, Py = 2, I = 120 | 2/3 of income goes to x: 80 / 4 = 20. For y: 40 / 2 = 20. Check: MRS = 2y / x = 2 = Px / Py.
+E: U = 2x + y, Px = 3, Py = 2, I = 60 | Per zloty: 2/3 against 1/2. Everything goes to x: 20 units.
+E: Left and right shoes, U = min(x, y), Px = 2, Py = 3, I = 50 | A pair costs 5, so x = y = 10.
+T: I = 100, Px = 5, Py = 10. Write the budget line and its slope. | 5x + 10y = 100, the slope is -0.5.
+T: MUx = 30, Px = 6, MUy = 20, Py = 5. What should you buy more of? | 5 against 4. More of x.
+T: Income doubles and both prices double. What happens to the budget line? | Nothing, it stays the same.
+T: Why can't two indifference curves cross? | At the crossing point one bundle would have two different utilities, which is a contradiction.
+T: What does MRS = 3 mean? | For one unit of x you are ready to give up 3 units of y.
+S: U = xy, Px = 3, Py = 6, I = 180. Find the best bundle. | Half of the income for each: x = 30, y = 15.
+S: MU of x: 20, 16, 12, 8 (price 4). MU of y: 12, 9, 6, 3 (price 3). Budget 21. Find the best bundle. | Per zloty, x: 5, 4, 3, 2; y: 4, 3, 2, 1. Take x = 3 and y = 3, 21 is spent, utility is 48 + 27 = 75.
+S: U = x · y^3, Px = 2, Py = 5, I = 80. Find x and y. | A quarter goes to x: 20 / 2 = 10. For y: 60 / 5 = 12.
 S: U = min(x, 2y), Px = 1, Py = 4, I = 60. Find x and y. | x = 2y. 2y + 4y = 60, y = 10, x = 20.
-S: You get a 50 PLN food voucher or 50 PLN in cash. Which is never worse and why? | Деньги: ими можно купить и еду, и другое. Ваучер равен деньгам, только если ты и так тратишь на еду не меньше 50.
-W: Реши 4 задачи с графиками. 1) U = xy, цены 2 и 4, доход 80. 2) U = x^3 · y, цены 3 и 1, доход 40. 3) U = 3x + 2y, цены 4 и 2, доход 40. 4) U = min(x, y), цены 6 и 2, доход 64. | Ответы: (20, 10); (10, 10); на злотый 0.75 и 1, поэтому (0, 20); (8, 8). На каждом графике: бюджетная линия, кривая, точка оптимума.
-M: Сравнивать MU без цен. Дели на цену.
-M: Применять касание к совершенным заменителям. Там оптимум обычно на краю.
+S: You get a 50 PLN food voucher or 50 PLN in cash. Which is never worse and why? | Cash: you can buy both food and other things with it. The voucher is as good as cash only if you spend at least 50 on food anyway.
+W: Solve 4 problems with graphs. 1) U = xy, prices 2 and 4, income 80. 2) U = x^3 · y, prices 3 and 1, income 40. 3) U = 3x + 2y, prices 4 and 2, income 40. 4) U = min(x, y), prices 6 and 2, income 64. | Answers: (20, 10); (10, 10); per zloty 0.75 and 1, so (0, 20); (8, 8). On each graph: the budget line, the curve, the best point.
+M: Comparing MU without prices. Divide by the price.
+M: Using the tangency rule for perfect substitutes. There the best point is usually at the end of the line.
 C: utility = корисність; indifference curve = крива байдужості; budget constraint = бюджетне обмеження; marginal rate of substitution = гранична норма заміщення; bundle = набір товарів; diminishing = спадний; preference = уподобання; perfect complements = досконалі доповнювачі
 K: 4*20+2*20==120 and 2*20/20==2 and 3*30+6*15==180 and 4*3+3*3==21 and 48+27==75 and 2*10+5*12==80 and 20+40==60
 K: 2*20+4*10==80 and 3*10+10==40 and 6*8+2*8==64
 @ec35
-G: Раскладываешь реакцию на изменение цены на эффект замещения и эффект дохода.
-P: Two effects (два ефекти) | Цена x упала. Substitution effect (ефект заміщення): x стал дешевле относительно других товаров, поэтому берём его больше. Income effect (ефект доходу): на те же деньги можно купить больше, как будто вырос доход. Общее изменение это сумма.
-P: Direction | Эффект замещения всегда направлен против цены: подешевело, берём больше. Эффект дохода зависит от товара. Normal good (нормальний): доход вырос, берём больше. Inferior good (нижчої категорії): берём меньше, например самая дешёвая лапша.
-P: Giffen good (товар Гіффена) | Очень редкий случай: товар низшей категории занимает огромную долю бюджета, и эффект дохода сильнее замещения. Цена выросла, а покупают больше. Находили у очень бедных семей для основной еды, например риса в китайской провинции Хунань. Не путай с Veblen good: дорогую сумку покупают ради статуса.
-P: Graph in three steps (Hicks) | A: старый оптимум. C: новый оптимум. B: вспомогательная линия с новым наклоном, которая касается старой кривой безразличия. От A до B замещение, от B до C доход.
-P: Slutsky version | Вспомогательная линия проходит через старый набор A, а не касается старой кривой: дохода ровно столько, чтобы купить прежнее. Цифры немного другие, смысл тот же. Уточняй, какой метод просят.
-E: U = xy, I = 120, Py = 1, Px falls from 4 to 1 | Было: x = 15, y = 60, U = 900. Стало: x = 60, y = 60. Всего +45.
-E: Hicks for this case | При ценах 1 и 1 полезность 900 дешевле всего при x = y = 30. Замещение 30 - 15 = +15, доход 60 - 30 = +30.
-E: Slutsky for this case | Старый набор при новых ценах стоит 15 + 60 = 75. Тогда x = 37.5. Замещение +22.5, доход +22.5.
-T: Bus tickets become cheaper, and people use taxis less. Which effect is it? | Замещение.
+G: You split the reaction to a price change into a substitution effect and an income effect.
+P: Two effects (два ефекти) | The price of x has fallen. Substitution effect (ефект заміщення): x is now cheaper compared with other goods, so you take more of it. Income effect (ефект доходу): the same money buys more, as if your income had risen. The total change is the sum of the two.
+P: Direction | The substitution effect always goes against the price: cheaper means more. The income effect depends on the good. Normal good (нормальний): income rises, you buy more. Inferior good (нижчої категорії): you buy less, for example the cheapest noodles.
+P: Giffen good (товар Гіффена) | A very rare case: an inferior good takes a huge share of the budget, and the income effect is stronger than substitution. The price rises, yet people buy more. It has been found among very poor families for their basic food, for example rice in the Chinese province of Hunan. Do not confuse it with a Veblen good: an expensive bag is bought for status.
+P: Graph in three steps (Hicks) | A: the old best point. C: the new best point. B: a helper line with the new slope that touches the old indifference curve. From A to B is substitution, from B to C is income.
+P: Slutsky version | The helper line goes through the old bundle A instead of touching the old curve: income is just enough to buy the old bundle. The numbers are slightly different, but the idea is the same. Check which method the question asks for.
+E: U = xy, I = 120, Py = 1, Px falls from 4 to 1 | Before: x = 15, y = 60, U = 900. After: x = 60, y = 60. The total is +45.
+E: Hicks for this case | At prices 1 and 1 a utility of 900 is cheapest at x = y = 30. Substitution 30 - 15 = +15, income 60 - 30 = +30.
+E: Slutsky for this case | The old bundle at the new prices costs 15 + 60 = 75. Then x = 37.5. Substitution +22.5, income +22.5.
+T: Bus tickets become cheaper, and people use taxis less. Which effect is it? | Substitution.
 T: Income falls and people buy more instant noodles. What kind of good are they? | Inferior good.
-T: The price of a normal good rises. Directions of both effects? | Оба уменьшают количество.
-T: The price of an inferior good rises. Directions of both effects? | Замещение уменьшает, эффект дохода увеличивает. Обычно побеждает замещение.
-T: Is every inferior good a Giffen good? | Нет. Гиффен всегда inferior, но наоборот почти никогда.
-S: U = xy, I = 80, Py = 1, Px falls from 2 to 1. Find the total effect. | Было x = 20, стало 40, всего +20.
-S: Decompose it with Slutsky. | Старый набор (20, 40) стоит 60, x = 30. Замещение +10, доход +10.
-S: Decompose it with Hicks. | U = 800, x = √800 ≈ 28.28. Замещение +8.28, доход +11.72.
-S: Shoes are perfect complements (left and right). Find the substitution effect. | Ноль: их всегда берут парами, замещать нечем. Всё изменение это эффект дохода.
-S: Your hourly wage rises. Explain why you may work less. | Замещение: отдых стал дороже, работай больше. Доход: ты богаче и хочешь больше отдыха. Если второй сильнее, часов станет меньше.
-W: Разложи изменение цены на графике: U = xy, I = 200, Py = 2, Px растёт с 1 до 4. Метод Слуцкого. | Было: x = 100, y = 50. Стало: x = 25, y = 50, всего -75. Старый набор теперь стоит 400 + 100 = 500, x = 500 / 8 = 62.5. Замещение -37.5, доход -37.5. Подпиши A, B, C.
-M: Рисовать вспомогательную линию со старым наклоном. Наклон новый.
-M: Говорить, что эффект замещения бывает положительным при росте цены.
+T: The price of a normal good rises. Directions of both effects? | Both reduce the quantity.
+T: The price of an inferior good rises. Directions of both effects? | Substitution reduces it, the income effect increases it. Substitution usually wins.
+T: Is every inferior good a Giffen good? | No. A Giffen good is always inferior, but an inferior good is almost never Giffen.
+S: U = xy, I = 80, Py = 1, Px falls from 2 to 1. Find the total effect. | Before x = 20, after 40, +20 in total.
+S: Decompose it with Slutsky. | The old bundle (20, 40) costs 60, x = 30. Substitution +10, income +10.
+S: Decompose it with Hicks. | U = 800, x = √800 ≈ 28.28. Substitution +8.28, income +11.72.
+S: Shoes are perfect complements (left and right). Find the substitution effect. | Zero: they are always bought in pairs, so there is nothing to substitute. The whole change is the income effect.
+S: Your hourly wage rises. Explain why you may work less. | Substitution: free time has become more expensive, so work more. Income: you are richer and want more free time. If the second is stronger, you will work fewer hours.
+W: Split a price change on a graph: U = xy, I = 200, Py = 2, Px rises from 1 to 4. Use the Slutsky method. | Before: x = 100, y = 50. After: x = 25, y = 50, a total of -75. The old bundle now costs 400 + 100 = 500, x = 500 / 8 = 62.5. Substitution -37.5, income -37.5. Mark A, B and C.
+M: Drawing the helper line with the old slope. It has the new slope.
+M: Saying that the substitution effect can be positive when the price rises.
 C: substitution effect = ефект заміщення; income effect = ефект доходу; normal good = нормальний товар; inferior good = товар нижчої категорії; Giffen good = товар Гіффена; relative price = відносна ціна; purchasing power = купівельна спроможність; to decompose = розкладати
 K: 120/8==15 and 15*60==900 and 75/2==37.5 and 80/4==20 and 60/2==30 and round(800**.5,2)==28.28 and round(40-800**.5,2)==11.72 and 500/8==62.5 and 200/8==25
 @ec36
-G: Считаешь четыре вида эластичности и даёшь фирме совет о цене.
-P: Point elasticity (точкова еластичність) | PED = dQ/dP · P/Q. Для линейного спроса Q = a - bP: PED = -b · P / Q. На одной прямой эластичность разная: вверху, при высокой цене, спрос эластичен, внизу нет. Ровно посередине -1.
-P: Revenue rule (правило виручки) | |PED| больше 1: снизь цену, выручка вырастет. Меньше 1: подними цену. Равна 1: выручка максимальна. Но максимум выручки ещё не максимум прибыли, нужны издержки.
-P: Income elasticity (еластичність за доходом) | YED = %ΔQ / %ΔI. Отрицательная: inferior good. От 0 до 1: необходимость, еда. Больше 1: роскошь (luxury), путешествия. В кризис фирмам с высоким YED труднее всего.
-P: Cross-price elasticity (перехресна еластичність) | XED = %ΔQ товара A / %ΔP товара B. Плюс: заменители. Минус: дополняют друг друга. Около нуля: не связаны. Так антимонопольные органы решают, конкурируют ли товары.
-P: Price elasticity of supply (еластичність пропозиції) | PES = %ΔQs / %ΔP. Выше, если есть запасы, свободные мощности и время. Квартиры в городе на месяц: почти 0.
-P: Markup rule (правило націнки) | (P - MC) / P = 1 / |PED|. Чем менее эластичен спрос, тем выше наценка. Отсюда дорогая вода в аэропорту.
-E: Q = 100 - 2P, P = 20 | Q = 60, PED = -2 · 20 / 60 ≈ -0.67. Неэластичен, цену можно поднять.
+G: You calculate four kinds of elasticity and advise a firm on its price.
+P: Point elasticity (точкова еластичність) | PED = dQ/dP · P/Q. For linear demand Q = a - bP: PED = -b · P / Q. Elasticity differs along one line: at the top, where the price is high, demand is elastic; at the bottom it is not. Exactly in the middle it is -1.
+P: Revenue rule (правило виручки) | |PED| greater than 1: cut the price and revenue will rise. Less than 1: raise the price. Equal to 1: revenue is at its maximum. But maximum revenue is not yet maximum profit; you also need to know the costs.
+P: Income elasticity (еластичність за доходом) | YED = %ΔQ / %ΔI. Negative: an inferior good. From 0 to 1: a necessity, such as food. Greater than 1: a luxury (предмет розкоші), such as travel. In a crisis firms with a high YED suffer most.
+P: Cross-price elasticity (перехресна еластичність) | XED = %ΔQ of good A / %ΔP of good B. Plus: substitutes. Minus: complements. Near zero: not related. This is how competition authorities decide whether two goods compete.
+P: Price elasticity of supply (еластичність пропозиції) | PES = %ΔQs / %ΔP. It is higher when there are stocks, free capacity and time. For city flats within a month it is almost 0.
+P: Markup rule (правило націнки) | (P - MC) / P = 1 / |PED|. The less elastic the demand, the higher the markup (націнка). This is why water is expensive at the airport.
+E: Q = 100 - 2P, P = 20 | Q = 60, PED = -2 · 20 / 60 ≈ -0.67. Inelastic, so the price can be raised.
 E: PED = -4, MC = 30 | (P - 30) / P = 0.25, P = 40.
-E: The price of coffee rises by 10%, tea sales rise by 4% | XED = 0.4, заменители, но не близкие.
-T: Income rises by 4%, sales of cheap noodles fall by 2%. Find YED. | -0.5, товар низшей категории.
-T: Printers become 5% cheaper, ink sales rise by 8%. Find XED. | 8 / -5 = -1.6, дополняющие.
-T: PED = -2.5 and the firm lowers the price by 4%. How does quantity change? | Растёт на 10%.
-T: Which is more elastic: supply of fresh fish today or supply of T-shirts over a year? | Футболок за год.
-T: Revenue rose after a price rise. What do you know about demand? | Он неэластичен на этом участке.
-S: Q = 240 - 4P. Find PED at P = 20 and give advice. | Q = 160, PED = -0.5. Повысить цену.
-S: For the same demand find the price with maximum revenue. | PED = -1 посередине: P = 30, Q = 120, выручка 3600.
+E: The price of coffee rises by 10%, tea sales rise by 4% | XED = 0.4, substitutes, but not close ones.
+T: Income rises by 4%, sales of cheap noodles fall by 2%. Find YED. | -0.5, an inferior good.
+T: Printers become 5% cheaper, ink sales rise by 8%. Find XED. | 8 / -5 = -1.6, complements.
+T: PED = -2.5 and the firm lowers the price by 4%. How does quantity change? | It rises by 10%.
+T: Which is more elastic: supply of fresh fish today or supply of T-shirts over a year? | T-shirts over a year.
+T: Revenue rose after a price rise. What do you know about demand? | It is inelastic on this part of the curve.
+S: Q = 240 - 4P. Find PED at P = 20 and give advice. | Q = 160, PED = -0.5. Raise the price.
+S: For the same demand find the price with maximum revenue. | PED = -1 in the middle: P = 30, Q = 120, revenue 3600.
 S: Price rises from 10 to 12, quantity supplied from 100 to 110. Find PES by the midpoint method. | 9.52% / 18.18% ≈ 0.52.
-S: A cinema has PED = -0.8 for adults and -2 for students. Where should it raise and where lower the price to increase revenue? | Взрослым поднять, студентам снизить. Отсюда студенческие скидки.
+S: A cinema has PED = -0.8 for adults and -2 for students. Where should it raise and where lower the price to increase revenue? | Raise it for adults, lower it for students. This is where student discounts come from.
 S: PED for a brand is -3, MC = 20. Find the profit-maximising price. | (P - 20) / P = 1/3, P = 30.
-W: Кофейня продаёт 200 чашек по 10 PLN. После повышения до 11 PLN продаёт 170, MC = 4 PLN. Посчитай эластичность и дай совет, 150 слов на английском. | PED по середине: -16.2% / 9.5% ≈ -1.70. Выручка 2000 → 1870. Но прибыль до постоянных издержек: 200 · 6 = 1200, 170 · 7 = 1190. Вывод: почти одинаково, повышение не выгодно, но и не катастрофа. Напиши, какие данные нужны ещё.
-M: Терять знак в XED и YED. Здесь знак и есть ответ.
-M: Советовать цену только по выручке. Спроси об издержках.
+W: A coffee shop sells 200 cups at 10 PLN. After raising the price to 11 PLN it sells 170, MC = 4 PLN. Calculate the elasticity and give advice in 150 words. | PED by the midpoint formula: -16.2% / 9.5% ≈ -1.70. Revenue 2000 → 1870. But profit before fixed costs: 200 · 6 = 1200, 170 · 7 = 1190. Conclusion: almost the same; the rise does not pay, but it is not a disaster. Say what other data you need.
+M: Losing the sign in XED and YED. Here the sign is the answer.
+M: Advising on price from revenue alone. Ask about costs.
 C: income elasticity = еластичність за доходом; cross-price elasticity = перехресна еластичність; necessity = товар першої необхідності; luxury = товар розкоші; markup = націнка; responsive = чутливий; revenue = виручка; spare capacity = вільні потужності
 K: round(-2*20/60,2)==-.67 and -4*20/160==-.5 and 30*120==3600 and round((10/105)/(2/11),2)==.52 and 200*6==1200 and 170*7==1190 and round((-30/185)/(1/10.5),2)==-1.70
 @ec37
-G: Читаешь производственную функцию: находишь предельный продукт, отдачу от масштаба и лучшее число работников.
-P: Production function (виробнича функція) | Q = f(K, L): сколько можно выпустить из капитала и труда. Short run (короткостроковий період): хотя бы один ресурс фиксирован, обычно капитал. Long run: менять можно всё. Это не месяцы и годы, а возможность изменить.
-P: Total, marginal, average product | TP: весь выпуск. MP (граничний продукт) = ΔTP / ΔL: сколько добавил последний работник. AP (середній продукт) = TP / L. Пока MP выше AP, средний растёт; ниже, падает. Они пересекаются в максимуме AP.
-P: Diminishing returns (спадна віддача) | Добавляешь труд к одной и той же кухне: сначала люди делят работу и MP растёт, потом мешают друг другу и MP падает. Работники не стали хуже, им не хватает плиты.
-P: Returns to scale (віддача від масштабу) | Это длинный период: увеличили все ресурсы вдвое. Выпуск больше чем вдвое: increasing. Ровно вдвое: constant. Меньше: decreasing. Для Q = A · K^a · L^b смотри на сумму a + b: больше 1, равна 1, меньше 1.
-P: How many to hire and which mix | Нанимай, пока P · MP не меньше зарплаты. Лучшее сочетание ресурсов: MPL / w = MPK / r, последний злотый даёт одинаковый выпуск. Isoquant (ізокванта): все сочетания K и L для одного выпуска.
-E: L: 1, 2, 3, 4, 5, 6; TP: 10, 24, 39, 52, 60, 60 | MP: 10, 14, 15, 13, 8, 0. AP: 10, 12, 13, 13, 12, 10. Убывающая отдача начинается с четвёртого работника.
-E: Q = 2 · K^0.5 · L^0.5, K = 16, L = 9 | Q = 2 · 4 · 3 = 24. Удвоим оба: 48, отдача постоянная.
-E: Price of the product 3, MP of the next worker 8, wage 20 | 24 больше 20, нанимай.
+G: You read a production function: you find marginal product, returns to scale and the best number of workers.
+P: Production function (виробнича функція) | Q = f(K, L): how much can be produced from capital and labour. Short run (короткостроковий період): at least one resource is fixed, usually capital. Long run: everything can be changed. It is not about months or years but about whether change is possible.
+P: Total, marginal, average product | TP: total output. MP (граничний продукт) = ΔTP / ΔL: how much the last worker added. AP (середній продукт) = TP / L. While MP is above AP, the average rises; when it is below, the average falls. They cross at the maximum of AP.
+P: Diminishing returns (спадна віддача) | You add labour to the same kitchen: at first people divide the work and MP rises, then they get in each other's way and MP falls. The workers are not worse; there is simply not enough space at the cooker.
+P: Returns to scale (віддача від масштабу) | This is about the long run: all resources are doubled. Output more than doubles: increasing. Exactly doubles: constant. Less: decreasing. For Q = A · K^a · L^b look at the sum a + b: greater than 1, equal to 1 or less than 1.
+P: How many to hire and which mix | Hire while P · MP is not less than the wage. The best mix of resources: MPL / w = MPK / r, so the last zloty gives the same output in both. Isoquant (ізокванта): all combinations of K and L that give the same output.
+E: L: 1, 2, 3, 4, 5, 6; TP: 10, 24, 39, 52, 60, 60 | MP: 10, 14, 15, 13, 8, 0. AP: 10, 12, 13, 13, 12, 10. Diminishing returns start with the fourth worker.
+E: Q = 2 · K^0.5 · L^0.5, K = 16, L = 9 | Q = 2 · 4 · 3 = 24. Double both: 48, so returns are constant.
+E: Price of the product 3, MP of the next worker 8, wage 20 | 24 is greater than 20, so hire.
 T: TP is 50 with 5 workers and 57 with 6. Find MP and AP of the sixth. | MP = 7, AP = 9.5.
-T: Is a restaurant with a fixed kitchen in the short or long run? | В коротком: кухня фиксирована.
-T: MP is above AP. What happens to AP? | Растёт.
-T: Q = K^0.6 · L^0.6. Returns to scale? | 1.2 больше 1, возрастающая. При удвоении выпуск растёт в 2^1.2 ≈ 2.3 раза.
-T: Does diminishing MP mean that TP falls? | Нет, TP растёт, но медленнее. Падает он только при MP меньше нуля.
-S: Use the table from the examples. The product costs 4, the wage is 40. How many workers? | P · MP: 40, 56, 60, 52, 32. Нанять 4: пятый приносит 32, меньше 40.
-S: The wage falls to 30. How many now? | 5: пятый приносит 32, больше 30. Шестой 0.
-S: Q = K^0.5 · L^0.5, w = 4, r = 16. Find the best L / K and the cheapest way to make Q = 20. | L / K = r / w = 4. K = 10, L = 40, издержки 160 + 160 = 320.
-S: MPL = 12, w = 4, MPK = 20, r = 10. What should the firm change? | 3 против 2. Больше труда, меньше капитала.
-S: Q = 10 · L - 0.5 · L^2. Find MP and the L where output is maximum. | MP = 10 - L, максимум при L = 10, Q = 50.
-W: Таблица и график предельного продукта. L от 0 до 7, TP: 0, 8, 20, 36, 48, 55, 57, 54. | MP: 8, 12, 16, 12, 7, 2, -3. AP: 8, 10, 12, 12, 11, 9.5, 7.7. Отметь начало убывающей отдачи (4-й) и отрицательный MP (7-й). Объясни на примере пекарни, 5 предложений.
-M: Путать убывающую отдачу (короткий период, один ресурс) и убывающую отдачу от масштаба (все ресурсы).
-M: Рисовать AP и MP без пересечения в максимуме AP.
+T: Is a restaurant with a fixed kitchen in the short or long run? | In the short run: the kitchen is fixed.
+T: MP is above AP. What happens to AP? | It rises.
+T: Q = K^0.6 · L^0.6. Returns to scale? | 1.2 is greater than 1, so increasing. When inputs double, output rises 2^1.2 ≈ 2.3 times.
+T: Does diminishing MP mean that TP falls? | No, TP rises but more slowly. It falls only when MP is below zero.
+S: Use the table from the examples. The product costs 4, the wage is 40. How many workers? | P · MP: 40, 56, 60, 52, 32. Hire 4: the fifth brings 32, less than 40.
+S: The wage falls to 30. How many now? | 5: the fifth brings 32, more than 30. The sixth brings 0.
+S: Q = K^0.5 · L^0.5, w = 4, r = 16. Find the best L / K and the cheapest way to make Q = 20. | L / K = r / w = 4. K = 10, L = 40, cost 160 + 160 = 320.
+S: MPL = 12, w = 4, MPK = 20, r = 10. What should the firm change? | 3 against 2. More labour, less capital.
+S: Q = 10 · L - 0.5 · L^2. Find MP and the L where output is maximum. | MP = 10 - L, the maximum is at L = 10, Q = 50.
+W: A table and a graph of marginal product. L from 0 to 7, TP: 0, 8, 20, 36, 48, 55, 57, 54. | MP: 8, 12, 16, 12, 7, 2, -3. AP: 8, 10, 12, 12, 11, 9.5, 7.7. Mark where diminishing returns start (the 4th) and the negative MP (the 7th). Explain it with the example of a bakery in 5 sentences.
+M: Mixing up diminishing returns (short run, one resource) and decreasing returns to scale (all resources).
+M: Drawing AP and MP so that they do not cross at the maximum of AP.
 C: production function = виробнича функція; marginal product = граничний продукт; average product = середній продукт; diminishing returns = спадна віддача; returns to scale = віддача від масштабу; short run = короткостроковий період; long run = довгостроковий період; input = ресурс; output = випуск; isoquant = ізокванта
 K: [b-a for a,b in zip([0,8,20,36,48,55,57],[8,20,36,48,55,57,54])]==[8,12,16,12,7,2,-3] and round(54/7,1)==7.7 and round(2**1.2,1)==2.3 and (10*40)**.5==20 and 4*40+16*10==320 and 57/6==9.5
 @ec38
-G: Строишь все кривые издержек и отличаешь бухгалтерскую прибыль от экономической.
-P: Fixed and variable costs (постійні та змінні витрати) | FC не зависят от выпуска: аренда. VC растут с выпуском: зёрна, молоко. TC = FC + VC. При нулевом выпуске TC = FC.
-P: Average costs (середні витрати) | AFC = FC / Q падает всегда. AVC = VC / Q. ATC = TC / Q = AFC + AVC. ATC имеет форму U: сначала постоянные издержки делятся на большее число единиц, потом мешает убывающая отдача.
-P: Marginal cost (граничні витрати) | MC = ΔTC / ΔQ, цена ещё одной единицы. Постоянные издержки на MC не влияют. MC пересекает AVC и ATC в их минимумах: пока новая единица дешевле средней, среднее падает.
-P: Economic and accounting profit (економічний і бухгалтерський прибуток) | Accounting profit = выручка минус явные издержки. Economic profit вычитает и неявные (implicit): зарплату, от которой ты отказался, и процент на свои деньги. Нулевая экономическая прибыль это не беда: ты получаешь столько же, сколько в лучшем другом месте.
-P: Long run and economies of scale (ефект масштабу) | В длинном периоде постоянных издержек нет. LRAC падает: economies of scale, закупки дешевле, специализация. LRAC растёт: diseconomies, трудно управлять. Minimum efficient scale: наименьший выпуск, при котором LRAC минимальны.
-E: TC = 100 + 10Q + Q^2, Q = 10 | FC = 100, VC = 200, TC = 300, ATC = 30, AVC = 20, MC = 10 + 2Q = 30. MC = ATC, значит это минимум ATC.
-E: Revenue 90 000, explicit costs 50 000, lost salary 30 000, lost interest 4000 | Бухгалтерская прибыль 40 000, экономическая 6000.
+G: You draw all the cost curves and tell accounting profit from economic profit.
+P: Fixed and variable costs (постійні та змінні витрати) | FC do not depend on output: rent. VC rise with output: beans, milk. TC = FC + VC. At zero output TC = FC.
+P: Average costs (середні витрати) | AFC = FC / Q always falls. AVC = VC / Q. ATC = TC / Q = AFC + AVC. ATC is U-shaped: first the fixed cost is spread over more units, then diminishing returns get in the way.
+P: Marginal cost (граничні витрати) | MC = ΔTC / ΔQ, the cost of one more unit. Fixed costs do not affect MC. MC crosses AVC and ATC at their minimum points: while a new unit is cheaper than the average, the average falls.
+P: Economic and accounting profit (економічний і бухгалтерський прибуток) | Accounting profit = revenue minus explicit costs (явні витрати). Economic profit also subtracts implicit costs (неявні витрати): the salary you gave up and the interest on your own money. Zero economic profit is not a problem: you earn as much as in the best other place.
+P: Long run and economies of scale (ефект масштабу) | In the long run there are no fixed costs. LRAC falls: economies of scale, cheaper purchasing, specialisation. LRAC rises: diseconomies, the firm is hard to manage. Minimum efficient scale: the smallest output at which LRAC is lowest.
+E: TC = 100 + 10Q + Q^2, Q = 10 | FC = 100, VC = 200, TC = 300, ATC = 30, AVC = 20, MC = 10 + 2Q = 30. MC = ATC, so this is the minimum of ATC.
+E: Revenue 90 000, explicit costs 50 000, lost salary 30 000, lost interest 4000 | Accounting profit is 40 000, economic profit is 6000.
 E: TC at Q = 0, 1, 2, 3: 50, 80, 100, 130 | MC: 30, 20, 30. FC = 50.
-T: Fixed or variable for a café: rent, milk, insurance, takeaway cups? | Постоянные, переменные, постоянные, переменные.
+T: Fixed or variable for a café: rent, milk, insurance, takeaway cups? | Fixed, variable, fixed, variable.
 T: FC = 60, Q = 12. Find AFC. | 5.
 T: ATC = 20, AVC = 14, Q = 10. Find FC. | 6 · 10 = 60.
-T: MC is below ATC. What happens to ATC? | Падает.
-T: Rent rises. Which curves move? | AFC, ATC и TC. MC и AVC не меняются.
-S: TC at Q = 0 to 5: 50, 80, 100, 130, 180, 250. Find all MC and the Q with the lowest ATC. | MC: 30, 20, 30, 50, 70. ATC: 80, 50, 43.3, 45, 50. Минимум при Q = 3.
+T: MC is below ATC. What happens to ATC? | It falls.
+T: Rent rises. Which curves move? | AFC, ATC and TC. MC and AVC do not change.
+S: TC at Q = 0 to 5: 50, 80, 100, 130, 180, 250. Find all MC and the Q with the lowest ATC. | MC: 30, 20, 30, 50, 70. ATC: 80, 50, 43.3, 45, 50. The minimum is at Q = 3.
 S: TC = 64 + 4Q + Q^2. Find the Q with minimum ATC and its value. | 64 / Q = Q, Q = 8, ATC = 8 + 4 + 8 = 20.
-S: You quit a job for 60 000 a year and open a shop: revenue 200 000, explicit costs 150 000. Find both profits. | Бухгалтерская 50 000, экономическая -10 000.
-S: A plant makes 1000 units at ATC 12 and 2000 units at ATC 9 (long run). What do you see? | Economies of scale: издержки на единицу падают.
-S: The average cost is 15, the next unit costs 11 and you can sell it for 13. Produce it? | Да, прибыль вырастет на 2. Средние издержки для этого решения не важны.
-W: Построй кривые издержек в Excel для TC = 72 + 6Q + 2Q^2, Q от 1 до 12. | Столбцы: Q, FC, VC, TC, AFC, AVC, ATC, MC = 6 + 4Q. Минимум ATC при Q = 6: 12 + 6 + 12 = 30, там же MC = 30. На графике AFC, AVC, ATC, MC. Проверь пересечение.
-M: Делить на Q при подсчёте MC. MC это изменение TC, а не среднее.
-M: Забывать неявные издержки: своё время и свои деньги.
+S: You quit a job for 60 000 a year and open a shop: revenue 200 000, explicit costs 150 000. Find both profits. | Accounting 50 000, economic -10 000.
+S: A plant makes 1000 units at ATC 12 and 2000 units at ATC 9 (long run). What do you see? | Economies of scale: the cost per unit falls.
+S: The average cost is 15, the next unit costs 11 and you can sell it for 13. Produce it? | Yes, profit will rise by 2. Average cost does not matter for this decision.
+W: Draw cost curves in Excel for TC = 72 + 6Q + 2Q^2, Q from 1 to 12. | Columns: Q, FC, VC, TC, AFC, AVC, ATC, MC = 6 + 4Q. The minimum of ATC is at Q = 6: 12 + 6 + 12 = 30, and MC = 30 there too. On the graph show AFC, AVC, ATC, MC. Check the crossing point.
+M: Dividing by Q when you calculate MC. MC is a change in TC, not an average.
+M: Forgetting implicit costs: your own time and your own money.
 C: fixed cost = постійні витрати; variable cost = змінні витрати; average total cost = середні загальні витрати; marginal cost = граничні витрати; explicit cost = явні витрати; implicit cost = неявні витрати; economies of scale = ефект масштабу; accounting profit = бухгалтерський прибуток
 K: 100+100+100==300 and 90-50-30-4==6 and [round(t/q,1) for q,t in enumerate([80,100,130,180,250],1)]==[80,50,43.3,45,50] and 64/8+4+8==20 and 72/6+6+12==30==6+24
 @ec39
-G: Решаешь за фирму на конкурентном рынке: сколько выпускать, когда закрыться и какой будет цена в долгом периоде.
-P: Conditions (умови) | Много продавцов и покупателей, одинаковый товар, свободный вход и выход, полная информация. Поэтому фирма это price taker (приймає ціну): поставишь на грош дороже, никто не купит. Спрос на товар одной фирмы горизонтален, MR = P. Близкие примеры: пшеница, валюта.
-P: Best output (оптимальний випуск) | Выпускай, пока P не меньше MC. Правило: P = MC на растущем участке MC. Прибыль = (P - ATC) · Q. На графике это прямоугольник.
-P: Shutdown (точка закриття) | Короткий период: постоянные издержки уже не вернуть. Работай, если P не меньше минимума AVC: тогда выручка покрывает переменные издержки и часть постоянных. Ниже: остановись, убыток будет равен FC.
-P: Supply curve of the firm | Это её MC выше минимума AVC. Предложение рынка это сумма по фирмам.
-P: Long run (довгостроковий період) | Есть экономическая прибыль: новые фирмы входят, предложение растёт, цена падает. Есть убытки: фирмы уходят, цена растёт. Итог: P = минимум ATC, экономическая прибыль ноль, и фирма работает с самыми низкими издержками.
-E: TC = 49 + 4Q + Q^2, P = 24 | MC = 4 + 2Q = 24, Q = 10. Прибыль 240 - 49 - 40 - 100 = 51.
-E: The same firm, P = 10 | Q = 3. Прибыль 30 - 49 - 12 - 9 = -40. Если закрыться, -49. Лучше работать: минимум AVC равен 4, цена выше.
-E: The same firm in the long run | Минимум ATC: 49 / Q = Q, Q = 7, P = 7 + 4 + 7 = 18.
-T: P = 15, MC of the next unit is 12. Produce it? | Да, +3 к прибыли.
-T: P = 8, minimum AVC = 9, FC = 100. What to do and what is the loss? | Закрыться на время, убыток 100.
-T: P = 12, minimum AVC = 9, minimum ATC = 14. What to do now and later? | Сейчас работать с убытком, в долгом периоде уйти, если цена не вырастет.
-T: Firms in the industry earn economic profit. What happens next? | Входят новые, цена падает до минимума ATC.
-T: Why is MR = P here? | Каждая следующая единица продаётся по той же рыночной цене.
-S: TC = 36 + 2Q + Q^2, P = 20. Find Q and profit. | 2 + 2Q = 20, Q = 9, прибыль 180 - 36 - 18 - 81 = 45.
+G: You decide for a firm in a competitive market: how much to produce, when to shut down and what the long-run price will be.
+P: Conditions (умови) | Many sellers and buyers, an identical product, free entry and exit, full information. So the firm is a price taker (приймає ціну): ask a little more and nobody will buy. Demand for one firm's product is horizontal, MR = P. Close examples: wheat, currency.
+P: Best output (оптимальний випуск) | Produce while P is not less than MC. The rule: P = MC on the rising part of MC. Profit = (P - ATC) · Q. On the graph it is a rectangle.
+P: Shutdown (точка закриття) | Short run: fixed costs cannot be recovered. Keep working if P is not below the minimum of AVC: then revenue covers variable costs and part of the fixed ones. If P is lower, stop; the loss will equal FC.
+P: Supply curve of the firm | It is the firm's MC above the minimum of AVC. Market supply is the sum over all firms.
+P: Long run (довгостроковий період) | If there is economic profit, new firms enter, supply rises and the price falls. If there are losses, firms leave and the price rises. The result: P = minimum ATC, economic profit is zero, and firms work at the lowest cost.
+E: TC = 49 + 4Q + Q^2, P = 24 | MC = 4 + 2Q = 24, Q = 10. Profit is 240 - 49 - 40 - 100 = 51.
+E: The same firm, P = 10 | Q = 3. Profit is 30 - 49 - 12 - 9 = -40. If it shuts down, -49. It is better to work: the minimum of AVC is 4 and the price is higher.
+E: The same firm in the long run | The minimum of ATC: 49 / Q = Q, Q = 7, P = 7 + 4 + 7 = 18.
+T: P = 15, MC of the next unit is 12. Produce it? | Yes, +3 to profit.
+T: P = 8, minimum AVC = 9, FC = 100. What to do and what is the loss? | Shut down for a while, the loss is 100.
+T: P = 12, minimum AVC = 9, minimum ATC = 14. What to do now and later? | Now work at a loss; in the long run leave if the price does not rise.
+T: Firms in the industry earn economic profit. What happens next? | New firms enter and the price falls to the minimum of ATC.
+T: Why is MR = P here? | Every next unit is sold at the same market price.
+S: TC = 36 + 2Q + Q^2, P = 20. Find Q and profit. | 2 + 2Q = 20, Q = 9, profit is 180 - 36 - 18 - 81 = 45.
 S: Find the long-run price and output of this firm. | 36 / Q = Q, Q = 6, P = 6 + 2 + 6 = 14.
-S: Market demand is Q = 500 - 10P. How many such firms are there in the long run? | При P = 14 спрос 360, фирм 360 / 6 = 60.
-S: Demand rises to Q = 620 - 10P. What happens in the short and in the long run? | Сразу цена и прибыль растут. Потом входят новые фирмы, цена возвращается к 14, фирм станет 480 / 6 = 80.
-S: A firm has TC = 100 + 10Q + 0.5Q^2, P = 18. Produce or shut down? Find the result. | MC = 10 + Q = 18, Q = 8. Прибыль 144 - 100 - 80 - 32 = -68, лучше чем -100. Работать.
-W: Реши 5 задач на прибыль фирмы. TC = 25 + 3Q + Q^2. 1) P = 15. 2) P = 9. 3) P = 3. 4) Цена безубыточности. 5) Число фирм при спросе Q = 330 - 10P в долгом периоде. | 1) Q = 6, прибыль 11. 2) Q = 3, прибыль -16, работать. 3) Q = 0, убыток 25. 4) Q = 5, P = 13. 5) Спрос 200, фирм 40.
-M: Закрываться при любом убытке. Сравнивай с убытком от закрытия, то есть с FC.
-M: Считать нулевую экономическую прибыль провалом.
+S: Market demand is Q = 500 - 10P. How many such firms are there in the long run? | At P = 14 demand is 360, so there are 360 / 6 = 60 firms.
+S: Demand rises to Q = 620 - 10P. What happens in the short and in the long run? | At first the price and profit rise. Then new firms enter, the price returns to 14, and there are 480 / 6 = 80 firms.
+S: A firm has TC = 100 + 10Q + 0.5Q^2, P = 18. Produce or shut down? Find the result. | MC = 10 + Q = 18, Q = 8. Profit is 144 - 100 - 80 - 32 = -68, better than -100. Produce.
+W: Solve 5 problems on a firm's profit. TC = 25 + 3Q + Q^2. 1) P = 15. 2) P = 9. 3) P = 3. 4) The break-even price. 5) The number of firms in the long run when demand is Q = 330 - 10P. | 1) Q = 6, profit 11. 2) Q = 3, profit -16, keep working. 3) Q = 0, loss 25. 4) Q = 5, P = 13. 5) Demand 200, 40 firms.
+M: Shutting down after any loss. Compare it with the loss from shutting down, that is with FC.
+M: Seeing zero economic profit as a failure.
 C: perfect competition = досконала конкуренція; price taker = фірма, що приймає ринкову ціну; shutdown point = точка закриття; break-even price = ціна беззбитковості; free entry = вільний вхід; homogeneous product = однорідний товар; to exit = виходити з ринку; loss = збиток
 K: 240-49-40-100==51 and 30-49-12-9==-40 and 180-36-18-81==45 and (500-140)/6==60 and (620-140)/6==80 and 144-100-80-32==-68
 K: 15*6-25-18-36==11 and 9*3-25-9-9==-16 and 5+3+5==13 and (330-130)/5==40
 @ec40
-G: Находишь цену монополии, потери общества и объясняешь скидки как ценовую дискриминацию.
-P: Monopoly (монополія) | Один продавец, нет близких заменителей, барьеры входа (barriers to entry): патент, лицензия, контроль ресурса, огромный масштаб, сеть пользователей. Монополист это price maker, но он не может взять любую цену: его ограничивает спрос.
-P: MR below price | Чтобы продать ещё одну единицу, надо снизить цену на все. Поэтому MR меньше P. Если P = a - bQ, то MR = a - 2bQ: тот же старт, наклон вдвое круче.
-P: Monopoly solution | 1. MR = MC, найди Q. 2. Подставь Q в спрос, найди P. 3. Прибыль (P - ATC) · Q. Главная ошибка: взять цену с кривой MR.
-P: Welfare loss (втрати суспільства) | В конкуренции P = MC. Монополист выпускает меньше и берёт дороже. Часть выгоды покупателей уходит ему, а часть исчезает: deadweight loss (безповоротні втрати) = половина произведения разницы Q на разницу P и MC.
-P: Price discrimination (цінова дискримінація) | Разные цены за одно и то же при одинаковых издержках. First degree: каждому его максимум. Second: цена зависит от количества или версии, опт, эконом и бизнес. Third: разные группы, студенты. Нужны власть над ценой, различие в эластичности и запрет перепродажи.
-P: Policy (політика) | Антимонопольные органы (UOKiK, Еврокомиссия), регулирование цены, государственная собственность. Natural monopoly (природна монополія): одной сети хватает на всех, как водопровод. Дробить её невыгодно, регулируют цену.
-E: P = 100 - 2Q, MC = ATC = 20 | MR = 100 - 4Q = 20, Q = 20, P = 60, прибыль 800.
-E: Compare with competition | P = 20, Q = 40. Потери общества 0.5 · 20 · 40 = 400.
-E: Adults P = 60 - Q, students P = 40 - Q, MC = 10 | Взрослые: Q = 25, P = 35. Студенты: Q = 15, P = 25. Прибыль 625 + 225 = 850.
+G: You find the monopoly price and deadweight loss, and explain discounts as price discrimination.
+P: Monopoly (монополія) | One seller, no close substitutes, barriers to entry (бар’єри входу): a patent, a licence, control of a resource, huge scale, a network of users. A monopolist is a price maker, but it cannot charge just any price: demand limits it.
+P: MR below price | To sell one more unit it has to cut the price of all units. So MR is less than P. If P = a - bQ, then MR = a - 2bQ: the same starting point, twice as steep.
+P: Monopoly solution | 1. Set MR = MC and find Q. 2. Put Q into demand and find P. 3. Profit is (P - ATC) · Q. The main mistake is to read the price from the MR curve.
+P: Welfare loss (втрати суспільства) | In competition P = MC. A monopolist produces less and charges more. Part of the buyers' benefit goes to the monopolist and part disappears: deadweight loss (безповоротні втрати) = half of the difference in Q times the difference between P and MC.
+P: Price discrimination (цінова дискримінація) | Different prices for the same thing at the same cost. First degree: everyone pays their maximum. Second: the price depends on quantity or version, such as bulk buying, economy and business class. Third: different groups, such as students. It needs market power, different elasticities and no resale (перепродаж).
+P: Policy (політика) | Competition authorities (UOKiK, the European Commission), price regulation, state ownership. Natural monopoly (природна монополія): one network is enough for everyone, like water pipes. Splitting it makes no sense, so its price is regulated.
+E: P = 100 - 2Q, MC = ATC = 20 | MR = 100 - 4Q = 20, Q = 20, P = 60, profit 800.
+E: Compare with competition | P = 20, Q = 40. The deadweight loss is 0.5 · 20 · 40 = 400.
+E: Adults P = 60 - Q, students P = 40 - Q, MC = 10 | Adults: Q = 25, P = 35. Students: Q = 15, P = 25. Profit is 625 + 225 = 850.
 T: Demand P = 50 - 5Q. Write MR. | 50 - 10Q.
-T: Why does a monopoly never choose the inelastic part of demand? | Там MR меньше нуля: подняв цену, получишь и больше выручки, и меньше издержек.
-T: Name the degree: «buy 3, pay for 2», a pensioner's ticket, a personal price for each buyer. | Вторая, третья, первая.
-T: Why can't a shop charge students less for bread? | Перепродажа лёгкая, студенты купят всем.
-T: Name three barriers to entry. | Патент, лицензия, эффект масштаба, контроль ресурса, сетевой эффект.
-S: P = 80 - Q, TC = 100 + 20Q. Find Q, P and profit. | 80 - 2Q = 20, Q = 30, P = 50, прибыль 1500 - 100 - 600 = 800.
-S: Find the deadweight loss there. | Конкуренция: Q = 60. 0.5 · 30 · 30 = 450.
-S: P = 100 - 2Q, MC = 20: the firm uses first-degree discrimination. Find profit and deadweight loss. | Продаёт 40, прибыль 0.5 · 80 · 40 = 1600, потерь общества нет, но у покупателей не остаётся излишка.
-S: The regulator sets the maximum price 40 in the same market (P = 100 - 2Q, MC = 20). Find Q and profit. | Q = 30, прибыль 600. Выпуск вырос с 20 до 30.
+T: Why does a monopoly never choose the inelastic part of demand? | MR is below zero there: by raising the price it gets both higher revenue and lower costs.
+T: Name the degree: «buy 3, pay for 2», a pensioner's ticket, a personal price for each buyer. | Second, third, first.
+T: Why can't a shop charge students less for bread? | Resale is easy: students would buy bread for everyone.
+T: Name three barriers to entry. | A patent, a licence, economies of scale, control of a resource, a network effect.
+S: P = 80 - Q, TC = 100 + 20Q. Find Q, P and profit. | 80 - 2Q = 20, Q = 30, P = 50, profit is 1500 - 100 - 600 = 800.
+S: Find the deadweight loss there. | Competition: Q = 60. 0.5 · 30 · 30 = 450.
+S: P = 100 - 2Q, MC = 20: the firm uses first-degree discrimination. Find profit and deadweight loss. | It sells 40, profit is 0.5 · 80 · 40 = 1600, there is no deadweight loss, but buyers are left with no surplus.
+S: The regulator sets the maximum price 40 in the same market (P = 100 - 2Q, MC = 20). Find Q and profit. | Q = 30, profit 600. Output rose from 20 to 30.
 S: Monopoly: PED = -3 and MC = 12. Find the price. | (P - 12) / P = 1/3, P = 18.
-W: Сравни монополию и конкуренцию на одном графике: P = 120 - 3Q, MC = 30. | Монополия: Q = 15, P = 75, прибыль 675. Конкуренция: Q = 30, P = 30. Потери 0.5 · 15 · 45 = 337.5. Излишек покупателей при монополии 0.5 · 15 · 45 = 337.5, при конкуренции 1350. Закрась и подпиши все области, вывод 5 предложений.
-M: Брать цену с линии MR. Поднимайся от Q к кривой спроса.
-M: Считать монополию всегда незаконной. Незаконно злоупотребление доминирующим положением.
+W: Compare monopoly and competition on one graph: P = 120 - 3Q, MC = 30. | Monopoly: Q = 15, P = 75, profit 675. Competition: Q = 30, P = 30. Deadweight loss 0.5 · 15 · 45 = 337.5. Consumer surplus under monopoly 0.5 · 15 · 45 = 337.5, under competition 1350. Shade and label all the areas, then write a conclusion in 5 sentences.
+M: Taking the price from the MR line. Go up from Q to the demand curve.
+M: Thinking that a monopoly is always illegal. What is illegal is abusing a dominant position.
 C: monopoly = монополія; barrier to entry = бар'єр входу; price maker = фірма, що встановлює ціну; deadweight loss = безповоротні втрати; price discrimination = цінова дискримінація; natural monopoly = природна монополія; resale = перепродаж; antitrust law = антимонопольне право
 K: (60-20)*20==800 and .5*20*40==400 and 25*25+15*15==850 and 1500-100-600==800 and .5*30*30==450 and .5*80*40==1600 and (40-20)*30==600 and (75-30)*15==675 and .5*30*90==1350
