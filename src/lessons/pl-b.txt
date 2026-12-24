@@ -1,0 +1,476 @@
+@pl15
+G: Различаешь iść, chodzić, jechać, jeździć и покупаешь билет на вокзале.
+P: Пешком или транспортом | Пешком: iść сейчас, chodzić вообще. Транспортом: jechać сейчас, jeździć вообще. Как «йти, ходити, їхати, їздити» в украинском, но поляки реже говорят «иду» о поездке: Idę do pracy только пешком.
+P: Один раз или регулярно | Teraz idę do szkoły. Codziennie chodzę do szkoły. Dziś jadę do Krakowa. Często jeżdżę do Krakowa. Подсказки: teraz, dziś, jutro и zwykle, często, co tydzień.
+P: Формы | iść: idę, idziesz, idzie, idziemy, idziecie, idą. Прошедшее: szedłem, szłam, szli, szły. chodzić: chodzę, chodzisz. jechać: jadę, jedziesz, jedzie, jedziemy, jedziecie, jadą; jechałem. jeździć: jeżdżę, jeździsz, jeżdżą.
+P: На чём и куда | На чём: narzędnik без предлога: jadę pociągiem, autobusem, rowerem, tramwajem, samochodem. Пешком: pieszo, na piechotę. Куда: do + dopełniacz: do Warszawy; na + biernik: na dworzec, na lotnisko, na uniwersytet.
+P: На вокзале | Poproszę bilet do Gdańska na jutro. W jedną stronę: в одну сторону. W obie strony: туда и обратно. Z którego peronu odjeżdża? Pociąg jest opóźniony o 20 minut: опаздывает на 20 минут. Bilet ulgowy: льготный.
+E: Zwykle jeżdżę do pracy rowerem, ale dziś jadę autobusem. | Обычно на велосипеде, а сегодня на автобусе.
+E: Dokąd idziesz? Idę na dworzec, bo jadę do Łodzi. | Пешком на вокзал, а потом поездом.
+E: Wczoraj szłam przez park i spotkałam kolegę. | Шла через парк (женщина) и встретила коллегу.
+X: Dzień dobry, poproszę bilet do Wrocławia na jutro rano. W jedną stronę czy w obie strony? W obie, wracam w niedzielę wieczorem. Jest pociąg o szóstej dziesięć i o ósmej trzydzieści. O ósmej trzydzieści, proszę. Czy jest bezpośredni? Tak, bez przesiadki. Ma pan zniżkę? Tak, jestem studentem, oto legitymacja. To razem dziewięćdziesiąt sześć złotych. Miejsce przy oknie czy przy przejściu? Przy oknie, jeśli można. Proszę bardzo. Pociąg odjeżdża z peronu trzeciego. Dziękuję. A jak najlepiej dojechać stąd do centrum? Może pan jechać tramwajem numer siedem albo iść pieszo, to tylko piętnaście minut. | Здравствуйте, билет до Вроцлава на завтра утром, пожалуйста. В одну сторону или туда и обратно? Туда и обратно, возвращаюсь в воскресенье вечером. Есть поезд в 6:10 и в 8:30. В 8:30, пожалуйста. Он прямой? Да, без пересадки. У вас есть скидка? Да, я студент, вот удостоверение. Тогда вместе 96 злотых. Место у окна или у прохода? У окна, если можно. Пожалуйста. Поезд отправляется с третьей платформы. Спасибо. А как лучше доехать отсюда до центра? Можете ехать на трамвае номер семь или идти пешком, это всего 15 минут.
+Q: O której odjeżdża pociąg? | O ósmej trzydzieści.
+Q: Kiedy pasażer wraca? | W niedzielę wieczorem.
+Q: Ile kosztuje bilet? | Dziewięćdziesiąt sześć złotych.
+Q: Ile minut idzie się pieszo do centrum? | Piętnaście.
+Y: Как ты добираешься на работу? | Zwykle jeżdżę … Czasem chodzę … Dziś jadę …
+Y: Купи билет в Краков: расспроси о пересадке и платформе. | Poproszę bilet … Czy to pociąg bezpośredni? Z którego peronu …?
+Y: Расскажи о последней поездке. | Pojechałem do … Jechałem … godzin. Podróż była …
+T: Codziennie ___ (iść / chodzić) na spacer. | chodzę.
+T: Teraz ___ (jechać / jeździć) do Krakowa. | jadę.
+T: Oni często ___ (jeździć) w góry. | jeżdżą.
+T: My ___ (iść) do kina. | idziemy.
+T: Jadę ___ (pociąg). | pociągiem.
+T: Idę na ___ (dworzec). | dworzec.
+T: Jadę do ___ (Warszawa). | Warszawy.
+T: Wczoraj on ___ (iść) do domu pieszo. | szedł.
+S: Переведи: «Она шла по улице и говорила по телефону». | Szła ulicą i rozmawiała przez telefon.
+S: Исправь: «Idę do Berlina samolotem». | Lecę do Berlina samolotem. Для самолёта глагол lecieć, а не iść.
+S: Переведи: «Поезд опаздывает на час». | Pociąg jest opóźniony o godzinę. / Pociąg ma godzinę opóźnienia.
+S: Объясни разницу: «Idę do lekarza» и «Chodzę do lekarza». | Иду сейчас или скоро; хожу регулярно, лечусь.
+W: Диалог на вокзале, 12 реплик. | План: приветствие, куда и когда, туда и обратно, прямой ли поезд, скидка, место, цена, платформа, поезд опаздывает, вопрос о трамвае, прощание. Используй jadę, jeżdżę, idę, chodzę.
+M: Говорить idę о поездке на транспорте.
+M: Ставить z перед транспортом: jadę z autobusem. Верно jadę autobusem.
+C: dworzec = вокзал; peron = платформа; przesiadka = пересадка; bilet ulgowy = пільговий квиток; w obie strony = туди й назад; opóźniony = із запізненням; odjeżdżać = відправлятися; bezpośredni = прямий; zniżka = знижка; pieszo = пішки; lotnisko = аеропорт; podróż = подорож; legitymacja = посвідчення
+@pl16
+G: Говоришь о нескольких вещах в именительном и винительном и выбираешь одежду в магазине.
+P: Хорошая новость | Для вещей, животных, женщин и детей (niemęskoosobowy) именительный и винительный множественного совпадают: To są nowe buty. Mam nowe buty. Лично-мужскую форму разберём отдельно.
+P: Мужские и женские существительные | После твёрдого: -y: sweter, swetry; koszula, koszule (l мягкое); sukienka, sukienki. После k, g: -i: skarpetka, skarpetki; noga, nogi. После мягких и cz, sz, rz, ż, c, l: -e: płaszcz, płaszcze; koc, koce; kapelusz, kapelusze.
+P: Средний род | -a: okno, okna; ubranie, ubrania; ale: dziecko, dzieci; oko, oczy; ucho, uszy; ręka (ж.р.), ręce.
+P: Прилагательные и указательные | Все не лично-мужские: -e: nowe, drogie, czerwone. Te buty, tamte spodnie, moje rzeczy, jakie skarpetki? После k, g: -ie: niebieskie, długie.
+P: В магазине | Spodnie, dżinsy, okulary, nożyczki, drzwi бывают только во множественном: te spodnie są za długie. Czy mogę przymierzyć? Jaki rozmiar pan nosi? Za małe: слишком маленькие. Czy są większe? Pasują mi: мне подходят. Przymierzalnia: примерочная.
+E: Kupuję ciepłe skarpetki i nowe spodnie. | Винительный как именительный.
+E: Te buty są za małe. Czy są większe? | Слишком малы. Есть побольше?
+E: Mam dwa swetry, trzy koszule i dwie kurtki. | С числами 2, 3, 4 та же форма.
+X: Moja szafa jest pełna, a ja znowu nie mam co na siebie włożyć. Na górze leżą swetry: dwa szare, jeden zielony i trzy czarne. Pod nimi są koszule i białe koszulki. Po lewej stronie wiszą sukienki i długie płaszcze. Letnie rzeczy trzymam w pudełkach: krótkie spodnie, cienkie bluzki i kolorowe stroje kąpielowe. Najgorzej jest z butami. Mam stare kozaki, sportowe adidasy i piękne czerwone buty na obcasie, które są za małe, ale nie umiem ich wyrzucić. W sobotę zrobię porządek. Rzeczy, których nie nosiłam od roku, oddam koleżankom albo sprzedam w internecie. A potem oczywiście kupię nowe dżinsy. | Мой шкаф полон, а мне снова нечего надеть. Наверху лежат свитера: два серых, один зелёный и три чёрных. Под ними рубашки и белые футболки. Слева висят платья и длинные пальто. Летние вещи держу в коробках: шорты, тонкие блузки и цветные купальники. Хуже всего с обувью. У меня старые сапоги, спортивные кроссовки и красивые красные туфли на каблуке, которые малы, но я не могу их выбросить. В субботу наведу порядок. Вещи, которых не носила год, отдам подругам или продам в интернете. А потом, конечно, куплю новые джинсы.
+Q: Co leży na górze? | Swetry.
+Q: Gdzie są letnie rzeczy? | W pudełkach.
+Q: Dlaczego nie nosi czerwonych butów? | Są za małe.
+Q: Co zrobi w sobotę? | Zrobi porządek w szafie.
+Y: Опиши, что на тебе надето. | Mam na sobie … Moje buty są … Lubię nosić …
+Y: Купи куртку: размер, цвет, примерка. | Szukam … Noszę rozmiar … Czy mogę przymierzyć? Są za …
+Y: Что ты носишь на работу, а что дома? | Do pracy noszę … W domu mam na sobie …
+T: Множественное: sweter. | swetry.
+T: Множественное: płaszcz. | płaszcze.
+T: Множественное: okno. | okna.
+T: Множественное: sukienka. | sukienki.
+T: ___ (nowy) buty są drogie. | Nowe.
+T: ___ (ten) spodnie są za długie. | Te.
+T: Множественное: dziecko. | dzieci.
+T: Widzę ___ (niebieska koszula, мн.ч.). | niebieskie koszule.
+S: Переведи: «Эти джинсы слишком маленькие, есть побольше?» | Te dżinsy są za małe, czy są większe?
+S: Исправь: «Mam nowy spodnie». | Mam nowe spodnie.
+S: Поставь во множественное: «To jest stary but i długi szalik». | To są stare buty i długie szaliki.
+S: Переведи: «У неё красивые глаза и длинные волосы». | Ona ma piękne oczy i długie włosy.
+W: Мой шкаф, 100 слов. | План: что наверху, что висит, что в ящиках. Цвета и материалы. Любимая вещь. Что отдашь. Не меньше 10 слов во множественном с прилагательными.
+M: Говорить один spodnie. Одна пара: jedna para spodni.
+M: Окончание -i после cz, sz, ż: płaszczi. Верно płaszcze.
+C: ubranie = одяг; spodnie = штани; koszula = сорочка; sukienka = сукня; kurtka = куртка; buty = взуття; rozmiar = розмір; przymierzyć = приміряти; przymierzalnia = примірочна; pasować = пасувати; nosić = носити; za duży = завеликий; skarpetki = шкарпетки
+@pl17
+G: Ставишь существительные после pięć, dużo, kilka и читаешь польский рецепт.
+P: Где нужна эта форма | После чисел 5-21, 25-31 и дальше: pięć książek. После слов количества: dużo, mało, kilka, wiele, trochę, ile. После nie ma: nie ma jajek. После отрицания: nie lubię ryb. 2, 3, 4 берут именительный: trzy książki.
+P: Женский и средний род: без окончания | książka, książek; kobieta, kobiet; jajko, jajek; okno, okien; jabłko, jabłek; szklanka, szklanek. Между двумя согласными появляется e, как в украинском «книжка, книжок». Ó: noga, nóg; głowa, głów.
+P: Мужской род | После твёрдых: -ów: pomidor, pomidorów; syn, synów. После мягких и cz, sz, rz, ż: обычно -y или -i: talerz, talerzy; gość, gości; miesiąc, miesięcy. Есть слова на -ów и там: kraj, krajów; uczeń, uczniów.
+P: Особые | ludzie, ludzi; dzieci, dzieci; pieniądze, pieniędzy; rok, lat: pięć lat; tydzień, tygodni; ręka, rąk; oko, oczu. Прилагательные: -ych, -ich: pięć nowych książek.
+P: Глагол и рецепт | Pięć osób pracuje: при пяти и больше глагол в единственном, в прошедшем средний род: przyszło pięć osób. Рецепт: szklanka mąki, łyżka cukru, łyżeczka soli, 200 gramów masła. Pokrój: нарежь, wymieszaj: смешай, dodaj: добавь, smaż: жарь, gotuj: вари, piecz: пеки.
+E: Mam trzy jabłka i pięć jajek. | После трёх jabłka, после пяти jajek.
+E: Ile masz lat? Dwadzieścia dwa lata. Dwadzieścia pięć lat. | 22 lata, 25 lat. Как «роки» и «років».
+E: W lodówce nie ma pomidorów. | Нет помидоров.
+X: Placki ziemniaczane mojej babci. Składniki dla czterech osób: osiem dużych ziemniaków, jedna cebula, dwa jajka, trzy łyżki mąki, łyżeczka soli, trochę pieprzu i dużo oleju do smażenia. Obierz ziemniaki i cebulę, a potem zetrzyj je na tarce. Odlej wodę. Dodaj jajka, mąkę, sól i pieprz, i dobrze wymieszaj. Rozgrzej olej na patelni. Nakładaj ciasto łyżką i smaż placki po kilka minut z każdej strony, aż będą złote. Podawaj gorące, ze śmietaną albo z cukrem. Z tej ilości wychodzi około piętnastu placków, ale u nas w domu nigdy nie zostaje więcej niż pięć. Babcia mówi, że nie ma złych kucharzy, są tylko niecierpliwi ludzie. | Картофельные драники моей бабушки. Состав на четырёх человек: восемь больших картофелин, одна луковица, два яйца, три ложки муки, чайная ложка соли, немного перца и много масла для жарки. Почисти картофель и лук, потом натри на тёрке. Слей воду. Добавь яйца, муку, соль и перец, хорошо перемешай. Разогрей масло на сковороде. Выкладывай тесто ложкой и жарь по несколько минут с каждой стороны, пока не станут золотистыми. Подавай горячими, со сметаной или сахаром. Из этого количества выходит около пятнадцати драников, но у нас дома никогда не остаётся больше пяти. Бабушка говорит, что нет плохих поваров, есть только нетерпеливые люди.
+Q: Ile ziemniaków potrzeba? | Osiem.
+Q: Ile jajek trzeba dodać? | Dwa (jajka).
+Q: Z czym podaje się placki? | Ze śmietaną albo z cukrem.
+Q: Ile placków wychodzi? | Około piętnastu.
+Y: Расскажи рецепт любимого блюда. | Potrzebujemy … Najpierw … Potem dodaj … Na końcu …
+Y: Что есть и чего нет в твоём холодильнике? | Mam dwa … Mam dużo … Nie ma …
+Y: Закажи продукты на рынке. | Poproszę kilo … pięć … i trochę …
+T: pięć ___ (książka). | książek.
+T: dużo ___ (pomidor). | pomidorów.
+T: trzy ___ (jajko). | jajka.
+T: sześć ___ (jajko). | jajek.
+T: Mam 21 ___ (rok). | lat.
+T: kilka ___ (osoba). | osób.
+T: Nie mam ___ (pieniądze). | pieniędzy.
+T: siedem ___ (dzień). | dni.
+S: Переведи: «Пришло десять человек». | Przyszło dziesięć osób.
+S: Исправь: «Mam pięć nowe książki». | Mam pięć nowych książek.
+S: Переведи: «Сколько стаканов муки нужно?» | Ile szklanek mąki potrzeba?
+S: Поставь: «dwa koty, pięć ___; dwie noce, pięć ___». | kotów, nocy.
+W: Рецепт по-польски. | План: название, на сколько человек, 6-8 продуктов с количеством (szklanka mąki, pięć jajek), 6 шагов с pokrój, dodaj, wymieszaj, smaż, совет в конце.
+M: Ставить именительный после пяти: pięć książki.
+M: Говорить 25 roki. Верно 25 lat.
+C: składnik = складник; łyżka = ложка; łyżeczka = чайна ложка; mąka = борошно; jajko = яйце; ziemniak = картопля; cebula = цибуля; pokroić = нарізати; wymieszać = перемішати; smażyć = смажити; dodać = додати; patelnia = сковорідка; przepis = рецепт
+@pl18
+G: Сравниваешь квартиры и обсуждаешь аренду.
+P: Сравнительная степень | -szy, -ejszy: tani, tańszy; nowy, nowszy; ładny, ładniejszy; ciepły, cieplejszy; drogi, droższy; krótki, krótszy; wysoki, wyższy; bliski, bliższy. Склоняется как обычное прилагательное: tańsze mieszkanie.
+P: Превосходная | naj- + сравнительная: najtańszy, najładniejszy. Najtańsze mieszkanie w mieście. Из группы: najlepszy z nas, ze wszystkich.
+P: Исключения | dobry, lepszy, najlepszy; zły, gorszy, najgorszy; duży, większy, największy; mały, mniejszy, najmniejszy; lekki, lżejszy.
+P: Bardziej | С длинными и причастными: bardziej interesujący, najbardziej znany. Меньше: mniej wygodny. Нельзя bardziej lepszy. Наречия: dobrze, lepiej, najlepiej; źle, gorzej; dużo, więcej; mało, mniej; blisko, bliżej; drogo, drożej.
+P: Чем | niż + именительный: tańsze niż tamto. Или od + родительный: tańsze od tamtego. Намного: dużo, o wiele większe. Чем, тем: im bliżej centrum, tym drożej. Аренда: czynsz: плата за жильё, kaucja: залог, umowa najmu: договор, media: коммунальные, umeblowane: с мебелью.
+E: To mieszkanie jest większe, ale droższe od tamtego. | Больше, но дороже того.
+E: Im dalej od centrum, tym taniej. | Чем дальше, тем дешевле.
+E: To najlepsza oferta, jaką widziałem. | Лучшее предложение из виденных.
+X: Szukamy mieszkania od miesiąca i zostały nam dwa. Pierwsze jest na Mokotowie: czterdzieści metrów, trzecie piętro, bez windy. Jest jaśniejsze i ładniejsze, bo ma duże okna i nową kuchnię. Drugie leży na Pradze. Jest o wiele większe i tańsze, ale starsze. Łazienka jest najgorsza ze wszystkich, jakie widzieliśmy. Z Mokotowa mam bliżej do pracy, a Marek z Pragi ma lepszy dojazd na uczelnię. Właścicielka pierwszego mieszkania chce wyższą kaucję: dwa czynsze. Drugi właściciel jest bardziej elastyczny i pozwala na psa. Im dłużej o tym rozmawiamy, tym trudniej wybrać. Na końcu mama powiedziała najmądrzejszą rzecz: «Wybierzcie to, w którym będziecie częściej się śmiać». | Мы ищем квартиру уже месяц, и осталось две. Первая на Мокотове: сорок метров, третий этаж, без лифта. Она светлее и красивее, там большие окна и новая кухня. Вторая на Праге. Она намного больше и дешевле, но старее. Ванная хуже всех, что мы видели. С Мокотова мне ближе на работу, а Мареку с Праги удобнее добираться до вуза. Хозяйка первой квартиры хочет больший залог: две месячные платы. Второй хозяин более гибкий и разрешает собаку. Чем дольше говорим об этом, тем труднее выбрать. В конце мама сказала самую мудрую вещь: «Выберите ту, в которой будете чаще смеяться».
+Q: Które mieszkanie jest większe? | To na Pradze.
+Q: Dlaczego pierwsze jest ładniejsze? | Ma duże okna i nową kuchnię.
+Q: Jaką kaucję chce właścicielka? | Dwa czynsze.
+Q: Kto pozwala na psa? | Właściciel mieszkania na Pradze.
+Y: Сравни две квартиры, в которых ты жил. | Pierwsze było … niż drugie. Najlepsze było to, że …
+Y: Позвони хозяину: цена, залог, коммунальные, с какого числа. | Dzwonię w sprawie ogłoszenia. Ile wynosi …? Czy media są wliczone?
+Y: Что важнее: центр или площадь? | Dla mnie ważniejsze jest … Im …, tym …
+T: tani: mieszkanie jest ___. | tańsze.
+T: dobry: to ___ film niż tamten. | lepszy.
+T: duży: ___ miasto w Polsce to Warszawa. | Największe.
+T: Jestem wyższy ___ brat. | niż.
+T: Jestem wyższy ___ brata. | od.
+T: Im szybciej, ___ lepiej. | tym.
+T: Наречие: Mówisz po polsku ___ (dobrze) niż rok temu. | lepiej.
+T: zły: To był ___ dzień w moim życiu. | najgorszy.
+S: Исправь: «To jest bardziej lepsze». | To jest lepsze.
+S: Переведи: «Эта комната намного меньше той». | Ten pokój jest dużo mniejszy od tamtego / niż tamten.
+S: Переведи: «Чем дольше я учусь, тем больше понимаю». | Im dłużej się uczę, tym więcej rozumiem.
+S: Переведи: «Коммунальные включены в плату?» | Czy media są wliczone w czynsz?
+W: Сравни две квартиры, 120 слов. | План: где, метры, цена; что в первой лучше; что во второй; дорога; хозяева; решение с im … tym. Не меньше 8 сравнений, хотя бы два с od и два с niż.
+M: Говорить bardziej tani там, где есть tańszy.
+M: Забывать родительный после od: od tamten. Верно od tamtego.
+C: czynsz = орендна плата; kaucja = застава; umowa najmu = договір оренди; media = комунальні послуги; właściciel = власник; umeblowany = умебльований; piętro = поверх; winda = ліфт; dojazd = доїзд; lepszy = кращий; gorszy = гірший; większy = більший; mniejszy = менший
+@pl19
+G: Просишь, советуешь и запрещаешь и объясняешь врачу, что болит.
+P: Как образовать на ty | Возьми on в настоящем или будущем и убери -e, -i: pisze, pisz; robi, rób; idzie, idź. Глаголы на -a: возьми oni и убери -ą: czytają, czytaj; mają, miej (исключение). Są: bądź. Jeść: jedz. Wziąć: weź. Powiedzieć: powiedz.
+P: My и wy | Добавь -my, -cie: chodźmy: пошли, zróbmy, czytajcie, zróbcie.
+P: Вежливо | К pan, pani: niech pan usiądzie, niech pani weźmie. Или proszę + инфинитив: proszę usiąść, proszę oddychać. Это главная форма у врача и в учреждениях.
+P: Вид | Просьба один раз: совершенный: zrób to, kup chleb. Запрет обычно несовершенный: nie rób tego, nie kupuj. Но предостережение: nie zgub kluczy: смотри не потеряй. Как в украинском: «зроби, не роби».
+P: У врача | Boli mnie głowa: болит одно. Bolą mnie plecy: множественное. Mam gorączkę, kaszel, katar. Od kiedy? Od trzech dni. Lekarz: Proszę brać to lekarstwo trzy razy dziennie, po jedzeniu. Recepta: рецепт, zwolnienie lekarskie: больничный. W nagłym przypadku: numer 112.
+E: Zadzwoń do lekarza i nie czekaj do jutra. | Позвони (сов.), не жди (несов.).
+E: Niech pani usiądzie i powie, co się stało. | Присядьте и расскажите, что случилось.
+E: Boli mnie gardło i bolą mnie uszy. | Горло: boli, уши: bolą.
+X: Dzień dobry, proszę usiąść. Co panu dolega? Od trzech dni boli mnie gardło i mam gorączkę. Wczoraj miałem trzydzieści osiem i pięć. Czy ma pan kaszel? Tak, zwłaszcza w nocy. Proszę zdjąć koszulę i głęboko oddychać. Teraz proszę otworzyć usta. No tak, gardło jest bardzo czerwone. Czy jest pan na coś uczulony? Tak, na penicylinę. Dobrze, że pan mówi. Przepiszę panu inny lek. Niech pan bierze jedną tabletkę rano i jedną wieczorem, przez siedem dni. Proszę dużo pić, leżeć w łóżku i nie chodzić do pracy. A mogę trenować? Niech pan nie żartuje. Dam panu zwolnienie na pięć dni. Jeśli nie będzie lepiej, proszę wrócić w piątek. | Здравствуйте, присаживайтесь. Что вас беспокоит? Три дня болит горло и температура. Вчера было 38,5. Кашель есть? Да, особенно ночью. Снимите рубашку и глубоко дышите. Теперь откройте рот. Да, горло очень красное. Есть аллергия? Да, на пенициллин. Хорошо, что сказали. Выпишу другое лекарство. Принимайте одну таблетку утром и одну вечером, семь дней. Много пейте, лежите в постели и не ходите на работу. А тренироваться можно? Не шутите. Дам вам больничный на пять дней. Если не станет лучше, вернитесь в пятницу.
+Q: Od kiedy pacjent jest chory? | Od trzech dni.
+Q: Na co jest uczulony? | Na penicylinę.
+Q: Ile tabletek dziennie ma brać? | Dwie: jedną rano i jedną wieczorem.
+Q: Na ile dni dostał zwolnienie? | Na pięć dni.
+Y: Расскажи врачу о простуде. | Boli mnie … Mam … od … Jestem uczulony na …
+Y: Дай 5 советов уставшему другу. | Idź … Nie pracuj … Pij … Zrób sobie …
+Y: Объясни дорогу вежливо. | Proszę iść prosto … Niech pan skręci w lewo …
+T: ty: Zrobić to! | Zrób to!
+T: ty: Nie robić tego! | Nie rób tego!
+T: ty: Czytać głośno! | Czytaj głośno!
+T: my: Iść do kina! | Chodźmy do kina!
+T: pan: usiąść | Niech pan usiądzie. / Proszę usiąść.
+T: ty: Być spokojny! | Bądź spokojny!
+T: ___ (boleć) mnie plecy. | Bolą.
+T: ty: Wziąć parasol! | Weź parasol!
+S: Переведи: «Не покупай эту куртку, купи ту». | Nie kupuj tej kurtki, kup tamtą.
+S: Переведи: «Принимайте лекарство два раза в день после еды» (к женщине). | Niech pani bierze lekarstwo dwa razy dziennie, po jedzeniu. / Proszę brać …
+S: Исправь: «Boli mnie nogi». | Bolą mnie nogi.
+S: Сделай вежливо: «Подожди минуту!» (к мужчине) | Proszę chwilę poczekać. / Niech pan chwilę poczeka.
+W: Советы больному другу, 100 слов. | План: Cześć …, słyszałem, że jesteś chory. 8 советов: 5 с zrób, idź, pij, 3 с nie + несовершенный. Предложи помощь: Napisz, czego potrzebujesz. Zdrowiej!
+M: Запрет с совершенным видом: nie zrób tego. Обычно nie rób.
+M: Говорить на «ты» врачу: usiądź. Верно proszę usiąść.
+C: boli mnie = у мене болить; gorączka = температура, жар; kaszel = кашель; katar = нежить; gardło = горло; lekarstwo = ліки; recepta = рецепт на ліки; zwolnienie lekarskie = лікарняний; uczulony na = має алергію на; oddychać = дихати; przychodnia = поліклініка; umówić się na wizytę = записатися на прийом; zdrowieć = одужувати
+@pl20
+G: Правильно используешь się, sobie, swój и рассказываешь о чувствах.
+P: Się | Возвратность, взаимность или просто часть глагола: myję się, spotykamy się, śmieję się. Частица подвижна: стоит обычно на втором месте, не в начале и не любит конец длинной фразы: Dlaczego się śmiejesz? Bardzo się cieszę.
+P: Где się есть, а у нас иначе | uczyć się języka, bać się psa, opiekować się dzieckiem, cieszyć się z czegoś, denerwować się, spóźnić się na pociąg, zakochać się w kimś. Наоборот без się: odpoczywać: отдыхать.
+P: Sobie | Себе: Kup sobie kawę. О самочувствии: Radzę sobie: справляюсь. Wyobraź sobie: представь. Przypomnieć sobie: вспомнить. Siebie: себя: Dbaj o siebie. Ze sobą: с собой: Weź ze sobą parasol. Склонение как в украинском «собі, себе, собою».
+P: Swój | Принадлежит подлежащему: Ewa kocha swojego psa: своего. Ewa kocha jej psa: другой женщины. Склоняется как mój: w swoim pokoju, ze swoją siostrą. С частями тела обычно без swój: Myję ręce.
+P: Чувства | Jestem szczęśliwy, smutny, zły, zdenerwowany, dumny z, zazdrosny o, zmęczony. Jest mi smutno. Martwię się o ciebie. Złoszczę się na brata. Wstydzę się. Boję się.
+E: Cieszę się, że cię widzę. | Рад тебя видеть.
+E: Marek rozmawia ze swoim bratem o jego pracy. | Со своим братом, о работе брата.
+E: Nie martw się, poradzę sobie. | Не волнуйся, справлюсь.
+X: Moja przyjaciółka Kasia nigdy się nie nudzi. Poznałyśmy się na studiach, kiedy obie spóźniłyśmy się na ten sam egzamin. Kasia śmieje się głośno, szybko się złości i jeszcze szybciej zapomina, dlaczego się złościła. Bardzo dba o swoich przyjaciół, ale często zapomina o sobie. Kiedy czuję się źle, przychodzi ze swoją gitarą i ciastem. Mówi wtedy: «Wyobraź sobie, że jest lato». Boi się tylko dwóch rzeczy: pająków i ciszy. W zeszłym roku zakochała się i przeprowadziła do Portugalii. Tęsknię za nią, ale jestem z niej dumna. Rozmawiamy ze sobą w każdą niedzielę i czuję się tak, jakby nadal mieszkała za ścianą. | Моя подруга Кася никогда не скучает. Мы познакомились в университете, когда обе опоздали на один экзамен. Кася громко смеётся, быстро злится и ещё быстрее забывает, почему злилась. Она очень заботится о своих друзьях, но часто забывает о себе. Когда мне плохо, приходит со своей гитарой и пирогом. Говорит тогда: «Представь, что сейчас лето». Боится только двух вещей: пауков и тишины. В прошлом году влюбилась и переехала в Португалию. Я скучаю по ней, но горжусь ею. Мы разговариваем каждое воскресенье, и мне кажется, что она всё ещё живёт за стеной.
+Q: Gdzie się poznały? | Na studiach, przed egzaminem.
+Q: Z czym przychodzi Kasia, kiedy jest źle? | Z gitarą i ciastem.
+Q: Czego boi się Kasia? | Pająków i ciszy.
+Q: Kiedy ze sobą rozmawiają? | W każdą niedzielę.
+Y: Опиши друга: характер и как познакомились. | Poznaliśmy się … Zawsze się … Dba o swoich …
+Y: Когда ты в последний раз злился или радовался? | Złościłem się, bo … Ucieszyłem się, kiedy …
+Y: Как ты справляешься со стрессом? | Kiedy się denerwuję, … Radzę sobie …
+T: Uczę ___ polskiego. | się.
+T: Kup ___ coś do picia. | sobie.
+T: Weź parasol ze ___. | sobą.
+T: Ania dzwoni do ___ (своей) siostry. | swojej.
+T: Mieszkam ze ___ (свой) bratem. | swoim.
+T: Dbaj o ___! | siebie.
+T: Поставь się: «Dlaczego śmiejesz?» | Dlaczego się śmiejesz?
+T: Boję się ___ (pies). | psa.
+S: Переведи: «Я скучаю по тебе». | Tęsknię za tobą.
+S: Объясни разницу: «Jan lubi swoją pracę» и «Jan lubi jego pracę». | Свою собственную работу; работу другого мужчины.
+S: Переведи: «Представь себе, он опоздал на свой экзамен». | Wyobraź sobie, spóźnił się na swój egzamin.
+S: Исправь: «Ja martwię o ciebie». | Martwię się o ciebie.
+W: Опиши друга, 120 слов. | План: как познакомились, внешность, характер через się (śmieje się, złości się), что делает для других (swój), чего боится, почему он важен. Не меньше 8 форм с się, sobie, swój.
+M: Ставить się в начало предложения.
+M: Говорить mój вместо swój в третьем лице: Ewa kocha jej psa, если пёс её собственный.
+C: cieszyć się = радіти; martwić się = хвилюватися; bać się = боятися; złościć się = сердитися; śmiać się = сміятися; dbać o = дбати про; tęsknić za = сумувати за; poradzić sobie = упоратися; wyobrazić sobie = уявити; dumny z = гордий кимось; spóźnić się = спізнитися; zakochać się w = закохатися в; swój = свій
+@pl21
+G: Выбираешь падеж после предлога места и пишешь заявление в польское учреждение.
+P: Где, куда, откуда | Gdzie? w, na + miejscownik: w banku, na poczcie. Dokąd? do + dopełniacz: do banku; na + biernik: na pocztę. Skąd? z + dopełniacz: z banku, z poczty.
+P: К людям | Куда: do lekarza. Где: u lekarza. Откуда: od lekarza. Все три с dopełniacz. Как в украинском: «до лікаря, у лікаря, від лікаря».
+P: Предлоги с двумя падежами | Где: narzędnik, куда: biernik: pod stołem, pod stół; nad rzeką, nad rzekę; przed domem, przed dom; za bankiem, za bank; między sklepem a szkołą.
+P: Только один падеж | Dopełniacz: obok, koło, naprzeciwko, blisko, niedaleko, bez, dla, od, do, wokół. Biernik: przez: przez park. Miejscownik: po: spacerować po mieście, przy: przy stole.
+P: В учреждении | Urząd: ведомство. Wniosek: заявление. Wypełnić formularz, podpisać, złożyć wniosek w urzędzie. Dowód osobisty, paszport, karta pobytu. Okienko numer trzy. Pobrać numerek: взять талон. Zameldowanie: прописка. PESEL: личный номер. Otworzyć konto, przelew, wpłacić, wypłacić, polecony: заказное.
+E: Byłem na poczcie, a teraz idę do banku. | Почта на, банк do.
+E: Bankomat jest obok apteki, naprzeciwko dworca. | После obok и naprzeciwko родительный.
+E: Wsuń klucze pod wycieraczkę. Klucze są pod wycieraczką. | Куда biernik, где narzędnik.
+X: Pierwszy dzień w urzędzie. Pan Taras stoi przed budynkiem o siódmej pięćdziesiąt. Urząd otwierają o ósmej. W środku pobiera numerek i siada na krześle obok okna. Na ekranie widzi numer B czternaście. Podchodzi do okienka. Dzień dobry, chciałbym złożyć wniosek o numer PESEL. Czy ma pan paszport i wypełniony formularz? Paszport mam, a formularz wypełniłem w domu. Tu brakuje podpisu, na dole strony. Przepraszam, już podpisuję. A gdzie mogę otworzyć konto? Bank jest za rogiem, między apteką a kawiarnią. Dziękuję. Czy muszę tu wrócić po numer? Nie, dostanie pan dokument od razu. Pan Taras wychodzi z urzędu po dwudziestu minutach i jest bardzo zdziwiony. | Первый день в ведомстве. Тарас стоит перед зданием в 7:50. Учреждение открывают в восемь. Внутри он берёт талон и садится на стул у окна. На экране видит номер B14. Подходит к окошку. Здравствуйте, я хотел бы подать заявление на номер PESEL. У вас есть паспорт и заполненная форма? Паспорт есть, а форму заполнил дома. Здесь не хватает подписи, внизу страницы. Извините, уже подписываю. А где можно открыть счёт? Банк за углом, между аптекой и кафе. Спасибо. Мне нужно вернуться за номером? Нет, получите документ сразу. Тарас выходит из учреждения через двадцать минут и очень удивлён.
+Q: Gdzie siada pan Taras? | Na krześle obok okna.
+Q: Czego brakuje w formularzu? | Podpisu.
+Q: Gdzie jest bank? | Za rogiem, między apteką a kawiarnią.
+Q: Kiedy dostanie dokument? | Od razu.
+Y: Открой счёт в банке. | Chciałbym otworzyć konto. Jakie dokumenty …? Czy konto jest bezpłatne?
+Y: Объясни, где в твоём районе аптека, почта и магазин. | Apteka jest obok … Poczta jest naprzeciwko …
+Y: Расскажи о визите в учреждение. | Byłem w urzędzie, żeby … Najpierw pobrałem … Potem …
+T: Idę do ___ (bank). | banku.
+T: Jestem na ___ (poczta). | poczcie.
+T: Wracam z ___ (praca). | pracy.
+T: Byłem u ___ (lekarz). | lekarza.
+T: Kot śpi pod ___ (łóżko). | łóżkiem.
+T: Sklep jest obok ___ (szkoła). | szkoły.
+T: Idziemy przez ___ (park). | park.
+T: Siedzimy przy ___ (stół). | stole.
+S: Переведи: «Между банком и почтой есть маленький парк». | Między bankiem a pocztą jest mały park.
+S: Переведи: «Кот прыгнул на стол. Теперь он сидит на столе». | Kot wskoczył na stół. Teraz siedzi na stole. Куда: biernik, где: miejscownik. Но położyć, postawić обычно с miejscownik: Połóż książkę na stole.
+S: Исправь: «Idę do poczty, a potem na bank». | Idę na pocztę, a potem do banku.
+S: Скажи: «Я пришёл от врача». | Wróciłem / Przyszedłem od lekarza.
+W: Заявление, 80 слов: просишь выдать справку о проживании или учёбе. | Образец: место и дата справа. Твоё имя и адрес слева. Кому: Urząd Miasta … или Dziekanat … По центру: Wniosek. Текст: Zwracam się z uprzejmą prośbą o wydanie zaświadczenia o … Dokument jest mi potrzebny do … Z poważaniem, подпись.
+M: Говорить do poczty, do uniwersytetu там, где нужно na: na pocztę, na uniwersytet.
+M: Ставить именительный после obok.
+C: urząd = установа; wniosek = заява; formularz = бланк; podpis = підпис; złożyć = подати; zaświadczenie = довідка; konto = рахунок; przelew = переказ; obok = поруч; naprzeciwko = навпроти; okienko = віконце; między = між; karta pobytu = посвідка на проживання
+@pl22
+G: Собираешь все падежи единственного числа в одну систему и описываешь погоду и природу.
+P: Шесть падежей и вопросы | Mianownik: kto? co? Dopełniacz: kogo? czego? Celownik: komu? czemu? Biernik: kogo? co? Narzędnik: z kim? czym? Miejscownik: o kim? w czym? Седьмой, wołacz, для обращения: Panie Marku! Mamo!
+P: Мужской и средний | dom, domu, domowi, dom, domem, domu. brat, brata, bratu, brata, bratem, bracie. okno, okna, oknu, okno, oknem, oknie. Biernik живых = dopełniacz, неживых = mianownik.
+P: Женский | kobieta, kobiety, kobiecie, kobietę, kobietą, kobiecie. noc, nocy, nocy, noc, nocą, nocy. Celownik и miejscownik совпадают. После отрицания biernik превращается в dopełniacz: mam czas, nie mam czasu.
+P: Прилагательные | М. и ср.: nowy, nowego, nowemu, nowy или nowego, nowym, nowym. Ж.: nowa, nowej, nowej, nową, nową, nowej. Поэтому учи парами: w nowym domu, w nowej szkole.
+P: Погода | Jest ciepło, zimno, gorąco, pochmurno, wietrznie. Świeci słońce. Pada deszcz, pada śnieg. Wieje wiatr. Jest mgła, burza. Jest dziesięć stopni. Minus pięć stopni. W lecie, latem; w zimie, zimą; wiosną, jesienią.
+E: Nie mam ciepłej kurtki, a jutro ma padać śnieg. | Отрицание: dopełniacz.
+E: Spaceruję z psem po starym lesie. | Narzędnik и miejscownik рядом.
+E: Dałem koledze mapę, bo jedzie w góry. | Celownik, biernik, biernik (куда).
+X: Droga Olu, pozdrawiam cię z małej wsi w Tatrach. Mieszkam u starszego pana, który całe życie pracował w lesie. Pogoda jest dziwna: rano świeci słońce, w południe pada deszcz, a wieczorem nad doliną wisi gęsta mgła. Wczoraj poszłam z jego psem nad zimny strumień i zobaczyłam młodego jelenia. Stał przy wysokim drzewie i patrzył na mnie bez strachu. Nie miałam aparatu, więc musisz mi uwierzyć. Jutro, jeśli nie będzie burzy, wejdę na szczyt. Gospodarz dał mi mapę i ciepły sweter swojej żony. Powiedział, że w górach trzeba ufać mapie, ale jeszcze bardziej niebu. Całuję, Marta. | Дорогая Оля, привет тебе из маленькой деревни в Татрах. Живу у пожилого человека, который всю жизнь работал в лесу. Погода странная: утром светит солнце, в полдень идёт дождь, а вечером над долиной висит густой туман. Вчера пошла с его собакой к холодному ручью и увидела молодого оленя. Он стоял у высокого дерева и смотрел на меня без страха. Фотоаппарата у меня не было, так что придётся поверить. Завтра, если не будет грозы, поднимусь на вершину. Хозяин дал мне карту и тёплый свитер своей жены. Сказал, что в горах надо доверять карте, но ещё больше небу. Целую, Марта.
+Q: Gdzie jest Marta? | W małej wsi w Tatrach.
+Q: Jaka jest pogoda wieczorem? | Jest gęsta mgła.
+Q: Kogo zobaczyła nad strumieniem? | Młodego jelenia.
+Q: Co dał jej gospodarz? | Mapę i ciepły sweter.
+Y: Расскажи о погоде сегодня и вчера. | Dziś jest … Wczoraj padał … Jutro ma być …
+Y: Твоё любимое время года и почему. | Najbardziej lubię … bo … W zimie …
+Y: Расскажи о месте в природе. | To jest nad … W tym lesie … Można tam …
+T: Mieszkam w ___ (nowy dom). | nowym domu.
+T: Nie mam ___ (czas). | czasu.
+T: Rozmawiam z ___ (dobra koleżanka). | dobrą koleżanką.
+T: Widzę ___ (młody pies). | młodego psa.
+T: Pomagam ___ (starsza pani). | starszej pani.
+T: Myślę o ___ (ciepłe morze). | ciepłym morzu.
+T: Idę bez ___ (parasol). | parasola.
+T: Обратись: pan Marek. | Panie Marku!
+S: Назови падеж: «Daję bratu książkę o Polsce». | Bratu celownik, książkę biernik, Polsce miejscownik.
+S: Исправь: «Nie lubię zimna pogoda». | Nie lubię zimnej pogody.
+S: Переведи: «Завтра будет минус пять градусов и снег». | Jutro będzie minus pięć stopni i będzie padał śnieg.
+S: Просклоняй «dobry film» в трёх формах: nie ma, o, z. | nie ma dobrego filmu, o dobrym filmie, z dobrym filmem.
+W: Письмо другу из отпуска, 80 слов. | План: обращение с wołacz (Drogi Tomku, / Droga Aniu,), где ты, погода, что делал вчера, планы на завтра, прощание. Подчеркни каждый падеж своим цветом: должны быть все шесть.
+M: Забывать dopełniacz после отрицания.
+M: Обращаться в именительном: Pan Marek! Верно Panie Marku!
+C: pogoda = погода; deszcz = дощ; śnieg = сніг; burza = гроза; mgła = туман; wiatr = вітер; stopień = градус, ступінь; las = ліс; rzeka = річка; dolina = долина; szczyt = вершина; pozdrawiać = вітати, передавати вітання; pochmurno = хмарно
+@pl23
+G: Говоришь о группах, где есть мужчина: nowi studenci, a nie nowe studentki.
+P: Два рода во множественном | Męskoosobowy: люди, среди которых есть хотя бы один мужчина: oni. Niemęskoosobowy: всё остальное, женщины, дети, животные, вещи: one. От этого зависят прилагательное, глагол и местоимение. В украинском такого деления нет, поэтому это главная тема B1.
+P: Существительные: мягкое окончание -i, -y | student, studenci; kolega, koledzy; Polak, Polacy; lekarz, lekarze; aktor, aktorzy; sąsiad, sąsiedzi; Francuz, Francuzi. Чередования: t, ci; d, dzi; k, cy; g, dzy; r, rzy; ch, si: Włoch, Włosi. На -owie: panowie, synowie, ojcowie, profesorowie. На -e после мягких: nauczyciele, goście. Bracia, ludzie, Ukraińcy.
+P: Прилагательные | -i, -y с тем же чередованием: nowy, nowi; młody, młodzi; dobry, dobrzy; polski, polscy; duży, duzi; miły, mili; drogi, drodzy; zmęczony, zmęczeni. Местоимения: ci, tamci, moi, twoi, nasi, wasi, jacy, wszyscy.
+P: Прошедшее время | Мужчины или смешанная группа: -li: byli, zrobili, poszli. Женщины и всё остальное: -ły: były, zrobiły, poszły. Rodzice byli, dzieci były.
+P: Винительный | Лично-мужской biernik = dopełniacz: widzę studentów, nowych kolegów, ich. Остальные = именительный: widzę studentki, psy, je.
+E: Ci młodzi lekarze pracują w szpitalu, a te młode lekarki w przychodni. | Одно предложение, два рода.
+E: Moi rodzice byli zmęczeni, ale dzieci były wesołe. | Дети не лично-мужские.
+E: Znam tych Polaków. Oni są bardzo mili. | Biernik = dopełniacz.
+X: W naszej firmie pracuje dwadzieścia osób z sześciu krajów. Programiści są młodzi i cisi, przychodzą późno i piją dużo herbaty. Graficy siedzą przy oknie, bo potrzebują światła. Nasze księgowe, Beata i Halina, wiedzą wszystko o wszystkich. Szefowie są dwaj: jeden wymagający, a drugi zapominalski. Nowi pracownicy zawsze myślą, że będzie nudno, ale po tygodniu zmieniają zdanie. W piątki koledzy z Hiszpanii gotują obiad, a Ukraińcy przynoszą ciasta. W zeszłym miesiącu wszyscy pojechaliśmy nad jezioro. Kobiety wygrały mecz siatkówki, a mężczyźni długo tłumaczyli, że wiatr był zły. Najlepsi koledzy to nie ci, którzy zawsze się zgadzają, tylko ci, na których można liczyć. | В нашей фирме работает двадцать человек из шести стран. Программисты молодые и тихие, приходят поздно и пьют много чая. Графики сидят у окна, им нужен свет. Наши бухгалтеры, Беата и Халина, знают всё обо всех. Начальников двое: один требовательный, другой забывчивый. Новые сотрудники всегда думают, что будет скучно, но через неделю меняют мнение. По пятницам коллеги из Испании готовят обед, а украинцы приносят пироги. В прошлом месяце мы все поехали на озеро. Женщины выиграли матч по волейболу, а мужчины долго объясняли, что ветер был плохой. Лучшие коллеги не те, кто всегда соглашается, а те, на кого можно рассчитывать.
+Q: Jacy są programiści? | Młodzi i cisi.
+Q: Kto wie wszystko o wszystkich? | Księgowe, Beata i Halina.
+Q: Kto wygrał mecz? | Kobiety.
+Q: Jacy koledzy są najlepsi? | Ci, na których można liczyć.
+Y: Опиши своих коллег: мужчин и женщин отдельно. | Moi koledzy są … Moje koleżanki są … Wszyscy …
+Y: Какие люди живут в твоём районе? | W mojej okolicy mieszkają … Sąsiedzi są …
+Y: Что изменилось в обществе за 20 лет? | Kiedyś ludzie byli … Dziś młodzi …
+T: Множественное: student. | studenci.
+T: Множественное: Polak. | Polacy.
+T: ___ (dobry) lekarze | dobrzy.
+T: ___ (ten) chłopcy | ci.
+T: Moi bracia ___ (być, прош.) w domu. | byli.
+T: Moje siostry ___ (być, прош.) w domu. | były.
+T: Znam ___ (ci studenci). | tych studentów.
+T: Dzieci ___ (iść, прош.) do szkoły. | szły / poszły.
+S: Поставь во множественное: «Mój nowy sąsiad jest miły». | Moi nowi sąsiedzi są mili.
+S: Поставь во множественное: «Ten stary pies był duży». | Te stare psy były duże.
+S: Исправь: «Moje rodzice były zmęczone». | Moi rodzice byli zmęczeni.
+S: Переведи: «Анна и Марек купили квартиру». | Anna i Marek kupili mieszkanie. Есть мужчина, значит -li.
+W: Опиши коллег, 120 слов. | План: сколько человек и откуда; мужчины: 4 прилагательных; женщины: 4 прилагательных; что делали вместе (прошедшее -li и -ły); каких коллег ценишь: Cenię ludzi, którzy … .
+M: Использовать oni о женщинах или вещах. Верно one.
+M: Забывать чередование: studenty, Polaki. Такие формы звучат неверно или грубо.
+C: społeczeństwo = суспільство; sąsiad = сусід; pracownik = працівник; szef = начальник; młodzi = молоді; wszyscy = усі; ci = ці (чоловіки); obywatel = громадянин; wymagający = вимогливий; liczyć na = розраховувати на; zgadzać się = погоджуватися; równość = рівність; cenić = цінувати
+@pl24
+G: Говоришь числа правильно: два брата, двое детей, пятеро; называешь даты и проценты.
+P: Dwa, dwie, dwaj | Dwa: мужской не о людях и средний: dwa psy, dwa okna. Dwie: женский: dwie książki. Dwaj: мужчины: dwaj studenci. Или dwóch studentów с глаголом в единственном: Dwaj studenci przyszli = Dwóch studentów przyszło.
+P: От пяти | Мужчины: pięciu studentów, sześciu, dziesięciu. Остальные: pięć studentek, pięć domów. Глагол в единственном, в прошедшем средний: pięciu studentów przyszło.
+P: Собирательные: dwoje, troje, czworo, pięcioro | Дети, смешанные группы, слова только во множественном: dwoje dzieci, troje studentów (мужчины и женщины), czworo drzwi, dwoje oczu. С dopełniacz.
+P: Числа склоняются | Dopełniacz, miejscownik: dwóch, trzech, czterech, pięciu: w dwóch miastach, od pięciu lat. Celownik: dwóm, trzem, pięciu. Narzędnik: dwoma, trzema, czterema, pięcioma: z trzema kolegami.
+P: Даты и проценты | Который день: порядковое: dziś jest piąty maja. Когда: piątego maja. Год: dwa tysiące dwudziesty szósty; в году: w dwa tysiące dwudziestym szóstym roku. 2,5: dwa i pół, dwa przecinek pięć. Procent не меняется: pięć procent, około 20 procent mieszkańców. Połowa, jedna trzecia, większość.
+E: Mam dwóch braci i dwie siostry. | Biernik мужчин: dwóch braci.
+E: Troje dzieci bawiło się w parku. | Собирательное, глагол в среднем роде.
+E: Urodziłem się trzeciego marca tysiąc dziewięćset dziewięćdziesiątego ósmego roku. | День и год в dopełniacz.
+X: Łódź to jedno z większych miast w Polsce. W dziewiętnastym wieku rosła bardzo szybko: w tysiąc osiemset dwudziestym roku mieszkało tu kilkaset osób, a sto lat później kilkaset tysięcy. Pracy szukali tu ludzie co najmniej czterech narodów: Polacy, Niemcy, Żydzi i Rosjanie. Dziś w dawnych fabrykach są mieszkania, kina i biura. Główna ulica, Piotrkowska, ma ponad cztery kilometry długości. Rozmawiałam z dwoma studentami i trzema studentkami o życiu w mieście. Wszyscy pięcioro mówią to samo: wynajem jest tańszy niż w Warszawie, a pociąg do stolicy jedzie niecałe półtorej godziny. Dwoje z nich chce zostać po studiach. Troje jeszcze się zastanawia. | Лодзь один из крупных городов Польши. В девятнадцатом веке он очень быстро рос: в 1820 году здесь жило несколько сотен человек, а сто лет спустя несколько сотен тысяч. Работу здесь искали люди как минимум четырёх народов: поляки, немцы, евреи и русские. Сегодня в бывших фабриках квартиры, кино и офисы. Главная улица, Пётрковская, длиной более четырёх километров. Я говорила с двумя студентами и тремя студентками о жизни в городе. Все пятеро говорят одно: аренда дешевле, чем в Варшаве, а поезд до столицы идёт меньше полутора часов. Двое из них хотят остаться после учёбы. Трое ещё думают.
+Q: Kiedy miasto szybko rosło? | W dziewiętnastym wieku.
+Q: Co jest dziś w dawnych fabrykach? | Mieszkania, kina i biura.
+Q: Z iloma osobami rozmawiała autorka? | Z pięcioma.
+Q: Ile osób chce zostać? | Dwoje.
+Y: Расскажи о своём городе в цифрах. | W moim mieście mieszka … Miasto ma … Około … procent …
+Y: Назови пять важных дат своей жизни. | Urodziłem się … W … roku …
+Y: Сколько людей в твоей семье? | Mam dwóch … dwie … Jest nas …
+T: Mam ___ (2) córki. | dwie.
+T: Mam ___ (2) synów. | dwóch.
+T: ___ (3) dzieci (собирательное) | troje.
+T: Pięciu studentów ___ (czekać, прош.). | czekało.
+T: Rozmawiam z ___ (3) kolegami. | trzema.
+T: Mieszkałem w ___ (4) miastach. | czterech.
+T: Когда? 1 maja | pierwszego maja.
+T: ___ (2) okna są otwarte. | Dwa.
+S: Скажи двумя способами: «Два врача работали». | Dwaj lekarze pracowali. / Dwóch lekarzy pracowało.
+S: Переведи: «Нас четверо: две женщины и двое мужчин». | Jest nas czworo: dwie kobiety i dwóch mężczyzn.
+S: Прочитай: w 2026 roku. | w dwa tysiące dwudziestym szóstym roku.
+S: Исправь: «Pięć studenci przyszli». | Pięciu studentów przyszło.
+W: Мой город в цифрах, 120 слов. | План: население, год основания, площадь, сколько вузов, парков; процент молодёжи; сравнение с другим городом; вывод. Все числа напиши словами. Источник: сайт города или GUS.
+M: Ставить глагол во множественное после пяти: pięciu studentów przyszli.
+M: Дата в именительном на вопрос «когда»: Urodziłem się trzeci marzec.
+C: liczba = число; procent = відсоток; połowa = половина; większość = більшість; mieszkaniec = мешканець; wiek = вік, століття; ludność = населення; około = приблизно; ponad = понад; półtora = півтора; data = дата; powierzchnia = площа; troje = троє
+@pl25
+G: Говоришь, что сделал бы, чего хотел бы и как вежливо попросить.
+P: Как образовать | Форма прошедшего 3-го лица + by + личное окончание: zrobił + bym: zrobiłbym (я, мужчина), zrobiłabym (женщина), zrobiłbyś, zrobiłabyś, zrobiłby, zrobiłaby, zrobiłoby, zrobilibyśmy, zrobiłybyśmy, zrobilibyście, zrobiliby, zrobiłyby. Это украинское «зробив би».
+P: By гуляет | Частица может отделиться и встать ближе к началу: Chętnie bym poszedł = Chętnie poszedłbym. Co byś zrobił? С союзами слитно: żebym, gdybym.
+P: Вежливость | Chciałbym zapytać … Czy mógłby pan mi pomóc? Czy mogłaby pani powtórzyć? Wolałbym zostać w domu. Это мягче, чем chcę, może pan.
+P: Мечты и советы | Kupiłbym dom nad morzem. Na twoim miejscu poszedłbym do lekarza: на твоём месте. Powinieneś odpocząć: тебе следует. Trzeba by zadzwonić: надо бы позвонить.
+P: Żeby | После хочу, прошу, советую, если подлежащие разные: Chcę, żebyś przyszedł: хочу, чтобы ты пришёл. Mama prosi, żebym zadzwonił. Глагол в форме прошедшего, время при этом не прошедшее.
+E: Co byś zrobiła z milionem? Pojechałabym dookoła świata. | Вопрос женщине и ответ женщины.
+E: Czy mógłby pan zamknąć okno? | Вежливая просьба к мужчине.
+E: Chciałbym, żeby jutro było ciepło. | Желание о другом: żeby.
+X: Gdyby ktoś dał mi rok wolnego i dość pieniędzy, wiedziałabym, co robić. Najpierw spałabym przez tydzień. Potem spakowałabym mały plecak i pojechałabym pociągiem przez całą Azję. Chciałabym zobaczyć Bajkał, nauczyć się robić pierogi w Chinach i przez miesiąc nie sprawdzać poczty. Mój mąż wolałby zostać w domu: posadziłby drzewa i wreszcie naprawiłby dach. Dzieci poprosiłyby pewnie o psa, a babcia powiedziałaby, że wszyscy oszaleliśmy. Czy bylibyśmy szczęśliwsi? Nie wiem. Moja przyjaciółka mówi: «Na twoim miejscu zaczęłabym od jednego wolnego weekendu». Chyba ma rację. Może moglibyśmy pojechać w piątek nad morze? | Если бы кто-то дал мне год свободы и достаточно денег, я бы знала, что делать. Сначала неделю бы спала. Потом собрала бы маленький рюкзак и поехала поездом через всю Азию. Хотела бы увидеть Байкал, научиться делать пельмени в Китае и месяц не проверять почту. Мой муж предпочёл бы остаться дома: посадил бы деревья и наконец починил крышу. Дети, наверное, попросили бы собаку, а бабушка сказала бы, что мы все сошли с ума. Были бы мы счастливее? Не знаю. Моя подруга говорит: «На твоём месте я начала бы с одних свободных выходных». Кажется, она права. Может, мы могли бы поехать в пятницу на море?
+Q: Co zrobiłaby najpierw? | Spałaby przez tydzień.
+Q: Czym pojechałaby przez Azję? | Pociągiem.
+Q: Co wolałby robić mąż? | Zostać w domu, posadzić drzewa i naprawić dach.
+Q: Od czego zaczęłaby przyjaciółka? | Od jednego wolnego weekendu.
+Y: Что бы ты сделал с миллионом? | Kupiłbym … Dałbym … Pojechałbym …
+Y: Дай совет другу, который не может найти работу. | Na twoim miejscu … Powinieneś … Mógłbyś …
+Y: Вежливо попроси о трёх вещах в отеле. | Czy mógłby pan …? Chciałbym … Czy byłoby możliwe …?
+T: Я (мужчина): zrobić | zrobiłbym.
+T: Я (женщина): kupić | kupiłabym.
+T: Ты (мужчина): pojechać | pojechałbyś.
+T: Они (смешанная группа): przyjść | przyszliby.
+T: Мы (мужчины): móc | moglibyśmy.
+T: Вежливо к женщине: «Можете помочь?» | Czy mogłaby pani mi pomóc?
+T: Chcę, ___ (żeby, ты) odpoczął. | żebyś.
+T: Он: woleć | wolałby.
+S: Перенеси by: «Chętnie zjadłbym coś». | Chętnie bym coś zjadł.
+S: Переведи: «На твоём месте я (женщина) сказала бы правду». | Na twoim miejscu powiedziałabym prawdę.
+S: Переведи: «Мама хочет, чтобы я (мужчина) позвонил». | Mama chce, żebym zadzwonił.
+S: Исправь: «Chcę, że ty przyjdziesz». | Chcę, żebyś przyszedł. (женщине: żebyś przyszła)
+W: Что бы я сделал с миллионом, 120 слов. | План: первая неделя, для семьи, для себя, для других, чего бы не сделал, вывод. Не меньше 10 форм с by, одна с отделённым by, одна с żeby.
+M: Говорить ja by zrobił. Верно zrobiłbym или ja bym zrobił.
+M: Ставить że вместо żeby после chcę.
+C: chciałbym = я хотів би; mógłby pan = чи не могли б ви; marzenie = мрія; na twoim miejscu = на твоєму місці; powinieneś = тобі слід; wolałbym = я б радше; oszczędzać = заощаджувати; wydać = витратити; spełnić = здійснити; żeby = щоб; chętnie = охоче; rada = порада
+@pl26
+G: Строишь условия: реальные с jeśli, воображаемые с gdyby.
+P: Реальное условие | Jeśli, jeżeli = если. В отличие от английского, будущее ставят в обеих частях: Jeśli będę miał czas, przyjdę. Как в украинском «якщо матиму час, прийду». Jeżeli чуть официальнее. В речи: Jak będę miał czas.
+P: Воображаемое | Gdyby + форма прошедшего, окончание присоединяется к gdyby: gdybym, gdybyś, gdyby, gdybyśmy, gdybyście, gdyby. Во второй части by: Gdybym miał czas, przyszedłbym. Женщина: Gdybym miała czas, przyszłabym.
+P: О прошлом | Та же форма, время понятно из контекста: Gdybym wczoraj wiedział, zadzwoniłbym. Старая форма byłbym zadzwonił встречается в книгах.
+P: Другие союзы | Chyba że: разве что. Pod warunkiem, że: при условии. O ile: насколько, если. W razie: в случае: w razie problemów. Bez twojej pomocy nie dałbym rady.
+P: Запятая и порядок | Запятая между частями всегда. Порядок частей свободный: Przyszedłbym, gdybym miał czas. By не повторяется в части с gdyby: нельзя gdybym miałbym.
+E: Jeśli jutro będzie padać, zostaniemy w domu. | Реально: будущее в обеих частях.
+E: Gdybym mieszkał nad morzem, codziennie bym pływał. | Воображаемо.
+E: Pojadę z wami, pod warunkiem że wrócimy przed dziesiątą. | При условии.
+X: Tomek dostał ofertę pracy w Gdańsku. Jeśli ją przyjmie, będzie zarabiał więcej i zamieszka blisko morza. Jeżeli zostanie w Krakowie, nie straci przyjaciół ani taniego mieszkania. «Gdybym był sam, już bym się pakował», mówi. Jego dziewczyna studiuje i skończy naukę dopiero za rok. Gdyby mogła przenieść się na uczelnię w Gdańsku, pojechaliby razem od razu. Kolega radzi: «Zapytaj, czy możesz pracować zdalnie. Gdybym ja nie zapytał, do dziś siedziałbym w biurze». Tomek zadzwonił do firmy. Zgodzili się, pod warunkiem że będzie przyjeżdżał raz w miesiącu. «Widzisz», powiedział kolega, «gdybyś nie zadzwonił, nigdy byś się nie dowiedział». | Томек получил предложение работы в Гданьске. Если примет, будет больше зарабатывать и поселится у моря. Если останется в Кракове, не потеряет ни друзей, ни дешёвую квартиру. «Будь я один, уже бы паковался», говорит он. Его девушка учится и закончит только через год. Если бы она могла перевестись в вуз в Гданьске, они поехали бы вместе сразу. Коллега советует: «Спроси, можно ли работать удалённо. Если бы я не спросил, до сих пор сидел бы в офисе». Томек позвонил в фирму. Согласились при условии, что он будет приезжать раз в месяц. «Видишь, сказал коллега, если бы ты не позвонил, никогда бы не узнал».
+Q: Co się stanie, jeśli Tomek przyjmie ofertę? | Będzie więcej zarabiał i zamieszka blisko morza.
+Q: Kiedy dziewczyna skończy studia? | Za rok.
+Q: Co radzi kolega? | Zapytać o pracę zdalną.
+Q: Pod jakim warunkiem firma się zgodziła? | Że będzie przyjeżdżał raz w miesiącu.
+Y: Что ты сделаешь, если завтра будет выходной? | Jeśli jutro … , …
+Y: Что было бы, если бы ты переехал? | Gdybym się przeprowadził do … , …
+Y: Какое решение изменило твою жизнь? | Gdybym wtedy nie … , dziś …
+T: Jeśli ___ (mieć, я) czas, zadzwonię. | będę miał / będę miała.
+T: ___ (gdyby, я) wiedział, powiedziałbym. | Gdybym.
+T: Gdybyś ___ (przyjść, ты, мужчина), byłoby miło. | przyszedł.
+T: Gdybyśmy mieli auto, ___ (pojechać, мы). | pojechalibyśmy.
+T: Jeśli czy gdyby: ___ zdam egzamin, zrobię imprezę. | Jeśli.
+T: Przyjdę, ___ że będę chory. (разве что) | chyba.
+T: Поставь запятую: «Jeśli chcesz pomogę ci». | Jeśli chcesz, pomogę ci.
+T: ___ (gdyby, они) mieszkali bliżej, spotykalibyśmy się częściej. | Gdyby.
+S: Исправь: «Gdybym miałbym pieniądze, kupiłbym dom». | Gdybym miał pieniądze, kupiłbym dom.
+S: Переведи: «Если будет холодно, я не пойду» (женщина). | Jeśli będzie zimno, nie pójdę.
+S: Переведи: «Если бы не ты, я (мужчина) опоздал бы». | Gdyby nie ty, spóźniłbym się.
+S: Преврати в gdyby: «Nie mam roweru, więc nie jeżdżę». (мужчина) | Gdybym miał rower, jeździłbym.
+W: Если бы я переехал, 130 слов. | План: куда и почему; что было бы легче; что труднее; кого бы не хватало (brakowałoby mi + dopełniacz); реальный план: jeśli … to …; решение. 5 раз gdyby, 3 раза jeśli, один раз pod warunkiem że.
+M: Ставить настоящее после jeśli, когда речь о будущем: лучше jeśli będę miał.
+M: Два by в одной части: gdybym miałbym.
+C: jeśli = якщо; gdyby = якби; pod warunkiem że = за умови, що; chyba że = хіба що; w razie = у разі; decyzja = рішення; podjąć decyzję = ухвалити рішення; przeprowadzić się = переїхати; stracić = втратити; oferta = пропозиція; zdalnie = віддалено; dowiedzieć się = дізнатися
+@pl27
+G: Ставишь верный падеж после глагола, даже когда он не совпадает с украинским.
+P: С dopełniacz | słuchać muzyki, szukać pracy, potrzebować pomocy, używać telefonu, uczyć się języka, bać się ciemności, życzyć szczęścia, unikać błędów, pilnować dziecka, próbować zupy, zapomnieć hasła. По-украински часто винительный: «слухати музику, шукати роботу».
+P: С narzędnik | interesować się sportem, zajmować się domem, opiekować się babcią, kierować firmą, zostać lekarzem, cieszyć się zaufaniem, dzielić się wiedzą, rządzić krajem, martwić się czymś.
+P: С celownik | pomagać, dziękować, ufać, wierzyć, przeszkadzać, dokuczać komuś, przyglądać się obrazowi, kibicować drużynie.
+P: С biernik | lubić, znać, oglądać film, czytać, kupować, przepraszać kogoś, prosić kogoś. Но при отрицании dopełniacz: nie oglądam filmu. С dopełniacz отрицание ничего не меняет: nie słucham muzyki.
+P: Медиа | oglądać telewizję, wiadomości: новости, serial, odcinek: серия, gazeta, artykuł, nagłówek: заголовок, udostępnić: поделиться, polubić: лайкнуть, konto, hasło: пароль, wyszukiwarka: поисковик, aplikacja.
+E: Szukam ciekawej książki i słucham radia. | Два глагола с dopełniacz.
+E: Interesuję się historią, a moja siostra zajmuje się modą. | Narzędnik.
+E: Oglądam serial. Nie oglądam serialu. | Biernik и dopełniacz после отрицания.
+X: Przez jeden tydzień sprawdzałem, jak używam telefonu. Wynik mnie przeraził: cztery godziny dziennie! Rano szukam wiadomości, w tramwaju słucham podcastów, w pracy odpowiadam na dziesiątki powiadomień, a wieczorem oglądam filmiki, których wcale nie potrzebuję. Postanowiłem coś zmienić. Usunąłem dwie aplikacje i nie używam telefonu przy jedzeniu. Pierwszego dnia bałem się ciszy. Drugiego dnia zacząłem przyglądać się ludziom w tramwaju: większość z nich patrzyła w ekran. Trzeciego dnia pożyczyłem od siostry książkę. Nadal interesuję się nowymi technologiami i ufam kilku dobrym dziennikarzom, ale unikam portali, które żyją z krzyczących nagłówków. Odzyskałem dwie godziny dziennie. | Целую неделю я проверял, как пользуюсь телефоном. Результат меня ужаснул: четыре часа в день! Утром ищу новости, в трамвае слушаю подкасты, на работе отвечаю на десятки уведомлений, а вечером смотрю ролики, которые мне вовсе не нужны. Я решил что-то изменить. Удалил два приложения и не пользуюсь телефоном за едой. В первый день боялся тишины. На второй день начал присматриваться к людям в трамвае: большинство смотрело в экран. На третий день одолжил у сестры книгу. По-прежнему интересуюсь новыми технологиями и доверяю нескольким хорошим журналистам, но избегаю порталов, которые живут за счёт кричащих заголовков. Я вернул себе два часа в день.
+Q: Ile godzin dziennie używał telefonu? | Cztery.
+Q: Czego słucha w tramwaju? | Podcastów.
+Q: Czego bał się pierwszego dnia? | Ciszy.
+Q: Komu ufa autor? | Kilku dobrym dziennikarzom.
+Y: Как ты пользуешься телефоном? | Używam telefonu do … Najczęściej … Unikam …
+Y: Чем ты интересуешься? | Interesuję się … Zajmuję się … Szukam …
+Y: Откуда ты берёшь новости и доверяешь ли им? | Czytam … Słucham … Nie ufam …
+T: Słucham ___ (muzyka). | muzyki.
+T: Szukam ___ (praca). | pracy.
+T: Interesuję się ___ (ekonomia). | ekonomią.
+T: Potrzebuję ___ (nowy telefon). | nowego telefonu.
+T: Ufam ___ (brat). | bratu.
+T: Oglądam ___ (telewizja). | telewizję.
+T: Nie oglądam ___ (telewizja). | telewizji.
+T: Używam ___ (komputer). | komputera.
+S: Исправь: «Szukam mój klucz». | Szukam mojego klucza.
+S: Переведи: «Она забыла пароль и нуждается в помощи». | Zapomniała hasła i potrzebuje pomocy.
+S: Переведи: «Он хочет стать журналистом». | On chce zostać dziennikarzem.
+S: Исправь: «Uczę się język polski». | Uczę się języka polskiego.
+W: Как я пользуюсь телефоном, 120 слов. | План: сколько часов, утро, работа, вечер, что мешает, что изменишь. Глаголы: używać, szukać, słuchać, potrzebować, unikać, interesować się, ufać, oglądać. Подчеркни падеж после каждого.
+M: Ставить biernik после szukać, słuchać, używać.
+M: Использовать używać с винительным: używam telefon.
+C: używać = користуватися, вживати; szukać = шукати; słuchać = слухати; potrzebować = потребувати; unikać = уникати; zajmować się = займатися; opiekować się = доглядати; ufać = довіряти; wiadomości = новини; hasło = пароль; powiadomienie = сповіщення; udostępnić = поділитися, поширити; nagłówek = заголовок
+@pl28
+G: Помнишь предлог и падеж вместе с глаголом и рассказываешь о рабочем дне.
+P: С biernik | czekać na autobus, dziękować za pomoc, przepraszać za spóźnienie, prosić o radę, pytać o drogę, odpowiadać na pytanie, dbać o zdrowie, martwić się o dzieci, wierzyć w sukces, grać w piłkę, złościć się na szefa, patrzeć na ekran.
+P: С miejscownik | myśleć o wakacjach, mówić o, marzyć o domu, pamiętać o urodzinach, zapomnieć o spotkaniu, grać na gitarze, polegać na koledze.
+P: С dopełniacz | zależeć od pogody, zaczynać od początku, różnić się od, korzystać z internetu, śmiać się z żartu, rezygnować z pracy, składać się z części, zwolnić z.
+P: С narzędnik | rozmawiać z szefem, spotykać się z klientem, zgadzać się z tobą, kłócić się z, tęsknić za domem, umówić się z.
+P: Работа | pracować na pełny etat: полная занятость, na pół etatu. umowa, wypłata: выплата, premia, nadgodziny: сверхурочные, urlop: отпуск, zebranie: собрание, awans: повышение, zwolnić się: уволиться самому, termin: срок, szukać pracy, rozmowa kwalifikacyjna: собеседование.
+E: Dziękuję panu za rozmowę. Czekam na odpowiedź. | Za и na с biernik.
+E: To zależy od szefa. | Зависит от кого: od и dopełniacz.
+E: Umówiłam się z klientem na dziewiątą. | С кем и на когда.
+X: Pracuję na pół etatu w biurze podróży. Zaczynam o dziewiątej od kawy i od listy zadań. Najpierw odpowiadam na wiadomości, potem rozmawiam z klientami. Jedni pytają o ceny, inni proszą o radę, a jeszcze inni złoszczą się na pogodę, jakby zależała ode mnie. O dwunastej mamy zebranie. Szefowa mówi o nowych wycieczkach i zawsze dziękuje nam za dobre pomysły. Najbardziej lubię, kiedy klienci wracają i opowiadają o podróży. W zeszłym tygodniu starszy pan przyniósł mi kamień z plaży, o której marzył od czterdziestu lat. O czternastej kończę pracę i czekam na autobus. W przyszłym roku chciałabym przejść na pełny etat, ale to zależy od moich studiów. | Я работаю на полставки в турагентстве. Начинаю в девять с кофе и со списка дел. Сначала отвечаю на сообщения, потом разговариваю с клиентами. Одни спрашивают о ценах, другие просят совета, третьи злятся на погоду, как будто она зависит от меня. В двенадцать у нас собрание. Начальница рассказывает о новых поездках и всегда благодарит нас за хорошие идеи. Больше всего люблю, когда клиенты возвращаются и рассказывают о поездке. На прошлой неделе пожилой мужчина принёс мне камень с пляжа, о котором мечтал сорок лет. В два я заканчиваю и жду автобус. В следующем году хотела бы перейти на полную ставку, но это зависит от моей учёбы.
+Q: Od czego zaczyna dzień? | Od kawy i od listy zadań.
+Q: O co pytają klienci? | O ceny.
+Q: Za co dziękuje szefowa? | Za dobre pomysły.
+Q: Od czego zależy pełny etat? | Od studiów.
+Y: Расскажи о своём рабочем дне. | Zaczynam o … od … Odpowiadam na … Rozmawiam z …
+Y: Собеседование: почему ты хочешь эту работу? | Interesuję się … Mam doświadczenie w … Marzę o …
+Y: Попроси начальника об отпуске. | Chciałbym prosić o … To zależy od … Dziękuję za …
+T: Czekam ___ (autobus). | na autobus.
+T: Dziękuję ___ (pomoc). | za pomoc.
+T: To zależy ___ (pogoda). | od pogody.
+T: Myślę ___ (praca). | o pracy.
+T: Proszę ___ (rada). | o radę.
+T: Tęsknię ___ (rodzina). | za rodziną.
+T: Gram ___ (gitara). | na gitarze.
+T: Zgadzam się ___ (ty). | z tobą.
+S: Исправь: «Czekam ciebie od godziny». | Czekam na ciebie od godziny.
+S: Переведи: «Извините за опоздание, автобус сломался». | Przepraszam za spóźnienie, autobus się zepsuł.
+S: Переведи: «Я мечтаю о работе, которая не зависит от погоды». | Marzę o pracy, która nie zależy od pogody.
+S: Объясни разницу: «gram w szachy» и «gram na pianinie». | Игра или спорт: w + biernik. Инструмент: na + miejscownik.
+W: Мой рабочий день, 130 слов. | План: во сколько и с чего начинаешь; с кем говоришь и о чём; что раздражает (złoszczę się na); за что благодарен; от чего зависит хороший день; о чём мечтаешь. Не меньше 10 глаголов с предлогом.
+M: Говорить zależy na в значении «зависит от». Zależy mi na tym значит «мне это важно».
+M: Пропускать na после czekać.
+C: czekać na = чекати на; dziękować za = дякувати за; zależeć od = залежати від; prosić o = просити про; odpowiadać na = відповідати на; marzyć o = мріяти про; zgadzać się z = погоджуватися з; pełny etat = повна ставка; nadgodziny = понаднормові; urlop = відпустка; zebranie = збори; wypłata = виплата; doświadczenie = досвід

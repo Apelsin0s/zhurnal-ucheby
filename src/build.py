@@ -1,0 +1,49 @@
+# Собирает один самостоятельный файл ucheba.html: стили, шрифты, данные и код внутри.
+import re, base64, urllib.request
+UA={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'}
+get=lambda u: urllib.request.urlopen(urllib.request.Request(u,headers=UA)).read()
+css=get('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400..600&display=swap').decode()
+css2=get('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text='+urllib.request.quote('あ学言')).decode()
+faces=[f for n,f in re.findall(r'/\* ([\w\[\]-]+) \*/\s*(@font-face \{.*?\})',css,re.S) if n in('latin','latin-ext','cyrillic')]
+extra=re.findall(r'@font-face \{.*?\}',css2,re.S)
+faces+=[f.replace('}',"  unicode-range: U+3042,U+5B66,U+8A00;\n}") for f in extra]
+emb=lambda f: re.sub(r'url\((https:[^)]+)\)',lambda m:'url(data:font/woff2;base64,'+base64.b64encode(get(m[1])).decode()+')',f)
+fonts='\n'.join(map(emb,faces))
+h=open('index.html',encoding='utf8').read()
+raw=h
+h=re.sub(r'<link [^>]*(gstatic|googleapis)[^>]*>\n?','',h); h=re.sub(r'<meta name="claude:search"[^>]*>\n?','',h)
+icon="data:image/svg+xml,"+urllib.request.quote("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='#0a6a50' d='M0 0h16v16H0z'/><path fill='#7330a0' d='M16 0h16v16H16z'/><path fill='#d4213d' d='M0 16h16v16H0z'/><path fill='#1f3c96' d='M16 16h16v16H16z'/></svg>")
+h=h.replace('</title>',f'</title>\n<link rel="icon" href="{icon}">\n<style>{fonts}\n.ask{{border:0;border-radius:14px;padding:24px;width:min(620px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}}.ask::backdrop{{background:rgba(0,0,0,.55)}}.ask form{{display:grid;gap:16px}}</style>',1)
+def js(m):
+    t=open(m[1],encoding='utf8').read(); assert '</script' not in t and '<!--' not in t
+    return '<script>\n'+t+'\n</script>'
+h=re.sub(r'<script src="([\w.]+)"></script>',js,h)
+open('ucheba.html','w',encoding='utf8').write(h); print(len(faces),'шрифтов,',len(h)//1024,'КБ')
+
+# Версия для Google: код без встроенных шрифтов, «//» внутри скриптов экранированы (редактор Google принимает их за комментарий).
+def gjs(m):
+    t=open(m[1],encoding='utf8').read(); t='\n'.join(l for l in t.split('\n') if not l.lstrip().startswith('//')).replace('://',':\\/\\/')
+    assert '//' not in t, [l for l in t.split('\n') if '//' in l][:3]
+    return '<script>\n'+t+'\n</script>'
+g=re.sub(r'<meta name="claude:search"[^>]*>\n?','',raw)
+g=g.replace('</title>','</title>\n<style>.ask{border:0;border-radius:14px;padding:24px;width:min(620px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}.ask::backdrop{background:rgba(0,0,0,.55)}.ask form{display:grid;gap:16px}</style>',1)
+g=g.replace('<script src="app.js">','<script src="google/bridge.js"></script>\n<script src="app.js">')
+g=re.sub(r'<script src="([\w./]+)"></script>',gjs,g)
+open('google/index.html','w',encoding='utf8').write(g)
+# Страница установки с кнопками «Скопировать».
+import json
+t=open('google/setup.html',encoding='utf8').read()
+esc=lambda x: json.dumps(x,ensure_ascii=False).replace('</','<\\/').replace('<!--','<\\!--')
+t=t.replace('/*CODE*/',esc(open('google/Code.gs',encoding='utf8').read())).replace('/*PAGE*/',esc(g))
+open('ustanovka.html','w',encoding='utf8').write(t); print('Google:',len(g)//1024,'КБ, установка',len(t)//1024,'КБ')
+
+# Папка site/ для открытого хранилища: отсюда журнал берёт обновления по кнопке. Новые партии уроков: файлы uroki-N.json с N больше PACK.
+import os,glob,hashlib
+app=open('app.js',encoding='utf8').read(); num=lambda k:int(re.search(r'const '+k+r' = (\d+);',app)[1])
+os.makedirs('site',exist_ok=True); open('site/index.html','w',encoding='utf8').write(g)
+packs=[]
+for f in sorted(glob.glob('uroki-*.json'),key=lambda f:int(re.search(r'\d+',f)[0])):
+    n=int(re.search(r'\d+',f)[0]); d=open(f,encoding='utf8').read()
+    if n>num('PACK'): open('site/'+f,'w',encoding='utf8').write(d); packs.append(dict(n=n,f=f,c=len(json.loads(d)['lessons'])))
+json.dump(dict(page=num('BUILD'),sha=hashlib.sha256(g.encode()).hexdigest(),packs=packs),open('site/versiya.json','w'))
+print('site: версия',num('BUILD'),'партии',packs)

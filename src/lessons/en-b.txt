@@ -1,0 +1,442 @@
+@en14
+G: Пишешь письмо и эссе на время и проверяешь себя, как экзаменатор.
+P: Зачем пробник | Экзамен проверяет не только знания, но и скорость. Пробник показывает, где теряешь баллы: время, план, грамматика или невнимательность. Пиши от руки или в файле без проверки орфографии, телефон в другой комнате.
+P: Время на два задания | Письмо: 5 минут план, 20 минут текст, 5 минут проверка. Эссе: 7 минут план, 30 минут текст, 8 минут проверка. Начинай с задания, где уверен больше. Число слов смотри в своём варианте экзамена.
+P: Четыре критерия | Task: ответил на все пункты задания. Coherence: абзацы и связки. Vocabulary: точность и разнообразие. Grammar: разные конструкции и мало ошибок. Пропущенный пункт задания стоит дороже, чем пропущенный артикль.
+P: Проверка за 5 минут | Четыре прохода: 1) все пункты задания есть? 2) he, she, it и -s. 3) времена и артикли. 4) повторы слов. По одному проходу на одну вещь: так глаз замечает больше.
+P: Журнал ошибок | Каждую ошибку запиши в три столбца: как написал, как верно, почему. Через неделю перепиши только эти фразы. Обычно пять типов ошибок дают большую часть потерь.
+E: Task: thank a friend, describe your new flat, invite him. | Три пункта, три абзаца. Если нет приглашения, балл за task падает, даже если язык отличный.
+E: I am writing to enquire about the course. / I want to know about course. | Первое официально и с артиклем. Второе звучит резко, и нужен the course.
+E: People is more healthy now. | People are healthier now. Две ошибки в пяти словах: согласование и сравнение.
+X: Many candidates lose marks not because their English is weak but because they do not read the question carefully. Examiners often see excellent letters which answer only two of the three points in the task. Time is another problem. Some people spend forty minutes on the first text and then write the second one in a hurry, without a plan or a final check. A simple routine helps. Read the task twice and underline what you must do. Write a short plan with one idea for each paragraph. Leave at least five minutes at the end and look for the mistakes you usually make. If you know that you often forget articles, check only articles. Finally, do not learn whole essays by heart. Examiners recognise them quickly, and a memorised text rarely answers the exact question. | candidate: кандидат, екзаменований; mark: бал; to underline: підкреслювати; routine: усталений порядок; by heart: напам'ять; to recognise: впізнавати; rarely: рідко
+Q: Why do many candidates lose marks? | They do not read the question carefully.
+Q: What happens when people spend too long on the first text? | They write the second one in a hurry.
+Q: What should you do at the end? | Leave five minutes and check your usual mistakes.
+Q: Why is it a bad idea to memorise essays? | They rarely answer the exact question and examiners recognise them.
+Y: How do you prepare for important exams? | I usually start by … What helps me most is … I try not to …
+Y: Should schools have fewer exams? Give two reasons. | In my opinion … One reason is that … On the other hand …
+Y: Talk about a time when you ran out of time. | I was supposed to … I had been … In the end …
+T: Correct: «She don't agree». | She doesn't agree.
+T: Correct: «I live here since 2020». | I have lived / have been living here since 2020.
+T: Correct: «If I will have time, I will call». | If I have time, I will call.
+T: Correct: «He is good in maths». | He is good at maths.
+T: Correct: «I look forward to hear from you». | I look forward to hearing from you.
+T: Correct: «The informations are useful». | The information is useful.
+T: Choose: I wish I (know / knew) the answer. | knew.
+T: Choose: The bridge (built / was built) in 1910. | was built.
+S: Make it formal: «Send me the price list». | Could you please send me the price list?
+S: Combine with although: «It was raining. We went out». | Although it was raining, we went out.
+S: Rewrite: «They have cancelled the concert». The concert … | The concert has been cancelled.
+S: Rewrite: «I didn't study, so I failed». If I … | If I had studied, I would have passed / wouldn't have failed.
+W: Пробник на время, 75 минут. 1) Официальное письмо в языковую школу, 150 слов: узнай о курсе, спроси о цене и расписании, попроси пробный урок. 2) Эссе, 200 слов: «Online learning is better than classroom learning. Do you agree?» | Письмо: Dear Sir or Madam, причина, вопросы, просьба, Yours faithfully. Эссе: вступление с мнением, аргумент 1 с примером, аргумент 2, другая сторона, вывод. Проверь четырьмя проходами и запиши ошибки в журнал.
+M: Начинать писать без плана.
+M: Проверять всё сразу. Один проход, одна цель.
+C: to enquire = запитувати офіційно; candidate = кандидат; mark = бал; to underline = підкреслювати; by heart = напам'ять; in a hurry = поспіхом; to run out of time = не встигнути, вичерпати час; carefully = уважно; to recognise = впізнавати; weakness = слабке місце; timetable = розклад; trial lesson = пробний урок
+@en15
+G: Ставишь артикли по правилу, а не наугад, и правильно говоришь о количестве.
+P: Три вопроса к существительному | 1) Можно посчитать? 2) Собеседник знает, о чём именно речь? 3) Говорю вообще или о конкретном? Впервые и один из многих: a / an. Понятно какой: the. Вообще, во множественном или неисчисляемом: без артикля: I love coffee. The coffee you made is great.
+P: Когда the обязателен | Единственное в своём роде: the sun, the government. С превосходной степенью: the best. Порядковые: the first. Инструменты: play the guitar. Группы стран: the UK, the Netherlands. Реки, моря, горные цепи: the Vistula, the Tatras.
+P: Без артикля | Большинство стран и городов: Poland, Warsaw. Еда по расписанию: have lunch. Языки, предметы: study Polish, economics. Место по назначению: go to school, at university, in hospital, in bed.
+P: Неисчисляемые | Advice, information, news, money, bread, furniture, luggage, equipment, research, work, progress. Нет a и нет -s, глагол в единственном: The news is good. Посчитать: a piece of advice, a loaf of bread, a bar of chocolate.
+P: Количество | Много: many + countable, much + uncountable, a lot of с обоими. Few, little: мало, не хватает. A few, a little: немного, но есть. Plenty of: более чем достаточно. Too much sugar, not enough time. Much в утверждениях звучит книжно, говори a lot of.
+E: I bought a jacket and a shirt. The jacket was too small. | Впервые a, потом the: уже понятно, о какой куртке речь.
+E: We have a little milk, so we can make pancakes. | Немного есть, хватит. We have little milk: мало, плохо.
+E: Can I give you some advice? | Не an advice и не advices.
+X: Last month a new supermarket opened near my house. At first I was not interested, because there are already three shops in the street, but a friend gave me a piece of advice: go on Tuesday evening. She was right. The shop was almost empty, there were plenty of fresh vegetables, and bread was half price. I spent little money and very little time. There are a few problems, though. The shop does not have enough trolleys, and there is too much plastic packaging. I asked the manager about it. He told me that they were doing some research and that customers would soon be able to bring their own boxes. The best thing about the place is the bakery. The smell of warm bread meets you at the door, and it is not easy to leave with only a bottle of milk. | trolley: візок; packaging: упаковка; research: дослідження; customer: покупець; bakery: пекарня; half price: за пів ціни; though: проте
+Q: What advice did the friend give? | To go on Tuesday evening.
+Q: Was there a lot of fresh food? | Yes, plenty of vegetables.
+Q: Name two problems. | Not enough trolleys and too much plastic packaging.
+Q: What will customers be able to do soon? | Bring their own boxes.
+Y: Describe your last big shopping trip. | I went to a … The shop was … I spent too much … I didn't buy enough …
+Y: Do people buy too much food? | I think there is … Many families … A few simple steps …
+Y: Complain politely in a shop. | I bought a … yesterday. Unfortunately, the … Could I have …?
+T: a, an, the или ничего: She is ___ economist. | an.
+T: a, an, the или ничего: ___ sugar is bad for teeth. | Ничего: сахар вообще.
+T: a, an, the или ничего: Close ___ door, please. | the.
+T: a, an, the или ничего: He plays ___ piano. | the.
+T: much или many: How ___ furniture do you have? | much.
+T: few или a few: I have ___ friends here, so I'm not lonely. | a few.
+T: is или are: The news ___ surprising. | is.
+T: a, an, the или ничего: We had ___ lunch at two. | Ничего.
+S: Correct: «He gave me an useful information». | He gave me useful information / a useful piece of information. Useful начинается со звука «ю», поэтому a.
+S: Explain the difference: «go to school» and «go to the school». | Первое: учиться. Второе: прийти в здание, например поговорить с учителем.
+S: Rewrite with «enough»: «The room is too small for us». | The room isn't big enough for us.
+S: Put articles: «___ Tatras are ___ highest mountains in ___ Poland». | The, the, без артикля.
+W: Отчёт о магазине, 150 слов. | План: 1. Introduction: The aim of this report is to … 2. Products: plenty of, a few, not enough. 3. Prices and service. 4. Recommendations: I would recommend + -ing. Подчеркни все артикли и объясни себе каждый.
+M: Ставить a перед advice, information, news.
+M: Пропускать артикль, потому что его нет в украинском. Единственное исчисляемое почти всегда требует a, the или my.
+C: a piece of advice = порада; furniture = меблі; luggage = багаж; research = дослідження; plenty of = вдосталь; packaging = упаковка; customer = покупець; receipt = чек; discount = знижка; loaf = буханець; queue = черга; to afford = дозволити собі
+@en16
+G: Соединяешь предложения с who, which, whose и описываешь людей живо и точно.
+P: Defining clauses | Объясняют, о ком именно речь. Без запятых. Who или that о людях, which или that о вещах, where о месте, whose о принадлежности: The woman who lives next door. The man whose car was stolen.
+P: Когда можно выкинуть who, which | Если после него уже есть подлежащее: The film (that) we saw. Если who само подлежащее, выбросить нельзя: The man who called.
+P: Non-defining clauses | Добавляют факт, без которого всё понятно. Две запятые, that нельзя: My brother, who lives in Lviv, is a doctor. Which может относиться ко всему предложению: He was late, which made me angry.
+P: Предлоги | В речи в конец: the friend I told you about. Официально вперёд: the person to whom I wrote. После предлога только whom и which.
+P: Причастные обороты | -ing вместо активного: The girl sitting by the window (who is sitting). Третья форма вместо пассива: The photos taken last year (which were taken). Так текст короче и взрослее. Подлежащее должно совпасть: Walking home, I saw a fox.
+E: Olena is a person who never complains. | Определяем, какой она человек, без запятых.
+E: Mark, whose parents are musicians, can't sing at all. | Лишний, но интересный факт, запятые.
+E: People living alone often have a pet. | People who live alone.
+X: My grandmother's neighbour, Mr Doyle, is a man who seems to know everybody. He is tall and slightly bent, with white hair which he cuts himself, and he always wears the same green jacket. People who meet him for the first time think he is strict. In fact, he is one of the kindest people I have ever known. When I was ten, I broke his window playing football. Instead of getting angry, he asked me to help him repair it, which taught me more than any punishment. His workshop, where we spent many afternoons after that, was full of old radios collected from all over the city. Mr Doyle, whose wife died a few years ago, now teaches children living in our street to repair things. He says that a friend is someone you can be silent with. | bent: згорблений; strict: суворий; punishment: покарання; workshop: майстерня; to repair: лагодити; to collect: збирати; silent: мовчазний
+Q: What do people think when they first meet Mr Doyle? | That he is strict.
+Q: How did the narrator break the window? | Playing football.
+Q: What was in the workshop? | Old radios collected from all over the city.
+Q: What is a friend, according to Mr Doyle? | Someone you can be silent with.
+Y: Describe a person who has influenced you. | The person who … is … He is someone who … What I admire most is …
+Y: What makes a good friend? | A good friend is a person whose … who … I can't stand people who …
+Y: Describe your best friend's appearance and character. | She has … which … Although she looks …, she is …
+T: The shop ___ sells old books is closed. | which / that.
+T: The boy ___ bike was stolen is crying. | whose.
+T: The town ___ I was born is small. | where.
+T: Можно выбросить that? «The song that you like». | Да.
+T: Можно выбросить who? «The man who called you». | Нет, это подлежащее.
+T: My sister, ___ is a nurse, works at night. | who. That нельзя.
+T: Shorten: «the people who are waiting outside». | the people waiting outside.
+T: Shorten: «a bridge which was built in 1900». | a bridge built in 1900.
+S: Join: «Tom is a chef. His food is famous». | Tom is a chef whose food is famous.
+S: Join in one sentence: «She passed the exam. This surprised everyone». | She passed the exam, which surprised everyone.
+S: Correct: «My father, that is a driver, he is 60». | My father, who is a driver, is 60.
+S: Find the problem: «Walking home, the rain started». | Получается, что шёл дождь домой. Walking home, I got caught in the rain.
+W: Портрет человека, 180 слов. | План: 1. Кто это и как познакомились. 2. Внешность: не больше трёх деталей. 3. Характер: каждое качество доказать историей. 4. Почему этот человек важен. Используй who, whose, which (о целом предложении), один -ing оборот.
+M: Ставить that после запятой.
+M: Повторять подлежащее: The man who he called me.
+C: generous = щедрий; stubborn = впертий; reliable = надійний; strict = суворий; to get on with = ладнати з; to look up to = поважати, рівнятися на; to have in common = мати спільне; appearance = зовнішність; selfish = егоїстичний; to rely on = покладатися на; neighbour = сусід; to admire = захоплюватися
+@en17
+G: Пишешь официальную жалобу и запрос по готовой структуре и в верном тоне.
+P: Структура | 1. Обращение. 2. Причина письма в первом предложении. 3. Факты по порядку: дата, номер заказа, что случилось. 4. Чего ты хочешь. 5. Вежливое завершение. Каждый пункт задания получает свой абзац или предложение.
+P: Начало и конец | Dear Mr Smith … Yours sincerely. Dear Sir or Madam … Yours faithfully. Запомни: имя знаю, sincerely. Не пиши Dear Mr John: после Mr фамилия. Mrs только если знаешь, что так принято, иначе Ms.
+P: Официальный стиль | Без сокращений: I am, do not. Вместо get: receive, obtain. Вместо ask: enquire, request. Вместо sorry: apologise. Вместо want: would like. Косвенные вопросы: I would be grateful if you could tell me whether …
+P: Жалоба | I am writing to complain about … / to express my dissatisfaction with … Факты без эмоций: The item arrived ten days late and was damaged. Требование: I would like a full refund. / I expect a reply within 14 days.
+P: Запрос | I am writing to enquire about … Could you please let me know … ? I would also appreciate information on … I look forward to hearing from you.
+E: You sent me a broken lamp! Give me my money back! | The lamp I received was broken. I would therefore like to request a full refund.
+E: How much is it? | I would be grateful if you could inform me of the price. В косвенном вопросе прямой порядок слов.
+E: I look forward to hearing from you. | После to здесь -ing, потому что to это предлог.
+X: Dear Sir or Madam, I am writing to complain about a coffee machine which I ordered from your website on 3 May (order number 48213). Although delivery was promised within three days, the machine arrived two weeks later. Furthermore, the box was damaged and the instructions were missing. When I called your customer service, I was told that nobody could help me until the following Monday. To make matters worse, my email has not been answered. As I bought the machine as a wedding present, the delay caused me considerable embarrassment. I would therefore like to receive a full refund, including the delivery cost of 6 pounds. I have attached photographs of the damaged box. I would appreciate a reply within ten working days. Yours faithfully, Daniel Reed | delivery: доставка; furthermore: крім того; to make matters worse: на додачу до всього; considerable: значний; embarrassment: незручність, сором; refund: повернення коштів; to attach: додавати; to appreciate: цінувати
+Q: When did the machine arrive? | Two weeks later, although three days were promised.
+Q: What was missing? | The instructions.
+Q: Why was the delay embarrassing? | It was a wedding present.
+Q: What does Daniel want? | A full refund including delivery, and a reply within ten working days.
+Y: Complain to a hotel receptionist about your room. | I'm afraid there is a problem with … I was told that … Would it be possible to …?
+Y: Call a school and ask about a course. | I'm calling to enquire about … Could you tell me whether …?
+Y: Have you ever complained about something? What happened? | I once bought … I asked for … In the end …
+T: Dear Ms Green … как закончить? | Yours sincerely.
+T: Dear Sir or Madam … как закончить? | Yours faithfully.
+T: Make formal: «I got your letter». | I have received your letter.
+T: Make formal: «I want some info». | I would like some information.
+T: Correct: «Could you tell me what time does it start?» | Could you tell me what time it starts?
+T: Correct: «I would be grateful if you can help». | … if you could help.
+T: Make formal: «Sorry about the delay». | I apologise for the delay.
+T: Make formal: «Also, the staff were rude». | Furthermore, the staff were impolite.
+S: Write the first sentence: complaint about a language course. | I am writing to express my dissatisfaction with the language course I attended in March.
+S: Turn into an indirect question: «Is breakfast included?» | I would like to know whether breakfast is included.
+S: Remove the emotion: «Your guide was horrible and always late!» | The guide was unhelpful and arrived late on three occasions.
+S: What is missing in the letter: «I bought a phone. It is broken. Do something». | Обращение, дата и номер заказа, описание поломки, конкретное требование, завершение.
+W: Два письма по 150 слов на время, по 30 минут. 1) Жалоба: курс оказался не таким, как в рекламе. 2) Запрос: летняя работа за границей: жильё, часы, оплата. | Письмо 1: причина, три отличия от рекламы, требование части денег. Письмо 2: откуда узнал, кто ты, три косвенных вопроса, благодарность. Проверь: ни одного сокращения, верное завершение.
+M: Писать Yours faithfully человеку, которого назвал по имени.
+M: Злиться в жалобе. Факты действуют сильнее.
+C: to complain about = скаржитися на; dissatisfaction = незадоволення; refund = повернення коштів; furthermore = крім того; therefore = тому; to request = просити офіційно; delivery = доставка; to attach = додавати файл; to appreciate = цінувати; whether = чи; within = протягом; on behalf of = від імені
+@en18
+G: Сравниваешь города и вещи точно: чуть, намного, вдвое, чем больше, тем лучше.
+P: Степени | Один слог и двусложные на -y: cheaper, the cheapest; busier. Длинные: more expensive, the most expensive. Исключения: good, better, the best; bad, worse, the worst; far, further, the furthest; little, less, the least.
+P: На сколько | Намного: much, far, a lot cheaper. Немного: slightly, a bit cheaper. By far the biggest: с большим отрывом. Нельзя very cheaper.
+P: As … as | Равно: as big as London. Меньше: not as (so) big as. В разы: twice as expensive as, three times as many people as, half as much.
+P: The more, the better | The + сравнение, the + сравнение: The bigger the city, the higher the rents. Нарастание: more and more expensive, colder and colder.
+P: Описать сходство и отличие | Similar to, the same as, different from. Compared to / with: Compared to London, Warsaw is cheap. While, whereas: London is old, whereas much of Warsaw was rebuilt after the war.
+E: Warsaw is much cheaper than London, but slightly colder in winter. | Две степени разницы.
+E: The rent here is twice as high as in my town. | Не two times higher as.
+E: The longer I live here, the more I like it. | Две части, обе с the.
+X: Is it better to live in a capital or in a small town? The answer is not as simple as it seems. Capitals offer far more jobs and concerts, but they are also by far the most expensive places to live. A room in the centre can cost twice as much as a whole flat in a town two hours away. People in small towns spend less time on transport and know their neighbours better. However, the smaller the town, the fewer the choices, especially for young people. Some of my friends moved back home after a few years because the city was getting louder and louder. Others say they have never been happier. Compared to our parents, we have one advantage: with online work, moving is easier than ever. Perhaps the best place is simply the one where you are the least tired in the evening. | capital: столиця; neighbour: сусід; choice: вибір; especially: особливо; advantage: перевага; than ever: ніж будь-коли; least: найменш
+Q: What do capitals offer? | Far more jobs and concerts.
+Q: How much can a room in the centre cost? | Twice as much as a whole flat in a town two hours away.
+Q: What is the problem with small towns? | The smaller the town, the fewer the choices.
+Q: What advantage do we have compared to our parents? | Online work makes moving easier.
+Y: Compare your home town with the place where you live now. | It is much … than … It isn't as … as … The biggest difference is …
+Y: Which city would you choose for studying and why? | By far the most … Compared to …, …
+Y: Is your life easier than your parents' life was? | In some ways it is … The more …, the …
+T: This hotel is ___ (comfortable) than that one. | more comfortable.
+T: It is ___ (bad) film I have ever seen. | the worst.
+T: Rome isn't as cold ___ Oslo. | as.
+T: Correct: «very cheaper». | much cheaper.
+T: The ___ (early) we leave, the better. | earlier.
+T: My room is the same size ___ yours. | as.
+T: Prices are getting ___ and ___ (high). | higher and higher.
+T: She is ___ far the best student. | by.
+S: Rewrite with as: «Berlin is bigger than Warsaw». Warsaw … | Warsaw isn't as big as Berlin.
+S: Rewrite with twice: «My flat costs 1000. His costs 2000». | His flat costs twice as much as mine.
+S: Rewrite: «If you practise more, you speak better». The … | The more you practise, the better you speak.
+S: Rewrite: «I have never read a more interesting book». This is … | This is the most interesting book I have ever read.
+W: Сравни Лондон и Варшаву, 200 слов. | План: 1. Что общего. 2. Цены и жильё (twice as, far more). 3. Транспорт и люди (whereas, not as … as). 4. Кому какой город подходит. 5. The more … the … в выводе. Числа бери из источника или пиши осторожно: seems, tends to be.
+M: Говорить more better, more cheaper.
+M: Путать than и as: bigger than, as big as.
+C: crowded = переповнений; rent = орендна плата; slightly = трохи; by far = з великим відривом; whereas = тоді як; compared to = порівняно з; twice as = удвічі; outskirts = околиці; sights = визначні місця; affordable = доступний за ціною; to rebuild = відбудовувати; advantage = перевага
+@en19
+G: Помнишь предлог вместе со словом и не переводишь его с украинского.
+P: Учить парой | Предлог почти никогда не переводится. Записывай не depend, а depend on something. На карточке целая фраза: It depends on the weather.
+P: Глагол + предлог | depend on, rely on, listen to, belong to, apply for a job, apply to a university, ask for, wait for, look for, pay for, concentrate on, consist of, succeed in, deal with, believe in, agree with somebody.
+P: Прилагательное + предлог | good at, bad at, interested in, keen on, afraid of, proud of, responsible for, famous for, similar to, different from, tired of, worried about, aware of, capable of.
+P: Существительное + предлог | reason for, solution to, increase in, advantage of, effect on, difference between, interest in, demand for, damage to, access to.
+P: Время, место и без предлога | at 5, on Monday, in May; at the station, on the wall, in the room; arrive in a country, at a building. Без предлога: discuss a problem, enter a room, marry somebody, phone somebody, reach the city, next week. После предлога глагол всегда с -ing: interested in learning.
+E: She is good at explaining difficult things. | At и -ing.
+E: We discussed the problem for an hour. | Без about.
+E: The increase in fees had an effect on applications. | In: рост чего; on: влияние на что.
+X: When universities moved their courses online, many people thought that traditional education would disappear. It did not. Students quickly became tired of looking at screens and began to complain about a lack of contact with teachers. On the other hand, some of them succeeded in finishing degrees that they could not have started before, because they were responsible for children or lived far from a campus. The success of an online course depends on several things. First, students must have access to a quiet place and a reliable connection. Second, they need to be capable of organising their own time. Finally, teachers have to be good at explaining things in short pieces. Today most universities are interested in combining both forms. The solution to the problem of education, it seems, does not consist of technology alone. | lack: брак; degree: диплом, ступінь; reliable: надійний; access: доступ; capable: здатний; to combine: поєднувати; alone: лише, самотужки
+Q: What did students complain about? | A lack of contact with teachers.
+Q: Who benefited from online degrees? | People responsible for children or living far from a campus.
+Q: What does success depend on? | A quiet place, a reliable connection, organising time, good explanations.
+Q: What are universities interested in now? | Combining both forms.
+Y: What are you good at and what are you bad at? | I'm good at … I've never been keen on … I'd like to succeed in …
+Y: What does success at university depend on? | It mainly depends on … Another reason for …
+Y: Talk about a teacher you were proud of or afraid of. | I was afraid of … because … She was famous for …
+T: It depends ___ the price. | on.
+T: He is afraid ___ dogs. | of.
+T: I applied ___ a job in a bank. | for.
+T: They arrived ___ Warsaw at noon. | in.
+T: Correct: «We discussed about the plan». | We discussed the plan.
+T: She is interested in ___ (study) law. | studying.
+T: What is the reason ___ the delay? | for.
+T: This bag is similar ___ mine. | to.
+S: Correct: «Listen me! I am waiting you since an hour». | Listen to me! I have been waiting for you for an hour.
+S: Correct: «He married with a doctor». | He married a doctor. Или got married to a doctor.
+S: Rewrite with succeed: «She managed to pass the test». | She succeeded in passing the test.
+S: Fill in: «There was an increase ___ prices and it had an effect ___ students». | in, on.
+W: Эссе «Онлайн или очно», 200 слов. | План: 1. Вступление и твоё мнение. 2. Плюсы онлайн: access to, depend on. 3. Плюсы очного: contact with, concentrate on. 4. Вывод: the best solution to … Используй не меньше 10 сочетаний с предлогом и подчеркни их.
+M: Переводить предлог дословно: depend from, listen something.
+M: Ставить инфинитив после предлога: interested in learn.
+C: to depend on = залежати від; to apply for = подавати заяву на; to consist of = складатися з; to succeed in = досягти успіху в; aware of = обізнаний про; capable of = здатний до; responsible for = відповідальний за; access to = доступ до; lack of = брак; solution to = розв'язання; tuition fee = плата за навчання; to concentrate on = зосереджуватися на
+@en20
+G: Понимаешь и ставишь в речь 20 бытовых фразовых глаголов.
+P: Что это | Глагол + частица дают новое значение: give up это не «дать вверх», а «бросить, сдаться». В разговоре их больше, чем официальных синонимов: find out вместо discover, put off вместо postpone.
+P: Разделяемые | С дополнением: turn off the light или turn the light off. Местоимение только в середине: turn it off, не turn off it. Такие: put on, take off, pick up, throw away, give up, find out, put off, turn down.
+P: Неразделяемые | Look after the child: look after him. Get on with, run out of, get over, look for, come across. Глаголы из трёх слов никогда не делятся: look forward to it.
+P: Без дополнения | Get up, wake up, break down (сломаться), grow up, come back, set off (отправиться), turn up (появиться), go off (зазвонить; испортиться).
+P: Как учить | По темам и в историях, а не по глаголу get. Пять в день с собственным предложением. У одного глагола бывает несколько значений: pick up: поднять, забрать на машине, нахвататься языка.
+E: The alarm didn't go off, so I got up late. | Будильник не зазвонил, встал поздно.
+E: We've run out of milk. Can you pick some up? | Молоко закончилось. Захватишь?
+E: He gave up smoking last year. | После give up глагол с -ing.
+X: Hi Sam! Sorry I haven't written, it's been a crazy week. On Monday my alarm didn't go off, so I got up an hour late and set off without breakfast. Halfway to work the car broke down. I called my boss, but my phone had run out of battery. In the end a nice woman picked me up and drove me to the office. On Wednesday I came across our old school photos while I was throwing away some papers. Do you remember Mr Hall? I looked him up online and found out that he runs a surf school now! Anyway, my sister is away and I'm looking after her two cats. We don't get on. They wake me up at five every morning. Would you like to come over on Saturday? Don't put it off again! I'm really looking forward to seeing you. Take care, Leo | halfway: на півдорозі; battery: заряд; to run: керувати; anyway: у будь-якому разі; to come over: зайти в гості
+Q: Why did Leo get up late? | His alarm didn't go off.
+Q: What happened to the car? | It broke down.
+Q: What does Mr Hall do now? | He runs a surf school.
+Q: Who is Leo looking after? | His sister's two cats.
+Y: Describe your worst morning ever. | My alarm didn't … I had run out of … On the way …
+Y: What would you like to give up or take up? | I'd like to give up … I'm thinking of taking up …
+Y: Who do you get on with best in your family? | I get on well with … We never fall out because …
+T: Can you turn ___ the music? It's too loud. (тише) | down.
+T: Take ___ your shoes, please. | off.
+T: I'm looking ___ my keys. | for.
+T: Correct: «Turn off it!» | Turn it off!
+T: We've run ___ of bread. | out.
+T: The plane took ___ on time. | off.
+T: What does «put off» mean? | Отложить на потом.
+T: I look forward to ___ (meet) you. | meeting.
+S: Replace: «They postponed the meeting». | They put off the meeting / put the meeting off.
+S: Replace: «I discovered the truth». | I found out the truth.
+S: Replace: «She takes care of her grandmother». | She looks after her grandmother.
+S: Translate: «Мы поссорились, но потом помирились». | We fell out, but then we made up.
+W: Письмо другу о том, как прошла неделя, 150 слов, не меньше 8 фразовых глаголов. | План: Hi …, извинись за молчание. Две истории по порядку. Одна новость о ком-то. Приглашение. Take care. Сокращения можно и нужно: это неофициальное письмо.
+M: Ставить местоимение после частицы: pick up him.
+M: Писать бытовые фразовые глаголы в официальном письме.
+C: to give up = кинути, здатися; to run out of = вичерпатися; to look after = доглядати; to put off = відкладати; to find out = дізнатися; to break down = зламатися; to get on with = ладнати з; to set off = вирушати; to come across = натрапити; to pick up = забрати; to throw away = викидати; to fall out = посваритися
+@en21
+G: Уверенно говоришь о себе и играешь ситуацию: просишь, отказываешь, договариваешься.
+P: Чего ждёт экзаменатор | Не идеального акцента, а живого общения: ты отвечаешь по делу, развиваешь мысль, задаёшь вопросы и исправляешь себя. Молчание хуже ошибки. Одно слово в ответ это потерянный шанс.
+P: Ответ о себе: три шага | Ответ, причина, пример. Do you like cooking? Yes, I do. It helps me relax after work. Last weekend, for example, I made … 20-30 секунд достаточно. Не заучивай речь: слышно.
+P: Время подумать | That's an interesting question. Let me think for a second. I've never thought about it, but … Не поняли: Sorry, could you repeat that, please? Do you mean …? Это нормально и не снижает оценку, если изредка.
+P: Ситуация: пять функций | Просьба: Would you mind + -ing? Do you think you could …? Предложение: Why don't we …? How about …? Отказ: I'd love to, but … I'm afraid … Извинение: I'm really sorry, I didn't mean to … Согласие: That sounds good.
+P: Отказ вежливо | Смягчение, причина, замена: I'm afraid I can't on Friday, because I'm working. How about Saturday? Простое No, I can't звучит грубо. Украинская прямота на английском кажется резкой.
+E: Where are you from? | I'm from a small town in Ukraine, but I've been living abroad for a while. What I miss most is … Не только Ukraine.
+E: Your neighbour's music is too loud. | Hi, sorry to bother you. Would you mind turning the music down a bit? I've got to get up early.
+E: You have forgotten a friend's birthday. | I'm so sorry, I completely forgot! Let me make it up to you. How about dinner on me?
+X: Examiner: So, Marta, tell me about something you enjoy doing in your free time. Marta: Well, I'm quite keen on photography. I took it up about two years ago, because a friend gave me his old camera. What I like most is taking pictures of people at markets. Examiner: Do they mind? Marta: That's a good question. I always ask first. Most of them say yes, and some even start telling me their life story. Examiner: Now let's do a role play. I'm your colleague. I've borrowed your camera and I've just dropped it. I start. Marta, I've got some bad news. Marta: Oh dear, what's happened? Examiner: I dropped your camera and the lens is broken. Marta: Oh no! Well, thanks for telling me. Are you all right? Do you think you could pay for the repair? Examiner: Of course. How about going to the shop together tomorrow? Marta: I'm afraid I can't tomorrow, but Thursday would be fine. | keen on: захоплений; to take up: почати займатися; role play: рольова гра; to drop: впустити; lens: об'єктив; repair: ремонт
+Q: Why did Marta start taking photos? | A friend gave her his old camera.
+Q: What does she do before taking a picture? | She asks first.
+Q: What happened to the camera? | It was dropped and the lens is broken.
+Q: How does Marta refuse the plan for tomorrow? | She is polite: I'm afraid I can't, but Thursday would be fine.
+Y: Speak about yourself for one minute: home, work, plans. | I'm originally from … At the moment … In a year's time …
+Y: Situation: ask your boss for a day off. | I was wondering if … The thing is … Would that be all right?
+Y: Situation: return a broken phone to a shop. | I bought this … It doesn't … I'd like …
+T: Would you mind ___ (open) the window? | opening.
+T: Refuse politely: «Come to my party on Friday!» | I'd love to, but I'm working on Friday.
+T: You didn't hear the question. What do you say? | Sorry, could you repeat that, please?
+T: Make softer: «Give me your pen». | Could I borrow your pen, please?
+T: Why don't we ___ (go) by train? | go.
+T: How about ___ (meet) at six? | meeting.
+T: Answer «Would you mind helping me?» if you agree. | Not at all. / Of course not. Yes значило бы «да, против».
+T: Which is better after «Do you like music?»: «Yes.» or a reason with an example? | Причина с примером.
+S: Develop the answer: «I don't like big cities». | Например: … because they're noisy and expensive. When I lived in …, it took me an hour to get to work.
+S: Apologise and offer a solution: you are 30 minutes late for a meeting. | I'm terribly sorry I'm late, the train was cancelled. I can stay longer if that helps.
+S: Persuade a friend to join a gym: two sentences. | Why don't you come with me on Monday? The first visit is free, and we could motivate each other.
+S: Correct: «I am agree. It depends of the weather». | I agree. It depends on the weather.
+W: Сценарий 6 диалогов, по 6 реплик: сосед, начальник, магазин, врач, друг, приём на работу. | В каждом: приветствие, проблема, вежливая просьба, возражение, компромисс, завершение. Прочитай вслух за двоих, запиши на телефон, отметь паузы дольше 3 секунд.
+M: Отвечать одним словом.
+M: Молчать, когда не знаешь слова. Опиши: it's a thing you use to …
+C: Would you mind …? = чи не могли б ви …?; I'm afraid = на жаль; to make it up to = загладити провину; to bother = турбувати; role play = рольова гра; fluent = вільний у мовленні; to hesitate = вагатися; compromise = компроміс; day off = вихідний; to borrow = позичати в когось; to persuade = переконувати; keen on = захоплений
+@en22
+G: Строишь абзац вокруг одной мысли и связываешь идеи точными связками.
+P: Абзац из четырёх частей | Topic sentence: главная мысль. Explanation: почему. Example: случай или число. Link: вывод или мостик дальше. Одна мысль, один абзац. Если можешь дать абзацу два заголовка, раздели его.
+P: Противопоставление | But, however, although, even though, despite, in spite of, whereas. Although + предложение: Although it was late, … Despite + существительное или -ing: Despite the rain, … However стоит в начале нового предложения, после него запятая. Нельзя: Although …, but …
+P: Причина и следствие | Because + предложение, because of + существительное. As, since: поскольку. So, therefore, as a result, consequently: поэтому. Due to + существительное.
+P: Добавление, пример, вывод | In addition, moreover, what is more, besides. For example, for instance, such as + существительные. To sum up, overall, in conclusion. In my opinion, I am convinced that.
+P: Цель и мера | To do, in order to do, so that + can, could, will, would: I wrote it down so that I wouldn't forget. Связок не должно быть в каждом предложении: лучше две точные, чем пять случайных. Местоимения и синонимы тоже связывают текст.
+E: Although he was tired, he helped us. = Despite being tired, he helped us. | Две конструкции, один смысл.
+E: The flight was cancelled because of the storm. As a result, we spent the night at the airport. | Причина и следствие в двух предложениях.
+E: One advantage of volunteering is that it builds confidence. | Готовое первое предложение абзаца: сразу ясно, о чём речь.
+X: Should young people be required to do a year of community service? Supporters claim that it would bring different social groups together. Someone from a rich area might work side by side with a person from a poor village, and as a result both would learn something about society. Moreover, volunteers gain practical skills which schools rarely teach. However, there are strong arguments against the idea. Despite its good intentions, a compulsory year would delay studies and careers. In addition, help that is forced is often help of poor quality, since people who do not want to be there make little effort. Whereas some teenagers would enjoy the experience, others need to earn money in order to support their families. Overall, I believe that community service should be encouraged rather than required. For instance, universities could give extra points to applicants who have volunteered. | community service: громадські роботи; to claim: стверджувати; to gain: здобувати; compulsory: обов'язковий; effort: зусилля; to encourage: заохочувати; applicant: вступник; rather than: а не
+Q: What do supporters claim? | It would bring different social groups together.
+Q: What do volunteers gain? | Practical skills which schools rarely teach.
+Q: Why might forced help be of poor quality? | People who don't want to be there make little effort.
+Q: What does the writer suggest instead? | Encouraging it, for instance with extra points for applicants.
+Y: What is the biggest problem in your city? | The main problem is … As a result … One solution would be …
+Y: Should voting be compulsory? Give both sides. | On the one hand … On the other hand … Overall …
+Y: Do you think people help each other enough? | Although … , … Despite … , …
+T: ___ (although / despite) the noise, she slept well. | Despite.
+T: ___ (although / despite) it was noisy, she slept well. | Although.
+T: We stayed at home ___ (because / because of) the weather. | because of.
+T: Correct: «Although he is rich, but he is unhappy». | Although he is rich, he is unhappy.
+T: She speaks slowly ___ (so that / in order to) everyone can understand. | so that.
+T: Some fruits, ___ (such as / for example) lemons, are sour. | such as. For example тоже возможно с двумя запятыми.
+T: Punctuate: «It was expensive however we bought it». | It was expensive. However, we bought it.
+T: The delay was ___ (due to / since) an accident. | due to.
+S: Rewrite with despite: «Although she was ill, she came to work». | Despite being ill, she came to work.
+S: Rewrite with so that: «He took a map because he didn't want to get lost». | He took a map so that he wouldn't get lost.
+S: Write a topic sentence for a paragraph about the dangers of social media. | Например: One serious drawback of social media is that it reduces the time we spend with real people.
+S: Which sentence does not belong: «City parks improve health. People walk more there. My aunt lives in Spain. Trees also clean the air». | My aunt lives in Spain.
+W: Эссе «за и против», 220 слов: Should cars be banned from city centres? | План: 1. Вступление: перефразируй вопрос. 2. За: две причины с примером. 3. Против: две причины. 4. Вывод и твоё мнение. В каждом абзаце topic sentence. Используй although, despite, whereas, as a result, so that.
+M: Ставить although и but в одном предложении.
+M: Соединять два предложения словом however через запятую.
+C: although = хоча; despite = попри; whereas = тоді як; therefore = тому; due to = через, унаслідок; moreover = до того ж; in order to = для того щоб; compulsory = обов'язковий; to claim = стверджувати; to encourage = заохочувати; drawback = недолік; overall = загалом
+@en23
+G: Образуешь существительное, прилагательное и наречие от одного корня и решаешь задания на словообразование.
+P: Сначала место, потом суффикс | Определи, какая часть речи нужна. После a, the, прилагательного: существительное. Перед существительным: прилагательное. При глаголе: наречие. Затем проверь смысл: нужен ли минус (unhappy) или множественное число.
+P: Существительные | -tion: invent, invention. -ment: develop, development. -ness: dark, darkness. -ity: able, ability. -ance, -ence: differ, difference. Люди: -er, -or, -ist, -ian: scientist, musician. Неправильные: succeed, success; choose, choice; die, death; long, length; strong, strength.
+P: Прилагательные | -ful и -less: useful, useless. -able: comfortable. -ive: creative. -al: natural. -ous: dangerous. -y: healthy. -ing о вещи: boring; -ed о человеке: bored.
+P: Приставки | un-: unusual. in-, im-, il-, ir-: incorrect, impossible, illegal, irregular. dis-: disagree. mis-: misunderstand, неверно. over-: overwork, слишком. re-: rewrite, заново. Im- перед p и m, il- перед l, ir- перед r.
+P: Наречия и семьи слов | Обычно + ly: slowly, easily, possibly. Осторожно: hard и hardly (едва), late и lately (недавно). Учи семьями: success, succeed, successful, successfully, unsuccessful.
+E: The (DISCOVER) of penicillin changed medicine. | discovery: после the и перед of нужно существительное.
+E: He left the room (HAPPY), without saying a word. | unhappily: наречие, и по смыслу минус.
+E: It was a (WONDER) idea. | wonderful: перед существительным прилагательное.
+X: The microwave oven is one of the most famous accidental inventions. In 1945 Percy Spencer, an American engineer, was working on radar equipment when he noticed something unusual: the chocolate bar in his pocket had melted. Instead of feeling annoyed, he became curious. The next day he placed corn near the equipment and watched it jump all over the laboratory. His discovery led to the first microwave oven, which was as tall as a man and extremely heavy. It was also incredibly expensive, so only restaurants and ships could afford one. The real success came about twenty years later with a smaller and more practical model for the home. The story shows the importance of careful observation. Thousands of scientists had probably had melted chocolate before, but Spencer was imaginative enough to ask why. | accidental: випадковий; to melt: танути; curious: допитливий; corn: кукурудза; equipment: обладнання; incredibly: неймовірно; observation: спостереження; imaginative: з уявою
+Q: What did Spencer notice? | The chocolate bar in his pocket had melted.
+Q: How did he feel about it? | Curious, not annoyed.
+Q: Why did only restaurants and ships buy the first ovens? | They were very big and incredibly expensive.
+Q: What does the story show? | The importance of careful observation.
+Y: Which invention could you not live without? | I couldn't live without … It's incredibly … Its usefulness …
+Y: Has technology made us happier? | In some ways … However, our dependence on …
+Y: Describe a scientist you admire. | He was an imaginative … His discovery of … led to …
+T: She has a lot of ___ (CREATE). | creativity.
+T: It is ___ (LEGAL) to drive without a licence. | illegal.
+T: The film was ___ (BORE), I fell asleep. | boring.
+T: What is the ___ (LONG) of the river? | length.
+T: He speaks English ___ (FLUENT). | fluently.
+T: There is a big ___ (DIFFER) between them. | difference.
+T: This chair is very ___ (COMFORT). | comfortable. По смыслу может быть uncomfortable: читай всё предложение.
+T: The ___ (SCIENCE) won a prize. | scientist.
+S: I'm sorry, I ___ (UNDERSTAND) your message and came on the wrong day. | misunderstood.
+S: His ___ (SUCCEED) attempt to climb the mountain ended in hospital. | unsuccessful.
+S: He worked hard. / He hardly worked. Explain the difference. | Первое: много работал. Второе: почти не работал.
+S: Make five words from «care». | careful, careless, carefully, carelessly, carelessness, caring, carer.
+W: Статья об изобретении, 180 слов. | План: 1. Заголовок и вопрос читателю. 2. Кто, когда, какая проблема. 3. Как работает и что изменило. 4. Мнение и прогноз. Подчеркни 8 слов с суффиксами и выпиши к ним семьи.
+M: Не читать предложение целиком и пропускать отрицание.
+M: Путать hard и hardly, late и lately.
+C: invention = винахід; discovery = відкриття; scientist = науковець; success = успіх; to succeed = досягти успіху; length = довжина; strength = сила; reliable = надійний; accidental = випадковий; equipment = обладнання; hardly = ледве; to misunderstand = неправильно зрозуміти
+@en24
+G: Проходишь полный пробный экзамен, считаешь баллы и составляешь план на следующие недели.
+P: Как провести | Один день, те же условия: 30 минут аудирования, затем 2 часа 10 минут чтение и письмо без перерыва. Речь около 13 минут, записывай на телефон. Бери официальный sample paper с сайта своей экзаменационной организации.
+P: Чтение: порядок | Сначала задания с короткими текстами. Прочти вопрос, найди место, сравни варианты. Не больше двух минут на вопрос: отметь и иди дальше. Пустых ответов не оставляй: за ошибку обычно не снимают, но проверь правила своего экзамена.
+P: Аудирование: порядок | До записи подчеркни ключевые слова и предскажи тип ответа. Первый раз общий смысл, второй проверка. Осторожно с ловушкой: слово из варианта звучит, но смысл другой.
+P: Разбор важнее балла | По каждой ошибке реши, что это: не знал слово, не знал правило, не понял вопрос, не хватило времени, невнимательность. Это пять разных лекарств: карточки, урок, стратегия, таймер, проверка.
+P: План на две недели | Возьми только два самых слабых места. На каждое 20 минут в день. Остальное держи повторениями. Через четыре недели новый пробник, сравни не общий балл, а эти два места.
+E: 12 ошибок в чтении: 7 незнакомые слова, 3 время, 2 невнимательность. | Лекарство: карточки по темам и таймер. Грамматика тут ни при чём.
+E: In the recording: «I was going to take the train, but in the end I drove». How did he travel? | By car. Поезд был только планом: типичная ловушка.
+E: Эссе потеряло балл: нет примера ко второму аргументу. | Лекарство: в плане у каждого аргумента пиши букву e.g.
+X: Two months ago I took my first practice test, and the result was a shock. I had thought that listening was my strongest skill, but I scored less than half of the points. My teacher asked me to go through every mistake and explain it. It took a whole evening. To my surprise, I had understood almost all the words. The trouble was that I chose an answer as soon as I heard a familiar word. The speakers often changed their minds or corrected themselves, and I had already stopped listening. Since then I have changed only one thing: I don't write anything until the speaker has finished the idea. Last week I tried another test and got eight more points. I still make mistakes, of course. But now I know what kind of mistakes they are, which makes them much less frightening. | skill: навичка; to score: набрати бали; to go through: переглянути; to change one's mind: передумати; as soon as: щойно; frightening: лякливий, страшний
+Q: Which skill did the writer think was the strongest? | Listening.
+Q: What was the real problem? | Choosing an answer as soon as a familiar word was heard.
+Q: What did the writer change? | Not writing until the speaker has finished the idea.
+Q: How much better was the second result? | Eight more points.
+Y: Compare learning alone and learning with a teacher. | Compared to … The main advantage … whereas …
+Y: Tell the examiner about your plans for the next year. | I'm going to … By next summer I will have … I hope to …
+Y: Situation: you missed your exam because of a train. Call the exam centre. | I'm calling because … I was supposed to … Would it be possible to …?
+T: By June I ___ (finish) the course. | will have finished.
+T: If I ___ (be) you, I would rest. | were.
+T: The report must ___ (write) by Friday. | be written.
+T: She asked me where ___ (I / live). | I lived.
+T: I'm not used to ___ (get) up early. | getting.
+T: He ___ (can't / mustn't) be at home, the lights are off. | can't.
+T: There were ___ (few / little) people there. | few.
+T: This is the girl ___ father is a pilot. | whose.
+S: Rewrite: «It's possible that she missed the bus». She might … | She might have missed the bus.
+S: Rewrite: «I regret selling my car». I wish … | I wish I hadn't sold my car.
+S: Rewrite: «A mechanic repaired my car». I had … | I had my car repaired.
+S: Rewrite: «It isn't necessary to book». You … | You don't have to / needn't book.
+W: Проведи пробный экзамен и напиши отчёт на английском, 150 слов. | Таблица: часть, баллы, типы ошибок, лекарство. Отчёт: My strongest part was … I lost most points because … In the next two weeks I will focus on … By my next test I want to …
+M: Смотреть только на общий балл.
+M: Делать пробник каждую неделю без разбора ошибок.
+C: practice test = пробний тест; to score = набрати бали; to change one's mind = передумати; as soon as = щойно; skill = навичка; to focus on = зосередитися на; to skip = пропускати; familiar = знайомий; trap = пастка; to improve = покращувати; attempt = спроба; to be supposed to = мати щось зробити
+@en25
+G: Говоришь о деньгах и работе фразовыми глаголами и пишешь письмо в банк.
+P: Деньги | Pay back: вернуть долг. Pay off: погасить полностью. Take out a loan: взять кредит. Save up for: копить на. Get by on: прожить на. Cut down on: сократить траты. Live on: жить на. Put aside: откладывать.
+P: Работа | Take on: нанять или взять обязанность. Lay off: сократить людей. Set up: основать. Carry out: провести, выполнить. Fill in a form: заполнить. Hand in: сдать. Take over: взять управление. Step down: уйти с должности.
+P: Дело движется | Go ahead: начинать. Call off: отменить. Bring forward: перенести раньше. Put off: перенести позже. Work out: рассчитать, получиться. Turn down: отклонить. Keep up with: успевать за. Come up with: придумать.
+P: В официальном письме | Заменяй: set up: establish; carry out: conduct; put off: postpone; turn down: reject; pay back: repay; take on: employ. Fill in a form и apply for допустимы везде.
+P: Глаголы денег | Lend: дать в долг, borrow: взять. Can you lend me 20 pounds? Can I borrow 20 pounds? Earn зарабатывать трудом, win выиграть. Owe быть должным. Spend money on something. Afford to do.
+E: They called off the meeting. / The meeting was put off until Friday. | Первое отменили совсем, второе перенесли.
+E: She came up with a clever plan and set up her own firm. | Придумала план и основала фирму.
+E: I'm writing to request that the payment be postponed. | Официально вместо put off.
+X: When Nadia was laid off three years ago, she had two months of savings and a loan to pay off. She worked out exactly how much she could live on and cut down on everything except good coffee. One morning, while she was filling in yet another application form, she came up with an idea. Small companies near her home had no time to deal with their paperwork, so why not offer to do it for them? The bank turned down her first request for a loan. She did not give up, rewrote the plan and got a smaller sum. She set up the business in her kitchen. For the first year she could hardly keep up with the orders, and then she took on two former colleagues. Last month a larger company offered to take over the firm. Nadia thanked them and said no. She has already paid back the bank, two years early. | savings: заощадження; except: крім; application form: анкета; paperwork: папери, документація; request: запит; former: колишній; order: замовлення
+Q: What did Nadia cut down on? | Everything except good coffee.
+Q: What did the bank do at first? | It turned down her request.
+Q: Who did she take on? | Two former colleagues.
+Q: How did she answer the larger company? | She said no.
+Y: Are you good at saving money? | I try to put aside … I should cut down on … I'm saving up for …
+Y: Would you like to set up your own business? | I'd love to … The main risk is … I would have to take out …
+Y: Situation: ask a friend to pay back money. | I hate to bring this up, but … Do you think you could …?
+T: He took ___ a loan to buy a car. | out.
+T: I'm saving ___ for a new laptop. | up.
+T: The factory laid ___ 200 workers. | off.
+T: Can you ___ (lend / borrow) me ten euros? | lend.
+T: Please fill ___ this form. | in / out.
+T: They turned ___ my application. | down.
+T: She came ___ with a great solution. | up.
+T: The match was called ___ because of the snow. | off.
+S: Make formal: «We carried out a survey and set up a team». | We conducted a survey and established a team.
+S: Replace with a phrasal verb: «The meeting was moved to an earlier date». | The meeting was brought forward.
+S: Correct: «I borrowed him 50 pounds and he didn't return». | I lent him 50 pounds and he didn't pay it back.
+S: Translate: «Мне трудно прожить на такую зарплату». | I find it hard to get by on such a salary.
+W: Письмо банку, 150 слов: с карты дважды списали одну сумму. | План: Dear Sir or Madam. Причина. Факты: дата, сумма, магазин. Что уже сделал. Требование: refund, письменное подтверждение. Yours faithfully. Никогда не пиши полный номер карты: только последние четыре цифры.
+M: Путать lend и borrow. Lend от меня, borrow ко мне.
+M: Путать call off (отменить) и put off (отложить).
+C: to pay off = погасити; to take out a loan = взяти кредит; to save up = заощаджувати; to cut down on = скорочувати; to lay off = звільняти, скорочувати; to set up = заснувати; to carry out = виконувати, проводити; to turn down = відхилити; to call off = скасувати; to come up with = придумати; to lend = позичати комусь; to owe = бути винним; savings = заощадження
+@en26
+G: Усиливаешь мысль через so, such, too, enough и инверсию и пишешь сильное эссе.
+P: So и such | So + прилагательное или наречие: so cold, so quickly. Such + (a) прилагательное + существительное: such a cold day, such bad weather. С результатом: It was so hot that we stayed inside. So many people, so much rain.
+P: Too и enough | Too + прилагательное + to do: too late to start. Enough после прилагательного: warm enough; перед существительным: enough time. Too это проблема, very просто «очень»: too cold не значит «очень холодно».
+P: Инверсия после отрицания | Официально и сильно: Never have I seen such a storm. Not only did it rain, but it also snowed. Rarely do we think about it. Hardly had we left when it started to rain. Порядок как в вопросе.
+P: Инверсия в условиях | Had I known, I would have come. = If I had known. Were it possible, … Should you need help, call me. Очень уместно в официальном письме.
+P: Выделение | It is the oceans that suffer most. What worries me most is the speed of change. Do для усиления: I do believe we can change it. Одного-двух таких приёмов на эссе достаточно.
+E: It was such a dry summer that the river disappeared. | Such a + прилагательное + существительное.
+E: The water isn't warm enough to swim in. = The water is too cold to swim in. | Один смысл двумя способами.
+E: Not only does recycling save energy, but it also creates jobs. | После not only порядок вопроса.
+X: Never had the people of our valley seen such a winter. In January it was so warm that the apple trees started to flower, and in April so much snow fell that the road was closed for a week. Not only did the farmers lose most of their fruit, but they also had to throw away the seeds they had bought. What worries my uncle most is not one bad year. It is the fact that nobody can plan any more. He says the old rules no longer work: it is too risky to plant early and there is not enough rain in summer to plant late. Still, he does see some hope. Together with his neighbours he has built a large tank to collect rainwater, and they share one weather station. Had they done it ten years ago, he admits, they would have laughed at themselves. | valley: долина; to flower: цвісти; seeds: насіння; no longer: більше не; risky: ризикований; tank: резервуар; to share: користуватися спільно; hope: надія
+Q: What happened in January? | It was so warm that the apple trees started to flower.
+Q: What did the farmers lose? | Most of their fruit.
+Q: What worries the uncle most? | That nobody can plan any more.
+Q: What have the neighbours built? | A large tank to collect rainwater.
+Y: How has the weather changed in your region? | Winters used to be … It's so … that … What worries me is …
+Y: What can one person do for nature? | It isn't enough to … Not only … but also …
+Y: Describe the most beautiful place in nature you've seen. | Never have I seen such … It was so … that …
+T: It was ___ (so / such) a good idea. | such.
+T: The bag was ___ (so / such) heavy that I couldn't lift it. | so.
+T: He isn't old ___ to vote. | enough.
+T: The tea is ___ hot to drink. | too.
+T: There were so ___ (much / many) tourists. | many.
+T: Never ___ (I have / have I) been so tired. | have I.
+T: ___ worries me most is the price. | What.
+T: Correct: «It was so bad weather». | It was such bad weather.
+S: Rewrite: «If I had known, I would have helped». Had … | Had I known, I would have helped.
+S: Rewrite: «It rained and the wind was strong too». Not only … | Not only did it rain, but the wind was also strong.
+S: Rewrite: «The box is too heavy for me to carry». The box isn't … | The box isn't light enough for me to carry.
+S: Rewrite: «The film was so boring that we left». It was … | It was such a boring film that we left.
+W: Эссе, 220 слов: Can individuals stop climate change, or is it a job for governments? | План: 1. Вступление и позиция. 2. Что могут люди: so / such … that. 3. Что могут государства: Not only … but also. 4. Вывод: What matters most is … Ровно два усиливающих приёма, без перебора.
+M: Говорить so good idea. Перед существительным such a.
+M: Менять порядок слов без нужды: инверсия только после отрицательных слов в начале.
+C: drought = посуха; flood = повінь; climate change = зміна клімату; to recycle = переробляти; pollution = забруднення; rarely = рідко; no longer = більше не; such = такий; enough = достатньо; waste = відходи; renewable energy = відновлювана енергія; to protect = захищати

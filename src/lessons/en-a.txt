@@ -1,0 +1,440 @@
+@en1
+G: Узнаёшь формат экзамена, находишь свои слабые места и пишешь первое эссе.
+P: Формат LanguageCert B2 Communicator | Письменная часть 2 часа 40 минут: аудирование около 30 минут, чтение и письмо вместе 2 часа 10 минут. Речь сдают отдельно, около 13 минут. Для сдачи нужно 75 из 150 за письменную часть и 25 из 50 за речь. Перед записью сверь формат на сайте экзамена: сертификат ESOL выдают разные организации.
+P: Как распределить время | На чтение оставь около 60 минут, на письмо 65, на проверку 5. Сначала сделай лёгкое задание. Ни один вопрос не оставляй пустым: попробуй исключить два варианта и выбрать.
+P: Как читать результат диагностики | Раздели ошибки на четыре группы: не знал слово, не знал правило, не успел, невнимательно. Первые две лечит план, третью тренировка на время, четвёртую проверка по списку. Записывай ошибки в раздел «Ошибки».
+P: Структура эссе | Введение: тема своими словами и твой ответ. Абзац 1: первая причина, пример. Абзац 2: вторая причина, пример. Заключение: вывод без новых идей. Один абзац, одна мысль.
+E: Economics helps me understand prices. When rents went up last year, I wanted to know why, and supply and demand gave me an answer. | Сначала мысль, потом причина и пример.
+E: Linking words | Firstly, … In addition, … For instance, … However, … As a result, … To sum up, … Не ставь больше одной связки в предложение.
+X: I had never planned to study economics. At school I preferred history because it was full of real people, while maths seemed cold and distant. Then I got a part-time job in a small shop. Every Monday the owner changed some prices, and I started to notice what happened next. When milk became slightly more expensive, people still bought it. When chocolate did, they put it back. One evening I asked her how she knew which prices to raise. She laughed and said that it had taken her ten years of mistakes. I went home and typed the question into a search engine. The answer was a whole science. I am not sure yet whether I want to be an economist, but I know that I will never look at a price tag in the same way again. | distant: далекий; owner: власниця; to notice: помічати; slightly: трохи; to raise: підвищувати; price tag: цінник
+Q: Why did the writer prefer history at school? | Because it was full of real people.
+Q: What was the difference between milk and chocolate? | People still bought milk when it became more expensive, but not chocolate.
+Q: How had the owner learned to set prices? | Through ten years of mistakes, by experience.
+Q: Is the writer sure about a career in economics? | No, not yet.
+Y: Tell me about yourself: where you are from, what you do, why you are learning English. (1 минута) | Опоры: I come from … I am currently working as … I am preparing for … The main reason is …
+Y: What was your favourite subject at school and why? | I used to like … because … It was taught by …
+Y: Is university necessary for a good career? (2 минуты) | On the one hand … On the other hand … In my view …
+T: I ___ (work) here since 2023. | have worked / have been working. Since требует Present Perfect.
+T: If I ___ (have) more time, I would travel. | had. Второе условное.
+T: The report ___ (write) yesterday. | was written. Пассив в прошлом.
+T: She suggested ___ (go) by train. | going. После suggest идёт -ing.
+T: This is the city ___ I was born. | where.
+T: He asked me where I ___ (live). | lived. Косвенная речь, порядок прямой.
+T: You ___ smoke here, it is forbidden. (mustn't / don't have to) | mustn't. Don't have to значит «не обязательно».
+T: I am looking forward to ___ (meet) you. | meeting. Здесь to это предлог.
+S: Make a noun: decide, develop, able, strong. | decision, development, ability, strength.
+S: Rewrite: «It was so cold that we stayed at home» with SUCH. | It was such cold weather that we stayed at home.
+S: Correct: «I very like this film». | I like this film very much.
+S: Correct: «The informations are useful». | The information is useful. Слово неисчисляемое.
+W: Essay: Why do I want to study economics? 200 слов. | План: 1. Introduction: when I became interested. 2. Reason one with an example from life. 3. Reason two: career or understanding of the world. 4. Conclusion. Проверь: 4 абзаца, 3-4 связки, нет русского порядка слов, артикли.
+M: Переводить с родного дословно: «I very like», «on my opinion». Верно: I really like, in my opinion.
+M: Оставлять проверку на «если успею». Последние 5 минут ищи только: время глагола, -s, артикли, орфографию.
+C: distant = далекий; to notice = помічати; to raise = підвищувати; experience = досвід; approximately = приблизно; to prepare for = готуватися до; career = кар'єра; requirement = вимога; to improve = покращувати; strength = сильна сторона; weakness = слабка сторона; deadline = кінцевий термін
+@en2
+G: Выбираешь между Present Simple и Continuous и не ставишь state verbs в -ing.
+P: Present Simple | Привычки, факты, расписания: I work from home. The train leaves at 7. В he, she, it добавь -s, в вопросе и отрицании нужен do или does: Does she work? She doesn't work. Слова-подсказки: usually, every day, on Mondays, rarely.
+P: Present Continuous | Прямо сейчас, временная ситуация, изменение, договорённость на будущее: I'm staying with a friend this month. Prices are rising. I'm meeting Tom tonight. С always это жалоба: You are always losing your keys!
+P: State verbs | Состояния не ставят в -ing: know, believe, understand, want, need, prefer, own, belong, seem, mean, cost. Не I am knowing, а I know. По-украински разницы нет, поэтому список просто выучи.
+P: Глаголы с двумя значениями | think: I think it's true (мнение), I'm thinking about it (обдумываю). have: I have a car, I'm having lunch. see: I see your point, I'm seeing a doctor tomorrow. taste, smell, look работают так же.
+P: Наречия частоты | Перед основным глаголом, но после be: I often cook. I am often late. Sometimes и usually могут стоять в начале.
+E: She usually takes the bus, but this week she is cycling. | Привычка против временной ситуации.
+E: This soup tastes great. The chef is tasting the soup. | Состояние против действия.
+E: What do you do? What are you doing? | «Кем работаешь?» и «Что делаешь сейчас?»
+X: My week looks simple on paper, but it never feels simple. I work at a warehouse from Monday to Friday, and my shift starts at six. I usually wake up at five, make coffee and check my flashcards on the way to work. In the evenings I study. At the moment I am preparing for an English exam, so I am spending less time with friends than I normally do. They think that I am working too hard, and sometimes I agree with them. On Saturdays I do nothing before noon. I know that rest matters. This month something is changing: I am slowly beginning to understand films without subtitles. It seems small, but it means a lot to me. | shift: зміна; warehouse: склад; flashcard: картка; to matter: мати значення; subtitles: субтитри
+Q: When does the writer study? | In the evenings (and flashcards on the way to work).
+Q: Why is he or she seeing friends less often? | Because of the preparation for an English exam.
+Q: What is changing this month? | The writer is beginning to understand films without subtitles.
+Q: Find three state verbs in the text. | think, agree, know, matter, understand, seem, mean.
+Y: Describe your typical weekday and say what is different this month. | I normally … but at the moment I'm …
+Y: What annoys you in everyday life? | People are always … I can't stand it when …
+Y: Role-play: phone a friend and arrange to meet this week. | Are you doing anything on …? I'm working until … How about …?
+T: Water ___ (boil) at 100 degrees. | boils.
+T: Be quiet, the baby ___ (sleep). | is sleeping.
+T: I ___ (not understand) this rule. | don't understand.
+T: He ___ (stay) at a hotel until he finds a flat. | is staying.
+T: ___ you ___ (see) the dentist tomorrow? | Are you seeing. Договорённость.
+T: This bag ___ (belong) to my sister. | belongs.
+T: Food prices ___ (go) up quickly this year. | are going.
+T: She ___ always ___ (complain) about her job! | is always complaining.
+S: Correct: «I am agree with you». | I agree with you.
+S: Correct: «How much is this jacket costing?» | How much does this jacket cost?
+S: Put «often» in: «He is late for work». | He is often late for work.
+S: Think or thinking: «I ___ of changing my job. What do you ___?» | am thinking; think.
+W: Письмо другу о своей неделе, 150 слов. | План: Hi …, How are things? Абзац 1: обычная неделя (Present Simple). Абзац 2: что происходит сейчас (Continuous). Абзац 3: вопрос другу и предложение встретиться. Write back soon, … Используй 3 state verbs и 3 наречия частоты.
+M: Ставить -ing после «сейчас» всегда. I know now, а не I am knowing now.
+M: Забывать -s: he works, it costs.
+C: shift = робоча зміна; warehouse = склад; currently = наразі; at the moment = зараз; to belong to = належати; to seem = здаватися; to own = володіти; rarely = рідко; to complain = скаржитися; to arrange = домовлятися; on the way = дорогою; to matter = мати значення
+@en3
+G: Рассказываешь историю в прошлом: выбираешь Past Simple, Continuous, Perfect, used to и would.
+P: Past Simple и Past Continuous | Simple: законченные события по порядку: I opened the door and saw him. Continuous: фон или действие в процессе: It was raining when I left. While I was cooking, the phone rang.
+P: Past Perfect | Had + третья форма: то, что случилось раньше другого прошлого. When we arrived, the film had started. Если порядок ясен из before или after, хватает Past Simple.
+P: Used to | Прошлая привычка или состояние, которых больше нет: I used to live in Lviv. Отрицание и вопрос без d: I didn't use to like fish. Did you use to play?
+P: Would | Только повторявшиеся действия, не состояния: Every summer we would go to the lake. Нельзя: I would have a dog (состояние), нужно I used to have a dog.
+P: Не путай | used to do: раньше делал. be used to doing: привык. get used to doing: привыкаю. I'm used to getting up early значит «я привык вставать рано».
+E: I was walking home when I found a wallet. Somebody had lost it. | Фон, событие, более раннее событие.
+E: My grandfather used to be a sailor. He would tell us stories every night. | Состояние: только used to. Повтор: would.
+E: I didn't use to drink coffee, but now I'm used to it. | Раньше не пил, теперь привык.
+X: When I was seven, I believed that my grandmother could stop the rain. We used to spend every August in her village, and she would sit on the porch in the afternoons with a bowl of apples. One day my cousin and I were playing by the river when the sky suddenly turned black. We ran, but we had gone too far, and the rain caught us in the middle of a field. I was crying. Then I saw a small figure with a huge umbrella. She had noticed the clouds long before we did and had already left the house to look for us. She put one hand up, looked at the sky and said, «That's enough». A minute later the rain stopped. I know now that it was a coincidence. I have never told her that I know. | porch: ґанок; cousin: двоюрідний брат або сестра; suddenly: раптом; field: поле; coincidence: збіг
+Q: Where did the writer spend every August? | In the grandmother's village.
+Q: Why did the rain catch the children? | They had gone too far from home.
+Q: How did the grandmother know they needed help? | She had noticed the clouds before the children did.
+Q: What does the writer understand now? | That it was a coincidence.
+Y: Tell a story from your childhood. (2 минуты) | It happened when I was … We were …-ing when … Before that … In the end …
+Y: What did you use to do that you don't do now? | I used to … I would … These days …
+Y: Has life become easier than in your grandparents' time? | People used to … On the other hand …
+T: While I ___ (wait) for the bus, it ___ (start) to snow. | was waiting; started.
+T: When I got to the station, the train ___ (leave). | had left.
+T: I ___ (use to / be) very shy. | used to be.
+T: Every Sunday my dad ___ make pancakes. (would / used to) | Оба варианта верны: повторяющееся действие.
+T: We ___ have a cat called Murka. (would / used to) | used to: состояние.
+T: Did you ___ (use to / used to) smoke? | use to.
+T: She was tired because she ___ (work) all night. | had been working / had worked.
+T: I'm not used to ___ (drive) on the left. | driving.
+S: Correct: «When I was a child, I was going to school by bus every day». | I went / used to go to school by bus.
+S: Join: «I lost my key. I couldn't get in». Use because. | I couldn't get in because I had lost my key.
+S: Third forms: break, choose, fall, teach, write, buy. | broken, chosen, fallen, taught, written, bought.
+S: Rewrite with used to: «I don't eat meat now, but I did in the past». | I used to eat meat.
+W: История из детства, 180 слов. | План: 1. Когда и где (used to, Continuous). 2. Что случилось (Past Simple, suddenly, then). 3. Что было раньше (Past Perfect один или два раза). 4. Чем закончилось и что ты чувствуешь теперь.
+M: Ставить Past Perfect в каждое предложение. Он нужен только для «ещё раньше».
+M: Говорить I am used to live. После be used to нужен -ing.
+C: suddenly = раптом; coincidence = збіг обставин; childhood = дитинство; to remind of = нагадувати про; to get used to = звикати; shy = сором'язливий; memory = спогад; at first = спершу; eventually = зрештою; to belong = належати; to fall asleep = заснути; to recall = пригадувати
+@en4
+G: Разделяешь Present Perfect и Past Simple и пишешь письмо о приёме на работу.
+P: Главная разница | Past Simple: законченное время, известно когда. I worked there in 2020. Present Perfect: время не названо или ещё не закончилось, важен результат или опыт. I have worked in three countries. В украинском это одно прошедшее, поэтому ищи слово времени.
+P: Слова-подсказки | Past Simple: yesterday, last week, in 2019, two days ago, when I was. Present Perfect: ever, never, already, yet, just, so far, recently, this year (если год идёт), since, for.
+P: For и since | For это длительность: for five years. Since это начало: since 2021, since I moved. I have lived here for three years: переехал и до сих пор живу. I lived there for three years: уже не живу.
+P: Present Perfect Continuous | Have been + -ing: действие длится до сейчас или видно след. I have been learning English for ten years. Why are you tired? I have been running. Для количества нужен Simple: I have written five letters.
+P: Письмо о приёме на работу | Dear Hiring Manager, … I am writing to apply for the position of … advertised on … . Затем опыт, навыки с примером, почему эта фирма, Yours faithfully. Если знаешь имя: Dear Ms Nowak … Yours sincerely.
+E: Have you ever worked abroad? Yes, I worked in Germany in 2022. | Опыт вообще, затем конкретный год.
+E: I've lost my keys. I lost my keys yesterday. | Их до сих пор нет; просто факт прошлого.
+E: She has been painting the room. She has painted the room. | Процесс и результат.
+X: Dear Hiring Manager, I am writing to apply for the position of Junior Office Assistant, which I saw on your website last week. I have worked in customer service for two years. In my present job I answer around forty emails a day, and since January I have also been responsible for the weekly sales report. Last autumn I noticed that we were entering the same data twice, so I created a simple spreadsheet. It has saved the team about three hours a week so far. I have recently started preparing for a degree in Economics, and I would like to use my numerical skills in a company that values accuracy. I am available for an interview at any time after 2 p.m. I look forward to hearing from you. Yours faithfully, Marko Bondar | position: посада; responsible for: відповідальний за; accuracy: точність; available: вільний, доступний; so far: досі
+Q: How long has Marko worked in customer service? | For two years.
+Q: What has he been responsible for since January? | The weekly sales report.
+Q: What did the spreadsheet change? | It has saved about three hours a week.
+Q: When can he come for an interview? | Any time after 2 p.m.
+Y: Tell me about your work experience. | I have worked as … for … Before that I … So far I have learned …
+Y: Job interview: What is your biggest achievement? | Last year I … As a result … I'm proud of it because …
+Y: What makes a job good: money, people or freedom? | For me … matters most, since …
+T: I ___ (see) this film three times. | have seen.
+T: She ___ (move) to Warsaw in 2021. | moved.
+T: How long ___ you ___ (know) him? | have, known.
+T: We ___ (not finish) yet. | haven't finished.
+T: When ___ you ___ (buy) that phone? | did, buy. When требует Past Simple.
+T: I ___ (wait) for an hour and he still isn't here! | have been waiting.
+T: He ___ (just / leave), you can catch him. | has just left.
+T: I have lived here ___ 2020. (for / since) | since.
+S: Correct: «I have finished school in 2018». | I finished school in 2018.
+S: Correct: «I work here since May». | I have worked / have been working here since May.
+S: Rewrite with started: «I have been learning Polish for a month». | I started learning Polish a month ago.
+S: Choose: «I have read / have been reading 50 pages today». | have read: названо количество.
+W: Письмо о приёме на работу, 180 слов. | План: 1. Какая вакансия и где увидел. 2. Опыт (Present Perfect), один факт с датой (Past Simple). 3. Навык с примером и результатом. 4. Почему эта фирма. 5. Когда доступен, I look forward to hearing from you.
+M: Говорить I live here for two years. Действие началось в прошлом и длится, нужен Present Perfect.
+M: Писать I look forward to hear from you. Правильно: to hearing.
+C: position = посада; to apply for = подавати заявку на; responsible for = відповідальний за; achievement = досягнення; accuracy = точність; available = доступний; recently = нещодавно; so far = досі; salary = зарплата; to hire = наймати; skill = навичка; degree = диплом, ступінь
+@en5
+G: Говоришь о будущем разными способами: план, договорённость, прогноз, расписание.
+P: Will | Решение в момент речи, обещание, прогноз-мнение: I'll help you. I think it will rain. После I think, probably, I'm sure обычно will. Probably стоит после will: It will probably rain, но перед won't: It probably won't rain.
+P: Going to и Present Continuous | Going to: намерение или прогноз по признаку: I'm going to study tonight. Look at the clouds, it's going to rain. Present Continuous: уже договорились: I'm meeting Anna at six.
+P: Present Simple | Расписания: The course starts on 1 October. И после when, if, as soon as, until, before: I'll call you when I arrive. Не when I will arrive. Это ошибка почти каждого украиноязычного.
+P: Future Continuous и Perfect | Will be doing: будет в процессе: This time tomorrow I'll be flying. Will have done: будет готово к моменту: By June I will have finished the course. Подсказка: by.
+P: Степень уверенности | definitely, certainly, probably, may, might, be likely to: Prices are likely to rise. Is likely to мягче и академичнее, чем will.
+E: The phone is ringing. I'll get it! | Решение сейчас.
+E: As soon as I get the results, I'll text you. | После союза времени настоящее, в главной части будущее.
+E: By 2045 most cars will have become electric. | К этому моменту процесс завершится.
+X: What will an ordinary Tuesday look like in twenty years? My guess is that it will be less strange than films promise. I will probably still be drinking coffee at seven, although the machine may order the beans itself. Most people will not be flying to work. Many of them will not be travelling to work at all, because offices are likely to become places for meetings rather than for desks. Doctors will be checking our health through small devices long before we feel ill. By then, computers will have taken over a lot of routine tasks, and some professions will have disappeared. New ones are going to appear, as they always have. What worries me is not technology but attention. If we don't learn to switch off, we will have more free time and enjoy it less. | ordinary: звичайний; guess: припущення; device: пристрій; routine: рутинний; to take over: перебрати на себе; attention: увага
+Q: Does the writer expect big changes in daily life? | Fewer than films promise.
+Q: What will offices be used for? | For meetings rather than for desks.
+Q: What will computers have done by then? | Taken over a lot of routine tasks.
+Q: What is the writer's main worry? | Attention: people may not learn to switch off.
+Y: What are your plans for the next twelve months? | I'm going to … I'm taking an exam in … By next autumn I will have …
+Y: How will cities change in 20 years? | They are likely to … There might be …
+Y: Will technology make us happier? | I doubt that … It will probably …
+T: I promise I ___ (not tell) anyone. | won't tell.
+T: The plane ___ (leave) at 9.40 tomorrow. | leaves.
+T: I'll call you when I ___ (get) home. | get.
+T: Look out! You ___ (fall)! | are going to fall.
+T: This time next week we ___ (lie) on the beach. | will be lying.
+T: By the end of the year I ___ (save) 1000 euros. | will have saved.
+T: We ___ (have) dinner with Ola tonight, I've booked a table. | are having.
+T: It ___ (probably / not / be) easy. | probably won't be.
+S: Correct: «If it will rain, we will stay at home». | If it rains, we will stay at home.
+S: Rewrite with likely: «Prices will probably go up». | Prices are likely to go up.
+S: Choose: «I'm tired. I think I'll go / I'm going to bed». | I'll go: решение сейчас.
+S: Finish: «By the time you read this, …». | …I will have left the country.
+W: Статья о жизни через 20 лет, 180 слов. | План: заголовок-вопрос; 1. Крючок. 2. Работа (be likely to). 3. Дом или здоровье (will be doing). 4. Что исчезнет (will have done). 5. Личное мнение. Обращайся к читателю: Have you ever wondered …?
+M: Ставить will после when, if, until, as soon as.
+M: Использовать will для всех планов. Для уже решённого лучше going to или Continuous.
+C: likely = імовірний; prediction = прогноз; device = пристрій; to disappear = зникати; to take over = перебирати на себе; attention = увага; as soon as = щойно; ordinary = звичайний; to switch off = вимикатися; by then = на той час; to doubt = сумніватися; to come true = здійснитися
+@en6
+G: Быстро находишь главную мысль, детали и позицию автора и пишешь письмо с предложением.
+P: Три вида чтения | Skimming: за минуту понять, о чём текст, читай заголовок, первое предложение каждого абзаца и последний абзац. Scanning: искать имя, число, дату, не читая подряд. Close reading: медленно, только там, где лежит ответ.
+P: Порядок на экзамене | 1. Просмотри текст за 1 минуту. 2. Прочитай вопрос, подчеркни ключевое слово. 3. Найди место в тексте. 4. Ответь сам, не глядя на варианты. 5. Сравни с вариантами.
+P: Ловушки | Верный ответ почти всегда перефразирован: в тексте «cut costs», в ответе «save money». Одинаковое слово в тексте и варианте часто приманка. Осторожно со словами always, never, only, all.
+P: Вставка предложений в текст | Ищи связки: it, they, this, such, however, for this reason. Местоимение должно на что-то указывать. Прочитай предложение до и после пропуска.
+P: Незнакомое слово | Часть речи, приставка и корень, что стоит рядом, хорошо это или плохо. Обычно этого достаточно. Если нет, иди дальше.
+E: Text: «The scheme was scrapped after six months.» Question: What happened to it? | It was stopped. Слово scrapped можно угадать по after six months.
+E: «The council claims that traffic has fallen.» | Claims показывает дистанцию автора: он не уверен, что это правда.
+X: Two years ago the city of Brenford closed its main street to cars. Shop owners protested, and some of them predicted that they would be bankrupt by Christmas. They were wrong, though not completely. In the first three months the number of customers fell by almost a fifth. Then something unexpected happened. People who had never come to the centre before started arriving by bike and on foot, and they stayed longer. Cafés did especially well. Furniture shops, on the other hand, suffered, since few customers want to carry a table home on a tram. Two of them moved to the suburbs. The council is proud of the cleaner air and calls the project a complete success. Most residents would probably choose a more careful word. The street is quieter and safer, but the traffic has not vanished: some of it has simply moved to the next road, where the neighbours are now collecting signatures. | council: міська рада; bankrupt: банкрут; suburbs: передмістя; resident: мешканець; to vanish: зникати; signature: підпис
+Q: What did shop owners expect? | That they would go bankrupt.
+Q: Which businesses lost most and why? | Furniture shops: large goods are hard to carry without a car.
+Q: Does the writer agree that the project is a complete success? | No: residents would choose a more careful word, some traffic has just moved.
+Q: Why are neighbours collecting signatures? | Because traffic has moved to their road.
+Q: Find words that mean: disappear, people who live in a place, surprising. | vanish, residents, unexpected.
+Y: Describe transport in your town and suggest one improvement. | The main problem is … It would be a good idea to …
+Y: Should city centres be closed to cars? | I'm in favour of … as long as …
+Y: You missed your train. Ask for information at the station. | Could you tell me when …? Do I need to change?
+T: True, false or not given: «The number of customers fell in the first months». | True.
+T: «All furniture shops closed for ever». True or false? | False: two of them moved.
+T: «The project cost more than planned». True, false or not given? | Not given.
+T: What does «a fifth» mean? | 20%, одна пятая.
+T: What does «They were wrong, though not completely» prepare the reader for? | Для двух сторон: и ошибка, и доля правды.
+T: Where does this sentence fit: «For this reason, bus lines were added in spring»? It needs a reason before it. Give one. | Например: People complained that the centre was hard to reach.
+T: Paraphrase «did especially well». | were very successful / earned more.
+T: Choose the best title: a) A Total Success, b) Quieter but Not Simpler, c) Why Shops Hate Bikes. | b.
+S: Give a formal phrase for «I think you should». | I would like to suggest that … / It might be worth considering …
+S: Make it polite: «Fix the bus stop». | I would be grateful if the bus stop could be repaired.
+S: Fill in: «I am writing ___ behalf ___ the residents of Green Street». | on, of.
+S: Fill in: «This would result ___ less traffic». | in.
+W: Письмо в мэрию с предложением, 150 слов. | План: Dear Sir or Madam, 1. I am writing to suggest … 2. The problem and who it affects. 3. The solution and two benefits (This would …). 4. I would be happy to discuss … I look forward to your reply. Yours faithfully.
+M: Выбирать вариант, потому что в нём то же слово. Сравнивай смысл.
+M: Отвечать по своему опыту, а не по тексту.
+C: council = міська рада; resident = мешканець; suburb = передмістя; to vanish = зникати; unexpected = неочікуваний; to suffer = страждати, зазнавати збитків; to suggest = пропонувати; benefit = користь; to claim = стверджувати; on foot = пішки; signature = підпис; traffic jam = затор
+@en7
+G: Выражаешь обязанность, совет, возможность и догадку о настоящем и прошлом.
+P: Обязанность | Must: правило говорящего, сильный совет. Have to: внешнее правило: I have to wear a uniform. Mustn't: запрещено. Don't have to: не обязательно. Это разные вещи! В прошлом: had to, didn't have to.
+P: Совет | Should, ought to: You should rest. Had better: лучше сделай, а то будет плохо: You'd better see a doctor. Отрицание: You'd better not go. If I were you, I would … это самый мягкий вариант.
+P: Умение и разрешение | Can, could, be able to. Could: общая способность в прошлом. Один удачный раз: was able to или managed to: The door was locked, but I managed to open it.
+P: Догадка о настоящем | Must: почти уверен, что да: He must be ill. Can't: почти уверен, что нет: It can't be true. May, might, could: возможно. Mustn't для догадки не используют.
+P: Догадка о прошлом | Модальный + have + третья форма: She must have forgotten. He can't have seen us. They might have got lost. Should have done: упрёк или сожаление: You should have told me.
+E: You don't have to pay, it's free. You mustn't pay in cash, only by card. | «Не обязательно» и «нельзя».
+E: Her car is outside, so she must be at home. | Вывод по признаку.
+E: I shouldn't have eaten so much. | Съел и жалею.
+X: Dr Lind often hears the same sentence: «I know I should exercise, but I don't have time.» She no longer argues. Instead, she asks patients to describe yesterday. Somebody who has to sit in an office for nine hours can still walk up the stairs. Somebody who looks after small children might not be able to go to a gym, but may manage ten minutes on the kitchen floor. «You don't have to become an athlete,» she says. «You just have to move more than you did last week.» One of her patients, a driver, began with five squats a day. He must have felt silly at first, she thinks. A year later he had lost twelve kilos and could climb to the fourth floor without stopping. He could have waited for the perfect plan. Fortunately, he didn't. | to argue: сперечатися; stairs: сходи; to manage: зуміти; squat: присідання; silly: безглуздий; to climb: підніматися
+Q: What does Dr Lind ask instead of arguing? | She asks patients to describe yesterday.
+Q: What is her main advice? | Move more than last week.
+Q: How did the driver begin? | With five squats a day.
+Q: What does «He could have waited» mean here? | It was possible, but he did not wait.
+Y: Give advice to a friend who sleeps badly. | You should … You'd better not … If I were you …
+Y: Look at a situation: an empty office at noon. What might have happened? | They must have … They can't have … There might have been …
+Y: Should sport be compulsory at university? | I don't think students should have to …
+T: You ___ wear a seat belt, it's the law. | must / have to.
+T: Tomorrow is Sunday, so I ___ get up early. | don't have to.
+T: He speaks perfect Polish. He ___ be from Poland. | must.
+T: That ___ be Anna, she's in Kyiv now. | can't.
+T: The streets are wet. It ___ (rain) at night. | must have rained.
+T: You ___ (tell) me earlier! Now it's too late. | should have told.
+T: She ___ swim when she was four. | could.
+T: The fire spread quickly, but everyone ___ escape. | was able to / managed to.
+S: Rewrite with better: «You should take an umbrella». | You had better take an umbrella.
+S: Rewrite with might: «Perhaps he missed the bus». | He might have missed the bus.
+S: Correct: «You must to call him». | You must call him.
+S: Correct: «He mustn't be at home, the lights are off». | He can't be at home.
+W: Письмо другу, который постоянно устаёт, 150 слов. | План: 1. Сочувствие: I'm sorry to hear that … 2. Догадка о причине: You might be … 3. Три совета разной силы (should, had better, if I were you). 4. Поддержка и вопрос.
+M: Путать mustn't и don't have to. Проверь: «нельзя» или «не обязательно»?
+M: Писать should to, must to. После модального сразу глагол, кроме ought to, have to, be able to.
+C: advice = порада (незліченне); to exercise = тренуватися; stairs = сходи; to manage to = зуміти; had better = краще б; compulsory = обов'язковий; to recover = одужувати; injury = травма; to avoid = уникати; ought to = слід; tired = втомлений; symptom = симптом
+@en8
+G: Строишь пассив во всех временах и говоришь о том, что для тебя сделали другие.
+P: Как строится пассив | Be в нужном времени + третья форма. is made, is being made, was made, was being made, has been made, will be made, must be made. By + кто: только если это важно.
+P: Когда нужен | Исполнитель неизвестен, неважен или очевиден: My bike was stolen. Важнее предмет или процесс: The bridge is being repaired. Формальный стиль: Applications must be submitted by Friday.
+P: Два дополнения | They gave me a prize. Обычно делают подлежащим человека: I was given a prize. По-украински так сказать нельзя, поэтому конструкцию нужно запомнить: I was told, I was offered, I was shown.
+P: Have something done | Have + предмет + третья форма: услугу выполнил другой. I had my hair cut. I'm having the kitchen painted. Get something done более разговорно. Сравни: I repaired the roof (сам) и I had the roof repaired (мастера).
+P: Reporting passive | It is said that he is rich. He is said to be rich. It is expected that … Так пишут в новостях, когда не хотят называть источник.
+E: The parcel has been delivered. | Результат важен, курьер нет.
+E: I was offered a job yesterday. | «Мне предложили работу».
+E: We had our windows cleaned. We had cleaned our windows. | Первое: нам помыли. Второе: мы помыли раньше (Past Perfect).
+X: Dear Sir or Madam, I am writing to complain about the repair work that was carried out in my flat last week. I had my bathroom painted by your company on 3 March. According to the contract, the walls were supposed to be cleaned first and painted twice. Unfortunately, they were painted only once, and in two places old stains can still be seen. In addition, a mirror was broken while the work was being done, and I was not even told about it. I found the pieces behind the washing machine. I have already phoned your office three times, and each time I was promised a call back. I would like to have the walls repainted and the mirror replaced by the end of this month. If this is not done, I will have to ask for a full refund. I enclose photographs. Yours faithfully, I. Melnyk | to carry out: виконувати; stain: пляма; contract: договір; to replace: замінити; refund: повернення грошей; to enclose: додавати до листа
+Q: What was wrong with the walls? | They were painted once instead of twice, stains can be seen.
+Q: How did the customer learn about the mirror? | He or she found the pieces behind the washing machine.
+Q: What does the customer want? | The walls repainted and the mirror replaced by the end of the month.
+Q: What will happen if the company does nothing? | The customer will ask for a full refund.
+Y: Tell about a bad service you had. | I had my … repaired. It was supposed to … but …
+Y: Role-play: you return a broken kettle to a shop. | I bought this … It stopped working … I'd like it replaced or …
+Y: Which jobs at home do you do yourself and which do you have done? | I usually … myself, but I have … done.
+T: English ___ (speak) all over the world. | is spoken.
+T: The old theatre ___ (build) in 1890. | was built.
+T: Quiet please, the news ___ (record) now. | is being recorded.
+T: Two people ___ (arrest) so far. | have been arrested.
+T: The results ___ (publish) tomorrow. | will be published.
+T: This form must ___ (sign) by both parents. | be signed.
+T: I ___ (my car / wash) every month. | have my car washed.
+T: She ___ (give) a scholarship last year. | was given.
+S: Passive: «They are repairing the road». | The road is being repaired.
+S: Passive: «Somebody has stolen my phone». | My phone has been stolen.
+S: Rewrite with have: «A dentist checked my teeth». | I had my teeth checked.
+S: Rewrite: «People say that the castle is haunted». Begin: The castle … | The castle is said to be haunted.
+W: Жалоба на плохой ремонт, 150 слов. | План: 1. I am writing to complain about … (что, когда, договор). 2. Две проблемы в пассиве. 3. Как ты пытался решить. 4. Чего хочешь и срок: I would like to have … 5. Yours faithfully. Тон спокойный, без эмоций.
+M: Пропускать being или been: The house is building. Верно: is being built.
+M: Путать have done и have it done. Порядок слов меняет смысл.
+C: to complain about = скаржитися на; to carry out = виконувати; stain = пляма; refund = повернення коштів; to replace = замінювати; to be supposed to = мати (за домовленістю); contract = договір; unfortunately = на жаль; to deliver = доставляти; damaged = пошкоджений; to repair = ремонтувати; receipt = чек
+@en9
+G: Используешь условные 0, 1 и 2 и пишешь эссе «за и против».
+P: Zero conditional | If + Present, Present: всегда верно. If you heat ice, it melts. Здесь if можно заменить на when.
+P: First conditional | If + Present, will + глагол: реальная возможность. If I pass, I will celebrate. Вместо will возможны can, may, should, повелительное: If you see him, tell him.
+P: Second conditional | If + Past Simple, would + глагол: воображаемое настоящее или маловероятное будущее. If I had a car, I would drive. Время прошедшее, смысл настоящий. Were для всех лиц: If I were you. В украинском «якби … б».
+P: Слова кроме if | Unless = if not: I won't go unless you come. As long as, provided that: при условии. In case: на всякий случай: Take a map in case you get lost. Suppose: допустим.
+P: Запятая и порядок | If-часть первая, ставь запятую. Вторая, запятой нет. Would и will в if-части обычно не ставят.
+E: If I have time, I'll help. If I had time, I'd help. | Возможно помогу. Времени нет, не помогу.
+E: Unless you hurry, you'll miss the bus. | Если не поторопишься.
+E: You can use my laptop as long as you are careful. | При условии.
+X: Should young people move abroad if they get the chance? If you ask ten people, you will hear ten different stories. Those who are in favour say that moving makes you independent. If nobody cooks for you, you learn to cook. You also learn a language much faster, provided that you do not spend all your time with people from home. On the other hand, leaving has a price. Unless you have savings, the first months are stressful, and even simple things such as opening a bank account take energy. Friends stay behind. If I were a parent, I would probably worry too. In my opinion, the decision depends on the reason. If you are running away from a problem, it will travel with you in your suitcase. If you are moving towards something, a job, a degree or a person, the difficult months are easier to survive. | independent: незалежний; savings: заощадження; stressful: виснажливий; to depend on: залежати від; suitcase: валіза; to survive: пережити
+Q: What two benefits does the writer mention? | Independence and faster language learning.
+Q: On what condition do you learn a language faster? | If you do not spend all your time with people from home.
+Q: What makes the first months stressful? | Lack of savings and everyday tasks such as opening an account.
+Q: According to the writer, when is moving a good idea? | When you are moving towards something, not running away.
+Y: What would you do if you won a million euros? | If I won … I would … I wouldn't …
+Y: Would you live in a small village? | I would, provided that … I wouldn't unless …
+Y: Discuss with a friend: rent a flat alone or share it. | If we share … If I lived alone …
+T: If you mix blue and yellow, you ___ (get) green. | get.
+T: If it ___ (rain) tomorrow, we'll cancel the trip. | rains.
+T: If I ___ (know) her number, I would call her. | knew.
+T: What would you do if you ___ (see) a ghost? | saw.
+T: I'll be late ___ I take a taxi. (if / unless) | unless.
+T: Take some cash in case they ___ (not accept) cards. | don't accept.
+T: If I ___ (be) you, I wouldn't sign it. | were.
+T: You can stay ___ long ___ you are quiet. | as, as.
+S: Rewrite: «I don't have a visa, so I can't go». | If I had a visa, I could go.
+S: Rewrite with unless: «If you don't study, you will fail». | Unless you study, you will fail.
+S: Correct: «If I would have money, I would buy it». | If I had money, I would buy it.
+S: Finish: «If public transport were free, …». | …more people would use it.
+W: Эссе: стоит ли переезжать в другую страну? 200 слов. | План: 1. Введение: вопрос и что рассмотришь. 2. За: две причины с примерами (first conditional). 3. Против: две причины (second conditional). 4. Вывод: твоя позиция и условие (as long as, provided that).
+M: Ставить would в if-часть: If I would know. Верно: If I knew.
+M: Переводить unless и добавлять not: unless you don't. Отрицание уже внутри.
+C: unless = якщо не; provided that = за умови, що; in case = про всяк випадок; to depend on = залежати від; independent = незалежний; consequence = наслідок; to decide = вирішувати; abroad = за кордоном; savings = заощадження; to be in favour of = бути за; drawback = недолік; opportunity = можливість
+@en10
+G: Говоришь о несбывшемся прошлом, сожалениях и связываешь прошлое с настоящим.
+P: Third conditional | If + had + третья форма, would have + третья форма: прошлое уже не изменить. If I had studied, I would have passed. На самом деле не учился и не сдал. Could have и might have дают «смог бы», «возможно».
+P: Mixed conditionals | Прошлая причина, нынешний результат: If I had taken that job, I would live in Berlin now. Постоянное качество, прошлый результат: If I were braver, I would have said something.
+P: Wish и if only | Настоящее: wish + Past: I wish I had more time. Прошлое: wish + Past Perfect: I wish I had listened. Раздражение и просьба к другим: wish + would: I wish you would stop. If only сильнее, чем wish.
+P: Regret и should have | I regret telling her: жалею, что сказал. I regret to tell you: с сожалением сообщаю. I should have called: надо было позвонить.
+P: Письмо с извинением | I'm so sorry for + -ing. I didn't mean to … I should have … To make up for it, I'd like to … It won't happen again.
+E: If she had left earlier, she wouldn't have missed the flight. | Вышла поздно и опоздала.
+E: I wish I spoke Japanese. I wish I had learned it at school. | Сейчас не говорю. Тогда не учил.
+E: If you hadn't helped me, I would still be stuck. | Прошлая помощь, результат сейчас.
+X: Dear Olena, I don't know how to begin, so I'll just say it: I'm sorry. I should have been at your birthday on Saturday, and I wasn't. If I had looked at my calendar, I would have seen that my train back left an hour earlier than I thought. I missed it, my phone died, and by the time I got home it was past midnight. I know that I could have borrowed a phone. I was so angry with myself that I didn't even think of it. If I were more organised, this would never have happened. I wish I had seen your face when Danylo brought in that cake. He showed me the photos. I'd like to make up for it. Are you free on Friday? Dinner is on me, and this time I have set three alarms. Your terrible friend, Max | to borrow: позичати (брати); to make up for: загладити; alarm: будильник; organised: зібраний; it's on me: я пригощаю
+Q: Why did Max miss the party? | He mixed up the time of his train and missed it.
+Q: Why didn't he call? | His phone died and he did not think of borrowing one.
+Q: What does he wish? | That he had seen her face when the cake came.
+Q: How does he want to make up for it? | He invites her to dinner on Friday.
+Y: Tell about a decision you regret. | I wish I had … If I had … I would have …
+Y: How would your life be different if you had been born 50 years earlier? | I wouldn't have … I would probably …
+Y: Apologise: you broke a friend's laptop. | I'm really sorry for … I should have … I'll pay for …
+T: If we ___ (leave) earlier, we would have caught the train. | had left.
+T: I would have called you if I ___ (have) your number. | had had.
+T: I wish I ___ (can) sing. | could.
+T: I wish I ___ (not say) that yesterday. | hadn't said.
+T: If he hadn't broken his leg, he ___ (play) tomorrow. | would be playing / would play.
+T: I wish they ___ (stop) making noise! | would stop.
+T: If only I ___ (know) the truth then. | had known.
+T: She regrets ___ (sell) her piano. | selling.
+S: Rewrite: «I didn't see the sign, so I got a fine». | If I had seen the sign, I wouldn't have got a fine.
+S: Rewrite with wish: «It's a pity I don't live near the sea». | I wish I lived near the sea.
+S: Mixed: «I didn't save money. I am broke now». | If I had saved money, I wouldn't be broke now.
+S: Correct: «If I would have known, I would have come». | If I had known, I would have come.
+W: Письмо с извинением и объяснением, 180 слов. | План: 1. Прямое извинение. 2. Что случилось (third conditional). 3. Что надо было сделать (should have). 4. Сожаление (I wish). 5. Как исправишь. Тон дружеский, можно сокращения.
+M: Ставить would have в if-часть.
+M: Говорить I wish I have. После wish время сдвигается на шаг в прошлое.
+C: to regret = шкодувати; to apologise for = вибачатися за; to make up for = загладити провину; to miss = пропустити; to borrow = брати в борг; fault = провина; on purpose = навмисно; by mistake = помилково; fine = штраф; to forgive = пробачати; brave = сміливий; promise = обіцянка
+@en11
+G: Делаешь аудирование по чёткому порядку и ловишь перефразирование, числа и отношение говорящего.
+P: До записи | Прочитай вопросы и подчеркни ключевые слова. Предскажи: нужно место, число, причина или чувство? Подумай, какими другими словами это могут сказать: cheap: not expensive, good value, reasonable.
+P: Во время первой записи | Слушай смысл, а не слова. Говорящий часто сначала называет неверный вариант, потом меняет: I was going to take the train, but in the end … Ответ обычно после but, actually, in fact, in the end.
+P: Во время второй записи | Проверь детали и заполни пустое. В заметках пиши 1-3 слова из записи и проверь грамматику и орфографию. Если не услышал, пиши догадку и иди дальше: одна потеря не должна стоить трёх.
+P: Почему быстрая речь непонятна | Слова сливаются: want to: wanna, going to: gonna, did you: didja, what are you: whatcha. Слабые слова почти исчезают: of, to, and, can. Лечит это диктант: одно предложение слушай 5 раз и записывай.
+P: Как тренироваться здесь | Нажми «Слушать» возле текста, не читая его. 1: ответь на вопросы. 2: запиши 5 предложений под диктовку. 3: повторяй вслух за голосом. Голос компьютера ровный, поэтому дважды в неделю слушай и живую речь: BBC 6 Minute English.
+E: «It's fifty, no, sorry, fifteen minutes on foot.» | Ответ 15. Ударение: fifTEEN и FIFty.
+E: «The hotel wasn't bad, I suppose.» | Без восторга: слабое одобрение. Так спрашивают про отношение.
+X: Good morning, and thank you for calling the Seaview Hotel. I'm afraid the double room with a balcony has already been taken for that weekend. What I can offer you is a slightly larger room on the third floor. It hasn't got a balcony, but it looks out over the harbour, and it's actually ten pounds cheaper: eighty-five a night instead of ninety-five. Breakfast isn't included, though most guests prefer the café next door anyway. It opens at half past seven. If you're coming by car, please let me know in advance, because we've only got six parking spaces. From the station it's about fifteen minutes on foot, or you can take the number 40 bus. Check-in is normally from three, but if the room is ready earlier, we'll be happy to let you in. Shall I book it for you? | balcony: балкон; harbour: гавань; in advance: заздалегідь; included: включений; check-in: заселення
+Q: What is different about the room that is still free? | It is larger, has a harbour view, no balcony, and is cheaper.
+Q: How much does it cost per night? | 85 pounds.
+Q: Why should guests with a car call in advance? | There are only six parking spaces.
+Q: How can you get there from the station? | About 15 minutes on foot or by bus number 40.
+Q: What time does the café open? | Half past seven (7.30).
+Y: Phone a hotel and book a room. Ask about price, breakfast and check-in. | I'd like to book … Is breakfast included? What time …?
+Y: Describe your best and your worst journey. | The best part was … What went wrong was …
+Y: Is it better to travel alone or with friends? | It depends on … Alone you can … whereas …
+T: You hear: «I nearly missed the plane». Did the person catch it? | Да: nearly значит «почти».
+T: You hear: «The food was all right, but nothing special». Positive, negative or neutral? | Neutral.
+T: You hear: «I'd rather have gone in May». When did he go? | Не в мае, и он об этом жалеет.
+T: Write the number: «a quarter to nine». | 8.45.
+T: Write: «double four, seven, oh, nine». | 44709.
+T: «They used to run every hour, now it's every twenty minutes.» How often do buses run now? | Каждые 20 минут.
+T: What word signals the answer: «I thought about Spain. In the end we chose Croatia»? | in the end, ответ Croatia.
+T: Say it slowly: «Whaddaya wanna do?» | What do you want to do?
+S: Notes: write 5 facts about the hotel from the audio, max. 3 words each. | Например: no balcony; harbour view; 85 pounds; six parking spaces; check-in from 3.
+S: Fill in: «I'm afraid the room has already ___ taken». | been.
+S: Paraphrase: «Breakfast isn't included». | You have to pay extra for breakfast.
+S: Dictation: listen and write the first three sentences. Compare. | Подчеркни пропущенные слова. Чаще всего это has, been, a, the, for.
+W: Отзыв об отеле, 180 слов. | План: заголовок с оценкой; 1. Когда и с кем. 2. Номер и вид. 3. Персонал и еда. 4. Один минус. 5. Кому посоветуешь: I would recommend it to … Используй 5 точных прилагательных: spacious, noisy, reasonable, friendly, central.
+M: Писать первый услышанный вариант. Дождись but.
+M: Зависать на непонятом слове и терять следующий ответ.
+C: harbour = гавань; in advance = заздалегідь; included = включений; to look out over = виходити вікнами на; reasonable = помірний (про ціну); spacious = просторий; journey = подорож; luggage = багаж; delay = затримка; to recommend = рекомендувати; in the end = зрештою; nearly = майже
+@en12
+G: Знаешь, после каких глаголов нужен -ing, а после каких to, и где меняется смысл.
+P: После этих глаголов -ing | enjoy, avoid, finish, suggest, mind, keep, practise, consider, miss, imagine, risk, give up, can't stand. I enjoy cooking. Would you mind waiting?
+P: После этих to + глагол | want, decide, hope, plan, agree, refuse, promise, learn, manage, offer, afford, seem, expect. I can't afford to go. С человеком: want, ask, tell, advise, expect somebody to do: I want you to help (не that you help).
+P: После предлога всегда -ing | good at, interested in, tired of, instead of, before, after, without, by: I'm good at drawing. She left without saying goodbye. To бывает предлогом: look forward to, be used to, object to + -ing.
+P: Меняется смысл | stop smoking: бросил курить; stop to smoke: остановился, чтобы покурить. remember locking: помню, что закрыл; remember to lock: не забудь закрыть. try restarting: попробуй способ; try to open: старайся. forget так же, как remember.
+P: Без to | make и let: My boss made me stay. Let me go. Но в пассиве: I was made to stay. После would rather и had better тоже без to.
+E: I stopped to buy water, and then I couldn't stop laughing. | Цель и прекращение.
+E: It's worth visiting. There's no point in arguing. It's no use crying. | Устойчивые выражения с -ing.
+E: Running is cheap. | -ing как подлежащее.
+X: I took up climbing by accident. A colleague had bought two tickets for a trial lesson, her friend refused to come, and I agreed to go before I had time to think. I remember standing at the bottom of the wall and hoping to find an excuse. I'm not good at sports, and I can't stand being watched. The instructor didn't try to make me brave. He just suggested looking at the next hold instead of the top. I managed to climb three metres. Then I looked down, forgot to breathe and asked to be lowered. But I kept coming back. After a few months I stopped comparing myself with others. I still avoid looking down, and I will probably never win anything. Climbing has taught me to do one small thing at a time, and it's worth paying for that alone. | by accident: випадково; trial: пробний; excuse: відмовка; hold: зачіпка; to lower: опускати; to compare: порівнювати
+Q: How did the writer start climbing? | By accident: a colleague had a spare ticket.
+Q: What did the instructor suggest? | Looking at the next hold instead of the top.
+Q: What happened after three metres? | The writer looked down, forgot to breathe and asked to be lowered.
+Q: What has climbing taught the writer? | To do one small thing at a time.
+Y: Talk about your hobby: how it began and what it gives you. | I took up … I'm keen on … It helps me to …
+Y: What do you do to relax and what do you avoid? | I enjoy … I can't stand … I try to …
+Y: Persuade a friend to try your hobby. | It's worth … You don't need to … Why not try …?
+T: I enjoy ___ (read) before bed. | reading.
+T: She decided ___ (leave) the company. | to leave.
+T: Would you mind ___ (open) the window? | opening.
+T: We can't afford ___ (buy) a house. | to buy.
+T: He is interested in ___ (learn) Japanese. | learning.
+T: Don't forget ___ (send) the email! | to send.
+T: I'll never forget ___ (see) the ocean for the first time. | seeing.
+T: They made us ___ (wait) outside. | wait.
+S: Correct: «I want that you come». | I want you to come.
+S: Correct: «I look forward to see you». | I look forward to seeing you.
+S: Rewrite with worth: «You should read this book». | This book is worth reading.
+S: Explain the difference: «He stopped to talk» and «He stopped talking». | Остановился, чтобы поговорить. Замолчал.
+W: Статья о своём увлечении, 180 слов. | План: 1. Заголовок и вопрос читателю. 2. Как начал (took up, decided to). 3. Что в нём сложно (I can't stand, managed to). 4. Что даёт. 5. Призыв: Why not try …? Возьми 6 глаголов из урока.
+M: Говорить suggest to do. Верно: suggest doing или suggest that we do.
+M: Ставить to после make и let.
+C: to take up = почати займатися; to give up = кинути; to be keen on = захоплюватися; to refuse = відмовлятися; to afford = дозволяти собі; to avoid = уникати; it is worth = варто; excuse = відмовка; by accident = випадково; to persuade = переконувати; to manage = зуміти; to compare = порівнювати
+@en13
+G: Пересказываешь чужие слова, вопросы и просьбы и выбираешь точный глагол вместо said.
+P: Сдвиг времён | После said, told в прошлом время сдвигается: am: was, do: did, have done и did: had done, will: would, can: could, must: had to. Если это верно и сейчас, можно не сдвигать: She said the Earth is round.
+P: Меняются слова | I: he, she. today: that day. tomorrow: the next day. yesterday: the day before. here: there. this: that. ago: before.
+P: Say и tell | Say something: He said (that) … Tell somebody: He told me (that) … Нельзя he said me и he told that. Ещё: tell the truth, a lie, a story.
+P: Вопросы и просьбы | Вопрос: порядок как в утверждении, без do: She asked where I lived. Да или нет: if, whether: He asked if I was ready. Просьба и приказ: ask, tell somebody (not) to do: She told me not to worry.
+P: Глаголы передачи речи | to do: agree, offer, promise, refuse, threaten. somebody to do: advise, invite, remind, warn, encourage. -ing: suggest, admit, deny, recommend. Предлог: apologise for, accuse somebody of, insist on, congratulate somebody on + -ing.
+E: «I'll call you tomorrow.» | He said (that) he would call me the next day. He promised to call me.
+E: «Where do you work?» | She asked me where I worked. Не where did I work.
+E: «It wasn't me who broke it.» | He denied breaking it.
+X: In an interview last week the singer Ida Holm announced that she was leaving her band. She said that they had been discussing it for months and that nobody was to blame. When the journalist asked whether she had argued with the drummer, she denied it and explained that they still had breakfast together every Sunday. She admitted, however, that she had been tired for a long time. Her doctor had advised her to stop touring, and at first she had refused to listen. The journalist wondered what she would do next. Holm replied that she was going to learn to do nothing. She promised to play the last three concerts and apologised to fans for cancelling the summer tour. Finally, she was asked if she would ever return. She smiled and said that it was a question for a different person: the one she would be in two years. | band: гурт; to blame: винен; drummer: барабанщик; to wonder: цікавитися; tour: турне; to cancel: скасовувати
+Q: What did Ida Holm announce? | That she was leaving her band.
+Q: Had she argued with the drummer? | She denied it.
+Q: What had her doctor advised? | To stop touring.
+Q: What did she apologise for? | For cancelling the summer tour.
+Y: Retell a conversation you had this week. | She told me that … I asked if … He suggested …
+Y: Where do you get news and do you trust it? | I tend to … According to … I'm not sure whether …
+Y: Interview a famous person (imagine), then report the answers. | I asked him whether … He admitted that …
+T: «I am tired.» She said … | (that) she was tired.
+T: «We have finished.» They told me … | (that) they had finished.
+T: «Can you swim?» He asked me … | if I could swim.
+T: «Where did you buy it?» She asked me … | where I had bought it.
+T: «Don't touch it!» He told us … | not to touch it.
+T: «Let's go by bus.» Anna suggested … | going by bus.
+T: «I'm sorry I'm late.» He apologised … | for being late.
+T: «You stole my idea!» She accused me … | of stealing her idea.
+S: Correct: «She said me that she was ill». | She told me / said that she was ill.
+S: Correct: «He asked what time was it». | He asked what time it was.
+S: Rewrite with remind: «Don't forget to buy bread», she said to me. | She reminded me to buy bread.
+S: Rewrite with refuse: «I won't pay», said the man. | The man refused to pay.
+W: Пересказ интервью, 180 слов. | План: 1. Кто, где, когда. 2. Главная новость (announced that). 3. Два вопроса журналиста (asked whether, wondered). 4. Ответы разными глаголами: admitted, denied, promised, explained. 5. Последняя фраза. Не больше двух said.
+M: Оставлять вопросительный порядок слов: asked where did I live.
+M: Путать say и tell. Tell требует человека.
+C: to announce = оголошувати; to deny = заперечувати; to admit = визнавати; to accuse of = звинувачувати в; to insist on = наполягати на; to remind = нагадувати; whether = чи; to wonder = цікавитися; to cancel = скасовувати; reliable = надійний; headline = заголовок; source = джерело

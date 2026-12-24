@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Установка журнала в Google</title>
+<style>
+:root{--bg:#fff;--ink:#17141f;--mut:#5d5868;--soft:#f3f1f7;--line:#d9d5e2;--sun:#ffc917;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#15131c;--ink:#f4f1fa;--mut:#aaa4b8;--soft:#221f2c;--line:#3a3547}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:auto;padding:32px 20px 80px;display:grid;gap:20px}h1{font-size:32px;line-height:1.2;margin:0}h2{font-size:21px;margin:0 0 8px}p{margin:0 0 10px}
+ol{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:n}li{counter-increment:n;border:1px solid var(--line);border-radius:12px;padding:18px 20px 18px 62px;position:relative}li::before{content:counter(n);position:absolute;left:18px;top:17px;width:30px;height:30px;border-radius:50%;background:var(--sun);color:#17141f;font-weight:700;display:grid;place-items:center}
+button,.b{font-family:inherit;font-weight:600;font-size:17px;line-height:1.3;display:inline-block;min-height:46px;padding:11px 18px;border-radius:9px;border:1px solid var(--sun);background:var(--sun);color:#17141f;cursor:pointer;text-decoration:none}button.ok{background:var(--soft);border-color:var(--line);color:var(--ink)}
+:focus-visible{outline:3px solid #7330a0;outline-offset:2px}b.k{background:var(--soft);padding:2px 7px;border-radius:5px;font-weight:600}.n{background:var(--soft);border-radius:12px;padding:16px 20px}.n p:last-child,li p:last-child{margin:0}.m{color:var(--mut)}
+.n ol.u{margin-top:12px}.n ol.u li{background:var(--bg)}</style></head><body><main>
+<h1>Журнал на телефоне и компьютере</h1>
+<div class="n"><h2>Журнал уже установлен? Обнови его</h2><p>На компьютере, около 5 минут. Это последний раз, когда нужно вставлять код: дальше в самом журнале будет кнопка «Обновить». Прогресс сохранится, он лежит отдельно, в Таблице.</p>
+<ol class="u"><li><p>Открой <a href="https://script.google.com/home" target="_blank" rel="noopener">script.google.com</a> и нажми на свой проект журнала.</p></li>
+<li><p>Слева выбери файл <b class="k">Код.gs</b>. Нажми кнопку ниже, щёлкни в код, затем <b class="k">Ctrl+A</b>, <b class="k">Ctrl+V</b>, <b class="k">Ctrl+S</b>.</p><p><button data-c="code">Скопировать для Код.gs</button></p></li>
+<li><p>Слева выбери файл <b class="k">index.html</b>. Нажми кнопку ниже, щёлкни в код, затем снова <b class="k">Ctrl+A</b>, <b class="k">Ctrl+V</b>, <b class="k">Ctrl+S</b>.</p><p><button data-c="page">Скопировать для index.html</button></p></li>
+<li><p>Справа вверху: <b class="k">Начать развертывание</b> → <b class="k">Управление развертываниями</b> → карандаш → в поле «Версия» выбери <b class="k">Новая версия</b> → <b class="k">Начать развертывание</b>.</p><p class="m">На английском: Deploy → Manage deployments → карандаш → Version: New version → Deploy.</p></li>
+<li><p>Закрой журнал на телефоне и компьютере и открой снова. Ссылка прежняя. Проверка: в разделе «Отчёт» внизу появилась кнопка «Проверить обновления».</p></li></ol></div>
+<h2>Первая установка</h2>
+<p>Один раз, около 10 минут, на компьютере. Журнал будет работать в твоём Google-аккаунте, бесплатно, и открыть его сможешь только ты.</p>
+<ol>
+<li><h2>Создай проект</h2><p>Войди в свой Google-аккаунт. Откроется редактор с файлом <b class="k">Код.gs</b>.</p><p><a class="b" href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">Открыть редактор Google</a></p></li>
+<li><h2>Вставь первую часть</h2><p><button data-c="code">Скопировать часть 1</button></p><p>В редакторе щёлкни в поле с кодом, нажми <b class="k">Ctrl+A</b>, затем <b class="k">Ctrl+V</b>. Старый текст должен замениться.</p></li>
+<li><h2>Вставь вторую часть</h2><p>Слева возле слова «Файлы» нажми <b class="k">+</b>, выбери <b class="k">HTML</b> и назови файл <b class="k">index</b> (маленькими буквами, без .html).</p><p><button data-c="page">Скопировать часть 2</button></p><p>Снова <b class="k">Ctrl+A</b>, <b class="k">Ctrl+V</b>. Потом <b class="k">Ctrl+S</b>, чтобы сохранить проект.</p></li>
+<li><h2>Запусти страницу</h2><p>Справа вверху: <b class="k">Начать развертывание</b> → <b class="k">Новое развертывание</b>. Нажми на шестерёнку и выбери <b class="k">Веб-приложение</b>.</p><p>Запуск от имени: <b class="k">От моего имени</b>. У кого есть доступ: <b class="k">Только у меня</b>. Нажми <b class="k">Начать развертывание</b>.</p><p class="m">На английском: Deploy → New deployment → Web app. Execute as: Me. Who has access: Only myself. Deploy.</p></li>
+<li><h2>Дай разрешение</h2><p>Нажми <b class="k">Предоставить доступ</b> и выбери свой аккаунт. Google может предупредить, что приложение не проверено. Это твой собственный код, поэтому нажми <b class="k">Дополнительные настройки</b> → <b class="k">Перейти на страницу проекта</b> → <b class="k">Разрешить</b>.</p><p class="m">На английском: Authorize access → Advanced → Go to project → Allow. Если есть галочка возле Таблиц, поставь её.</p><p class="m">Google попросит доступ к Таблицам. Журнал создаёт одну таблицу «Журнал учёбы: данные» и работает только с ней.</p></li>
+<li><h2>Открой журнал</h2><p>Скопируй ссылку веб-приложения, она заканчивается на <b class="k">/exec</b>. Открой её в Chrome и добавь в закладки.</p></li>
+<li><h2>Открой на телефоне</h2><p>Отправь себе ссылку, например письмом в Gmail, и открой её в Chrome под тем же аккаунтом. Меню <b class="k">⋮</b> → <b class="k">Добавить на главный экран</b>. На iPhone: кнопка «Поделиться» → «На экран Домой».</p></li>
+</ol>
+<div class="n"><h2>Уже занимался в файле ucheba.html?</h2><p>Там открой «Отчёт» → «Скачать копию». В новом журнале: «Отчёт» → «Восстановить из файла».</p></div>
+<div class="n"><h2>Если не открывается</h2><p>Журнал сломался после кнопки «Обновить»: добавь в конец ссылки <b class="k">?old=1</b> и открой. Вернётся страница, которую ты вставлял сам, прогресс останется.</p><p>Ошибка доступа на телефоне почти всегда значит, что в Chrome вошло несколько аккаунтов и выбран другой. Открой ссылку в режиме инкогнито и войди только в нужный.</p><p>Пишет, что файл index не найден: проверь имя файла в шаге 3. После исправления: «Начать развертывание» → «Управление развертываниями» → карандаш → версия «Новая» → «Начать развертывание».</p></div>
+</main><script>
+const T = { code: /*CODE*/, page: /*PAGE*/ };
+document.querySelectorAll('[data-c]').forEach(b => b.onclick = async () => {
+  const t = T[b.dataset.c]; let ok = true;
+  try { await navigator.clipboard.writeText(t); } catch { const x = document.createElement('textarea'); x.value = t; document.body.append(x); x.select(); ok = document.execCommand('copy'); x.remove(); }
+  b.classList.toggle('ok', ok); b.textContent = ok ? 'Скопировано, вставляй' : 'Не получилось, нажми ещё раз';
+});
+</script></body></html>
