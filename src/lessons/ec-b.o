@@ -1,0 +1,77 @@
+@ec28
+Interval, nominal, ordinal, ratio | Ratio, interval, nominal, ordinal | Ordinal, ratio, interval, nominal #3
+Discrete, continuous, discrete | Continuous, discrete, continuous | Discrete, discrete, continuous #2
+No, the zero is only agreed | Yes, 20 is twice 10 | Yes, but only in winter #3
+Cross-sectional | Time series | Panel data #6
+A parameter: the population; a statistic: a sample | A parameter: a sample; a statistic: the population | They are the same #1
+Night and home workers are missing; hurried people refuse | 300 people is always too few; questions are too short | The metro is too loud; people lie #5
+40, 24 and 16 | 27, 27 and 26 | 50, 30 and 20 | 40, 30 and 10 #4
+How would you rate the food from 1 to 5? | Isn't the food in the canteen terrible? | You like the food, don't you? #5
+A random start from 1 to 20, then every 20th client | The first 60 clients | Every 60th client #4
+100 random students: there is no bias | 5000 volunteers: a bigger sample is always better | They are equally good #5
+@ec29
+Mean 6, median 6 | Mean 6, median 9 | Mean 7.5, median 6 | Mean 6, median 5 #1
+6 | 5 | 8 | 4 #1
+The mean | The median | Both the same #1
+To return to ordinary units | To make the number bigger | To remove outliers #2
+A histogram | A pie chart | A line chart #5
+s ≈ 3.16 | s ≈ 2.83 | s = 10 | s = 40 #2
+72 | 76.7 | 80 | 70 #1
+Yes, the limit is 50 | No, the limit is 56 | No, the limit is 68 | Yes, the limit is 44 #3
+A long tail on the right | A long tail on the left | It is symmetric #1
++10: mean +10, s the same; ×2: both double | +10: both +10; ×2: both double | +10: both the same; ×2: only the mean doubles #2
+@ec30
+0.7 | 0.3 | 0.09 | 1.3 #1
+About 0.308 | About 0.327 | About 0.019 | 0.25 #2
+0.5 | Less than 0.5, it is time for tails | About 0.016 #4
+0.56 | 1.5 | 0.75 | 0.06 #4
+0.94 | 0.56 | 1.5 | 0.06 #1
+About 0.357 | About 0.391 | 0.625 | About 0.268 #3
+0.4 and 0.625 | 0.625 and 0.4 | 0.25 and 0.4 | 0.4 and 0.4 #3
+0.032 | 0.07 | 0.035 | 0.001 #5
+0.625 | 0.4 | 0.05 | 0.375 #5
+0.75 | 0.6 | 0.12 | 0.2 #5
+@ec31
+0.7 | 1 | 0.5 | 3 #2
+0.61 | 1.1 | 0.4 | 0.78 #2
+0.25 | 0.75 | 0.0625 | 0.125 #3
+1 | 20 | 0.05 | 4 #3
+a) Poisson, b) binomial | a) binomial, b) Poisson | Both are Poisson #5
+About 0.651 | About 0.349 | 1 | 0.1 #3
+About 0.224 | About 0.448 | About 0.149 | 0.667 #4
+About 0.180 | About 0.195 | About 0.135 | 0.75 #4
+About 0.016 | About 0.001 | 0.8 | About 0.25 #3
+100 | 200 | 300 | -9700 #2
+@ec32
+2 | 10 | 0.5 | -2 #3
+170 | 230 | 185 | 198.5 #3
+About 68% | About 95% | About 50% | About 99.7% #2
+0.1587 | 0.8413 | 0.5 | 0.3174 #4
+The value is below the mean | The value is a mistake | The value is negative #3
+About 15.9% | About 84.1% | About 31.7% | About 2.3% #4
+0.0668 | 0.9332 | 0.1587 | 0.4332 #4
+0.7745 | 0.9332 | 0.1587 | 0.6827 #4
+In English: 1.5 against 1.25 | In maths: 80 is more than 75 | Equal: 10 and 15 points above #3
+0.0668 | 0.3821 | 0.9332 | 0.0013 #5
+@ec33
+Strong negative: the higher the price, the lower the sales | Weak negative: price hardly matters | Strong positive: both rise together #1
+8% below the base year | 92% above the base year | 8% above the base year #3
+Not necessarily: big shops have more of both | Yes, r proves it | No, there is no correlation #2
+13 and 14 | 13 and 13 | 10 and 13 | 14 and 13 #5
+25% | 30% | 20% | 50% #4
+About 0.99 | About 0.62 | 1.6 | About 0.79 #1
+84.7; 88.1; 100; 110.2 | 82; 86; 100; 112 | 100; 104; 118; 130 | 118; 114; 100; 88 #3
+There is one, but it is not linear | There is no relationship at all | r was calculated wrongly #1
+About -13.4% a year | 0% a year | -25% a year | -12.5% a year #5
+About 133.3 | 131.7 | 135 | 266.7 #4
+@ec34
+5x + 10y = 100, slope -0.5 | 10x + 5y = 100, slope -2 | 5x + 10y = 100, slope -2 | x + y = 100, slope -1 #2
+More of x: 5 against 4 | More of y: 20 is cheaper | More of y: 4 against 5 | Nothing, all is optimal #4
+Nothing | It shifts outwards | It shifts inwards | It becomes steeper #2
+One bundle would have two different utilities | Prices would be negative | The consumer would have no income #3
+You are ready to give up 3 y for one x | You are ready to give up 3 x for one y | x costs 3 times more than y #3
+x = 30, y = 15 | x = 15, y = 30 | x = 60, y = 0 | x = 20, y = 20 #4
+x = 3, y = 3 | x = 4, y = 1 | x = 5, y = 0 | x = 2, y = 4 #4
+x = 10, y = 12 | x = 20, y = 8 | x = 30, y = 4 | x = 12, y = 10 #4
+x = 20, y = 10 | x = 10, y = 20 | x = 12, y = 12 | x = 60, y = 0 #5
+Cash: you can buy food and other things | The voucher: it protects you from waste | They are always the same #5

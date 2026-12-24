@@ -31,6 +31,25 @@ for i,x in L.items():
     lang=i[:2]
     if not(x['goal'] and len(x['points'])>=3 and len(x['examples'])>=2 and len(x['tasks'])>=8 and len(x['mistakes'])>=2 and len(x['cards'])>=8 and x.get('write')): bad.append(f'{i} неполный: '+str({k:len(v) for k,v in x.items() if isinstance(v,(list,str))}))
     if lang not in('ec',) and not(x.get('text') and x.get('quest') and x.get('speak')): bad.append(f'{i} нет текста или вопросов')
+# Варианты ответа: lessons/*.o, по строке на задание, затем на вопрос к тексту. Первый вариант верный, #n пункт правила, «-» самопроверка.
+O={};cur=None
+for f in sorted(glob.glob('lessons/*.o')):
+    for l in open(f,encoding='utf8').read().split('\n'):
+        if not l.strip(): continue
+        if l[0]=='@': cur=O.setdefault(l[1:].strip(),[])
+        else: cur.append(l)
+for i,x in L.items():
+    it=[(0,t) for t in x['tasks']]+[(1,t) for t in x.get('quest',[])]; a=O.get(i,[])
+    if len(a)!=len(it): bad.append(f'{i} вариантов {len(a)}, заданий {len(it)}'); continue
+    for l,(qu,t) in zip(a,it):
+        if l=='-': continue
+        m=re.match(r'^(.*?)(?: #((?:[a-z]+\d+\.)?\d+))?$',l); o=[z.strip() for z in m[1].split(' | ')]
+        if len(o)<2 or len(set(o))<len(o) or '' in o: bad.append(f'{i} варианты: {l}')
+        t['o']=o
+        if qu: continue
+        k,_,n=(m[2] or '').rpartition('.')
+        if not n or not 1<=int(n)<=len(L[k or i]['points']): bad.append(f'{i} пункт: {l}'); continue
+        t['p']=f'{k}.{n}' if k and k!=i else int(n)
 print(len(L),'уроков',{k:sum(i.startswith(k) for i in L) for k in('ec','en','pl','jp')}); print('\n'.join(bad) or 'ошибок нет')
 json.dump(dict(app='pl-jp-tracker-v1',data={},lessons=L),open('uroki.json','w',encoding='utf8'),ensure_ascii=False)
 # Тот же набор для встраивания в страницу: по уроку на строку.
