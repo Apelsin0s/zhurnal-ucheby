@@ -19,7 +19,7 @@ p{margin:0}.mut{color:var(--mut)}.sm{font-size:14px}
 .w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
 .top{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between;padding-block:14px}
 #save{font-size:14px;color:var(--mut)}#save.bad{color:var(--pl);font-weight:600}
-.hero{display:grid;grid-template-columns:repeat(4,1fr);color:#fff}
+.hero{display:grid;grid-template-columns:repeat(var(--n,4),1fr);color:#fff}
 .hf{position:relative;overflow:hidden;padding:22px clamp(14px,2vw,28px) 20px;min-height:clamp(180px,20vw,270px);display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
 .hf.ec{background:var(--ecf)}.hf.en{background:var(--enf)}.hf.pl{background:var(--plf)}.hf.jp{background:var(--jpf)}
 .hf>i{position:absolute;right:0;top:50%;transform:translateY(-52%);font:400 clamp(130px,16vw,230px)/1 "Dela Gothic One",sans-serif;color:#ffffff1f;pointer-events:none;user-select:none}
@@ -77,7 +77,7 @@ form{display:grid;gap:14px}.g3{display:grid;grid-template-columns:repeat(auto-fi
 .ex{display:grid;grid-template-columns:1.4fr 1fr;gap:12px 28px;padding:18px 0;border-top:1px solid var(--line)}.sprk{display:flex;align-items:flex-end;gap:2px;height:44px;margin-top:8px}.sprk i{flex:0 1 14px;background:var(--ec);border-radius:3px 3px 0 0;min-height:2px}
 .sj{padding:24px 0 8px}.sj h3{font-size:18px}.nt{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}.un button.lk{min-height:32px;padding:4px 8px 4px 0;font-size:14px}
 [hidden]{display:none!important}
-@media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.hf .big{font-size:clamp(20px,4.6vw,34px)}.hf{min-height:150px}}
+@media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.hf:last-child:nth-child(odd){grid-column:1/-1}.hf .big{font-size:clamp(20px,4.6vw,34px)}.hf{min-height:150px}}
 @media(max-width:600px){.ex{grid-template-columns:1fr}.steps{grid-template-columns:repeat(5,1fr)}.hf{padding-block:14px}.lang{padding:16px;margin-inline:-6px}.hf p{font-size:14px}.card{padding:20px}.un{grid-template-columns:28px 1fr}.un time{grid-column:2}.bars,.bx{gap:3px}.bx{font-size:13px}.bx span:nth-child(even){visibility:hidden}}
 @media(max-width:600px){.hf{min-height:0;padding:10px 14px 8px;gap:8px}.hf p{display:none}.hf>i{font-size:88px}.hf .big{font-size:18px}.stp{order:3}}
 @media(hover:none){.kb{display:none}}

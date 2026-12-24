@@ -19,7 +19,7 @@ p{margin:0}.mut{color:var(--mut)}.sm{font-size:14px}
 .w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
 .top{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between;padding-block:14px}
 #save{font-size:14px;color:var(--mut)}#save.bad{color:var(--pl);font-weight:600}
-.hero{display:grid;grid-template-columns:repeat(4,1fr);color:#fff}
+.hero{display:grid;grid-template-columns:repeat(var(--n,4),1fr);color:#fff}
 .hf{position:relative;overflow:hidden;padding:22px clamp(14px,2vw,28px) 20px;min-height:clamp(180px,20vw,270px);display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
 .hf.ec{background:var(--ecf)}.hf.en{background:var(--enf)}.hf.pl{background:var(--plf)}.hf.jp{background:var(--jpf)}
 .hf>i{position:absolute;right:0;top:50%;transform:translateY(-52%);font:400 clamp(130px,16vw,230px)/1 "Dela Gothic One",sans-serif;color:#ffffff1f;pointer-events:none;user-select:none}
@@ -77,7 +77,7 @@ form{display:grid;gap:14px}.g3{display:grid;grid-template-columns:repeat(auto-fi
 .ex{display:grid;grid-template-columns:1.4fr 1fr;gap:12px 28px;padding:18px 0;border-top:1px solid var(--line)}.sprk{display:flex;align-items:flex-end;gap:2px;height:44px;margin-top:8px}.sprk i{flex:0 1 14px;background:var(--ec);border-radius:3px 3px 0 0;min-height:2px}
 .sj{padding:24px 0 8px}.sj h3{font-size:18px}.nt{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}.un button.lk{min-height:32px;padding:4px 8px 4px 0;font-size:14px}
 [hidden]{display:none!important}
-@media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.hf .big{font-size:clamp(20px,4.6vw,34px)}.hf{min-height:150px}}
+@media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.hf:last-child:nth-child(odd){grid-column:1/-1}.hf .big{font-size:clamp(20px,4.6vw,34px)}.hf{min-height:150px}}
 @media(max-width:600px){.ex{grid-template-columns:1fr}.steps{grid-template-columns:repeat(5,1fr)}.hf{padding-block:14px}.lang{padding:16px;margin-inline:-6px}.hf p{font-size:14px}.card{padding:20px}.un{grid-template-columns:28px 1fr}.un time{grid-column:2}.bars,.bx{gap:3px}.bx{font-size:13px}.bx span:nth-child(even){visibility:hidden}}
 @media(max-width:600px){.hf{min-height:0;padding:10px 14px 8px;gap:8px}.hf p{display:none}.hf>i{font-size:88px}.hf .big{font-size:18px}.stp{order:3}}
 @media(hover:none){.kb{display:none}}
@@ -895,9 +895,12 @@ window.GAS = true;
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TL = ['ec', 'en', 'pl', 'jp'], LN = { ec: 'Економіка', en: 'Англійська', pl: 'Польська', jp: 'Японська' };
+const ALL = ['ec', 'en', 'pl', 'jp'], LN = { ec: 'Економіка', en: 'Англійська', pl: 'Польська', jp: 'Японська' };
 /* Хвилини на день: перший рік з ухилом на економіку, англійську й польську. Змінюється на сторінці в розділі «План». */
 const BASE = { ec: 120, en: 90, pl: 90, jp: 15 }, SPLIT = { 15: { l: 10, h: 0, c: 5 }, 30: { l: 20, h: 0, c: 10 }, 60: { l: 35, h: 15, c: 10 }, 90: { l: 50, h: 25, c: 15 }, 120: { l: 60, h: 45, c: 15 } };
+/* TL: предмети, які видно зараз. Приховані лишаються в даних разом із прогресом; у settings.hide лежить дата приховування або false. */
+const HIDE = { ec: '2026-12-25', jp: '2026-12-25' }, offAt = l => S.settings?.hide?.[l] ?? HIDE[l] ?? false;
+let TL = ALL;
 const H = 36e5, D = 24 * H;
 
 /* ---------- дати (завжди місцевий час) ---------- */
@@ -908,7 +911,7 @@ const add = (k, n) => { const d = pd(k); d.setDate(d.getDate() + n); return key(
 const diff = (a, b) => Math.round((pd(b) - pd(a)) / D);
 const today = () => key(new Date());
 const monday = k => add(k, -((pd(k).getDay() + 6) % 7));
-const fmt = (k, o = { day: 'numeric', month: 'long' }) => pd(k).toLocaleDateString('uk-UA', o).replace(/\s*р\.$/, '');
+const fmt = (k, o = { day: 'numeric', month: 'long' }) => pd(k).toLocaleDateString('uk-UA', o).replace(/\s*р\.$/, '').replace(/\u02bc/g, '’');
 const plural = (n, a, b, c) => { const x = n % 100, y = n % 10; return x > 10 && x < 20 ? c : y === 1 ? a : y > 1 && y < 5 ? b : c; };
 const num = (n, a, b, c) => `${n} ${plural(n, a, b, c)}`;
 const hm = m => m < 60 ? `${m} хв` : `${Math.floor(m / 60)} год${m % 60 ? ` ${m % 60} хв` : ''}`;
@@ -988,7 +991,7 @@ const startOf = l => S.settings?.s?.[l] || start();
 let UM = {};
 /* В економіці 6 навчальних днів на тиждень, неділя віддана повторенню. */
 const span = (l, n) => l === 'ec' ? Math.floor(n / 6) * 7 + n % 6 : n;
-for (const l of TL) {
+for (const l of ALL) {
   let n = 0;
   COURSE[l].levels.forEach((lv, li) => {
     lv.base = []; lv.terms = []; let sj = null;
@@ -1000,9 +1003,10 @@ for (const l of TL) {
   });
 }
 function build() {
+  TL = ALL.filter(l => !offAt(l)); if (!TL.length) TL = ['en'];
   const ed = S.edits?.u || {}, cu = Object.entries(S.custom?.u || {}).filter(x => x[1]).map(([id, c]) => ({ id, ...c })).sort((a, b) => a.a - b.a); UM = {};
   const by = {}; cu.forEach(c => (by[c.after] ||= []).push(c));
-  for (const l of TL) {
+  for (const l of ALL) {
     const C = COURSE[l]; C.units = []; let sd = 0;
     C.levels.forEach((lv, li) => {
       lv.from = C.units.length; lv.start = span(l, sd);
@@ -1059,7 +1063,7 @@ const STEP = [['вчу зараз', c => c.st == null || c.q > 0], ['до тиж
 const recall = () => { let n = 0, ok = 0; for (let i = 0; i < 30; i++) { const k = add(today(), -i), x = S['r-' + k.slice(0, 7)]?.d?.[k.slice(8)]; if (x) { n += x.n || 0; ok += x.ok || 0; } } return { n, p: n ? Math.round(100 * ok / n) : 0 }; };
 
 const cards = () => items("c-", "c");
-const inLang = l => c => l === 'all' || c.l === l;
+const inLang = l => c => l === 'all' ? TL.includes(c.l) : c.l === l;
 const learning = l => cards().filter(c => c.q > 0 && c.st != null && c.d > Date.now() && c.d <= Date.now() + M10 && inLang(l)(c)).sort((a, b) => a.d - b.d);
 /* Спершу те, що настало. Якщо лишилося 4 і більше недовчених, ідемо по колу: між показами слова будуть інші слова. */
 const dueCards = l => { const a = cards().filter(c => c.d <= Date.now() && inLang(l)(c)).sort((a, b) => a.d - b.d); if (a.length) return a; const w = learning(l); return w.length > 3 ? w : a; };
@@ -1161,7 +1165,7 @@ const dis = () => ready ? '' : ' disabled';
 const langSel = (id, name = 'Мова') => `<label class="f">${name}<select id="${id}" data-draft>${TL.map(l => `<option value="${l}"${V.draft[id] === l ? ' selected' : ''}>${LN[l]}</option>`).join('')}</select></label>`;
 
 function hero() {
-  $('hero').innerHTML = TL.map(l => {
+  $('hero').style.setProperty('--n', TL.length); $('hero').innerHTML = TL.map(l => {
     const c = cur(l), C = COURSE[l], dm = doneMap(), n = C.units.filter(u => dm[u.id]).length;
     return `<div class="hf ${l}"><i aria-hidden="true">${{ ec: '%', en: '&amp;', pl: 'Ł', jp: 'あ' }[l]}</i><div class="big">${LN[l]}</div>
     <p>${c ? `${l === 'ec' || C.levels[c.lv].name ? '' : 'Рівень '}${label(C.levels[c.lv])}<br>Пройдено ${n} з ${num(C.units.length, 'теми', 'тем', 'тем')}` : 'Увесь курс пройдено'}</p>
@@ -1196,7 +1200,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 9;
+const BUILD = 10;
 const PACK = 2;
 const HOME = 'https:\/\/raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1422,7 +1426,7 @@ const ORDER = ['ec.l', 'ec.c', 'en.l', 'en.c', 'pl.l', 'pl.c', 'fit', 'ec.h', 'e
 function queue() {
   const k = today(), all = ORDER.map(id => {
     if (id === 'fit') return fitDay(k) ? { id, m: FIT[fitDay(k)][1], n: 'Тренування: ' + low(FIT[fitDay(k)][0]), done: !!fitLog(k).ok } : null;
-    const [l, f] = id.split('.'), u = unitFor(l, k), m = pt(l)[f]; if (!u || !m) return null; const t = tasks(u, k);
+    const [l, f] = id.split('.'), u = TL.includes(l) && unitFor(l, k), m = pt(l)[f]; if (!u || !m) return null; const t = tasks(u, k);
     return { id, l, f, u, m, n: `${LN[l]}: ${f === 'l' ? low(t[0]) : f === 'h' ? 'домашнє завдання' : 'картки'}`, txt: f === 'l' ? t[1] : f === 'h' ? t[2] : '', done: !!day(k)[l]?.[f] };
   }).filter(Boolean);
   const sk = V.skip.filter(x => x.startsWith(k)).map(x => x.slice(11)), left = all.filter(x => !x.done);
@@ -1451,12 +1455,12 @@ function openFocus(id) { const x = queue().all.find(i => i.id === id); if (!x) r
 
 function soon() {
   const t = today(), uni = S.settings?.uni, ex = S.settings?.exam, ev = items('events', 'e').filter(e => !e.ok && e.dt >= t && diff(t, e.dt) <= 45).sort((a, b) => a.dt < b.dt ? -1 : 1).slice(0, 4), left = n => n ? `через ${num(n, 'день', 'дні', 'днів')}` : 'сьогодні';
-  const p = [ex && ex >= t ? `<b>Іспит з англійської B2</b> ${left(diff(t, ex))}` : ex && GOAL('en') > 60 ? 'Дата іспиту B2 минула. У розділі «План» постав англійській 60 хвилин, а японській 30.' : '', uni && uni >= t ? `<b>Навчання в університеті</b> ${left(diff(t, uni))}` : '', ...ev.map(e => `<b>${esc(e.n)}</b> ${left(diff(t, e.dt))}, ${fmt(e.dt)}`)].filter(Boolean), old = local && start() && diff(S.settings.bk || start(), t) >= 7;
+  const p = [ex && ex >= t ? `<b>Іспит з англійської B2</b> ${left(diff(t, ex))}` : ex && GOAL('en') > 60 ? 'Дата іспиту B2 минула. У розділі «План» постав англійській 60 хвилин' + (TL.includes('jp') ? ', а японській 30.' : '.') : '', uni && uni >= t ? `<b>Навчання в університеті</b> ${left(diff(t, uni))}` : '', ...ev.map(e => `<b>${esc(e.n)}</b> ${left(diff(t, e.dt))}, ${fmt(e.dt)}`)].filter(Boolean), old = local && start() && diff(S.settings.bk || start(), t) >= 7;
   return freshBox() + (p.length ? `<div class="note">${p.map(x => `<p>${x}</p>`).join('')}</div>` : '') + (old ? '<div class="note row sp"><p>Минув тиждень без резервної копії. Завантаж файл і поклади його на Google Диск.</p><button id="bk7" data-a="backup">Завантажити копію</button></div>' : '');
 }
 function vToday() {
   const t = today(), k = V.date || t, st = start();
-  const total = TL.reduce((s, l) => s + mins(k, l), 0);
+  const total = ALL.reduce((s, l) => s + mins(k, l), 0), off = ALL.filter(l => !TL.includes(l));
   return `${!st ? `<div class="note row sp"><div><b>Коли починаємо?</b><p class="mut sm">Від цієї дати рахуються графік і звіт. Її можна змінити в розділі «План».</p></div><div class="row"><input type="date" id="st" data-draft value="${val('st') || t}" style="width:auto" aria-label="Дата старту"><button class="go" id="bstart" data-a="start"${dis()}>Почати курс</button></div></div>` : ''}
   <div class="row sp"><div><h2>${k === t ? 'Сьогодні, ' : ''}${fmt(k, { weekday: 'long', day: 'numeric', month: 'long' })}</h2><p class="mut">Позначено ${hm(total)} з ${hm(DAY())}</p></div>
   <div class="row"><button id="dprev" data-a="day" data-v="${add(k, -1)}">Раніше</button>${k !== t ? `<button id="dnow" data-a="day" data-v="${t}">Сьогодні</button>` : ''}<button id="dnext" data-a="day" data-v="${add(k, 1)}">Пізніше</button></div></div>
@@ -1471,7 +1475,7 @@ function vToday() {
     <div class="row sp"><label class="row sm">Хвилин фактично <input type="number" min="0" max="600" inputmode="numeric" id="m-${l}" data-min="${l}" value="${mins(k, l)}" style="width:86px"${fut}></label>
     ${isDone ? `<span class="sm">Тему пройдено.${nx ? ` Далі: ${esc(nx.g)}` : ''}</span>` : k <= t && nx === u ? `<button id="dn-${l}" data-a="unit" data-u="${u.id}"${dis()}>Тему пройдено</button>` : ''}</div>
     <p class="sm mut">На тему відведено ${num(u.days, 'день', 'дні', 'днів')}, заняття ${Math.min(logged(u, k) + 1, 999)}.</p></div>`;
-  }).join('')}</div>`;
+  }).join('')}</div>${off.length ? `<p class="sm mut">Приховано: ${off.map(l => LN[l]).join(', ')}. <a href="#plan" style="color:inherit">Змінити в розділі «План»</a></p>` : ''}`;
 }
 
 function reviewCard(l) {
@@ -1489,7 +1493,7 @@ const WHY = () => `<details id="lv-why" data-lv="why"${V.open.why ? ' open' : ''
   <p>Тому нове слово ти згадуєш 2 рази в день знайомства, потім наступного дня, а далі термін для кожного слова рахує відкрита модель пам’яті FSRS-6. Вона показує картку, коли шанс згадати падає приблизно до 90%. Порівняння моделей на даних 10 тисяч користувачів Anki: ${A('https:\/\/github.com/open-spaced-repetition/srs-benchmark', 'srs-benchmark')}. Налаштування тут середні, а не підібрані під тебе.</p></div></details>`;
 const autoSet = l => { const seen = new Set(cards().filter(c => c.l === l).map(c => c.f)), cu = cur('ec'), ok = SETS.map((x, i) => ({ ...x, i })).filter(x => x.l === l && x.c.some(z => !seen.has(z[0]))); return ok.find(x => l !== 'ec' || x.n === cu?.sj) || ok[0]; };
 function vReview() {
-  const all = cards(), q = dueCards(V.lang), c = q[0], cnt = STEP.map((_, i) => all.filter(x => stepOf(x) === i && inLang(V.lang)(x)).length), rc = recall();
+  const all = cards().filter(inLang('all')), q = dueCards(V.lang), c = q[0], cnt = STEP.map((_, i) => all.filter(x => stepOf(x) === i && inLang(V.lang)(x)).length), rc = recall();
   const nxt = all.filter(x => x.d > Date.now() && (V.lang === 'all' || x.l === V.lang)).sort((a, b) => a.d - b.d)[0];
   const sl = V.draft.cl || TL[0], seen = new Set(all.filter(z => z.l === sl).map(z => z.f)), left = x => x.c.filter(z => !seen.has(z[0])).length, cu = cur('ec');
   const auto = SETS.findIndex(x => x.l === sl && (sl !== 'ec' || x.n === cu?.sj)), si = V.set[sl] ?? (auto < 0 ? SETS.findIndex(x => x.l === sl) : auto);
@@ -1517,7 +1521,8 @@ function unitForm(u, after) {
 function vPlan() {
   const l = V.planL, C = COURSE[l], c = cur(l), st = startOf(l) || today(), dm = doneMap(), sk = S.skills?.s || {}, hid = Object.values(UM).filter(u => u.lang === l && u.x), tests = items('tests', 't'), end = add(st, C.days);
   const four = l === 'ec' ? add(st, C.levels[3].end) : null;
-  return `<div class="row sp"><div><h2>${LN[l]}: ${l === 'ec' ? 'програма Vistula' : `план до ${C.levels.at(-1).id}`}</h2><p class="mut">${l === 'ec' ? `Перші два роки, семестри 1-4, закінчаться ${fmt(four, { day: 'numeric', month: 'long', year: 'numeric' })}.` : `${GOAL(l)} хвилин на день разом із домашнім завданням. ${GOAL(l) < 45 ? 'Це спокійний темп: терміни з’являться, коли поставиш 60 хвилин і більше.' : `Фініш: ${fmt(end, { month: 'long', year: 'numeric' })}.`}`}</p></div>
+  return `<div class="note" id="subj"><h3>Що я вчу зараз</h3><div class="row" style="gap:4px 24px;margin:8px 0">${ALL.map(x => { const on = TL.includes(x); return `<label class="ck"><input type="checkbox" id="sb-${x}" data-a="subj" data-v="${x}"${on ? ' checked' : ''}${on && TL.length < 2 ? ' disabled' : dis()}><span>${LN[x]}</span></label>`; }).join('')}</div><p class="sm mut">Зніми позначку, і предмет зникне з плану дня, карток і звіту. Прогрес збережеться, повернути предмет можна будь-коли. Зараз на день: ${hm(DAY())}${DAY() > 60 ? ', час кожного предмета можна зменшити нижче' : ''}.</p></div>
+  <div class="row sp"><div><h2>${LN[l]}: ${l === 'ec' ? 'програма Vistula' : `план до ${C.levels.at(-1).id}`}</h2><p class="mut">${l === 'ec' ? `Перші два роки, семестри 1-4, закінчаться ${fmt(four, { day: 'numeric', month: 'long', year: 'numeric' })}.` : `${GOAL(l)} хвилин на день разом із домашнім завданням. ${GOAL(l) < 45 ? 'Це спокійний темп: терміни з’являться, коли поставиш 60 хвилин і більше.' : `Фініш: ${fmt(end, { month: 'long', year: 'numeric' })}.`}`}</p></div>
   <div class="row"><label class="f">Хвилин на день<select id="gm"${dis()}>${(l === 'ec' ? [60, 120] : [15, 30, 60, 90]).map(m => `<option${m === GOAL(l) ? ' selected' : ''}>${m}</option>`).join('')}</select></label><label class="f">Дата старту<input type="date" id="pst" value="${st}"${dis()}></label>${l === 'ec' ? `<label class="f">Початок навчання<input type="date" id="uni" value="${esc(S.settings?.uni || '')}"${dis()}></label>` : ''}${l === 'en' ? `<label class="f">Дата іспиту B2<input type="date" id="exam" value="${esc(S.settings?.exam || '')}"${dis()}></label>` : ''}</div></div>
   <div class="row">${TL.map(x => `<button id="pl-${x}" data-a="plang" data-v="${x}" aria-pressed="${l === x}">${LN[x]}</button>`).join('')}</div>
   ${l === 'ec' ? `<details id="lv-info" data-lv="info"${V.open.info ? ' open' : ''}><summary><b>Про спеціальність і програму</b></summary><div class="note" style="display:grid;gap:8px;margin-bottom:16px"><p>Бакалаврат триває 3 роки, 6 семестрів. На study.gov.pl вказано 180 ECTS, а в програмі Vistula на 2024/2025 рік 184. У надісланому списку предметів 150 ECTS: решту, ймовірно, дають спеціалізація і практика.</p><p>Спеціалізації: зелена економіка; транспорт і логістика; електронна комерція; бізнес-стратегії та економічна політика; міжнародний бізнес.</p><p>У довіднику 2022 року вказано 750 годин практики. Для диплома потрібні бакалаврська робота й усний іспит за роботою і всією програмою. Точні вимоги на твій рік уточни в приймальній комісії.</p><p>Теми всередині предметів складено за типовими підручниками, а не за внутрішніми силабусами Vistula. Коли отримаєш силабус, виправ теми просто тут.</p><p class="sm">Джерела: <a href="https:\/\/vistula.edu.pl/en/major/economics" style="color:inherit">Vistula, Economics</a>, <a href="https:\/\/study.gov.pl/vistula-university" style="color:inherit">study.gov.pl</a>, <a href="https:\/\/openstax.org/subjects/business" style="color:inherit">підручники OpenStax, безкоштовно</a>.</p></div></details>` : ''}
@@ -1534,19 +1539,19 @@ function vPlan() {
     <div><b>Що я вмію: ${low(label(v))}</b>${v.skills.map((x, i) => `<label class="ck"><input type="checkbox" id="s-${id}-${i}" data-a="skill" data-v="${id}-${i}"${sk[id + '-' + i] ? ' checked' : ''}${dis()}><span>${x}</span></label>`).join('')}</div></div>` : ''}</details>`;
   }).join('')}</div>
   ${hid.length ? `<details id="lv-hid" data-lv="hid"${V.open.hid ? ' open' : ''}><summary><b>Прибрані теми: ${hid.length}</b></summary>${hid.map(u => `<div class="li"><span>${esc(u.g)}</span><button class="lk" id="ur-${u.id}" data-a="ushow" data-v="${u.id}">Повернути</button></div>`).join('')}</details>` : ''}
-  ${{ en: `<div class="note" style="display:grid;gap:8px"><p><b>Іспит.</b> План розраховано на LanguageCert International ESOL B2 Communicator. Письмова частина 2 години 40 хвилин: аудіювання 4 завдання, читання 4 завдання, письмо 2 завдання. Щоб скласти, потрібно 75 балів зі 150. Усна частина близько 13 хвилин, потрібно 25 з 50.</p><p>Vistula приймає цей сертифікат, а також Cambridge B2 First, IELTS від 5.5 і TOEFL iBT від 72. Перед записом на іспит уточни в приймальної комісії список сертифікатів і чи потрібна усна частина.</p><p>Підготовка триває 170 днів по 90 хвилин. Після іспиту постав тут 60 хвилин і переходь до C1.</p><p class="sm">Джерела: <a style="color:inherit" href="https:\/\/www.languagecert.org/en/language-exams/english/languagecert-international-esol/b2-communicator-2281">LanguageCert</a>, <a style="color:inherit" href="https:\/\/vistula.edu.pl/en/student/foreign-languages-centre">Vistula, мовний центр</a>, <a style="color:inherit" href="https:\/\/apply.vistula.edu.pl/en_GB/news/new/131-important-update-accepted-english-language-certificates-admission">Vistula, прийом</a>.</p></div>`, pl: '<div class="note"><b>Перший рік</b> польська йде по 90 хвилин на день, тому B2 вийде приблизно за 11 місяців, а C1 приблизно за 17. Після C1 залиш їй 30 хвилин, а час віддай японській.</div>', jp: '<div class="note"><b>До іспиту з англійської</b> японська йде по 15 хвилин на день: кана і перші слова. Після іспиту постав тут 30 хвилин, а коли польська дійде до C1, 90 хвилин. Тоді B2 вийде майже через 5 років від старту, а C1 приблизно через 8.</div>' }[l] || ''}
+  ${{ en: `<div class="note" style="display:grid;gap:8px"><p><b>Іспит.</b> План розраховано на LanguageCert International ESOL B2 Communicator. Письмова частина 2 години 40 хвилин: аудіювання 4 завдання, читання 4 завдання, письмо 2 завдання. Щоб скласти, потрібно 75 балів зі 150. Усна частина близько 13 хвилин, потрібно 25 з 50.</p><p>Vistula приймає цей сертифікат, а також Cambridge B2 First, IELTS від 5.5 і TOEFL iBT від 72. Перед записом на іспит уточни в приймальної комісії список сертифікатів і чи потрібна усна частина.</p><p>Підготовка триває 170 днів по 90 хвилин. Після іспиту постав тут 60 хвилин і переходь до C1.</p><p class="sm">Джерела: <a style="color:inherit" href="https:\/\/www.languagecert.org/en/language-exams/english/languagecert-international-esol/b2-communicator-2281">LanguageCert</a>, <a style="color:inherit" href="https:\/\/vistula.edu.pl/en/student/foreign-languages-centre">Vistula, мовний центр</a>, <a style="color:inherit" href="https:\/\/apply.vistula.edu.pl/en_GB/news/new/131-important-update-accepted-english-language-certificates-admission">Vistula, прийом</a>.</p></div>`, pl: '<div class="note"><b>Перший рік</b> польська йде по 90 хвилин на день, тому B2 вийде приблизно за 11 місяців, а C1 приблизно за 17. Після C1 залиш їй 30 хвилин' + (TL.includes('jp') ? ', а час віддай японській' : '') + '.</div>', jp: '<div class="note"><b>До іспиту з англійської</b> японська йде по 15 хвилин на день: кана і перші слова. Після іспиту постав тут 30 хвилин, а коли польська дійде до C1, 90 хвилин. Тоді B2 вийде майже через 5 років від старту, а C1 приблизно через 8.</div>' }[l] || ''}
   ${l === 'ec' ? '<div class="note"><b>Не увійшло в план:</b> Introduction Module, Foreign Language I і II (їх замінює розділ англійської), Physical Education і три предмети на вибір. Коли обереш предмети і спеціалізацію, додай їх кнопкою «Додати тему нижче».</div>' : ''}`;
 }
 
-const all4 = o => TL.reduce((n, l) => n + (o[l] || 0), 0);
+const all4 = o => ALL.reduce((n, l) => n + (o[l] || 0), 0);
 const AIM = { ec: [['4', 'семестри 1-4'], ['6', 'увесь бакалаврат']], en: [['B2', 'підготовка до B2'], ['C1', 'C1']], pl: [['B2', 'B2'], ['C1', 'C1']], jp: [['B2', 'B2'], ['C1', 'C1']] };
 function stats() {
   const t = today(), st = start(), days = {}; let first = st || t;
-  Object.keys(S).filter(d => d.startsWith('m-')).forEach(d => Object.keys(S[d].d || {}).forEach(x => { const k = d.slice(2) + '-' + x; days[k] = Object.fromEntries(TL.map(l => [l, mins(k, l)])); if (all4(days[k]) && k < first) first = k; }));
-  const g = k => days[k] || Object.fromEntries(TL.map(l => [l, 0])), sum = (a, n, l) => { let s = 0; for (let i = 0; i < n; i++) s += g(add(a, i))[l]; return s; };
+  Object.keys(S).filter(d => d.startsWith('m-')).forEach(d => Object.keys(S[d].d || {}).forEach(x => { const k = d.slice(2) + '-' + x; days[k] = Object.fromEntries(ALL.map(l => [l, mins(k, l)])); if (all4(days[k]) && k < first) first = k; }));
+  const g = k => days[k] || Object.fromEntries(ALL.map(l => [l, 0])), sum = (a, n, l) => { let s = 0; for (let i = 0; i < n; i++) s += g(add(a, i))[l]; return s; };
   let streak = 0, k = all4(g(t)) ? t : add(t, -1); while (all4(g(k))) { streak++; k = add(k, -1); }
   const tot = l => Object.values(days).reduce((s, x) => s + x[l], 0);
-  return { g, sum, streak, tot, first, days, t };
+  return { g, sum, streak, tot, first, days, t, sl: ALL.filter(l => TL.includes(l) || tot(l)) };
 }
 function forecast(l, x) {
   const age = Math.min(28, diff(x.first, x.t) + 1), m = x.sum(add(x.t, 1 - age), age, l) / age; if (age < 7 || m < 5) return null;
@@ -1556,17 +1561,17 @@ function forecast(l, x) {
 const plan = l => { const st = startOf(l); return st ? Math.max(0, Math.min(COURSE[l].days, diff(st, today()))) : 0; };
 function weekData(m) { const e = S['w-' + m.slice(0, 4)]?.w?.[m] || {}; return e; }
 function vReport() {
-  const x = stats(), all = cards(), mon = monday(x.t), wk = Array.from({ length: 12 }, (_, i) => add(mon, (i - 11) * 7)).map(m => ({ m, ...Object.fromEntries(TL.map(l => [l, x.sum(m, 7, l)])) }));
-  const aim = DAY() * 7, tot = TL.reduce((n, l) => n + x.tot(l), 0), names = o => TL.map(l => `${low(LN[l]).toLowerCase()} ${hrs(o[l])} год`).join(', '), max = Math.max(aim * 1.12, ...wk.map(all4)), h0 = add(mon, -25 * 7), wm = V.week || mon, w = weekData(wm);
+  const x = stats(), all = cards(), mon = monday(x.t), wk = Array.from({ length: 12 }, (_, i) => add(mon, (i - 11) * 7)).map(m => ({ m, ...Object.fromEntries(ALL.map(l => [l, x.sum(m, 7, l)])) }));
+  const aim = DAY() * 7, tot = ALL.reduce((n, l) => n + x.tot(l), 0), names = o => x.sl.map(l => `${low(LN[l]).toLowerCase()} ${hrs(o[l])} год`).join(', '), max = Math.max(aim * 1.12, ...wk.map(all4)), h0 = add(mon, -25 * 7), wm = V.week || mon, w = weekData(wm);
   return `<div class="row sp"><h2>${tot ? `Ти позаймався ${hrs(tot)} год` : 'Звіт заповниться після першого заняття'}</h2><button id="copy" data-a="copy">Скопіювати звіт тижня</button></div>
-  <div class="kpi"><div><b>${x.streak}</b><span>${plural(x.streak, 'день', 'дні', 'днів')} поспіль</span></div>${TL.map(l => `<div><b>${hrs(x.tot(l))} год</b><span><span class="key" style="background:var(--${l})"></span>${LN[l]}</span></div>`).join('')}<div><b>${all.filter(c => !c.u && strong(c)).length}</b><span>слів закріплено, пам’ятаєш 3 тижні й довше</span></div><div><b>${all.filter(c => kanji(c) && strong(c)).length}</b><span>кандзі закріплено</span></div><div><b>${fitCount(mon, 7)}</b><span>${plural(fitCount(mon, 7), 'тренування', 'тренування', 'тренувань')} цього тижня</span></div></div>
+  <div class="kpi"><div><b>${x.streak}</b><span>${plural(x.streak, 'день', 'дні', 'днів')} поспіль</span></div>${x.sl.map(l => `<div><b>${hrs(x.tot(l))} год</b><span><span class="key" style="background:var(--${l})"></span>${LN[l]}</span></div>`).join('')}<div><b>${all.filter(c => !c.u && strong(c)).length}</b><span>слів закріплено, пам’ятаєш 3 тижні й довше</span></div>${TL.includes('jp') ? `<div><b>${all.filter(c => kanji(c) && strong(c)).length}</b><span>кандзі закріплено</span></div>` : ''}<div><b>${fitCount(mon, 7)}</b><span>${plural(fitCount(mon, 7), 'тренування', 'тренування', 'тренувань')} цього тижня</span></div></div>
   <div class="two">${TL.map(l => { const C = COURSE[l], dw = doneDays(l), p = plan(l), f = forecast(l, x), gap = Math.round((dw - p) / 7), c = cur(l), v = C.levels[c ? c.lv : C.levels.length - 1], kn = all.filter(z => z.l === l && !z.u && strong(z)).length;
     return `<div class="lang ${l}"><h3>${LN[l]}</h3><div class="prog"><span>${!startOf(l) ? 'Графік почнеться з дати старту' : Math.abs(gap) < 1 ? 'Ідеш за графіком' : gap > 0 ? `Випереджаєш графік на ${num(gap, 'тиждень', 'тижні', 'тижнів')}` : `Відстаєш від графіка на ${num(-gap, 'тиждень', 'тижні', 'тижнів')}`}</span>
     <div role="img" aria-label="Пройдено ${Math.round(100 * dw / C.days)}% курсу"><i style="width:${100 * dw / C.days}%;background:var(--${l})"></i><u style="left:min(calc(100% - 3px),${100 * p / C.days}%)"></u></div><span class="sm mut">Пройдено ${Math.round(100 * dw / C.days)}% курсу, риска: де ти за планом</span></div>
     <div class="prog"><span>${l === 'ec' ? 'Терміни' : 'Слова'}, мета розділу «${label(v)}»: ${kn} з ${v.words.toLocaleString('uk-UA')}</span><div role="img" aria-label="Слова"><i style="width:${Math.min(100, 100 * kn / v.words)}%;background:var(--${l})"></i></div></div>
     <p>${f ? `Останніми тижнями: ${f.m} хв на день. ${GOAL(l) < 45 ? 'Це спокійний темп, терміни з’являться, коли поставиш 60 хвилин і більше.' : `За такого темпу ${f.aim}.`}` : 'Прогноз дат з’явиться через тиждень занять.'}</p></div>`; }).join('')}</div>
-  <div><div class="row sp" style="margin-bottom:26px"><h3>Години за тижнями</h3><span class="sm">${TL.map(l => `<span class="key" style="background:var(--${l})"></span>${LN[l]} `).join(' ')}</span></div>
-  <div class="bars">${wk.map(o => `<div tabindex="0" data-tip="Тиждень з ${fmt(o.m)}: ${names(o)}">${[...TL].reverse().filter(l => o[l]).map(l => `<i style="height:${100 * o[l] / max}%;background:var(--${l})"></i>`).join('')}</div>`).join('')}<div class="tg" style="bottom:${100 * aim / max}%"><span>Мета: ${hrs(aim)} год</span></div></div><div class="bx">${wk.map(o => `<span>${pd(o.m).getDate()}.${pad(pd(o.m).getMonth() + 1)}</span>`).join('')}</div></div>
+  <div><div class="row sp" style="margin-bottom:26px"><h3>Години за тижнями</h3><span class="sm">${x.sl.map(l => `<span class="key" style="background:var(--${l})"></span>${LN[l]} `).join(' ')}</span></div>
+  <div class="bars">${wk.map(o => `<div tabindex="0" data-tip="Тиждень з ${fmt(o.m)}: ${names(o)}">${[...ALL].reverse().filter(l => o[l]).map(l => `<i style="height:${100 * o[l] / max}%;background:var(--${l})"></i>`).join('')}</div>`).join('')}<div class="tg" style="bottom:${100 * aim / max}%"><span>Мета: ${hrs(aim)} год</span></div></div><div class="bx">${wk.map(o => `<span>${pd(o.m).getDate()}.${pad(pd(o.m).getMonth() + 1)}</span>`).join('')}</div></div>
   <div><h3 style="margin-bottom:6px">Останні пів року</h3><p class="sm mut" style="margin-bottom:12px">Що насиченіша клітинка, то ближче день до мети: ${hm(DAY())}. Натисни, щоб відкрити день.</p><div class="heat">${Array.from({ length: 182 }, (_, i) => add(h0, i)).map(k => { const m = all4(x.g(k)), a = m ? 25 + 75 * Math.min(1, m / DAY()) : 0; return k > x.t ? '<span></span>' : `<button data-a="goday" data-v="${k}" data-tip="${fmt(k)}: ${m} хв" aria-label="${fmt(k)}: ${m} хв" tabindex="-1" style="${m ? `background:color-mix(in srgb,var(--sun) ${a}%,var(--soft))` : ''}"></button>`; }).join('')}</div></div>
   <div><div class="row sp" style="margin-bottom:12px"><h3>Підсумки тижня з ${fmt(wm)}</h3><div class="row"><button id="wprev" data-a="week" data-v="${add(wm, -7)}">Раніше</button><button id="wnext" data-a="week" data-v="${add(wm, 7)}"${wm >= mon ? ' disabled' : ''}>Пізніше</button></div></div>
   <div class="two t3">${[['g', 'Що вийшло'], ['b', 'Що було важко'], ['n', 'Мета на наступний тиждень']].map(([f, n]) => `<label class="f">${n}<textarea id="w-${f}" data-week="${f}"${dis()}>${esc(w[f])}</textarea></label>`).join('')}</div></div>
@@ -1592,7 +1597,7 @@ function vTests() {
   <div class="two">${TL.map(l => `<div class="lang ${l}"><h3>${LN[l]}</h3><div>${l === 'ec' ? subjects().map(n => `<div class="li"><b>${esc(n)}</b><span>${best('ec', n)}</span></div>`).join('') : COURSE[l].levels.map(v => `<div class="li"><div><b>${label(v)}</b><p class="sm">${v.check}</p></div><span>${best(l, v.id)}</span></div>`).join('')}</div></div>`).join('')}</div>`;
 }
 function vErrors() {
-  const f = V.ef || 'all', all = items('e-', 'e').sort((a, b) => b.a - a.a), list = all.filter(e => f === 'all' || e.l === f);
+  const f = V.ef || 'all', all = items('e-', 'e').sort((a, b) => b.a - a.a), list = all.filter(inLang(f));
   return `<div class="row sp"><div><h2>Журнал помилок</h2><p class="mut">Помилка одразу потрапляє в картки, щоб ти згадав правильний варіант сьогодні, завтра і пізніше.</p></div><div class="row">${[['all', 'Усі'], ...TL.map(l => [l, LN[l]])].map(([v, n]) => `<button id="ef-${v}" data-a="elang" data-v="${v}" aria-pressed="${f === v}">${n}</button>`).join('')}</div></div>
   <div class="two"><form id="ferr"><h3>Записати помилку</h3>${langSel('el', 'Напрям')}<label class="f">Як я сказав або написав<input id="ew" data-draft required value="${val('ew')}" placeholder="Słucham muzykę"></label><label class="f">Як правильно<input id="er" data-draft required value="${val('er')}" placeholder="Słucham muzyki"></label><label class="f">Чому<input id="en" data-draft value="${val('en')}" placeholder="słuchać + родовий відмінок"></label><div><button class="go" id="eadd"${dis()}>Записати</button></div></form>
   <div><h3 style="margin-bottom:12px">Записано: ${list.length}</h3>${list.slice(0, 200).map(e => `<div class="li"><div><span class="tag ${esc(e.l)}">${esc(LN[e.l])}</span><s class="mut">${esc(e.w)}</s><p><b>${esc(e.r)}</b></p>${e.n ? `<p class="sm mut">${esc(e.n)}</p>` : ''}</div><button class="lk" id="xe-${e.id}" data-a="delerr" data-v="${e.id}">Видалити</button></div>`).join('') || '<p class="mut">Помилок поки немає. Після тесту або розмови запиши сюди 3-5 найчастіших.</p>'}</div></div>`;
@@ -1607,6 +1612,7 @@ const opened = () => { V.show = false; render(); if (scrollY > $('hero').offsetT
 if (GAS) addEventListener('click', e => { const a = e.target.closest?.('a[href^="#"]'); if (a) { e.preventDefault(); nav(a.getAttribute('href').slice(1)); } });
 function badge() { const n = ready ? dueCards('all').length : 0; $('due').textContent = n || ''; document.title = (n ? `(${n}) ` : '') + 'Економіка і мови'; }
 function render() {
+  const see = l => TL.includes(l); if (ready && !see(V.planL)) { V.planL = TL[0]; V.unit = V.mat = null; } if (V.lang !== 'all' && !see(V.lang)) V.lang = 'all'; if (V.ef && V.ef !== 'all' && !see(V.ef)) V.ef = 'all'; for (const i of ['cl', 'tl', 'el']) if (V.draft[i] && !see(V.draft[i])) { delete V.draft[i]; if (i === 'tl') delete V.draft.tv; }
   dirty = false; const id = document.activeElement?.id, el = document.activeElement, pos = el && 'selectionStart' in el ? (() => { try { return [el.selectionStart, el.selectionEnd]; } catch { } })() : null;
   hero(); badge(); const fh = V.focus ? vFocus() : ''; $('focus').innerHTML = fh; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : VIEWS[tab()]();
   document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab() ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -1661,6 +1667,13 @@ const ACT = {
     setDay(k, { [l]: e });
     if (f === 'l') { const c = topicCard(u.id); if (b.checked && !c) { addCards([{ l, u: u.id, f: u.g }]); toast('Тему додано в повторення: перший раз завтра'); } else if (!b.checked && c && c.st == null && Date.now() - c.a < H) patch(c.doc, { c: { [c.id]: null } }); }
   },
+  subj: v => {
+    const on = !TL.includes(v), at = offAt(v), st = startOf(v); if (!on && TL.length < 2) return;
+    /* Час, поки предмет був прихований, не вважається відставанням: старт зсувається на стільки ж днів. */
+    const from = on && st && (st > at ? st : at), gone = from ? Math.max(0, diff(from, today())) : 0;
+    patch('settings', { hide: { [v]: on ? false : today() }, ...(gone ? { s: { [v]: add(st, gone) } } : {}) }); build();
+    toast(on ? `${LN[v]} знову в плані` : `${LN[v]}: приховано, прогрес збережено`, on ? null : () => patch('settings', { hide: { [v]: false } }));
+  },
   unit: (v, b) => { const id = b.dataset.u, on = b.type === 'checkbox' ? b.checked : true, k = V.date || today(); if (b.type !== 'checkbox') setDay(k, { [unit(id).lang]: { u: id } }); toggleUnit(id, on); if (on) toast('Тему пройдено й додано в повторення', () => toggleUnit(id, false)); },
   umat: v => { V.mat = V.mat === v ? null : v; }, fday: v => { V.fit = v; }, fok: () => { setFit(today(), { ok: !fitLog(today()).ok }); },
   fvar: (v, b) => { patch('settings', { fit: { [v]: +b.dataset.n } }); const l = fitLog(today()).x?.[v]; if (l) setFit(today(), { x: { [v]: { v: +b.dataset.n } } }); },
@@ -1705,7 +1718,7 @@ document.addEventListener('input', e => {
   else if (t.dataset.fit) { setFit(today(), { x: { [t.dataset.fit]: { v: +t.dataset.v, r: { [t.dataset.i]: Math.max(0, Math.min(999, Math.round(+t.value || 0))) } } } }, 800); dirty = true; }
   else if (t.dataset.min) { const n = Math.max(0, Math.min(600, Math.round(+t.value || 0))), u = unitFor(t.dataset.min, k); setDay(k, { [t.dataset.min]: { m: n, ...(u ? { u: u.id } : {}) } }, 800); dirty = true; }
   else if (t.dataset.week) { const m = V.week || monday(today()); patch('w-' + m.slice(0, 4), { w: { [m]: { [t.dataset.week]: t.value } } }, 800); }
-  else if (t.id === 'q') { V.q = t.value; V.limit = 40; const s = V.q.toLowerCase(); $('clist').innerHTML = cardList(cards().filter(x => (V.lang === 'all' || x.l === V.lang) && (front(x) + ' ' + x.b).toLowerCase().includes(s)).sort((a, b) => b.a - a.a)); }
+  else if (t.id === 'q') { V.q = t.value; V.limit = 40; const s = V.q.toLowerCase(); $('clist').innerHTML = cardList(cards().filter(x => inLang(V.lang)(x) && (front(x) + ' ' + x.b).toLowerCase().includes(s)).sort((a, b) => b.a - a.a)); }
 });
 document.addEventListener('change', async e => {
   const t = e.target;
