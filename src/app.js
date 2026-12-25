@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 23;
+const BUILD = 24;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -375,7 +375,7 @@ function lessonHtml(u) {
     return asker ? `<div><button class="go" id="mk-${u.id}" data-a="lesson" data-v="${u.id}">Скласти готовий урок</button><p class="sm mut" style="margin-top:6px">Урок збережеться тут. ${asker === byHand ? 'Потрібен вхід у claude.ai.' : 'Витрачає твій ліміт Claude.'}</p></div>` : '';
   }
   const have = new Set(cards().filter(c => c.l === u.lang).map(c => c.f)), left = x.cards.filter(c => !have.has(c.f)).length, own = !LB[u.id];
-  return `<div class="les"><p><b>Мета:</b> ${esc(x.goal)}</p>${expl(u, x.points)}<h4>Приклади</h4>${exs(u, x.examples)}${x.text ? `<h4>Текст</h4>${listen(u, x)}${text(u, x)}${qa(u, x.quest, 'lq')}` : ''}<h4>Завдання</h4>${quiz(u, numd(x), 'l')}${x.speak ? `<h4>Розмова</h4>${qa(u, x.speak, 'ls')}` : ''}${x.write ? `<h4>Письмова робота</h4><p><b>${fx(x.write.q, u.lang)}</b><br>${fx(x.write.a, u.lang)}</p>` : ''}<h4>Не помились</h4>${errs(u, x)}<h4>Слова</h4>${words(u, allW(x))}
+  return `<div class="les"><p><b>Мета:</b> ${esc(x.goal)}</p>${expl(u, x.points, 'xl')}<h4>Приклади</h4>${exs(u, x.examples)}${x.text ? `<h4>Текст</h4>${listen(u, x)}${text(u, x)}${qa(u, x.quest, 'lq')}` : ''}<h4>Завдання</h4>${quiz(u, numd(x), 'l')}${x.speak ? `<h4>Розмова</h4>${qa(u, x.speak, 'ls')}` : ''}${x.write ? `<h4>Письмова робота</h4><p><b>${fx(x.write.q, u.lang)}</b><br>${fx(x.write.a, u.lang)}</p>` : ''}<h4>Не помились</h4>${errs(u, x)}<h4>Слова</h4>${words(u, allW(x))}
   <div class="row"><button id="lc-${u.id}" data-a="lcards" data-v="${u.id}"${left ? '' : ' disabled'}>${left ? `Додати картки: ${left}` : 'Картки додано'}</button>${asker && own ? `<button class="lk" id="lr-${u.id}" data-a="lesson" data-v="${u.id}">Скласти заново</button>` : ''}</div><p class="sm mut">Урок написав Claude. Спірне звіряй із підручником.</p></div>`;
 }
 const A = (h, n) => `<a href="${h}">${n}</a>`;
@@ -429,7 +429,8 @@ const wtest = (u, c, p) => `<div>${c.map((w, i) => rev(`${u.id}-${p}${i}`, esc(w
 const allW = x => [...x.cards, ...(x.voc || [])];
 /* Перевірка слів: переклад і 4 слова цієї ж теми. Помилка кладе слово в картки. */
 const wquiz = (u, list, p) => { const all = allW(les(u)); return `<div>${list.map((w, n) => { const i = all.indexOf(w), o = all.filter(y => y.f !== w.f && y.b !== w.b).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return choice(u, `${u.id}-${p}${i}`, `${n + 1}. ${esc(w.b)}`, { a: w.f, o: [w.f, ...o] }, 'w', i); }).join('')}</div>`; };
-const expl = (u, pts) => pts.map(p => `<section><h4>${fx(p.h, u.lang)}</h4><p>${fx(p.t, u.lang)}</p></section>`).join('');
+/* Під кожним правилом, для якого є повна тема, стоїть її розбір: без нього до тем без власного завдання в уроці не дістатися. */
+const expl = (u, pts, k = 'x') => pts.map(p => { const n = p.more ? les(u).points.indexOf(p) + 1 : 0, r = n ? ruleOf(u, n) : null; return `<section><h4>${fx(p.h, u.lang)}</h4><p>${fx(p.t, u.lang)}</p>${r ? lazy(`${u.id}-${k}${n}`, `Розібрати детально: приклади, помилки, ${PQ(r).length} завдань`, () => topic(r)) : ''}</section>`; }).join('');
 const recap = (u, pts, p) => `<div>${pts.map((x, i) => rev(`${u.id}-${p}${i}`, fx(x.h, u.lang), `<p>${fx(x.t, u.lang)}</p>`)).join('')}</div>`;
 const exs = (u, a) => a.map(e => `<p class="exm"><b>${fx(e.a, u.lang)}</b><br>${fx(e.b, u.lang)}</p>`).join('');
 const listen = (u, x) => `<div class="row">${sayBtn(x.text.t, u.lang, 'Слухати')}${sayBtn(x.text.t, u.lang, 'Слухати повільно', .75)}</div>`;
