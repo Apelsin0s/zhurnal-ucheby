@@ -1,0 +1,370 @@
+@pl66
+G: Розрізняєш стилі польської й викладаєш один факт офіційно, науково та публіцистично.
+P: П'ять стилів | potoczny: розмовний; urzędowy: офіційний; naukowy; publicystyczny; artystyczny. Стиль це вибір з огляду на адресата й мету, а не кількість складних слів.
+P: Офіційний | Безособовість, nominalizacja, формули: należy, uprasza się o, niniejszym, w przypadku stwierdzenia. Перевага: однозначність. Вада: ніхто не відповідає: Podjęto decyzję.
+P: Науковий | Терміни, обережність: można przypuszczać, wydaje się, w świetle badań; посилання; логічні зв'язки: zatem, wobec powyższego. Без емоцій і без «всі знають».
+P: Публіцистичний | Конкретна сцена, оцінка, запитання, ритм коротких і довгих речень. Дозволена іронія, заборонена нудьга.
+P: Hiperpoprawność i makaronizmy | Надмірна пишність: W dniu dzisiejszym замість dziś; dokonać zakupu замість kupić; posiadać psa замість mieć. Добрий стиль простий настільки, наскільки дозволяє справа.
+P: Мова й ідентичність | tożsamość; język ojczysty; dwujęzyczność; przełączać się między językami; mówić z akcentem. Акцент це біографія, не помилка.
+E: Stwierdzono brak kota. / Nie ma kota! / Miasto straciło kota. | Офіційно, розмовно, публіцистично: один факт.
+E: W świetle badań dwujęzyczność nie opóźnia rozwoju dziecka. | Науковий: посилання й точність.
+E: Kupiłem chleb. (не: Dokonałem zakupu pieczywa) | Просто там, де справа проста.
+X: Mam trzy głosy i żaden nie jest fałszywy. Rano dzwonię do matki do Tarnopola i mówię szybko, z połkniętymi końcówkami, tak jak mówiło się na naszym podwórku. W południe piszę do urzędu: uprzejmie proszę, w załączeniu przesyłam, z poważaniem. Wieczorem opowiadam córce bajkę, w której wilk mówi po polsku, a babcia po ukraińsku, bo tak jej wygodniej. Językoznawcy nazywają to przełączaniem kodów i zapewniają, że nie świadczy ono o ubóstwie, lecz o bogactwie. Mój kolega z pracy ma inne zdanie. Uważa, że człowiek powinien się zdecydować. Zapytałem go, jak mówi do psa. Zaczerwienił się. Okazało się, że po śląsku, a w biurze przez jedenaście lat nikt o tym nie wiedział. Tożsamość bywa czymś, co ukrywamy w walizce, bo boimy się kontroli na granicy, której dawno już nie ma. Od tamtej pory witamy się po śląsku. Akcent mam okropny. Pies mnie rozumie. | połknąć: проковтнути; końcówka: закінчення; językoznawca: мовознавець; zaczerwienić się: почервоніти; bywa czymś: буває чимось; okropny: жахливий
+q: Ile «głosów» ma narrator i czym się różnią? | Trzy, zależnie od rozmówcy | Dwa, polski i ukraiński | Jeden, ale głośny
+q: Jak językoznawcy oceniają przełączanie kodów? | Jako bogactwo | Jako błąd | Jako chorobę
+q: Co ukrywał kolega? | Że mówi po śląsku | Że nie lubi psów | Że zmienia pracę
+q: Czym jest «granica, której dawno już nie ma»? | Dawnym lękiem przed oceną języka | Granicą z Niemcami | Drzwiami biura
+Y: Скільки голосів маєш ти? Кому який? | Z rodziną … W urzędzie … Kiedy się złoszczę …
+Y: Чи акцент треба виправляти? | O ile …, o tyle …
+Y: Повідом про зниклий велосипед трьома стилями. | Potoczny, urzędowy, publicystyczny
+t: Який це стиль: «Uprasza się o niepalenie»? | офіційний | розмовний | художній #2
+t: Простіше: «w dniu dzisiejszym» | dziś | dzień dzisiaj | w dzisiaj #5
+t: Науковий текст радше скаже: | Można przypuszczać, że … | Każdy głupi wie, że … | Na bank #3
+t: Posiadam psa. Краще: | Mam psa | Jestem psa | Dysponuję psem #5
+t: W ___ badań dwujęzyczność nie szkodzi. | świetle | świetla | światłem | światło #3
+t: Рідна мова: | język ojczysty | język rodzinny domu | język narodzony | język krewny #6
+s: «Podjęto decyzję o zamknięciu szkoły». Що приховано? | Хто вирішив | Що закрили | Що сталося #2
+s: Публіцистичний початок: | Dzwonek zadzwonił ostatni raz o 13.40 | Niniejszym zawiadamia się o likwidacji szkoły | Celem pracy jest analiza sieci szkół #4
+s: Надмірна пишність: | Dokonałem spożycia obiadu | Zjadłem obiad | Obiad był smaczny #5
+s: Де стиль стрибає? | Uprzejmie informuję, że macie przerąbane | Uprzejmie informuję, że termin upłynął | Sorki, spóźnię się #1
+s: «Wobec powyższego» належить до стилю: | наукового й офіційного | розмовного | дитячого #3
+s: O ile nie przeszkadza w rozumieniu, ___ akcent jest częścią osoby. | o tyle | o ile | tym bardziej że | niż #6
+s: «Przełączać się między językami» означає: | переходити з мови на мову | вимикати переклад | забувати слова #6
+W: Один факт у трьох стилях, по 80 слів: у місті закрили єдиний кінотеатр. | Офіційне повідомлення, науковий абзац, публіцистичний абзац. Факти однакові, адресати різні. Під кожним 3 ознаки стилю.
+M: Складніше означає краще: ні, точніше означає краще.
+M: Posiadać про все на світі: mieć природніше.
+C: tożsamość = ідентичність; język ojczysty = рідна мова; dwujęzyczność = двомовність; przełączać się = перемикатися; w świetle badań = у світлі досліджень; przypuszczać = припускати; niniejszym = цим (офіц.); uprasza się o = просимо; stwierdzić = констатувати; wobec powyższego = з огляду на сказане; połknąć = проковтнути; językoznawca = мовознавець; okropny = жахливий
+V: styl urzędowy = офіційний стиль; polszczyzna = польська мова (її якість); poprawna polszczyzna = правильна польська; odmiana języka = різновид мови; gwara = говірка; żargon = жаргон; zapożyczenie = запозичення; neologizm = неологізм; wieloznaczny = багатозначний; jednoznaczny = однозначний; patos = патос; napuszony = пишномовний; oszczędny styl = стриманий стиль; barwna opowieść = барвиста розповідь; dobór słów = добір слів; odbiorca = адресат, одержувач; nadawca komunikatu = мовець, адресант; wydźwięk = звучання, загальний сенс; zakorzeniony = укорінений; wykorzeniony = позбавлений коріння; przynależność = приналежність; ojcowizna = батьківщина, батьківська земля; asymilacja = асиміляція; wyobcowanie = відчуженість; zachować odrębność = зберегти окремішність; wielokulturowy = багатокультурний; językowy obraz świata = мовна картина світу; ojczyzna = вітчизна
+@pl67
+G: Будуєш і розумієш багаторівневі речення: o ile … o tyle, im … tym, zważywszy że.
+P: Рівні | Головне, підрядне, підрядне до підрядного: Sądzę, że ten, kto kłamie, żeby kogoś ochronić, kłamie mimo wszystko. Читай від дієслова до дієслова, кожен блок між комами.
+P: Умова й межі | o ile: наскільки, якщо; o ile …, o tyle …: якщо …, то … (зіставлення); pod warunkiem, że; chyba że: хіба що; byle: аби тільки; zakładając, że: припустімо, що.
+P: Поступка | jakkolwiek, chociażby, choćby + -ł: навіть якби: choćby nie wiem co; mimo że; aczkolwiek: хоча й; co prawda; bez względu na to, czy.
+P: Причина й підстава | zważywszy że; jako że: оскільки; tym bardziej że; dlatego że; skoro: якщо вже: Skoro wiesz, czemu pytasz?
+P: Наслідок і ступінь | na tyle …, że/żeby; tak dalece, że; do tego stopnia, że; zbyt …, żeby: занадто …, щоб. Im …, tym ….
+P: Не заблукати | Правило: не більш як три рівні. Чергуй: довге, коротке. Який підмет у кожного дієслова? Закрий кожну відкриту кому.
+E: Skoro prawda rani, a kłamstwo leczy, to czy lekarz może kłamać? | Skoro: якщо вже прийнято.
+E: O ile rozumiem powody, o tyle nie akceptuję metod. | Зіставлення: одне приймаю, інше ні.
+E: Był zbyt zmęczony, żeby się bać. | Занадто …, щоб.
+X: Załóżmy, że pociąg pędzi na pięć osób, a ty stoisz przy zwrotnicy i możesz skierować go na tor, na którym stoi jedna. Studenci pierwszego roku filozofii, zapytani o to, na ogół przekładają zwrotnicę, jakkolwiek niechętnie. Jeżeli jednak, zamiast przekładać zwrotnicę, trzeba by było zepchnąć z mostu grubego człowieka, żeby zatrzymać pociąg, większość odmawia, mimo że rachunek jest ten sam. Skoro liczby są identyczne, co się zmieniło? Jedni mówią, że ręce. Inni, że człowiek przestał być skutkiem, a stał się narzędziem. Profesor, u którego zdawałem ten przedmiot, wysłuchiwał obu odpowiedzi z jednakową uprzejmością, po czym pytał, czy ktoś z nas próbował krzyknąć. Zapadała cisza. «O ile dobrze pamiętam», mówił, «w zadaniu nie ma słowa o tym, że oni są głusi». Jedni uważali to za wykręt. Ja, im jestem starszy, tym częściej myślę, że była to jedyna odpowiedź kogoś, kto naprawdę stał kiedyś przy torach. | zwrotnica: стрілка (залізнична); zepchnąć: зіштовхнути; rachunek: підрахунок; narzędzie: знаряддя; głuchy: глухий; wykręt: викрут
+q: Co robi większość studentów w pierwszej wersji? | Przekłada zwrotnicę | Nic nie robi | Krzyczy
+q: Dlaczego druga wersja wydaje się inna? | Człowiek staje się narzędziem | Zmienia się liczba osób | Pociąg jedzie wolniej
+q: O co pytał profesor? | Czy ktoś próbował krzyknąć | Ile waży człowiek | Kto zbudował most
+q: Jak autor ocenia dziś odpowiedź profesora? | Jako mądrość praktyka | Jako wykręt | Jako żart z filozofii
+Y: Чи можна збрехати, щоб урятувати? | Skoro …, to … Chyba że … O ile …, o tyle …
+Y: Розбери дилему: друг списав іспит. | Zakładając, że … Zważywszy że …
+Y: Перекажи задачу про потяг одним довгим і трьома короткими реченнями. | Załóżmy, że …
+t: ___ wiesz, czemu pytasz? | Skoro | Choćby | Żeby | Byle #4
+t: Przyjdę, ___ będzie padać. (хіба що) | chyba że | mimo że | jako że | skoro #2
+t: Im dłużej czekam, ___ bardziej się złoszczę. | tym | im | to | niż #5
+t: Był ___ zmęczony, żeby się bać. | zbyt | bardzo | tyle | jak #5
+t: ___, że masz rację. Co wtedy? (припустімо) | Załóżmy | Założono | Zakład | Zakładamy się #2
+t: O ile rozumiem powody, ___ nie akceptuję metod. | o tyle | o ile | tym | niż #2
+s: Zważywszy ___ jest późno, kończymy. | , że | na to jest | żeby | iżby #4
+s: «Навіть якби просив, не дам»: | Choćby prosił, nie dam | Chociaż prosi, nie dam | Skoro prosi, nie dam #3
+s: Скільки присудків: «Sądzę, że ten, kto kłamie, żeby chronić, kłamie»? | три особові дієслова й один інфінітив | лише одне дієслово | жодного дієслова #1
+s: Do tego ___, że nie mógł mówić. | stopnia | stopień | stopniu | stopniem #5
+s: Zgodzę się na wszystko, ___ tylko był spokój. | byle | aby że | skoro | jako #2
+s: Яка порада найкраща для довгого речення? | Не більш як три рівні | Прибрати коми | Починати з któryż #6
+s: Aczkolwiek за змістом: | хоча й | тому що | щойно #3
+W: Есе про етичну дилему, 350 слів. | Ситуація, дві позиції з їхніми найсильнішими аргументами, твоя відповідь, межа, за якою ти її змінив би. O ile … o tyle, skoro, chyba że, choćby, zważywszy że. Одне довге речення на абзац.
+M: Zważywszy na to że jest późno без ком: правильно zważywszy na to, że.
+M: Речення на пів сторінки: читач губить підмет.
+C: skoro = якщо вже; o ile = наскільки, якщо; o tyle = настільки; chyba że = хіба що; zakładając, że = припускаючи, що; zważywszy że = зважаючи на те, що; choćby = навіть якби; aczkolwiek = хоча й; do tego stopnia = настільки; byle = аби тільки; narzędzie = знаряддя; wykręt = викрут; jako że = оскільки
+V: filozofia = філософія; etyka = етика; moralność = мораль; dobro = добро; cnota = чеснота; sumienność = сумлінність; wina = вина; kara = кара; przebaczenie = прощення; wolna wola = вільна воля; istnienie = існування; byt = буття; rozum = розум; rozsądek = здоровий глузд; pojęcie = поняття; założenie = припущення, засновок; przesłanka = засновок, підстава; sprzeczny = суперечливий; względny = відносний; bezwzględny = безжальний, абсолютний; relatywizm = релятивізм; mniejsze zło = менше зло; cel uświęca środki = мета виправдовує засоби; dociekać = допитуватися, досліджувати; rozstrzygnąć = вирішити (спір); rozważania = роздуми; pochopny sąd = поспішне судження; ślepa uliczka = глухий кут; tory = колії; most = міст
+@pl68
+G: Передаєш відтінки певності й волі: miałby, zapewne, bodaj, niech, należałoby.
+P: Сила певності | z pewnością; niewątpliwie; zapewne: мабуть; prawdopodobnie; bodaj: здається, чи не: bodaj najlepszy; chyba; być może; rzekomo. Bodaj книжне, chyba щоденне.
+P: Musieć, móc як висновок | Musi być w domu: напевно вдома. Może być …. Nie może być, żeby …. Минуле: Musiał o tym wiedzieć: він, певно, знав.
+P: Mieć у трьох ролях | Mam iść: треба (воля іншого). Ma przyjść: має прийти (план). Miał powiedzieć: нібито. Miałby kłamać? Невже він брехав би? здивування.
+P: Обережна вимога | należy: слід; należałoby: слід було б; wypadałoby: годилося б; można by; powinno się; warto by. Умовний спосіб пом'якшує: Wypadałoby zadzwonić.
+P: Niech, oby, aby | Niech się stanie; Niech mu będzie: хай буде по його; Niechby spróbował: хай би спробував (погроза або дозвіл); Oby!: дай Боже. Bodajby …: книжне побажання.
+P: Мова права | może: має право; jest obowiązany; nie może: заборонено; chyba że ustawa stanowi inaczej: якщо закон не каже іншого. Коментатор мусить розрізняти: nie musi і nie może.
+E: Był to bodaj najkrótszy wyrok w historii tego sądu. | Чи не найкоротший.
+E: Należałoby zapytać, kto miałby za to zapłacić. | Обережна вимога + гіпотетична роль.
+E: Musiał o tym wiedzieć, skoro zamknął drzwi. | Висновок про минуле.
+X: Ustawa liczy cztery strony, a jedno słowo wystarczyłoby, żeby ją zniszczyć. W artykule siódmym czytamy, że burmistrz «może» wysłuchać mieszkańców przed wycięciem drzew. Może, czyli nie musi. Autorzy zapewne nie mieli złych zamiarów. Być może uznali, że żaden rozsądny burmistrz nie odmówi rozmowy. Należałoby jednak pamiętać, że prawa nie pisze się dla rozsądnych. Rzecznik ministerstwa miał powiedzieć, że «w praktyce wszyscy będą słuchać». Miałby zatem wierzyć w praktykę bardziej niż we własny tekst? To bodaj najuczciwsza recenzja, jaką ta ustawa mogła otrzymać. Ktoś powie, że czepiam się słówek. Owszem. Prawo składa się wyłącznie ze słówek. Dąb przed szkołą, do której chodziła moja matka, wycięto na podstawie jednego «można». Wypadałoby, żeby zanim posłowie zagłosują, ktoś przeczytał im głośno artykuł siódmy, a potem wyprowadził ich na spacer. Niech policzą drzewa. Potem niech wrócą i poprawią jedno słowo. | wyciąć: вирубати; zamiar: намір; czepiać się słówek: чіплятися до слів; owszem: авжеж; dąb: дуб; poseł: депутат
+q: Na czym polega problem artykułu siódmego? | Burmistrz może, ale nie musi słuchać | Zabrania sadzić drzewa | Jest za długi
+q: Dlaczego autor cytuje rzecznika z «miał powiedzieć»? | Zaznacza, że to niepotwierdzone | Rzecznik musiał mówić | Rzecznik już nie pracuje
+q: Co znaczy zdanie «prawa nie pisze się dla rozsądnych»? | Musi działać też wobec nierozsądnych | Rozsądni nie czytają ustaw | Prawo jest głupie
+q: Czego chce autor? | Zmiany jednego słowa | Nowego burmistrza | Zakazu spacerów
+Y: Прокоментуй правило у твоєму домі чи місті: може чи мусить? | Należałoby … Zapewne … Nie musi, ale …
+Y: Зроби висновок із трьох слідів у кімнаті. | Musiał … Zapewne … Nie może być, żeby …
+Y: Ввічливо виклич когось на відповідальність. | Wypadałoby …
+t: To ___ najlepszy film roku. (чи не) | bodaj | niech | oby | czyżbym #1
+t: Світло горить: ___ być w domu. | musi | ma prawo | wypada | niech #2
+t: ___ mu będzie! | Niech | Oby się | Bodaj że | Żeby #5
+t: ___ zadzwonić. (годилося б) | Wypadałoby | Wypadło | Wypadek | Wypadnie się #4
+t: Ma przyjść o piątej. Це: | план | спогад | сумнів у правді #3
+t: Щоденний відповідник bodaj: | chyba | niechby | żeby | owszem #1
+s: «Miałby kłamać?» виражає: | здивування, сумнів | наказ | план на завтра #3
+s: Burmistrz nie musi pytać означає: | питати необов'язково | питати заборонено | питати слід #6
+s: «Він, певно, знав»: | Musiał wiedzieć | Miał wiedzę zdobyć | Powinien by wiedzieć #2
+s: Найобережніше: | Można by rozważyć zmianę | Trzeba zmienić | Zmieńcie to #4
+s: Chyba że ustawa ___ inaczej. | stanowi | stoi | ustanawia się | stała #6
+s: ___ się udało! (дай Боже) | Oby | Bodaj że | Niech że | Aby że #5
+s: Розстав від найпевнішого: | niewątpliwie, zapewne, być może | być może, niewątpliwie, chyba | chyba, z pewnością, bodaj #1
+W: Аналітичний коментар, 300 слів, до закону, правила або рішення. | Що сказано, що означає слово może, musi чи powinien, наслідок, пропозиція зміни. 8 засобів модальності, щонайменше один miałby й один należałoby.
+M: Nie musi як заборона: заборона це nie może, nie wolno.
+M: Bodaj у розмові з другом: звучить архаїчно.
+C: zapewne = мабуть; bodaj = чи не, здається; niewątpliwie = безсумнівно; należałoby = слід було б; wypadałoby = годилося б; owszem = авжеж; niech mu będzie = хай буде по його; stanowić = становити, постановляти; zamiar = намір; czepiać się = чіплятися; wyciąć = вирізати, вирубати; wyłącznie = виключно; niechybnie = неминуче
+V: prawodawca = законодавець; artykuł ustawy = стаття закону; paragraf = параграф; rozporządzenie = постанова; projekt ustawy = законопроєкт; nowelizacja = внесення змін до закону; uchwalić = ухвалити; weto = вето; wejść w życie = набути чинності; obowiązywać = бути чинним; uchylić = скасувати (акт); trybunał = трибунал; orzeczenie = ухвала суду; praworządność = верховенство права; trójpodział władzy = поділ влади; samowola = самоволя; nadużycie = зловживання; bezkarność = безкарність; bezprawny = протиправний; dopuszczalny = допустимий; dobrowolny = добровільний; przymus = примус; uprawnienie = повноваження; sankcja = санкція; obywatelstwo = громадянство; państwo prawa = правова держава; mandat = штраф, мандат; interpretacja = тлумачення; luka prawna = прогалина в законі; dąb = дуб
+@pl88
+G: Чуєш тонкі префікси: napracować się, doczekać się, przemilczeć, розумієш польський гумор про працю.
+P: na- … się: удосталь, до втоми | napracować się, naczekać się, najeść się, nachodzić się; + родовий: naczytać się książek. Часто нарікання: Nachodziłem się po urzędach!
+P: do- … się: домогтися | doczekać się + родовий; dodzwonić się do; doprosić się; dopytać się; domyślić się; dosłużyć się. Зі зусиллям і часом: Nie mogę się dodzwonić.
+P: wy-, u-, za- з się | wyspać się; wygadać się: виговоритися, проговоритися; uśmiać się; zaczytać się: зачитатися; zasiedzieć się: засидітися; zapracować się: запрацюватися; zamyślić się.
+P: prze-, pod-, przy- | przemilczeć: замовчати; przesolić: пересолити; przegadać: проговорити час; przepracować się: перепрацюватися; podjeść: трохи з'їсти; podsłuchać; przysnąć: задрімати; przymknąć: причинити.
+P: roz-, od- | rozgadać się: розбалакатися; rozleniwić się; odespać: відіспатися; odpracować: відпрацювати; oduczyć się; odechciało mi się: перехотілося; od niechcenia: знехотя.
+P: По два префікси | ponawieszać, poprzestawiać: все по черзі: Ktoś poprzestawiał mi książki. napowymyślać: навигадувати. Комічний ефект: накопичення.
+E: Naczekałam się dwie godziny i nie doczekałam. | Чекала досхочу, та не дочекалася.
+E: Zaczytał się i przegapił swój przystanek. | За-: заглибився понад міру.
+E: Odechciało mi się pracować, zanim zacząłem. | Перехотілося.
+X: Wujek Zenek nigdy w życiu się nie napracował, ale znał wszystkie czasowniki, które się z tym wiążą. Rano musiał się dospać, bo w nocy nie mógł się wyspać. Potem rozkładał narzędzia, przy czym zwykle rozbolewały go plecy i trzeba było odpocząć po rozkładaniu. Około południa zagadywał sąsiada, rozgadywał się i zagadywał na śmierć. «Człowiek się nabiega, namartwi, nastoi», wzdychał, siadając. Ciotka przez trzydzieści lat nie mogła się doprosić, żeby naprawił furtkę. Kiedyś, doprowadzona do ostateczności, naprawiła ją sama w kwadrans. Zenek obejrzał robotę, popukał, poprzestawiał śrubki i orzekł, że trochę przekombinowane. Gdy umarł, okazało się, że pół wsi było mu winne pieniądze. Pożyczał wszystkim, nikomu nie mówiąc, a o zwrot nie potrafił się upomnieć. Na pogrzebie ludzie długo stali przy furtce. Nikt jej nie zamknął. Ciotka mówi, że dopiero teraz się nasiedziała, bo nie ma na kogo krzyczeć, żeby wstał. | furtka: хвіртка; rozboleć: розболітися; orzec: винести присуд; przekombinowany: перемудрований; upomnieć się: нагадати про своє; pogrzeb: похорон
+q: Co Zenek robił zamiast pracy? | Przygotowywał się i rozmawiał | Spał w pracy | Uczył się czasowników
+q: Kto naprawił furtkę? | Ciotka | Zenek | Sąsiad
+q: Co okazało się po jego śmierci? | Pożyczał ludziom pieniądze | Miał długi | Był bogaczem
+q: Jaki jest ton zakończenia? | Czuły i smutny pod żartem | Złośliwy | Obojętny
+Y: Похвали або висмій ледачого родича. | Nachodził się, namartwił … a furtka …
+Y: Коли ти востаннє перепрацював? | Zapracowałem się … Nie mogłem się doczekać …
+Y: Чи втома це привід для гордості? | Przepracowanie …
+t: ___ się w kolejce dwie godziny. (настоявся) | Nastałem | Dostałem | Postałem | Ustałem #1
+t: Nie mogę się ___ do urzędu. | dodzwonić | nadzwonić | oddzwonić | zadzwonić #2
+t: W niedzielę muszę się ___. | wyspać | przespać na | naspać do | zaspać #3
+t: ___ się i przegapił przystanek. (читав) | Zaczytał | Doczytał | Poczytał | Wyczytał #3
+t: ___ mi się pracować. (перехотілося) | Odechciało | Zachciało | Nachciało | Dochciało #5
+t: Zupa jest słona, bo ją ___. | przesoliłem | dosoliłem się | posoliłem trochę | odsoliłem #4
+s: Naczytał się ___. (książki) | książek | książki | książkami | książkom #1
+s: «Przemilczeć» означає: | замовчати, не сказати про щось | трохи помовчати | мовчати досхочу #4
+s: Ktoś ___ mi wszystkie książki. (по черзі переставив) | poprzestawiał | przestawił się | dostawił | podstawił #6
+s: Wygadał się: одне зі значень: | проговорився про таємницю | загубився | помовчав #3
+s: Doczekała się ___ (wnuki). | wnuków | wnuki | wnukami | wnukom #2
+s: Przysnąłem на лекції: | задрімав ненадовго | проспав добу | прокинувся #4
+s: Комічний ефект «namyślał, nagadał, naobiecywał» створює: | накопичення того самого префікса | наказовий спосіб | пасив #6
+W: Гумористична розповідь, 300 слів, про людину і її роботу. | Герой, звичка, конфлікт, поворот, після якого сміх стає теплим. 12 дієслів із префіксами з уроку, одне нагромадження трьох поспіль.
+M: Naczytałem się książki: з na- … się родовий множини, książek.
+M: Плутати dodzwonić się і zadzwonić: перше це додзвонитися.
+C: napracować się = напрацюватися; doczekać się = дочекатися; dodzwonić się = додзвонитися; doprosić się = допроситися; zaczytać się = зачитатися; przemilczeć = замовчати; odechcieć się = перехотітися; rozgadać się = розбалакатися; przysnąć = задрімати; upomnieć się o = нагадати про своє; orzec = винести присуд; furtka = хвіртка; przepracować się = перепрацюватися
+V: harować = гарувати; tyrać = гнути спину; obijać się = байдикувати; leń = ледар; leniuchować = лінуватися; pracoholik = трудоголік; nadgodziny = понаднормові; mozolny = копіткий; żmudny = марудний; znój = тяжка праця; robić na pół gwizdka = робити впівсили; odwalać robotę = халтурити; fuszerka = халтура; solidnie = сумлінно; zakasać rękawy = закасати рукави; w pocie czoła = у поті чола; siódme poty = сім потів; wycisk = прочуханка, важке навантаження; padać z nóg = падати з ніг; zarwać noc = не спати ніч; odpoczynek = відпочинок; wytchnienie = перепочинок; urlop na żądanie = відпустка на вимогу; emerytura = пенсія; pogrzeb = похорон; nieróbstwo = неробство; zapał = запал; zwlekać = зволікати; odkładać na później = відкладати на потім; wymówka = відмовка
+@pl89
+G: Оживляєш мову частками: no, przecież, -że, ależ, niechże, і пишеш діалог для сцени.
+P: Przecież, wszak | przecież: адже, ти ж знаєш: Przecież mówiłem! wszak: книжне. Нагадує співрозмовникові спільне знання й трохи докоряє.
+P: No | No chodź! спонукання. No tak: ну так, згадав. No, no! ого. No i co? і що далі. No nie? правда ж? Інтонація вирішує все.
+P: -że, -ż | Після голосного -ż, після приголосного -że: Chodźże!, dajże spokój, róbże coś, cóż, któż, gdzież: де ж. Підсилення: нетерпіння або піднесеність.
+P: Ależ, ale, aż | Ależ proszę! ввічливо: та прошу; Ależ skąd! та звідки, аж ніяк. Ale pogoda! ну й погода. Aż się zdziwiłem.
+P: Chyba, bo, to, też | Chyba żartujesz! Bo co? а то що? To co, idziemy? ну що, йдемо? Też coś! Akurat! аякже (іронія). Niech no ja go spotkam!
+P: Діалог для сцени | Герої хочуть різного. Ніхто не каже прямо. Репліки короткі, паузи значать. Ремарка в дужках лише для того, чого не чути. Гра підтексту: podtekst.
+E: Przecież prosiłam, żebyś kupił chleb! Ależ kupiłem. Tylko go zjadłem. | Докір, заперечення, правда.
+E: No i cóż mam ci powiedzieć? | Ну і що ж маю тобі сказати?
+E: Akurat ci uwierzę! | Аякже, повірю! Іронія: не вірю.
+X: MATKA (nie odwracając się od okna): No i wróciłeś. SYN: Przecież pisałem, że wrócę. MATKA: Pisałeś, że w piątek. SYN: No, jest piątek. MATKA: Akurat. Piątek sprzed trzech lat. (Pauza.) Siadajże, co tak stoisz. Zjesz coś? SYN: Nie, dziękuję, jadłem w pociągu. MATKA: Ależ skąd, w pociągu się nie je, w pociągu się przegryza. (Stawia talerz.) SYN: Mamo, ja muszę ci coś powiedzieć. MATKA: Najpierw zupa. SYN: To ważne. MATKA: Zupa też. (Je. Długa cisza.) SYN: Skąd wiedziałaś, że dziś przyjadę? Jest ciepła. MATKA: Cóż to za pytanie. Nie wiedziałam. SYN: No to jakże …? MATKA: Gotuję w piątki. (Pauza.) SYN: W każdy? MATKA: Chybaś ty zmarzł, uszy masz czerwone. Dajże ten szalik, powieszę. SYN: Mamo. Sto pięćdziesiąt piątków. MATKA: Sto pięćdziesiąt sześć. Jedzże, bo wystygnie. | przegryzać: перекушувати; wystygnąć: вистигнути; szalik: шарф; zmarznąć: змерзнути; pauza: пауза; sprzed: з-перед, що був тому
+q: Jak długo syna nie było? | Około trzech lat | Trzy dni | Od piątku
+q: Dlaczego zupa była ciepła? | Matka gotuje w każdy piątek | Syn zadzwonił | Przyszli goście
+q: Czego matka nie mówi wprost? | Że czekała cały czas | Że jest głodna | Że zupa jest zła
+q: Co wyraża «Akurat» w tej scenie? | Niedowierzanie i wyrzut | Zgodę | Radość
+Y: Прочитай сцену на два голоси, потім ще раз удвічі повільніше. | Паузи важливіші за слова
+Y: Зіграй: сусід просить повернути дриль. | Przecież oddałem! … Akurat … No to …
+Y: Перекажи сцену непрямою мовою. | Matka wyrzuca synowi, że …
+t: ___ mówiłem ci o tym! (адже) | Przecież | Ależ skąd | Niech | Akurat #1
+t: Chodź___! | że | ż | żeby | rzeż #3
+t: Chodźmy, bo pada. ___! (та звідки, заперечення) | Ależ skąd | No tak | Skądże by | To co #4
+t: ___ pogoda! (ну й) | Ale | Ależ proszę | Bo | Przecież #4
+t: ___ co, idziemy? | To | Tak że | Że | Bo #5
+t: «Akurat!» у відповідь на обіцянку: | Не вірю! | Точно вчасно! | Дуже дякую! #5
+s: «Що ж»: | cóż | coż | cożeż | cóże #3
+s: Wszak проти przecież: | книжне | лайливе | дитяче #1
+s: No, no! з повільною інтонацією: | здивоване схвалення | заборона дитині «ні-ні» лише | згода йти #2
+s: Де докір? | Przecież prosiłam! | Prosiłam wczoraj | Proszę bardzo #1
+s: Daj___ mi spokój! | że | ż | żeż | by #3
+s: Добра сценічна репліка: | Jedzże, bo wystygnie | Kocham cię i czekałam na ciebie trzy lata | Jestem teraz smutna z powodu rozłąki #6
+s: Ремарка потрібна для: | того, чого не чути зі слів | кожної репліки | пояснення моралі #6
+W: Діалог для сцени, 300 слів: двоє людей, одна річ на столі, одна невисловлена правда. | 10 часток, 3 паузи, не більш як 5 ремарок. Правду ніхто не каже вголос. Прочитай із кимось і викресли зайве.
+M: Частка в кожному реченні: діалог стає карикатурою.
+M: Герої, що пояснюють свої почуття: глядач має здогадатися.
+C: przecież = адже, ж; ależ skąd = та звідки, аж ніяк; akurat! = аякже (іронічно); cóż = що ж; no i co = ну і що; dajże spokój = та облиш; któż = хто ж; gdzież = де ж; wyrzut = докір; wystygnąć = вистигнути; podtekst = підтекст; niedowierzanie = недовіра; wszak = адже (книжне)
+V: scena = сцена; kurtyna = завіса; widownia = глядацька зала; widz = глядач; aktor = актор; aktorka = акторка; reżyser = режисер; dramaturg = драматург; sztuka teatralna = п'єса; przedstawienie = вистава; premiera = прем'єра; próba generalna = генеральна репетиція; rola główna = головна роль; kwestia aktora = репліка; didaskalia = ремарки; monolog = монолог; dialog = діалог; akt = дія (п'єси); antrakt = антракт; komedia = комедія; tragedia = трагедія; farsa = фарс; kostium = костюм (сценічний); rekwizyt = реквізит; charakteryzacja = грим; sufler = суфлер; oklaski = оплески; bis = біс; wejściówka = вхідний квиток; szalik = шарф
+@pl90
+G: Узгоджуєш складні підмети: większość, szereg, pani profesor, dwoje, ani … ani.
+P: Кількісні слова | większość, część, szereg, wiele: дієслово в однині: Większość ludzi wyjechała (жін.: większość). Szereg osób przyszło: середній. Wielu studentów zdało. Kilka kobiet czekało.
+P: Числівники | Dwaj panowie przyszli = Dwóch panów przyszło. Pięć osób przyszło. Dwadzieścia dwie osoby przyszły. Milion ludzi wyjechał або wyjechało: обидва трапляються.
+P: Пані й професія | Pani profesor powiedziała: дієслово жіноче, profesor не змінюється: z panią profesor. Фемінативи: profesorka, ministra або ministerka: дедалі частіше, відмінюються.
+P: Група людей | Змішана: Anna i Piotr przyszli. Самі жінки: Anna i Ewa przyszły. Діти: dzieci przyszły; rodzice przyszli. Państwo Kowalscy przyszli.
+P: Ani, albo, lub | Ani brat, ani siostra nie przyszli або nie przyszła. З albo … albo: за ближчим: Albo ja, albo ty pójdziesz. Ja i ty: my pójdziemy.
+P: Kolektywy й абревіатури | Rząd ogłosił; policja zatrzymała; młodzież protestowała; rodzeństwo wyjechało. ONZ (ogłosiła або ogłosiło); PKO: рід за головним словом або за вимовою.
+E: Większość migrantów wyjechała dla pracy, a szereg osób wróciło po roku. | Узгодження за кількісним словом.
+E: Rozmawiałem z panią doktor Nowak. Pani doktor była spokojna. | Титул не змінюється.
+E: Dwoje dzieci spało, troje się bawiło. | Збірні: середній рід однини.
+X: Według danych urzędu statystycznego w naszej gminie zameldowanych jest cztery tysiące osób. Większość z nich widziano ostatnio na Boże Narodzenie. Reszta to my: dwustu emerytów, troje nauczycieli, pani doktor, która przyjeżdża we wtorki, i młodzież w liczbie jedenastu. Pani profesor z uniwersytetu, badająca migracje, rozłożyła na stole mapę i poprosiła, żeby każdy zaznaczył, gdzie mieszkają jego dzieci. Po godzinie mapa Europy była pełna, a nasza gmina pusta jak talerz. Szereg osób milczało. Ani wójt, ani ksiądz nie wiedzieli, co powiedzieć. Wtedy odezwała się Olena, która od roku prowadzi piekarnię. Przyjechała z Winnicy z dwojgiem dzieci i jedną walizką. «A na mojej mapie», powiedziała, «wszystkie strzałki prowadzą tutaj». Pani profesor zapisała to zdanie. W raporcie, jak sprawdziłam, go nie ma: zabrakło dla niego rubryki. Jest natomiast liczba: przyrost ludności, plus trzy. | gmina: громада; zameldowany: зареєстрований; wójt: голова громади; strzałka: стрілка; rubryka: графа; przyrost: приріст
+q: Gdzie jest większość zameldowanych? | Za granicą lub poza gminą | Na zebraniu | W piekarni
+q: Co badała pani profesor? | Migracje | Ceny chleba | Zdrowie emerytów
+q: Skąd przyjechała Olena? | Z Winnicy | Z uniwersytetu | Z Niemiec
+q: Dlaczego jej zdania nie ma w raporcie? | Nie pasowało do żadnej rubryki | Było nieprawdziwe | Olena tego nie chciała
+Y: Прокоментуй: з мого міста виїхала половина класу. | Większość … Szereg osób … Kilkoro …
+Y: Чи повертатися додому після навчання? | Z jednej strony …
+Y: Представ двох науковиць і одного науковця. | Pani profesor … z panią doktor …
+t: Większość ludzi ___ (wyjechać). | wyjechała | wyjechali | wyjechało | wyjechały #1
+t: Pięć osób ___ (przyjść). | przyszło | przyszły | przyszli | przyszła #2
+t: Rozmawiam z panią ___ (profesor). | profesor | profesorem | profesorę | profesory #3
+t: Anna i Ewa ___ (przyjść). | przyszły | przyszli | przyszło | przyszła #4
+t: Dwóch panów ___ (czekać). | czekało | czekali | czekały | czekał #2
+t: Młodzież ___ (protestować). | protestowała | protestowali | protestowały | protestowało #6
+s: Rodzeństwo ___ do Kanady. | wyjechało | wyjechali | wyjechała | wyjechały #6
+s: Anna, Ewa i mały Piotruś ___. | przyszli | przyszły | przyszło | przyszła #4
+s: Dwoje dzieci ___. | spało | spali | spały | spała #2
+s: Правильно: | Pani minister powiedziała | Pani minister powiedział | Pani ministrem powiedziała #3
+s: Dwadzieścia dwie osoby ___. | przyszły | przyszło | przyszli | przyszła #2
+s: Szereg osób ___. | milczało | milczeli | milczały | milczał się #1
+s: Ja i ty ___ jutro. | pójdziemy | pójdziecie | pójdą | pójdę #5
+W: Коментар до статистики, 350 слів: міграція з твого регіону. | Джерело й рік, 5 чисел із правильним узгодженням, люди за числами, причина, два можливі майбутні. Większość, szereg, wielu, збірний, pani + титул.
+M: Większość wyjechali: узгоджуй із większość, wyjechała.
+M: Pięć osób przyszły: з п'яти й далі середній рід, przyszło.
+C: większość = більшість; szereg osób = низка осіб; część mieszkańców = частина мешканців; zameldowany = зареєстрований за адресою; przyrost ludności = приріст населення; gmina wiejska = сільська громада; młodzież = молодь; strzałka = стрілка; rubryka = графа; wielu = багато (про чоловіків, змішаних); kilkoro = кілька (змішана група); ludność = населення; wójt = голова громади
+V: demografia = демографія; spis powszechny = перепис населення; urodzenia = народжуваність; śmiertelność = смертність; starzenie się społeczeństwa = старіння суспільства; wyludnienie = знелюднення; emigrant = емігрант; imigrant = іммігрант; uchodźca = біженець; uchodźstwo = біженство; azyl = притулок (право); wiza = віза; karta pobytu = посвідка на проживання; pobyt stały = постійне проживання; naturalizacja = натуралізація; deportacja = депортація; przesiedlenie = переселення; repatriacja = репатріація; diaspora = діаспора; zarobkowy = заробітчанський; drenaż mózgów = відплив мізків; osiedlić się = оселитися; napływ = приплив, наплив; odpływ = відплив; gęstość zaludnienia = густота населення; aglomeracja = агломерація; przedmieście = передмістя; ludność wiejska = сільське населення; bezdzietny = бездітний; stopa bezrobocia = рівень безробіття
+@pl69
+G: Вживаєш книжне керування й сталі сполучення: wywierać wpływ na, dopuścić się czegoś, sprostać czemuś.
+P: Родовий | dokonać wyboru; dopuścić się oszustwa: вчинити; domagać się podwyżki: вимагати; pozbawić kogoś pracy: позбавити; udzielić pomocy: надати; nabrać doświadczenia; dostarczyć dowodów; zaniechać: припинити.
+P: Давальний | sprostać wymaganiom: впоратися; zapobiegać kryzysowi: запобігати; ulec zmianie: зазнати зміни; podlegać opodatkowaniu: підлягати; towarzyszyć; sprzyjać: сприяти; przeciwdziałać; poddać krytyce: піддати.
+P: Орудний | dysponować danymi; kierować firmą; cieszyć się zaufaniem: мати довіру; charakteryzować się; skutkować + орудний: Skutkuje wzrostem cen; obarczyć odpowiedzialnością: покласти.
+P: Знахідний із прийменником | wywierać wpływ na: справляти вплив; kłaść nacisk na: наголошувати; zwracać uwagę na; narazić na straty: наразити; zasługiwać na; przekładać się na: позначатися на.
+P: Сталі пари | odnieść sukces: досягти; ponieść stratę, klęskę: зазнати; podjąć próbę, kroki; wyrazić zgodę; zająć stanowisko: зайняти позицію; popełnić błąd; osiągnąć porozumienie; zawrzeć umowę.
+P: Огляд проблеми | Дані, причини, наслідки, хто що пропонує, що бракує. Zjawisko to przekłada się na …; Wzrost płac pociąga za sobą …: тягне за собою.
+E: Firma poniosła straty, ale nie zaniechała inwestycji. | Ponieść straty; zaniechać + родовий.
+E: Wyższe płace przekładają się na większy popyt. | Przekładać się na: конвертуватися в.
+E: Mały sklep nie sprostał konkurencji. | Sprostać + давальний.
+X: W zakładzie pana Gajdy szyto parasole od 1931 roku. Firma przetrwała wojnę, nacjonalizację i modę na kaptury, ale nie sprostała kontenerowi. Jeden kontener mieści osiemnaście tysięcy parasoli, z których każdy kosztuje mniej niż guzik u Gajdy. Ekonomista, którego poprosiłam o komentarz, zwrócił uwagę na liczby: tańszy import przekłada się na niższe ceny, niższe ceny sprzyjają konsumpcji, konsumpcja napędza wzrost. Nie sposób odmówić mu racji. Gajda, zapytany o to samo, położył na stole dwa parasole. Pierwszy, chiński, uległ zniszczeniu przy drugim wietrze. Drugi należał do jego ojca. «Pani napisze», powiedział, «że poniosłem klęskę, bo robiłem rzeczy, które się nie psują». Statystyka nie dysponuje rubryką dla przedmiotów, których nikt nie musiał kupić po raz drugi. W ubiegłym roku trzech uczniów podjęło u niego naukę. Naprawiają, nie szyją. Kolejka wywiera wrażenie: sięga rogu ulicy, zwłaszcza kiedy pada. | kaptur: капюшон; nacjonalizacja: націоналізація; napędzać: рухати, розганяти; psuć się: псуватися; klęska: поразка; sięgać: сягати
+q: Co zniszczyło zakład Gajdy? | Tani import | Wojna | Moda na kaptury
+q: Jaki jest argument ekonomisty? | Niższe ceny napędzają wzrost | Parasole są niepotrzebne | Import trzeba zatrzymać
+q: Czego nie widzi statystyka? | Trwałości rzeczy | Cen | Liczby kontenerów
+q: Co dziś robią uczniowie? | Naprawiają parasole | Szyją kaptury | Sprzedają kontenery
+Y: Огляд однієї проблеми ринку праці за 2 хвилини. | Zjawisko to … Przekłada się na … Sprzyja mu …
+Y: Дешево чи надовго? | Nie sposób odmówić racji … Jednak …
+Y: Про який успіх і яку поразку ти можеш розповісти? | Odniosłem … Poniosłem …
+t: Wywierać wpływ ___ decyzję. | na | do | w | o #4
+t: Firma ___ straty. | poniosła | zrobiła | przyniosła sobie | odniosła #5
+t: Zapobiegać ___ (kryzys). | kryzysowi | kryzys | kryzysu | kryzysem #2
+t: Udzielić ___ (pomoc). | pomocy | pomoc | pomocą | pomocami #1
+t: Cieszyć się ___ (zaufanie). | zaufaniem | zaufania | zaufanie | zaufaniu #3
+t: ___ sukces. | Odnieść | Ponieść | Popełnić | Zawrzeć #5
+s: Umowa ___ zmianie. (зазнала) | uległa | uległo się | podległa się | poddała #2
+s: Domagają się ___ (podwyżka, мн.). | podwyżek | podwyżki dla | podwyżkom | podwyżkami #1
+s: Nie sprostał ___ (wymagania). | wymaganiom | wymagań | wymaganiami | wymagania #2
+s: Skutkuje ___ (wzrost) cen. | wzrostem | wzrost | wzrostu | wzrostowi #3
+s: ___ stanowisko w sprawie podatków. | Zająć | Wziąć | Postawić | Ponieść #5
+s: Pozbawiono go ___ (praca). | pracy | pracę | pracą | praca #1
+s: Wzrost płac ___ za sobą wzrost cen. | pociąga | ciągnie się | niesie na | stawia #6
+W: Огляд проблеми з даними, 350 слів: ринок праці для випускників. | 4 числа з джерелом, 2 причини, 2 наслідки, 2 пропозиції, твоя оцінка. 10 сталих сполучень з уроку, підкресли відмінок після кожного.
+M: Odnieść stratę: успіх odnieść, втрату ponieść.
+M: Wpływ do чогось: правильно wpływ na + знахідний.
+C: wywierać wpływ = справляти вплив; sprostać = впоратися; ponieść klęskę = зазнати поразки; odnieść sukces = досягти успіху; ulec zmianie = зазнати зміни; udzielić pomocy = надати допомогу; domagać się = вимагати; przekładać się na = позначатися на; sprzyjać = сприяти; zapobiegać = запобігати; zająć stanowisko = зайняти позицію; pozbawić = позбавити; pociągać za sobą = тягнути за собою
+V: popyt = попит; podaż = пропозиція (ринкова); siła nabywcza = купівельна спроможність; płaca minimalna = мінімальна зарплата; składki = внески; opodatkowanie = оподаткування; podatek dochodowy = податок на доходи; dług publiczny = державний борг; deficyt = дефіцит; produkt krajowy brutto = валовий внутрішній продукт; gospodarka rynkowa = ринкова економіка; koniunktura = кон'юнктура; recesja = рецесія; ożywienie gospodarcze = економічне пожвавлення; stopa procentowa = відсоткова ставка; dotacja = дотація; przedsiębiorca = підприємець; przedsiębiorstwo = підприємство; zatrudnienie = зайнятість; siła robocza = робоча сила; umowa o dzieło = договір підряду; praca na czarno = нелегальна робота; szara strefa = тіньова економіка; związek zawodowy = профспілка; zwolnienia grupowe = масові звільнення; odprawa = вихідна допомога; pracodawca = роботодавець; pracobiorca = найманий працівник; upadłość = неплатоспроможність; kaptur = капюшон
+@pl70
+G: Упізнаєш крилаті вислови польської літератури й кіно та пишеш рецензію на фільм.
+P: Звідки вони | «Wesele» Виспянського, 1901: Miałeś, chamie, złoty róg: мав і проґавив. Міцкевич: Kobieto, puchu marny!; Mierz siłę na zamiary. Кохановський: Czego chcesz od nas, Panie. Знають усі після школи.
+P: Кіно | «Miś» Бареї: Nie mam pańskiego płaszcza i co mi pan zrobi? про безсилля клієнта. «Rejs»: Mnie się podobają melodie, które już raz słyszałem. «Seksmisja»: Ciemność, widzę ciemność!
+P: Біблія й античність | umywać ręce: умивати руки; syzyfowa praca; pięta achillesowa; stajnia Augiasza; wdowi grosz; kość niezgody: яблуко розбрату; puszka Pandory. Майже спільні з українською.
+P: Вживання | Цитата замінює пояснення, якщо слухач її впізнає. Вводь: jak mawiają; że zacytuję …; jak w «Misiu». Без пояснення й лише до місця.
+P: Рецензія 400 слів | Теза про фільм (не сюжет), контекст, акторська гра, робота камери: zdjęcia; музика, сцена-доказ, слабке місце, кому. Сюжет щонайбільше п'ята частина.
+P: Мова рецензії | reżyseria, scenariusz, zdjęcia, montaż, obsada: акторський склад; wcielić się w rolę: втілитися; trzymać w napięciu; dłużyzna: затягнутість; przewidywalny; niedosyt: відчуття браку.
+E: Zadzwoniłem na infolinię. Czysta Bareja. | Абсурд побуту як у фільмах Бареї.
+E: To syzyfowa praca, dokument wraca trzeci raz. | Марна праця, що повторюється.
+E: Aktorka wcieliła się w rolę matki tak oszczędnie, że widać każdy oddech. | Мова рецензії.
+X: «Trzecia zmiana» to film o niczym, i trudno o większy komplement. Przez półtorej godziny oglądamy portierkę, która pilnuje pustej fabryki. Kto liczy na trupa w szafie, wyjdzie po kwadransie. Kto zostanie, zobaczy, jak z drobiazgów buduje się człowieka: z termosu, z krzyżówki, z rozmów z radiem, któremu pani Krystyna regularnie przerywa. Danuta Ochocka wciela się w tę rolę tak oszczędnie, że gdy w połowie filmu po raz pierwszy się śmieje, cała sala podnosi głowę. Zdjęcia, zimne i szerokie, kontrastują z ciepłem jej kanciapy. Reżyser nie uniknął dłużyzn, a wątek syna z Irlandii prosi się o nożyczki. Jest jednak scena, dla której warto kupić bilet. O czwartej nad ranem portierka włącza wszystkie maszyny. Nic nie produkują. Przez trzy minuty słuchamy fabryki, która pamięta, że żyła. Miałeś, chamie, złoty róg, chciałoby się powiedzieć, tylko nie wiadomo komu. Wyszedłem z niedosytem, i chyba tak miało być. | portierka: вахтерка; trup: труп; krzyżówka: кросворд; kanciapa: комірчина; dłużyzna: затягнутість; niedosyt: відчуття браку
+q: Co recenzent sądzi o tym, że film jest «o niczym»? | To zaleta | To wada | To błąd reklamy
+q: Jaką scenę uważa za najważniejszą? | Uruchomienie pustych maszyn | Rozmowę z synem | Śmiech na początku
+q: Co skróciłby w filmie? | Wątek syna | Scenę z maszynami | Rozmowy z radiem
+q: Po co cytuje «Wesele»? | Mówi o czymś utraconym przez nieuwagę | Opisuje ślub bohaterki | Żartuje z reżysera
+Y: Рецензія на фільм за 2 хвилини, п'ята частина часу на сюжет. | … to film o … Aktorka wciela się w …
+Y: Який крилатий вислів з українського кіно ти б пояснив полякам? | U nas mówi się … To znaczy …
+Y: Чи цитати об'єднують, чи відштовхують? | Jak mawiają …
+t: Марна праця, що ніколи не кінчається: | syzyfowa praca | złoty róg | wdowi grosz | kość niezgody #3
+t: Його слабке місце: jego pięta ___. | achillesowa | syzyfowa | augiasza | pandory #3
+t: «Умити руки»: | umywać ręce | pomyć ręka | myć palce się | wycierać ręce #3
+t: Aktor ___ się w rolę króla. | wcielił | wszedł do | wziął w | zagrał #6
+t: Акторський склад: | obsada | osada | zasada | załoga #6
+t: Абсурдна тяганина в установі: | jak u Barei | jak u Pana Boga za piecem | jak w raju #2
+s: Miałeś, chamie, złoty róg кажуть, коли хтось: | проґавив свій шанс | знайшов скарб | одружився #1
+s: Скільки сюжету в рецензії? | щонайбільше п'ята частина | уся рецензія | жодного слова #5
+s: Dłużyzny означає: | затягнуті місця | довгі кадри як перевага | високі актори #6
+s: Mierz siłę na zamiary (Міцкевич) закликає: | ставити велику мету й рости до неї | не братися за важке | рахувати гроші #1
+s: Предмет суперечки: | kość niezgody | jabłko zgody | kamień niezgody | kość zgody #3
+s: Де цитата недоречна? | У заяві до податкової | У фейлетоні | У розмові з другом про чергу #4
+s: Film ___ w napięciu. | trzyma | bierze | stawia | niesie #6
+W: Рецензія, 400 слів, на польський фільм (наприклад, «Rejs», «Zimna wojna» або «Boże Ciało»). | Теза першим реченням, одна сцена детально, гра, камера, вада, кому. Один крилатий вислів до місця. Сюжет до 80 слів.
+M: Переказ сюжету замість думки.
+M: Пояснювати цитату: якщо треба пояснювати, вона не спрацювала.
+C: skrzydlate słowa = крилаті слова; syzyfowa praca = сізіфова праця; pięta achillesowa = ахіллесова п'ята; umywać ręce = умивати руки; kość niezgody = яблуко розбрату; wcielić się w rolę = втілитися в роль; obsada = акторський склад; dłużyzna = затягнутість; niedosyt = відчуття браку; trzymać w napięciu = тримати в напрузі; scenariusz = сценарій; zdjęcia (w filmie) = операторська робота; cytat = цитата
+V: kinematografia = кінематограф; reżyseria = режисура; montaż = монтаж; ujęcie = кадр, дубль; zbliżenie = крупний план; ścieżka dźwiękowa = звукова доріжка; napisy = субтитри, титри; dubbing = дубляж; lektor filmowy = закадровий голос; film fabularny = художній фільм; film dokumentalny = документальний фільм; ekranizacja = екранізація; arcydzieło kina = шедевр кіно; statysta = статист; kaskader = каскадер; zwiastun = трейлер; pokaz = показ; festiwal = фестиваль; nagroda = нагорода; Złote Lwy = Золоті леви (премія); wzruszający = зворушливий; przewidywalny = передбачуваний; porywający = захопливий; przegadany = переобтяжений балачками; niedopowiedzenie = недомовленість; widowiskowy = видовищний; kultowy = культовий; zaskoczenie = подив; wieszcz = пророк, великий поет; krzyżówka = кросворд
+@pl71
+G: Читаєш архаїзми, знаєш історію запозичень і пишеш історичне есе.
+P: Архаїзми, які живуть | azaliż: чи ж; waćpan: добродію; białogłowa: жінка; niewiasta; zali; wżdy; onegdaj: колись; tudzież: а також; jeno: лише. Впізнавай, не вживай без іронії.
+P: Хвилі запозичень | Чеська: hańba, własny; німецька: dach, rynek, ratusz, handel, szynka; латина: szkoła, data; італійська: pomidor, kalafior, sałata; французька: fotel, bagaż, bilet; англійська: weekend.
+P: Зі сходу | З української та через неї: hreczka, hodować, bohater, wataha. З тюркських: dywan, kawa, tapczan, buzdygan. І навпаки: українські дах, ринок, цукор прийшли через польську.
+P: Звук як слід | Польське rz на місці м'якого r; носові ą, ę збереглися: dąb, дуб; ręka, рука. Повноголосся: krowa, корова; głowa, голова; mleko, молоко.
+P: Історичний час | za panowania: за правління + родовий; w dobie; u schyłku: наприкінці; rozbiory: поділи Польщі (1772, 1793, 1795); zabór: займанщина; powstanie: повстання; unia: 1569 у Любліні.
+P: Есе про складне | Факти, різні погляди, мова без звинувачень цілим народам. Назви жертв і виконавців точно. Pamięć: пам'ять, historia: наука: не те саме.
+E: Dach, rynek i ratusz to niemieckie pamiątki w polskich miastach. | Запозичення як історія міст.
+E: Krowa i корова, głowa i голова: jedna rodzina. | Повноголосся: закономірна відповідність.
+E: Za panowania Kazimierza Wielkiego założono uniwersytet w Krakowie. | 1364 рік.
+X: W słowniku mojego pradziadka brakuje litery W. Ktoś ją wyrwał, być może na skręty, być może z innych powodów: na W są wojna, wieś i Wołyń. Pradziadek uczył polskiego w szkole, w której w ławkach siedziały dzieci trzech wyznań, i przy słowach dopisywał ołówkiem, skąd pochodzą. Przy «dach»: od Niemców. Przy «dywan»: od Turków, przez Ukraińców. Przy «bohater»: od nich, my oddaliśmy «rynek». Przy «krowa» i «корова» narysował jedną krowę. Nie był naiwny. Wiedział, co słowa potrafią zrobić, kiedy wykrzykuje się je nocą pod cudzymi oknami. Dwoje jego uczniów zginęło w tym samym roku, z rąk różnych ludzi, i oboje zapisał na jednej stronie. Historycy spierają się o liczby i powinni to robić, byle dokładnie. Ja odziedziczyłem słownik. Kiedy ktoś zapewnia mnie, że nasze języki nie mają ze sobą nic wspólnego, otwieram na literze K. A strony, której brakuje, nie zastępuję niczym. Też jest świadectwem. | skręt: самокрутка; wyznanie: віросповідання; dopisywać: дописувати; cudzy: чужий; spierać się: сперечатися; odziedziczyć: успадкувати
+q: Co pradziadek zapisywał przy słowach? | Ich pochodzenie | Oceny uczniów | Nazwy wsi
+q: Dlaczego narysował jedną krowę? | Oba słowa mają wspólny początek | Miał tylko jedną krowę | Nie umiał rysować
+q: Jak pradziadek zapisał zabitych uczniów? | Oboje na jednej stronie | Osobno, według wyznania | Wcale
+q: Dlaczego autor nie uzupełnia brakującej strony? | Brak też jest świadectwem | Nie ma pieniędzy | Nie zna słów na W
+Y: Розкажи історію одного слова, спільного для двох мов. | Słowo … pochodzi z … Do nas trafiło przez …
+Y: Подія польсько-української історії: спокійно, з двох поглядів. | Z polskiej perspektywy … Z ukraińskiej …
+Y: Навіщо пам'ятати? | Pamięć nie jest …
+t: Onegdaj сьогодні скажемо: | kiedyś | nigdy | jutro | zawsze #1
+t: Звідки слово «rynek»? | з німецької | з турецької | з англійської #2
+t: Українське «голова»: | głowa | gołowa | gława | gołwa #4
+t: Za ___ króla Zygmunta (правління) | panowania | pana | panowanie | panowaniem #5
+t: Tudzież = | oraz | albo | więc | przecież #1
+t: Українське «дуб»: | dąb | dub | domb | dęb #4
+s: Waćpan сьогодні звучить: | жартівливо або архаїчно | офіційно | грубо #1
+s: Коли був третій поділ Польщі? | 1795 | 1569 | 1918 #5
+s: Pomidor і kalafior прийшли з: | італійської | німецької | чеської #2
+s: U ___ XIX wieku (наприкінці) | schyłku | schyłek | schyłkiem | schyłki #5
+s: Закономірна пара: | mleko, молоко | miasto, мило | zamek, зима #4
+s: Точна мова про трагедію: | Oddział zabił mieszkańców wsi | Oni zawsze byli tacy | Wiadomo, kto winien #6
+s: Чим pamięć відрізняється від historii? | Pamięć особиста й вибіркова, historia перевіряє | Нічим | Historia давніша #6
+W: Історичне есе, 350 слів: подія або постать, важлива для поляків і українців. | Два джерела, дві перспективи, 3 архаїзми або запозичення з поясненням, za panowania, u schyłku, w dobie. Без узагальнень про народи.
+M: Oni zawsze, my nigdy: в есе називай людей, дати й дії.
+M: Архаїзми всерйоз у сучасному листі.
+C: zapożyczony = запозичений; pochodzić od = походити від; onegdaj = колись; tudzież = а також; za panowania = за правління; u schyłku = наприкінці; rozbiory Polski = поділи Польщі; zabór = займанщина; powstanie = повстання; świadectwo historii = свідчення історії; odziedziczyć = успадкувати; spierać się o = сперечатися про; wyznanie = віросповідання
+V: archaizm = архаїзм; etymologia = етимологія; prasłowiański = праслов'янський; słowiański = слов'янський; samogłoska nosowa = носовий голосний; średniowiecze = середньовіччя; oświecenie = просвітництво; szlachta = шляхта; magnat = магнат; chłop pańszczyźniany = кріпак; pańszczyzna = панщина; królestwo = королівство; księstwo = князівство; Rzeczpospolita Obojga Narodów = Річ Посполита двох народів; Kozacy = козаки; hetman = гетьман; bitwa = битва; oblężenie = облога; rozejm = перемир'я; traktat pokojowy = мирний договір; najeźdźca = загарбник; okupacja = окупація; zesłanie = заслання; powstaniec = повстанець; pojednanie = примирення; rzeź = різанина; ludobójstwo = геноцид; upamiętnić = увічнити; dziejowy = історичний; kronika = хроніка
+@pl72
+G: Розумієш іронію, евфемізми й гру слів та пишеш фейлетон.
+P: Іронія: як упізнати | Похвала, що не пасує до фактів; надмірна точність; урочистий тон для дрібниці. Raczył się pojawić: зволив з'явитися. Nasz geniusz znowu zgubił klucze.
+P: Евфемізми | odejść: померти; mijać się z prawdą: брехати; puszysty: повний; optymalizacja zatrudnienia: звільнення; regulacja cen: підвищення; pod wpływem: напідпитку; w kwiecie wieku. Ввічливі в житті, підозрілі в політиці.
+P: Гра слів | Двозначність: zamek: замок і замок-блискавка; para: пара й пар; Рима й перекручення прислів'я: Gdzie kucharek sześć, tam nie ma co jeść. Каламбур: gra słów, kalambur.
+P: Прийоми сатири | Перебільшення; доведення до абсурду: skoro …, to może od razu …; контраст стилів: офіційна мова про сметану; удавана наївність: naiwny narrator.
+P: Кабаре й реклама | skecz; puenta; wykonawca; publiczność; hasło reklamowe. Реклама любить римування: Cukier krzepi (Ванькович, 1931). Відповідь народу: … a wódka lepiej.
+P: Фейлетон | Дрібна подія, особистий тон, відступи, широкий висновок, пуанта в останньому реченні. Б'ємо вгору або по собі, не по слабших.
+E: Pan minister minął się z prawdą. | Евфемізм: збрехав.
+E: Skoro kawa kosztuje 25 złotych, może sprzedawajmy ją na raty. | Доведення до абсурду.
+E: Raczyła odpowiedzieć po dwóch tygodniach. | Іронія: «зволила».
+X: Bank napisał do mnie, że wychodząc naprzeciw moim oczekiwaniom, podnosi opłatę za konto. Sprawdziłem swoje oczekiwania. Nie było tego wśród nich. List nosił tytuł «Dobre wieści» i zawierał zdjęcie roześmianej pary na rowerach, zapewne w drodze do innego banku. Zadzwoniłem. Automat poinformował mnie, że moja rozmowa jest dla nich ważna, i udowadniał to przez czterdzieści minut Vivaldim. Wiosnę znam już na pamięć, liczę na lato. Wreszcie odezwał się pan Kamil, który ze zrozumieniem przyjął moją «sugestię». Sugestię! Nie nazywałem tego tak. Pan Kamil wyjaśnił, że nie jest to podwyżka, lecz dostosowanie. Zapytałem, czy mógłbym wobec tego dostosować swoje zarobki. Zamilkł. Usłyszałem Vivaldiego. Rozumiem teraz, skąd ta para na rowerach: nie stać jej na samochód, ale jaka dostosowana. Konto zamknąłem. Bank podziękował mi za wspólną podróż i poprosił o ocenę w skali od jednego do pięciu. Wychodząc naprzeciw jego oczekiwaniom, dałem zero. | wychodzić naprzeciw: іти назустріч; roześmiany: усміхнений; automat: автовідповідач; dostosowanie: пристосування; zamilknąć: замовкнути; podwyżka: підвищення
+q: O czym naprawdę informował list? | O wyższej opłacie | O nagrodzie | O nowym rowerze
+q: Jak bank nazywa podwyżkę? | Dostosowaniem | Sugestią | Podróżą
+q: Na czym polega puenta? | Autor zwraca bankowi jego własną formułkę | Bank oddaje pieniądze | Autor kupuje rower
+q: Z kogo żartuje autor? | Z języka instytucji i trochę z siebie | Z pana Kamila jako człowieka | Z rowerzystów
+Y: Прочитай перші три речення тексту з кам'яним обличчям. | Іронія живе в спокійному тоні
+Y: Перекажи прикрість так, щоб усі сміялися. | Wychodząc naprzeciw …
+Y: Де межа жарту? | Moim zdaniem nie wolno żartować z …, chyba że …
+t: Mijać się z prawdą: | брехати | спізнюватися | шукати правду #2
+t: «Optymalizacja zatrudnienia» це: | звільнення | премія | навчання #2
+t: Szef ___ się pojawić o dziesiątej. (іронічно: зволив) | raczył | musiał | zdążył | umiał #1
+t: Останній влучний рядок: | puenta | punkt | przecinek | pensja #6
+t: Zamek: гра слів на значеннях: | фортеця й застібка | гора й долина | хліб і сіль #3
+t: «Wychodząc naprzeciw oczekiwaniom» дослівно: | ідучи назустріч очікуванням | виходячи з будинку | не чекаючи #2
+s: Доведення до абсурду: | Skoro parking kosztuje tyle co hotel, może tam zamieszkam | Parking jest drogi | Nie lubię parkingów #4
+s: Де іронія? | Cóż za punktualność! Tylko godzina spóźnienia | Pociąg przyjechał punktualnie | Przepraszam za spóźnienie #1
+s: Контраст стилів: | Niniejszym zawiadamiam, że zjadłem twój jogurt | Zjadłem twój jogurt, sorry | Jogurt był smaczny #4
+s: Найгірша ціль для сатири: | слабший, який не може відповісти | влада | сам автор #6
+s: Regulacja cen у рекламному листі зазвичай означає: | підвищення | знижку | заморожування #2
+s: «Пішов від нас» про смерть: | odszedł | wyszedł | poszedł sobie | zszedł na dół #2
+s: Що вбиває жарт? | Пояснення | Пауза | Спокійний тон #6
+W: Фейлетон, 350 слів, на актуальну тему з дрібної події. | Наївний оповідач, 2 евфемізми, 1 доведення до абсурду, контраст стилів, пуанта, що повертає перше речення. Дай прочитати поляку: де він усміхнувся?
+M: Іронія в листі до незнайомого: без голосу її сприймуть дослівно.
+M: Знак оклику й смайл як пояснення жарту.
+C: mijać się z prawdą = кривити душею; raczyć = зволити; puenta felietonu = пуанта фейлетону; eufemizm = евфемізм; gra słów = гра слів; wychodzić naprzeciw = іти назустріч; dostosowanie = пристосування; zamilknąć = замовкнути; dwuznaczny = двозначний; drwić = глузувати; satyra = сатира; hasło reklamowe = рекламне гасло; na raty = на виплат
+V: kabaret = кабаре; skecz = скетч; parodia = пародія; karykatura = карикатура; groteska = гротеск; absurd = абсурд; szyderstwo = глузування; sarkazm = сарказм; uszczypliwy = ущипливий; cięta riposta = гостра відповідь; docinek = шпилька; przytyk = натяк, докір; aluzja = натяк; w cudzysłowie = у лапках, умовно; śmiech przez łzy = сміх крізь сльози; pokpiwać = підсміюватися; komiczny = комічний; niesmaczny żart = несмачний жарт; czarny humor = чорний гумор; wyolbrzymiać = перебільшувати; przymrużyć oko = примружити око; z przymrużeniem oka = не цілком серйозно; nabijać się z = кепкувати з; robić sobie żarty = жартувати; nabrać kogoś = розіграти когось; reklama = реклама; konsumpcjonizm = споживацтво; slogan = слоган; naciągacz = пройдисвіт; opłata = плата

@@ -1,0 +1,407 @@
+@pl73
+G: Пишеш академічний текст польською: теза, цитата, посилання, реферат статті.
+P: Будова | Wstęp: проблема, мета, теза; rozwinięcie: аргументи з джерелами; zakończenie: відповідь і межі. Cel artykułu: Celem niniejszego artykułu jest …. Тезу можна заперечити, опис не теза.
+P: Введення джерела | Według Nowaka (2021) …; Jak zauważa Lis, …; Autorka dowodzi, że …; twierdzi: стверджує; postuluje: пропонує; polemizuje z + орудний: сперечається; powołuje się na.
+P: Цитата, парафраз, плагіат | Цитата: слово в слово, у лапках „…”, до трьох рядків. Парафраз: свої слова й структура, але посилання теж обов'язкове. Без посилання це plagiat.
+P: Посилання | Przypis dolny: внизу сторінки; або в дужках (Nowak 2021: 45). ibidem: там само; por.: порівняй; zob.: див.; cyt. za: цит. за. Bibliografia: за абеткою. Стиль визначає факультет.
+P: Обережність | zdaje się; w znacznej mierze: значною мірою; o ile mi wiadomo; nie sposób rozstrzygnąć. Dowodzi і sugeruje: різна сила. Не перебільшуй чужого висновку.
+P: Реферат статті | Хто, де, коли; теза; метод; результати; оцінка окремим абзацом. Чужу думку й свою розділяй: Zdaniem autorki …; W mojej ocenie ….
+E: Autorka dowodzi, że robot nie zastępuje opiekuna, lecz zmienia jego pracę (Zych 2022: 14). | Дієслово, теза, сторінка.
+E: Nie sposób na tej podstawie rozstrzygnąć, co jest przyczyną, a co skutkiem. | Чесна межа.
+E: Celem niniejszej pracy jest ustalenie, czy … | Класичний вступ.
+X: W artykule «Kto głaszcze robota?» Marta Zych (2022) stawia tezę przewrotną: maszyny opiekuńcze w domach seniora potrzebują więcej opieki, niż dają. Autorka spędziła osiem miesięcy w trzech placówkach, w których testowano foki terapeutyczne, reagujące na dotyk. Dowodzi, że mieszkańcy rozmawiali częściej, lecz nie z fokami, tylko o nich: kto ją dziś karmił, komu zamruczała, czy nie jest jej zimno. W znacznej mierze potwierdza to wcześniejsze obserwacje, z którymi Zych skądinąd polemizuje. Badaczka powołuje się na dwieście godzin nagrań, a nieliczne liczby podaje ostrożnie. W mojej ocenie praca ma jedną słabość: pielęgniarki pojawiają się dopiero w przypisie jedenastym, choć to one, jak wynika z cytowanych rozmów, ładowały foki po nocach. Nie sposób zatem rozstrzygnąć, co pomogło: robot czy osoba, która go przynosiła. Autorka przyznaje to w ostatnim zdaniu, i właśnie dlatego warto jej wierzyć. Dobrze postawione pytanie jest rzadszym odkryciem niż foka. | przewrotny: парадоксальний, лукавий; placówka: заклад; foka: тюлень; skądinąd: з іншого боку, до речі; nagranie: запис; przypis: виноска
+q: Jaka jest teza Zych? | Roboty wymagają więcej opieki, niż dają | Roboty zastąpią pielęgniarki | Foki są niebezpieczne
+q: Co poprawiło rozmowy mieszkańców? | Wspólny temat | Lepsze leki | Nowy personel
+q: Jaki zarzut stawia recenzent? | Pominięto rolę pielęgniarek | Za dużo liczb | Za krótki czas badań
+q: Dlaczego mimo to ufa autorce? | Otwarcie przyznaje granice badania | Jest sławna | Zgadza się z nim
+Y: Представ статтю за 3 хвилини: теза, метод, результат, оцінка. | Autor dowodzi … W mojej ocenie …
+Y: Чи може машина піклуватися? | Zależy, co rozumiemy przez …
+Y: Чим парафраз відрізняється від плагіату? Поясни першокурсникові. | Parafraza wymaga …
+t: ___ niniejszego artykułu jest … | Celem | Cel w | Celu | Celowo #1
+t: Виноска внизу сторінки: | przypis | przepis | wypis | zapis #4
+t: «Там само»: | ibidem | por. | zob. | cyt. za #4
+t: Autor ___ się na badania z 2020 roku. | powołuje | wywołuje | odwołuje od | woła #2
+t: Чужа думка своїми словами без посилання: | plagiat | parafraza | cytat #3
+t: Zob. = | дивись | порівняй | цитовано за #4
+s: Найсильніше твердження: | dowodzi | sugeruje | przypuszcza #5
+s: Polemizuje ___ tezą Nowaka. | z | na | o | wobec #2
+s: Що є тезою? | Roboty zmieniają pracę opiekunów, a nie ją zastępują | O robotach w opiece | Roboty: historia i teraźniejszość #1
+s: Своя оцінка вводиться: | W mojej ocenie | Według autorki | Jak wykazano #6
+s: W znacznej ___ potwierdza to wyniki. | mierze | miarę | miarze się | mierzy #5
+s: Стаття каже «sugeruje», ти пишеш «udowodniono». Це: | перебільшення чужого висновку | гарний парафраз | обов'язкова точність #5
+s: Цитату в чужій праці, якої оригіналу не читав: | cyt. za | ibidem | por. #4
+W: Реферат статті, 400 слів, про технології або науку. | Дані статті, теза, метод, 3 результати, оцінка окремо, межа. 5 різних дієслів введення джерела, одна цитата в лапках, два парафрази з посиланням.
+M: Лапки українські «» в академічному тексті: польські „…”.
+M: Бібліографія без праць, на які посилаєшся в тексті.
+C: przypis = виноска; dowodzić = доводити, стверджувати; polemizować z = сперечатися з; w znacznej mierze = значною мірою; celem niniejszej pracy jest = метою цієї роботи є; parafraza = парафраз; plagiat = плагіат; w mojej ocenie = на мою оцінку; nie sposób rozstrzygnąć = неможливо вирішити; skądinąd = з іншого боку; przewrotny = лукавий, парадоксальний; bibliografia = бібліографія; ibidem = там само
+V: rozprawa naukowa = наукова праця; praca licencjacka = бакалаврська робота; praca magisterska = магістерська робота; promotor = науковий керівник; recenzja naukowa = наукова рецензія; streszczenie pracy = анотація роботи; słowa kluczowe = ключові слова; rozwinięcie = основна частина; metodologia = методологія; konferencja = конференція; referat = доповідь; czasopismo naukowe = науковий журнал; publikacja = публікація; stypendium = стипендія; doktorat = докторська праця; katedra = кафедра; wydział = факультет; samorząd studencki = студентське самоврядування; zaliczenie = залік; sesja egzaminacyjna = сесія; indeks = залікова книжка; dziekanat = деканат; rektor = ректор; wykładowca = викладач; sztuczna inteligencja = штучний інтелект; oprogramowanie = програмне забезпечення; urządzenie mobilne = мобільний пристрій; nagranie = запис; foka = тюлень
+@pl91
+G: Читаєш і пишеш щільним науковим стилем і вмієш розгорнути його назад.
+P: Номіналізація | Дієслово стає іменником: badać: badanie; wzrosnąć: wzrost; stosować: stosowanie. Ponieważ pacjenci regularnie ćwiczyli: Dzięki regularnym ćwiczeniom pacjentów.
+P: Ланцюг родових | ocena skuteczności leczenia zapalenia stawów: чотири поспіль. Дозволено три; далі розбий дієсловом: oceniono, jak skutecznie leczy się ….
+P: Знеособлення | przeprowadzono, wykazano, stwierdzono; można zauważyć; badanie wykazało. Про себе: autorzy; у вступі дедалі частіше przebadaliśmy.
+P: Зв'язки величин | istotny statystycznie: статистично значущий; w grupie kontrolnej; w porównaniu z; odsetek; ryzyko względne; korelacja nie oznacza przyczynowości.
+P: Анотація: 250 слів | Cel, materiał i metody, wyniki, wnioski. По 2-4 речення. Одна головна цифра. Без посилань і скорочень без пояснення.
+P: Розгортання | Для пацієнта: Zaobserwowano redukcję dolegliwości bólowych: Bolało mniej. Хто не може сказати просто, той не до кінця зрозумів.
+E: Stwierdzono istotny statystycznie spadek liczby upadków. | Впало менше людей, і це навряд чи випадковість.
+E: Wczesne rozpoczęcie rehabilitacji skraca czas pobytu w szpitalu. | Підмет: віддієслівний іменник.
+E: Współwystępowanie nie dowodzi przyczynowości. | Разом не означає через.
+X: Cel: ocena wpływu wspólnego śpiewania na odczuwanie bólu u pacjentów po operacji kolana. Materiał i metody: do badania włączono 124 osoby w wieku od 58 do 81 lat, podzielone losowo na dwie grupy. Pierwsza śpiewała trzy razy w tygodniu przez pół godziny, druga słuchała tych samych utworów. Wyniki: po sześciu tygodniach w grupie śpiewającej odnotowano istotny spadek natężenia bólu oraz mniejsze zużycie leków. Różnica utrzymywała się po trzech miesiącach. Wnioski: wspólne śpiewanie może stanowić uzupełnienie standardowej rehabilitacji. Ograniczenia: brak możliwości ukrycia przed uczestnikami, że śpiewają. Tyle abstrakt. W rozmowie jedna z autorek dodaje to, czego nie wydrukowano. Pacjenci z drugiej grupy po dwóch tygodniach zaczęli podśpiewywać pod nosem, wbrew protokołowi. Zespół uznał to najpierw za katastrofę, potem za wynik. «W tabeli», mówi, «nazwaliśmy ich przypadkami odstępstwa. Na korytarzu: sopranami». | odczuwanie: відчуття; losowo: випадково; natężenie: інтенсивність; odnotować: зафіксувати; odstępstwo: відхилення; podśpiewywać: наспівувати
+q: Co porównywano? | Śpiewanie i słuchanie tych samych utworów | Leki i operację | Młodych i starszych
+q: Jaki był główny wynik? | Mniejszy ból w grupie śpiewającej | Lepszy słuch | Krótsza operacja
+q: Jakie ograniczenie podano? | Uczestnicy wiedzieli, że śpiewają | Grupa była za młoda | Badanie trwało jeden dzień
+q: Co się wydarzyło w drugiej grupie? | Ludzie zaczęli podśpiewywać | Wszyscy zrezygnowali | Ból zniknął natychmiast
+Y: Поясни анотацію бабусі. | Lekarze sprawdzili, czy …
+Y: Що таке контрольна група і навіщо вона? | Bez niej nie wiadomo, czy …
+Y: Наведи приклад кореляції без причини. | Liczba … rośnie razem z …, ale …
+t: Іменник від wzrosnąć: | wzrost | wzrostek | wzrastacz | zrost się #1
+t: Скільки родових поспіль ще читається? | до трьох | до десяти | жодного #2
+t: Bez grupy ___ nie wiadomo, co zadziałało. | kontrolnej | kontrolowej | kontrolnej się | kontrola #4
+t: «Встановлено, виявлено»: | stwierdzono | stwierdziwszy | twierdząc | stwierdzić się #3
+t: Перша частина анотації: | Cel | Wyniki | Wnioski #5
+t: Korelacja nie oznacza ___. | przyczynowości | przyczyny się | przyczynek | przyczynie #4
+s: Згорни: «Ponieważ leczenie zaczęto wcześnie». | dzięki wczesnemu rozpoczęciu leczenia | wcześnie leczenie zaczynając się | bo wczesne leczyć #1
+s: Розгорни для пацієнта: «redukcja dolegliwości bólowych». | mniej boli | ból jest zredukowany w dolegliwościach | bólowe dolegliwości spadły #6
+s: «Istotny statystycznie» означає: | навряд чи випадковий | дуже великий | важливий для лікаря особисто #4
+s: Розбий ланцюг: «ocena skuteczności leczenia zapalenia stawów kolanowych». | oceniono, jak skutecznie leczy się zapalenie stawów kolanowych | oceny skuteczność leczeniem zapaleń | ocena leczenia #2
+s: Pacjentów podzielono ___. (випадково) | losowo | przypadkiem z nieba | loteryjnie się | losem #4
+s: В анотації не місце: | посиланням на літературу | головній цифрі | меті #5
+s: W ___ z grupą kontrolną | porównaniu | porównanie | porównując do | porównania #4
+W: Анотація дослідження, 250 слів: уяви або візьми справжнє (сон, спорт, мови). | Cel, metody, wyniki, wnioski, ograniczenia. 8 номіналізацій, жодного ланцюга довшого за три родові. Унизу 40 слів для пацієнта.
+M: Dokonano przeprowadzenia badania: досить przeprowadzono badanie.
+M: «Udowodniono» після одного невеликого дослідження.
+C: istotny statystycznie = статистично значущий; grupa kontrolna = контрольна група; losowo = випадково (жеребом); natężenie = інтенсивність; odnotować = зафіксувати; ograniczenia badania = обмеження дослідження; przyczynowość = причинність; skuteczność = ефективність; stosowanie = застосування; uzupełnienie = доповнення; dolegliwość = недуга, скарга; odczuwanie = відчуття; współwystępowanie = спільна поява
+V: badanie kliniczne = клінічне дослідження; pacjent = пацієнт; diagnoza = діагноз; rozpoznanie = розпізнання, діагноз; terapia = терапія; rehabilitacja = реабілітація; profilaktyka = профілактика; dawka = доза; skutek uboczny = побічна дія; powikłanie = ускладнення; rokowanie = прогноз (мед.); nawrót choroby = рецидив; nowotwór = пухлина; cukrzyca = діабет; nadciśnienie = гіпертонія; zawał = інфаркт; udar = інсульт; przeszczep = пересадка; dawca = донор; znieczulenie = знеболення; blizna = шрам; tkanka = тканина (біол.); hormon = гормон; przemiana materii = обмін речовин; starzenie się = старіння; długowieczność = довголіття; epidemia = епідемія; zachorowalność = захворюваність; próba losowa = випадкова вибірка; uczestnik badania = учасник дослідження
+@pl74
+G: Переконуєш і відповідаєш на заперечення: логос, етос, патос, конструкції дебатів.
+P: Три опори | logos: докази; etos: чому тобі вірити; patos: почуття. Самі почуття дратують, самі числа присипляють. Починай з етосу або сцени, доводь логосом, закінчуй патосом у міру.
+P: Фігури | Trójka: było, jest, będzie; anafora: повтор початку; antyteza: Nie … lecz …; pytanie retoryczne; pauza. Одна фігура на абзац.
+P: Поступка й удар | Mój przedmówca ma rację, że …. Pomija jednak ….; Zgoda, tyle że …; Załóżmy nawet, że …. Co wtedy? Прийми дрібне, відстоюй головне.
+P: Помилки супротивника | chochoł: солом'яне опудало, перекручення позиції; atak na osobę: ad personam; fałszywa alternatywa; równia pochyła: слизька дорога; dowód anegdotyczny. Назви помилку спокійно.
+P: Відповідь на заперечення | Подякуй, перефразуй, відповідай на суть, повернись до тези. Не wiem: Tego nie wiem, sprawdzę. Коротко: 30 секунд.
+P: Промова на 5 хвилин | 600-650 слів. Сцена, теза, 2 докази, заперечення, заклик. Три фрази вивчи напам'ять: першу, тезу, останню.
+E: Nie pytam, ile to kosztuje. Pytam, ile kosztuje zaniechanie. | Антитеза й анафора.
+E: Szanowny przedmówca odpowiedział na pytanie, którego nikt nie zadał. | Спокійно викрито chochoł.
+E: Zgoda, tyle że dotyczy to jednego miasta. | Поступка й межа.
+X: Panie Przewodniczący, Wysoka Rado, drogi panie, który ziewa w trzecim rzędzie. Rozumiem pana. Budżet nie jest kryminałem. A jednak w rozdziale czwartym ktoś ginie. Na stronie osiemdziesiątej drugiej znika autobus numer dziewięć. Mój szanowny przedmówca ma rację: linia przynosi straty. Dziewięć osób na kurs, policzyłam sama, jeździłam nią cały tydzień. Zgoda co do liczby. Pozwólcie, że dodam do niej twarze. Pielęgniarka, która kończy o piątej. Chłopiec na wózku. Pan Leon, lat osiemdziesiąt, jadący do żony, na cmentarz i z powrotem. Usłyszę zaraz, że to argument z litości. Nie, proszę państwa. Szkoła też przynosi straty. Latarnia przynosi straty. Nie wszystko, co się nie opłaca, jest zbędne, i nie wszystko, co zbędne, wygląda na stratę: na stronie dziewięćdziesiątej znajdą państwo fontannę. Nie proszę o litość, proszę o arytmetykę. Jedna fontanna to siedem lat autobusu. Głosujmy. Pan w trzecim rzędzie już nie ziewa. | ziewać: позіхати; kurs (autobusu): рейс; wózek: візок; litość: жалість; opłacać się: окупатися; zbędny: зайвий
+q: Co popiera mówczyni? | Zachowanie linii autobusowej | Budowę fontanny | Zamknięcie szkoły
+q: Jak buduje swoją wiarygodność? | Sama jeździła i liczyła pasażerów | Cytuje ministra | Krzyczy
+q: Jak odpiera zarzut litości? | Porównuje ze szkołą i latarnią, potem liczy | Przeprasza | Zmienia temat
+q: Jaką funkcję ma pan z trzeciego rzędu? | Spina początek z końcem | Jest przeciwnikiem | To przypadek
+Y: Промова на 5 хвилин: врятуй щось, що «не окупається». | Zgoda, tyle że … Nie … lecz …
+Y: Відповідай на три злі запитання по 30 секунд. | Jeśli dobrze rozumiem …
+Y: Захисти позицію, з якою не згоден. | Najsilniejszy argument za …
+t: Доказ, числа, логіка: | logos | patos | etos #1
+t: Mój ___ ma rację (попередній промовець). | przedmówca | przemówca | podmówca | mówca przedni #3
+t: Перекручення чужої позиції: | chochoł | trójka | anafora | puenta #4
+t: Nie proszę o litość, ___ o arytmetykę. | proszę | bo | żeby | i nie #2
+t: Слова «Ти сам не служив, то мовчи»: | atak na osobę | dowód | antyteza #4
+t: Промова на 5 хвилин має близько: | 600-650 слів | 150 слів | 2000 слів #6
+s: Zgoda, ___ że to dotyczy jednego miasta. | tyle | ale co | więc | choć #3
+s: «Якщо дозволимо велосипеди, завтра дозволять танки»: | równia pochyła | anafora | logos #4
+s: Не знаєш відповіді. Найкраще: | Tego nie wiem, sprawdzę i napiszę | To głupie pytanie | Wszyscy to wiedzą #5
+s: Анафора: | Tu się urodziłem. Tu uczę. Tu zostanę | Urodziłem się tu i uczę | Czy tu się urodziłem? #2
+s: «Або з нами, або проти нас»: | fałszywa alternatywa | dowód anegdotyczny | trójka #4
+s: Навіщо спершу визнати рацію супротивника? | Щоб зміцнити довіру й звузити спір | Щоб програти | Щоб затягнути час #3
+s: Не всяке, що не окупається, зайве: | Nie wszystko, co się nie opłaca, jest zbędne | Wszystko, co się opłaca, nie jest zbędne | Nic, co się nie opłaca, nie jest zbędne #2
+W: Промова на 5 хвилин (600 слів) і відповіді на 3 заперечення (по 50 слів). | Сцена, теза, 2 докази, поступка, заклик, кільце. 3 фігури, підкресли їх. Заперечення сформулюй найсильніше, як це зробив би розумний супротивник.
+M: Відповідати на слабшу версію чужого аргументу.
+M: Патос у кожному реченні: зала втомлюється.
+C: przedmówca = попередній промовець; zgoda, tyle że = згода, от тільки; litość = жалість; chochoł w dyskusji = солом'яне опудало; fałszywa alternatywa = хибна альтернатива; równia pochyła = слизька доріжка; atak na osobę = перехід на особи; opłacać się = окупатися; zbędny = зайвий; ziewać = позіхати; pytanie retoryczne = риторичне запитання; odeprzeć zarzut = відбити закид; zaniechanie = бездіяльність
+V: retoryka = риторика; erystyka = еристика; spór = суперечка; oponent = опонент; poplecznik = прибічник; stronnictwo = угруповання; mówczyni = промовиця; przemówienie = промова; przemawiać = виступати, промовляти; oracja = урочиста промова; elokwentny = красномовний; elokwencja = красномовство; nakłonić = схилити, переконати; odwieść od = відмовити від; perswazja = переконування; demagogia = демагогія; populizm = популізм; propaganda = пропаганда; radny = депутат ради; rada miasta = міська рада; przewodniczący = голова; kadencja = термін повноважень; większość głosów = більшість голосів; wstrzymać się od głosu = утриматися; poprawka = поправка; budżet miasta = бюджет міста; wotum nieufności = вотум недовіри; koalicja = коаліція; lobbować = лобіювати; fontanna = фонтан
+@pl75
+G: Обираєш точне слово: ланцюжки синонімів, сила, відтінок, сполучуваність.
+P: Три питання | Сила: lubić, kochać, uwielbiać; оцінка: oszczędny, skąpy; стиль: iść, kroczyć, leźć. Plus: з чим поєднується: wysoka gorączka, але silny ból.
+P: Почуття точніше | smutny: przygnębiony, zgaszony, rozżalony, markotny. zły: rozdrażniony, wściekły, urażony, oburzony. Радість: ulga, uniesienie, satysfakcja. Назви причину, і слово знайдеться.
+P: Замість zrobić, być, mieć | zrobić błąd: popełnić; zrobić zdjęcie: лишаємо; być w pokoju: siedzieć, stać, krzątać się: поратися; mieć czapkę: nosić; mieć problem: borykać się z.
+P: Паронімія | adaptować (пристосувати), adoptować (усиновити); efektowny (ефектний), efektywny (ефективний); bynajmniej (аж ніяк), przynajmniej (принаймні).
+P: Прибрати зайве | cofnąć się do tyłu, akwen wodny, okres czasu, kontynuować dalej: плеоназми. Bardzo + слабке слово: bardzo zły: wściekły.
+P: Правка свого тексту | Коло 1: дієслова. Коло 2: загальні слова (rzecz, coś, fajny). Коло 3: зайве. Не заміняй усе: повтор іноді сильніший.
+E: Nie był smutny, tylko urażony: czekał na przeprosiny. | Точне слово каже й причину.
+E: Bynajmniej nie żałuję. Zjadłem przynajmniej obiad. | Аж ніяк; принаймні.
+E: Krzątała się po kuchni, nucąc. | Точніше за «була на кухні».
+X: Terapeutka, do której chodziliśmy z Beatą, miała na stole pudełko karteczek. Zabroniła nam używać trzech słów: dobrze, źle i normalnie. Pierwsze spotkanie przemilczeliśmy prawie w całości. Na drugim Beata wyciągnęła kartkę «rozżalona», obejrzała ją i odłożyła. «Nie», powiedziała, «to za miękkie. Pominięta». Coś we mnie drgnęło. Przez sześć lat słyszałem, że jest zła, i bynajmniej nie bez powodu szukałem winnych gdzie indziej. Zły bywa każdy. Pominięty jest ktoś przez kogoś. Kiedy przyszła moja kolej, grzebałem w pudełku długo. «Zmęczony» leżało na wierzchu i kusiło. Wziąłem «zawstydzony». Terapeutka nie skomentowała, zapisała tylko datę. Nie twierdzę, że słowa uratowały nasze małżeństwo; uratowało je raczej to, że zaczęliśmy ich szukać. Karteczki mamy teraz własne. Wczoraj na lodówce wisiała nowa, z pytajnikiem: «Uspokojona?» Dopisałem swoją: «Przynajmniej w czwartki». | drgnąć: здригнутися; pominięty: обділений увагою; grzebać: порпатися; na wierzchu: зверху; kusić: спокушати; zawstydzony: засоромлений
+q: Jakich słów zabroniła terapeutka? | Dobrze, źle, normalnie | Smutny i wesoły | Przepraszam
+q: Dlaczego słowo «pominięta» zmieniło rozmowę? | Wskazuje, że ktoś ją pominął | Jest rzadkie | Jest obraźliwe
+q: Dlaczego narrator nie wziął kartki «zmęczony»? | Była wygodną ucieczką od prawdy | Była podarta | Beata mu zabroniła
+q: Co według niego uratowało małżeństwo? | Wspólne szukanie słów | Karteczki same w sobie | Terapeutka
+Y: Опиши свій настрій, не вживаючи dobrze, źle, normalnie. | Jestem raczej … niż …
+Y: Різниця: zły, urażony, oburzony, wściekły: ситуація на кожне. | Urażony jest ktoś, kto …
+Y: Чи точні слова допомагають у сварці? | Bynajmniej nie zawsze …
+t: Сильніше за lubić: | uwielbiać | woleć | znosić | cenić trochę #1
+t: ___ błąd | popełnić | uczynić się | zadać | odnieść #3
+t: Аж ніяк: | bynajmniej | przynajmniej | co najmniej | mniej więcej #4
+t: Усиновити дитину: | adoptować | adaptować | adresować | opatentować #4
+t: Cofnąć się do tyłu: помилка, бо: | cofnąć вже означає «назад» | tył жіночого роду | потрібне się двічі #5
+t: Ефективна робота: | efektywna | efektowna | efekciarska | afektowana #4
+s: Образився й чекає вибачень: | urażony | wściekły | znudzony | przygnębiony #2
+s: ___ się z problemami od lat. | Borykam | Biorę | Kłócę o | Stoję #3
+s: Схвальне слово: | oszczędny | skąpy | chytry #1
+s: Замість «bardzo zmęczony»: | wyczerpany | zmęczonawy | śpiący trochę #5
+s: Leźć за стилем: | грубувате, зневажливе | урочисте | наукове #1
+s: ___ ból | silny | wysoki | mocarny | duży wzrost #1
+s: Коли повтор кращий за синонім? | Коли він навмисний і тримає ритм | Ніколи | Коли словник далеко #6
+W: Переписати свій старий текст на C1, 300 слів. | Три кола правки. Збережи обидві версії, під ними 10 замін із поясненням: сила, оцінка, стиль чи сполучуваність. Одну заміну скасуй і поясни чому.
+M: Bynajmniej у значенні «принаймні».
+M: Рідкісне слово заради рідкісності.
+C: bynajmniej = аж ніяк; przynajmniej = принаймні; urażony = ображений; oburzony = обурений; rozżalony = сповнений жалю; przygnębiony = пригнічений; borykać się z = боротися з (труднощами); krzątać się = поратися; efektowny = ефектний; efektywny = ефективний; pominięty = обділений увагою; kusić = спокушати; na wierzchu = зверху
+V: związek = стосунки, зв'язок; małżeństwo = подружжя, шлюб; rozstanie = розлука; rozwód = розлучення; pojednać się = помиритися; pokłócić się = посваритися; zdradzić = зрадити; zazdrość = ревнощі, заздрість; zaufanie = довіра; wierność = вірність; czułość = ніжність; bliskość = близькість; oddalić się = віддалитися; porozumienie = порозуміння; przywiązanie = прив'язаність; zauroczenie = захоплення (кимось); troska = турбота; uległy = піддатливий; apodyktyczny = владний, деспотичний; powściągliwy = стриманий; wylewny = відвертий у почуттях; roztargniony = неуважний; markotny = засмучений; zgorzkniały = озлоблений; rozdarty = розірваний (між чимось); ukojenie = заспокоєння; otucha = розрада; pleonazm = плеоназм; trafne słowo = влучне слово; terapeutka = терапевтка
+@pl76
+G: Розумієш регіональні слова й вимову та пишеш репортаж про місце.
+P: Регіоналізми | Краків: wychodzę na pole (на двір), Варшава: na dwór. Познань: pyra: картопля, tej!; Краків: borówka: чорниця, решта: jagoda; sznycel, flizy; Львівські: batiar, bałak.
+P: Сілезія і Кашуби | Śląski: godka; Jo żech je stąd: Я звідси; familok; gruba: шахта; kluski. Kaszubski: офіційна регіональна мова з 2005 року: двомовні таблички.
+P: Гори й вимова | Podhale: gwara góralska: mazurzenie: cz, sz, ż вимовляють як c, s, z: cas замість czas. Hej, baca: старший пастух; ceper: приїжджий з рівнин.
+P: Швидка мова | trzeba: czeba; pierwszy: pierszy; jabłko: japko; w ogóle: wogle; dzisiaj: dzisiej; носові перед губними: ząb: zomp. Розуміти: так; писати: ні.
+P: Репортаж | Факт і деталь, а не думка. Люди говорять самі: пряма мова з регіональним словом. Місце, час, звук, запах. Автор видимий, але не головний. Школа: Kapuściński, Hanna Krall.
+P: Повага | Говірка не «зіпсована мова», а старша родичка. Не передражнюй. Регіональне слово пояснюй контекстом.
+E: W Krakowie dzieci bawią się na polu, w Warszawie na dworze. | Обидва: надворі.
+E: Dej pyrkę! | Познань: дай картоплину.
+E: Czeba było iść wcześniej. (чуємо) Trzeba było iść wcześniej. (пишемо) | Вимова і правопис.
+X: Autobus z Katowic staje przy familokach o szóstej czterdzieści. Czerwone parapety, czarna cegła, zapach prania i zupy. Pani Trudka siedzi w oknie, oparta na poduszce, jak jej matka i jak matka jej matki. «Jo sam miyszkom od urodzynio», mówi i czeka, czy zrozumiem. Rozumiem połowę, resztę dopowiadają ręce. Kopalnię zamknięto w dwa tysiące szóstym. Szyb został, bo rozbiórka kosztowała więcej niż pamięć. Teraz jest w nim galeria i kawiarnia, w której cappuccino nazywa się «Gruba». Młodzi przyjeżdżają robić zdjęcia parapetom. «Niech robiom», wzrusza ramionami pani Trudka, «ino niech powiedzom dzień dobry». Liczę: w ciągu godziny przeszło pod oknem czternaście osób, dziewięć z telefonem w ręku. Dzień dobry powiedziały dwie. O dwunastej zawyła syrena, próbna. Pani Trudka wstała, zanim się zorientowała. Mąż od osiemnastu lat nie wraca o tej godzinie, a ona nadal wstawia ziemniaki. | familok: робітничий будинок; parapet: підвіконня; szyb: шахтний стовбур; rozbiórka: знесення; zawyć: завити; zorientować się: зорієнтуватися, спохопитися
+q: Dlaczego szyb kopalni nie został rozebrany? | Rozbiórka była za droga | Był zabytkiem od początku | Mieszkańcy go kupili
+q: Czego oczekuje pani Trudka od turystów? | Że się przywitają | Że zapłacą | Że przestaną robić zdjęcia
+q: Dlaczego wstała na dźwięk syreny? | Z przyzwyczajenia z czasów, gdy mąż pracował | Ze strachu przed wojną | Bo przyjechał autobus
+q: Jak autor pokazuje uczucia? | Przez gest z ziemniakami, bez komentarza | Długim opisem smutku | Cytując naukowca
+Y: Опиши місце за 2 хвилини: звук, запах, одна людина. | Jest szósta … Pachnie …
+Y: Які слова видають, звідки ти родом? | U nas mówi się …
+Y: Чи варто навчати говірок у школі? | Gwara to nie …
+t: Надворі в Кракові: | na polu | na dworze | na placu się | na podwórkach #1
+t: Картопля в Познані: | pyra | bulwa się | grula tylko | kapusta #1
+t: Чуємо «czeba», пишемо: | trzeba | czeba | trzebia | tszeba #4
+t: Kaszubski має статус: | регіональної мови | сленгу | мертвої мови #2
+t: Ceper у горах це: | приїжджий з рівнин | пастух | вівця #3
+t: Чуємо «pierszy», пишемо: | pierwszy | pierszy | pierwrzy | pirszy #4
+s: Мазуріння: «cas» це: | czas | kasa | cała | czar #3
+s: Gruba в Сілезії: | шахта | товстунка | кав'ярня завжди #2
+s: Репортажний рядок: | O dwunastej zawyła syrena. Wstała | Było jej na pewno bardzo smutno | Uważam, że to skandal #5
+s: Jo żech je stąd: | Ja jestem stąd | Ja jem stąd | On jest stamtąd #2
+s: Найповажніше про говірку: | Це давній різновид мови зі своєю граматикою | Це зіпсована польська | Це мова неосвічених #6
+s: Baca: | старший пастух | гість з міста | гірський потік #3
+s: Навіщо репортерові рахувати перехожих? | Точна деталь переконливіша за оцінку | Щоб заповнити місце | Такий закон жанру #5
+W: Репортаж про місце, 350 слів: ринок, вокзал, двір. | Посидь там годину. Час, звук, запах, 3 точні числа, двоє людей прямою мовою, одне регіональне слово з контекстом. Жодного слова «smutny» чи «piękny».
+M: Говорити говіркою, щоб сподобатися: звучить як передражнювання.
+M: Писати, як чуєш: japko, wogle.
+C: gwara śląska = сілезька говірка; na polu = надворі (Краків); na dworze = надворі; pyra = картопля (Познань); kopalnia = шахта; baca = старший пастух; ceper = приїжджий з рівнин; parapet = підвіконня; rozbiórka = знесення; zorientować się = спохопитися, зорієнтуватися; regionalny = регіональний; wzruszyć ramionami = знизати плечима; dialekt = діалект
+V: góral = горянин; góralka = горянка; Ślązak = сілезець; Kaszub = кашуб; Mazur = мазур; Poznaniak = познанець; Krakus = краков'янин; Warszawiak = варшав'янин; Łodzianin = мешканець Лодзі; folklor = фольклор; strój ludowy = народний стрій; rękodzieło = рукоділля; odpust = храмове свято; dożynki = свято врожаю; oscypek = овечий сир з гір; bryndza = бринза; żurek = журек, кислий суп; pierogi = вареники; bigos = бігос; kluski śląskie = сілезькі галушки; kamienica = кам'яниця; blokowisko = масив багатоповерхівок; skansen = музей просто неба; huta = металургійний завод; górnik = шахтар; hutnik = металург; sztolnia = штольня; hałda = терикон; hala górska = гірське пасовище; sentyment = сентимент
+@pl92
+G: Знаєш помилки, які роблять самі поляки, і розумієш, як змінюється норма.
+P: Відмінки | tę książkę (не tą: у письмі); wziąć (не wziąść); poszedłem (він), poszłam (вона), poszłem: помилка; dwoma або dwiema rękami: обидві правильні; w cudzysłowie (не cudzysłowiu).
+P: Дієслова | włączać: włączam (не włanczam); lubię (не lubiem); umiem, rozumiem; proszę panią o pomoc, але proszę pani! звертання: родовий.
+P: Числа й дати | w dwutysięcznym roku: 2000; але w dwa tysiące szóstym (не dwutysięcznym szóstym). Pierwszy maja або pierwszego maja: Dziś jest pierwszy maja; spotkamy się pierwszego maja.
+P: Плеоназми й мода | tylko i wyłącznie; w miesiącu maju; dzień dzisiejszy; fakt autentyczny; na dzień dzisiejszy; dokładnie! замість tak; generalnie; spolegliwy: надійний, а вживають як «поступливий».
+P: Норма рухається | Zwyczaj, uzus. Rada Języka Polskiego радить, не карає. З 1 січня 2026 року діють зміни правопису: наприклад, мешканців міст пишуть із великої: Warszawiak. Перевіряй: rjp.pan.pl, sjp.pwn.pl.
+P: Помилки й повага | Виправляти когось прилюдно: гірша помилка, ніж tą książkę. У своєму тексті: суворо; у чужій розмові: щедро.
+E: Poszedłem po tę książkę i wziąłem też drugą. | Три типові пастки, усі подолано.
+E: Urodził się w dwa tysiące szóstym roku. | Лише останні числівники порядкові: szóstym, а tysiące незмінне.
+E: Bynajmniej nie jest spolegliwy, choć można na nim polegać. | Жарт для знавців: spolegliwy якраз «надійний».
+X: Mój dziadek poprawiał prezydentów. Siedział przed telewizorem z ołówkiem i wołał: «Tę! Tę ustawę!» Kartki z błędami układał w segregatorze według partii, choć po dziesięciu latach przyznał, że w tej jednej sprawie panuje między nimi pełna zgoda. Babcia mówiła «włanczać» i dziadek o tym wiedział. W segregatorze jej nie było. Zapytałem kiedyś, dlaczego. Zamyślił się. «Norma», odparł, «jest dla tych, którzy mówią do wszystkich. Kto mówi do mnie, może mówić, jak chce». Nie znalazłem tego zdania w żadnym podręczniku kultury języka, a szukałem, bo sam ich teraz uczę. Studenci pytają, czy wolno powiedzieć «poszłem», skoro wszyscy mówią. Odpowiadam, że nie wszyscy, i że język bynajmniej nie jest demokracją, choć bywa zamachem stanu: sto lat temu profesorowie wyśmiewali słowa, których dziś bronimy. Po śmierci babci dziadek przestał poprawiać telewizor. Czasem tylko prosił, żebym włanczył radio. | segregator: тека-реєстратор; panować: панувати; zamyślić się: замислитися; zamach stanu: державний переворот; wyśmiewać: висміювати; bronić: захищати
+q: Co było w segregatorze? | Błędy polityków | Listy do babci | Stare ustawy
+q: Dlaczego nie było tam babci? | Mówiła do niego, a nie do wszystkich | Nie popełniała błędów | Dziadek nie słuchał
+q: Co autor sądzi o normie? | Zmienia się, ale nie jest zwykłym głosowaniem | Jest wieczna | Jest niepotrzebna
+q: Co znaczy «włanczył» w ostatnim zdaniu? | Dziadek z tęsknoty mówi jak babcia | Autor zrobił błąd | Dziadek zapomniał polskiego
+Y: Чи треба виправляти рідних? | Kto mówi do mnie, może …
+Y: Помилка, яку роблять українці в українській, і чому вона живуча. | Wszyscy mówią …, choć …
+Y: Розкажи дату свого народження й три важливі роки. | Urodziłem się w …
+t: Czytam ___ książkę. (письмо) | tę | tą | te | ta #1
+t: Правильно (він): | poszedłem | poszłem | poszłam | pójdłem #1
+t: Інфінітив: | wziąć | wziąść | wziąźć | wzionć #1
+t: ___ światło! | Włącz | Włancz | Włączaj na | Włanczaj #2
+t: 2006: w ___ szóstym roku | dwa tysiące | dwutysięcznym | dwóch tysięcznym | dwutysiące #3
+t: Do nauczycielki: Proszę ___! | pani | panią | panie | paniom #2
+s: Spolegliwy за нормою: | надійний, на кого можна покластися | поступливий | лінивий #4
+s: Плеоназм: | w miesiącu maju | w maju | pierwszego maja #4
+s: Spotkamy się ___ maja. | pierwszego | pierwszy | pierwszym | pierwsze #3
+s: Rada Języka Polskiego: | радить і тлумачить норму | штрафує за помилки | пише підручники для шкіл #5
+s: Прошу пані про допомогу: | Proszę panią o pomoc | Proszę pani o pomoc | Proszę panie o pomoc #2
+s: Форма «rozumie» для «ja»: | розмовна помилка, норма rozumiem | норма | архаїзм #2
+s: Uzus це: | те, як люди справді говорять | покарання за помилку | вид наголосу #5
+W: Стаття про мовні помилки, 350 слів, для місцевої газети. | Сцена, 5 помилок із поясненням, одна з них уже майже норма, ставлення до тих, хто помиляється, порада. Гумор без зверхності. Перевір кожну норму у словнику.
+M: Bynajmniej і przynajmniej: класика, яку плутають і поляки.
+M: Виправляти співрозмовника посеред розповіді.
+C: norma językowa = мовна норма; kultura języka = культура мови; spolegliwy = надійний; włączyć = увімкнути; wziąć = узяти; bronić = захищати; wyśmiać = висміяти; uzus = узус, живий ужиток; tylko i wyłącznie = лише й виключно (плеоназм); panować = панувати; zamyślić się = замислитися; błąd rażący = груба помилка; poprawiać kogoś = виправляти когось
+V: słownik poprawnej polszczyzny = словник правильної польської; językoznawstwo = мовознавство; prestiż = престиж; snobizm = снобізм; puryzm = пуризм; purysta = пурист; anglicyzm = англіцизм; rusycyzm = русизм; kalka językowa = калька; nowomowa = новомова; moda językowa = мовна мода; słowo wytrych = слово-відмичка; niechlujny = недбалий; staranny = старанний; razić = разити, дратувати; dopuszczać = допускати; potocznie = розмовно; oficjalnie = офіційно; przestarzały = застарілий; upowszechnić się = поширитися; wyjść z użycia = вийти з ужитку; akcent wyrazowy = наголос у слові; dykcja = дикція; wymowa = вимова; seplenić = шепелявити; jąkać się = заїкатися; pouczać = повчати; wyższość = зверхність; pobłażliwy = поблажливий; segregator = тека-реєстратор
+@pl93
+G: Розумієш рішення, повноваження й закони та пишеш звернення до установи.
+P: Акт і його частини | ustawa: закон; rozporządzenie: постанова; art. 15 ust. 2 pkt 3: стаття, частина, пункт; Dz.U.: Dziennik Ustaw; tekst jednolity: зведений текст. Читай: хто, що зобов'язаний, коли, за якого винятку.
+P: Документи громадянина | wniosek: заява про щось; skarga: скарга; odwołanie: оскарження; zażalenie: оскарження ухвали; sprzeciw; pełnomocnictwo: довіреність; oświadczenie: заява-свідчення.
+P: Рішення установи | decyzja administracyjna; uzasadnienie; pouczenie: роз'яснення, як і до коли оскаржити; prawomocna: набрала чинності; termin 14 dni od dnia doręczenia: від вручення. Уважно читай pouczenie.
+P: Мова | wnoszę o; na podstawie art. …; działając w imieniu; pod rygorem: під загрозою; bez zbędnej zwłoki: без зайвих зволікань; stosownie do; w trybie: у порядку.
+P: Повноваження | Upoważniam panią X, legitymującą się dowodem osobistym …, do odbioru dokumentów. Zakres, термін, підпис. Pełnomocnik: представник; mocodawca: хто уповноважив.
+P: Обережно | Це мовний урок, не юридична порада. Строки й закони змінюються: перевіряй на gov.pl і питай nieodpłatna pomoc prawna: безоплатну правову допомогу в повіті.
+E: Od decyzji przysługuje odwołanie w terminie 14 dni od dnia jej doręczenia. | Типове pouczenie: маєш право оскаржити.
+E: Wnoszę o uchylenie decyzji w całości. | Прошу скасувати рішення повністю.
+E: Upoważniam brata do odbioru w moim imieniu przesyłki. | Довіреність одним реченням.
+X: Decyzja miała sześć stron, a pani Oksana zrozumiała z niej słowo «odmawia». Przyniosła ją do biblioteki, w której we wtorki dyżuruje pan Tadeusz, emerytowany radca prawny. Nie zaczął od początku. «Niech pani nigdy nie zaczyna od początku», powiedział i przewrócił kartki na ostatnią stronę. Pouczenie: czternaście dni od doręczenia. Doręczono w poniedziałek. «Mamy dwanaście. Teraz uzasadnienie». Urząd odmówił, bo zabrakło jednego załącznika, o który, jak twierdził, wzywał listownie. Listu nie było. Pan Tadeusz poprosił o adres i przeczytał go na głos, cyfra po cyfrze. W piśmie stało 16, pani Oksana mieszkała pod 61. Odwołanie zmieściło się na jednej stronie: na podstawie, wnoszę o, z uwagi na błędne doręczenie. Żadnego przymiotnika. «A mogę dopisać, że jest mi przykro?» zapytała. «Może pani», odparł, «ale nie tutaj». Decyzję uchylono po miesiącu. Oddzielną kartkę, tę z przymiotnikami, pan Tadeusz nosi w portfelu. | dyżurować: чергувати; radca prawny: юрисконсульт; doręczenie: вручення; wzywać: викликати, вимагати; z uwagi na: з огляду на; przymiotnik: прикметник
+q: Od czego pan Tadeusz zaczyna lekturę decyzji? | Od pouczenia na końcu | Od podpisu | Od pierwszej strony
+q: Dlaczego urząd odmówił? | Brakowało załącznika | Pani Oksana się spóźniła | Prawo się zmieniło
+q: Jaki był prawdziwy powód? | List wysłano pod zły numer | List zginął w bibliotece | Załącznik był fałszywy
+q: Czym jest kartka w portfelu? | Osobistym podziękowaniem | Kopią decyzji | Rachunkiem
+Y: Поясни рішення установи родичеві простими словами. | Urząd odmówił, bo … Mamy … dni …
+Y: Телефон до установи: уточни номер справи й термін. | Dzwonię w sprawie decyzji numer …
+Y: Чому офіційна мова така важка і чи мусить бути? | Z jednej strony chodzi o precyzję …
+t: Де шукати строк оскарження? | w pouczeniu | w nagłówku | w adresie #3
+t: ___ o uchylenie decyzji. | Wnoszę | Niosę | Przynoszę | Żądam się #4
+t: Довіреність: | pełnomocnictwo | pełnoletność | wszechmocność | pełnia #5
+t: Закон: | ustawa | ustalenie | zastawa | postawa #1
+t: Od decyzji ___ odwołanie. | przysługuje | służy się | należy | usługuje #3
+t: Działając w ___ matki | imieniu | imię | imieniem | imienia #4
+s: Prawomocna decyzja: | чинна, звичайного оскарження вже немає | ще проєкт | помилкова #3
+s: 14 днів рахують від: | дня вручення | дати на печатці завжди | дня, коли ти прочитав #3
+s: Bez zbędnej ___ (зволікання) | zwłoki | zwłok | włóki | zwloką #4
+s: Art. 15 ust. 2 читаємо: | artykuł piętnasty, ustęp drugi | artysta piętnaście, ustawa dwa | art piętnaście, usta dwa #1
+s: Найкраще речення звернення: | Wnoszę o ponowne rozpatrzenie sprawy z uwagi na błędne doręczenie | Jest mi strasznie przykro i czuję się oszukana | Proszę coś z tym zrobić #4
+s: Mocodawca: | той, хто дає повноваження | той, хто їх отримує | суддя #5
+s: ___ rygorem odrzucenia (під загрозою) | Pod | Za | Na | Przez #4
+W: Звернення до установи, 300 слів: оскарження рішення. | Дані, номер рішення, wnoszę o, підстава, факти за датами, доказ, додатки, підпис. Жодного оцінного прикметника. Унизу 50 слів: те саме другові.
+M: Skarga замість odwołanie: назва документа визначає шлях справи.
+M: Читати рішення лише до слова «odmawia».
+C: pełnomocnictwo = довіреність; pouczenie = роз'яснення про оскарження; decyzja administracyjna = адміністративне рішення; doręczenie = вручення; uchylenie decyzji = скасування рішення; przysługuje mi = я маю право на; prawomocny = такий, що набрав чинності; upoważnić = уповноважити; z uwagi na = з огляду на; zwłoka = зволікання; radca prawny = юрисконсульт; wzywać do = закликати до, вимагати; zażalenie = оскарження ухвали
+V: adwokat = адвокат; notariusz = нотаріус; sędzia = суддя; prokurator = прокурор; oskarżony = обвинувачений; świadek = свідок; pozew = позов; powód w sądzie = позивач; pozwany = відповідач; rozprawa sądowa = судове засідання; wyrok sądu = вирок суду; apelacja = апеляція; grzywna = штраф (судовий); przepis prawny = правова норма; kodeks cywilny = цивільний кодекс; kodeks pracy = трудовий кодекс; własność = власність; spadek po = спадщина після; testament = заповіт; dziedziczyć = успадковувати; akt urodzenia = свідоцтво про народження; dowód osobisty = посвідчення особи; zameldowanie = реєстрація місця проживання; zezwolenie = дозвіл; opłata skarbowa = державний збір; organ administracji = орган влади; petent = відвідувач установи; okienko = віконце; przedawnienie = давність; ugoda = мирова угода
+@pl94
+G: Переказуєш український текст польською: для кого, що лишити, що пояснити, що замінити.
+P: Медіація, не переклад | Мета: щоб конкретна людина зрозуміла потрібне. Питання: хто читає, що вже знає, навіщо. Обсяг і порядок можна міняти, зміст ні.
+P: Чотири дії | Залишити: przysłowie має пару; пояснити: Holodomor, czyli wielki głód wywołany przez władze radzieckie; замінити: область: obwód; пропустити: деталь, що нічого не дасть читачеві.
+P: Реалії | область: obwód; гривня: hrywna; вареники: wareniki (pierogi); кобзар: kobziarz або kobzar; вишиванка: wyszywanka; толока: tołoka, wspólna praca sąsiadów. Імена: Володимир: Wołodymyr.
+P: Синтаксис чужий | Уникай кальок: приймати участь: brać udział; на протязі: w ciągu; згідно з: zgodnie z; являтися: być; Перевір керування.
+P: Прислів'я | Без труда нема плода: Bez pracy nie ma kołaczy. Дарованому коневі: Darowanemu koniowi …. Мовчання золото: Milczenie jest złotem. Якщо пари нема: переклади смисл.
+P: Голос автора | Autor podkreśla, z ironią zauważa; якщо не перекладається, скажи про це. Не поліпшуй і не цензуруй. Своє пояснення познач: przyp. tłum.
+E: Толока to dawny zwyczaj: sąsiedzi razem budują komuś dom, a gospodarz daje jeść. | Реалія через пояснення.
+E: Bez pracy nie ma kołaczy, jak mówią i w Polsce, i, trochę inaczej, w Ukrainie. | Прислів'я має пару.
+E: Autorka gra ukraińskim słowem, którego w polskim oddać się nie da. | Чесно сказано про втрату.
+X: Poproszono mnie, żebym streściła polskim wolontariuszom artykuł o naszej wsi. Zaczynał się od zdania, że «толока врятувала дах». Mogłam napisać: praca zbiorowa uratowała dach. Zobaczyłam wtedy kołchoz i ludzi, którym kazano. Napisałam więc dłużej: w sobotę bez wezwania przyszło czterdziestu sąsiadów, a gospodyni gotowała od świtu. Dalej autor cytował dziadka Panasa, który o rosyjskiej rakiecie powiedział jedno słowo. Redakcja zostawiła trzy kropki. Ja też, choć w polskim znam dobry odpowiednik. Najwięcej kłopotu sprawiło mi zakończenie. «Дах є, а хата ще вчиться стояти». Chata uczy się stać. Po polsku brzmiało to jak bajka dla dzieci, a po ukraińsku jak diagnoza. Siedziałam nad nim do północy. W końcu zostawiłam zdanie niemal dosłownie i dodałam przecinek, żeby czytelnik na chwilę stanął. Wolontariusz z Rzeszowa zadzwonił nazajutrz. O dach nie pytał. Zapytał, czy w tę sobotę też będzie tołoka i czy trzeba umieć gotować. | wolontariusz: волонтер; kołchoz: колгосп; wezwanie: заклик, виклик; odpowiednik: відповідник; niemal: майже; nazajutrz: наступного дня
+q: Dlaczego nie napisała «praca zbiorowa»? | Kojarzyło się to z przymusem | Było za krótkie | To błąd gramatyczny
+q: Co zrobiła ze słowem dziadka Panasa? | Zostawiła trzy kropki jak redakcja | Przetłumaczyła dosłownie | Opuściła cytat bez śladu
+q: Po co dodała przecinek? | Żeby czytelnik się zatrzymał | Bo wymaga tego gramatyka | Przez pomyłkę
+q: Skąd wiemy, że mediacja się udała? | Wolontariusz zrozumiał sens i chciał przyjść | Tekst był bez błędów | Artykuł wydrukowano
+Y: Перекажи польською новину з України другові, який нічого не знає. | Chodzi o … To znaczy … U nas …
+Y: Поясни слово «толока», «кутя» або «хуртовина». | To coś w rodzaju …
+Y: Чого не можна перекласти? | W polskim brakuje …
+t: Медіація насамперед враховує: | адресата й мету | кількість літер | словник #1
+t: Область: | obwód | obłość | oblicze | obszarnik #3
+t: Без труда нема плода: | Bez pracy nie ma kołaczy | Bez trudu nie ma płodu | Praca lubi owoce #5
+t: Згідно з планом: | zgodnie z planem | zgodnie planu | zgodno planem | według z planem #4
+t: Уточнення перекладача: | przyp. tłum. | cyt. za | ibidem #6
+t: To coś w ___ święta plonów. | rodzaju | rodzaj | rodzajem | rodzie #3
+s: «Протягом року»: | w ciągu roku | na protiagu roku | w przeciągu rokiem | przez rokiem #4
+s: Іронію автора перекладач: | зберігає або зазначає | прибирає | посилює своїми жартами #6
+s: Деталь, зрозуміла лише місцевим і неважлива для мети: | пропустити або коротко пояснити | перекласти з виноскою на сторінку | вигадати польську #2
+s: Чому «praca zbiorowa» хибне для толоки? | Інша конотація: примус | Немає такого слова | Інший рід #2
+s: Він є директором (укр. «являється»): | Jest dyrektorem | Zjawia się dyrektorem | Pojawia dyrektora #4
+s: Володимир у польському тексті про українця: | Wołodymyr | Włodzio | Vladimir #3
+s: Найгірша вада переказу: | змінений зміст | менший обсяг | інший порядок #1
+W: Переказ української статті польською, 350 слів, для польського студента. | Обери статтю на 800-1000 слів. Познач: лишаю, пояснюю, заміняю, пропускаю. 3 реалії з поясненням, одне прислів'я, один сумнів перекладача в примітці.
+M: Перекладати послівно й боятися викинути речення.
+M: Прикрашати автора: медіатор не співавтор.
+C: odpowiednik = відповідник; streścić artykuł = переказати статтю; coś w rodzaju = щось на зразок; obwód = область, обвід; niemal = майже; nazajutrz = наступного дня; dosłownie = дослівно; oddać sens = передати зміст; realia = реалії; konotacja = конотація; wezwanie = заклик, виклик; bez pracy nie ma kołaczy = без труда нема плода; wolontariusz = волонтер
+V: tłumacz przysięgły = присяжний перекладач; tłumaczenie ustne = усний переклад; tłumaczenie symultaniczne = синхронний переклад; przekład literacki = художній переклад; oryginał = оригінал; wersja = версія; nieprzetłumaczalny = неперекладний; pośredniczyć = бути посередником; mediator = медіатор; przybliżyć temat = ознайомити з темою; objaśnić = пояснити; przysłowie = прислів'я; porzekadło = приказка; idiom = ідіома; wierny przekład = точний переклад; swobodny = вільний, невимушений; udomowić = одомашнити; egzotyczny = екзотичний; zrozumiały dla = зрозумілий для; dwujęzyczny = двомовний; glosariusz = глосарій; korekta = коректура; głód = голод; chleb na zakwasie = хліб на заквасці; wieś = село; gospodyni = господиня; plony = врожай; wspólnota = спільнота; kołacz = калач; obrzęd = обряд
+@pl77
+G: Редагуєш свої тексти: знаєш типові помилки українців і пишеш статтю на 500 слів.
+P: Відмінки й керування | dzwonić do; uczyć się + родовий; używać + родовий; dziękować + давальний; bać się + родовий; interesować się + орудний; заперечення: nie mam czasu. Двічі перевір кожне дієслово.
+P: Рід, число, особа | ten problem, ten ból, ta kawa, to imię; oni zrobili, one zrobiły; закінчення -śmy: byliśmy, не my byli. Займенник ja майже завжди зайвий.
+P: Кальки | odnośnie do + родовий (не odnośnie czegoś); w ciągu; na przykład; brać udział; w zależności od; pod względem; mimo wszystko; zdać sobie sprawę: усвідомити.
+P: Літери й діакритика | ł, ó, ś, ć, ń, ż, ź; się; są; idę; proszę; dziękuję: без хвостиків інше слово: robie, robię. Перевірка: прочитати носові в кінці.
+P: Стаття | Tytuł, lead: 2-3 речення, відповідь на головне; тіло: від важливого до деталей; голос експерта й свідка; pointa. Факт відділено від коментаря. Autoryzacja цитат.
+P: Протокол правки | День 1: пишу; день 2: зміст і порядок; потім мова: дієслова, відмінки, коми; уголос; скорочую на 10%. Веду власний список десяти помилок.
+E: Odnośnie do pana pytania: autobus odjeżdża o siódmej. | Odnośnie do + родовий.
+E: Zdałem sobie sprawę, że od roku nie używam słownika. | Używać + родовий.
+E: My poszliśmy → Poszliśmy. | Особу видно з закінчення.
+X: Redaktorka oddała mi pierwszy artykuł po polsku tak czerwony, że wyglądał jak dowód zbrodni. Liczyłem błędy w tramwaju: trzydzieści osiem. Przy dwudziestym drugim zdałem sobie sprawę, że to nie trzydzieści osiem błędów, tylko pięć, za to popełnianych z żelazną konsekwencją. «Ja» na początku zdań, jakby ktoś mnie przekrzykiwał. «Dzwonić komuś». Kropki zamiast przecinków tam, gdzie brakło mi oddechu. Zrobiłem listę i przykleiłem nad biurkiem. Następny artykuł, o piekarzu, który od czterdziestu lat piecze ten sam chleb, miał dziewięć poprawek. Trzeci jedną. Redaktorka zakreśliła zdanie: «Chleb tak pachniał, że aż było cicho». Pobiegłem do niej przepraszać. «To nie błąd», powiedziała, «to zazdrość». Listę mam do dziś, choć wymieniłem na niej wszystkie punkty. Teraz pierwszy brzmi: nie wygładzać wszystkiego. Między błędem a stylem jest granica, i czasem przejście graniczne otwierają dopiero po latach. | zbrodnia: злочин; przekrzykiwać: перекрикувати; zakreślić: обвести, підкреслити; wygładzać: згладжувати; przejście graniczne: пункт пропуску; konsekwencja: послідовність
+q: Co odkrył autor, licząc błędy? | Że powtarza pięć tych samych | Że redaktorka się myli | Że ma ich za mało
+q: O czym był drugi artykuł? | O piekarzu | O tramwaju | O granicy
+q: Dlaczego redaktorka zakreśliła zdanie o chlebie? | Bardzo jej się podobało | Był w nim błąd | Było za długie
+q: Jaki jest teraz pierwszy punkt listy? | Nie wygładzać wszystkiego | Pisać krócej | Nie używać «ja»
+Y: Твої п'ять постійних помилок: назви й поясни. | Najczęściej … Zdałem sobie sprawę, że …
+Y: Розкажи про людину, яка все життя робить одне. | Od czterdziestu lat …
+Y: Де межа між помилкою і стилем? | Błąd to …, styl to …
+t: Uczę się ___ (język). | języka | język | językowi | językiem #1
+t: Używam ___ (słownik). | słownika | słownik | słownikiem | słowniku #1
+t: Dzwonię ___ mamy. | do | na | (nic) | dla #1
+t: Замість «My byliśmy»: | Byliśmy | My byli | Byli my | Nas było #2
+t: Odnośnie ___ pytania | do | od | na | (nic) #3
+t: Перші 2-3 речення статті: | lead | pointa | przypis #5
+s: Zdałem ___ sprawę, że to koniec. | sobie | siebie | się | mi #3
+s: Interesuję się ___ (historia). | historią | historii | historię | historia #1
+s: Ona ___ (зробила), oni ___. | zrobiła, zrobili | zrobiła, zrobiły | zrobił, zrobili #2
+s: Знайди помилку: | Dziękuję pana za pomoc | Dziękuję panu za pomoc | Dziękuję za pomoc #1
+s: W zależności ___ pogody | od | z | na | do #3
+s: Перше коло правки: | зміст і порядок | коми | діакритика #6
+s: 38 виправлень того самого типу. Що робити? | Скласти короткий особистий список | Вчити всю граматику | Кинути писати #6
+W: Стаття на 500 слів із правками: людина зі своєю справою. | Заголовок, lead, сцена, два голоси, факт із джерелом, pointa. Здай дві версії й список: 5 своїх помилок, правило, приклад.
+M: Odnośnie pytania: правильно odnośnie do pytania.
+M: Виправляти все підряд: спершу помилки, що повторюються.
+C: zdać sobie sprawę = усвідомити; odnośnie do = щодо; używać słownika = користуватися словником; w zależności od = залежно від; pod względem = з погляду; zakreślić = обвести, виділити; wygładzić = згладити; konsekwencja = послідовність, наслідок; żelazny = залізний; lead = вступ до статті; przejście graniczne = пункт пропуску; poprawka w tekście = правка; brzmieć = звучати
+V: dziennikarstwo = журналістика; dziennikarz śledczy = журналіст-розслідувач; śledztwo = розслідування; korespondent wojenny = воєнний кореспондент; felietonista = фейлетоніст; nakład = наклад; prenumerata = передплата; łam gazety = шпальта; szpalta = шпальта, колонка; nagłówek = заголовок; śródtytuł = підзаголовок; podpis pod zdjęciem = підпис під фото; rozmówca = співрозмовник; informator = інформатор; tajemnica dziennikarska = журналістська таємниця; rzetelność = сумлінність, достовірність; obiektywizm = об'єктивність; sensacja = сенсація; prasa brukowa = бульварна преса; tygodnik = тижневик; miesięcznik = місячник; dziennik = щоденна газета; zniesławienie = наклеп; autoryzacja = авторизація; skrócić tekst = скоротити текст; zredagować = відредагувати; puścić do druku = пустити в друк; termin oddania = термін здачі; wersja robocza = робоча версія; zbrodnia = злочин
+@pl95
+G: Маєш стратегію для письма й мовлення на іспиті C1 і тренуєшся з годинником.
+P: Що оцінюють | Виконання завдання, композиція, граматика, лексика, стиль, правопис; у мовленні ще вимова й плинність. Точні частини, час і бали звір у чинних інструкціях на certyfikatpolski.pl.
+P: Письмо: розподіл часу | Чверть часу план, половина письмо, чверть перевірка. Два тексти: спершу той, що дає більше балів. Познач у плані жанр, адресата, мету, обсяг.
+P: Жанри C1 | esej, rozprawka, recenzja, artykuł, przemówienie, list otwarty, streszczenie z oceną. Для кожного май кістяк: початок, 4-5 зв'язок, кінець. Кістяк, не готовий текст.
+P: Мовлення | Монолог: 15 секунд план: теза, два аргументи, приклад, висновок. Wypowiadać się na temat; nawiązując do; chciałbym zwrócić uwagę. Розмова: реагуй на слова екзаменатора, не на свій план.
+P: Рятівні фрази | Zanim odpowiem, doprecyzuję …; Nie jestem pewien, czy dobrze zrozumiałem; Ujmę to inaczej: скажу інакше; Wracając do pytania ….
+P: Показати рівень | 3-4 конструкції C1 природно: o ile … o tyle, zważywszy że, bynajmniej, należałoby; одна ідіома; різні дієслова. Одна помилка в складному краща за бездоганну бідність.
+E: Zanim odpowiem, doprecyzuję: mówimy o miastach czy o całym kraju? | Час на думку й точність.
+E: Ujmę to inaczej: nie brakuje pieniędzy, brakuje zaufania. | Перефразування як сила.
+E: Nawiązując do pani uwagi, dodałbym jeden przykład. | Взаємодія.
+X: Na egzaminie ustnym wylosowałem temat: «Czy warto być przeciętnym?» Miałem kwadrans, kartkę i gulę w gardle. Zapisałem trzy słowa: chór, most, babcia. Zanim odpowiem, zacząłem, doprecyzuję: przeciętny, czyli jaki? Jeśli taki jak wszyscy, to nie znam ani jednego. Jeśli taki, którego nikt nie zauważa, to znam ich setki i chodzę po mostach, które zbudowali. O ile w sporcie liczy się rekord, o tyle w chórze rekordzista jest nieszczęściem. Egzaminatorka zapytała, czy nie usprawiedliwiam lenistwa. Bynajmniej, odparłem, i zyskałem sekundę. Moja babcia przez czterdzieści lat robiła przeciętny rosół, codziennie, dla sześciu osób. Ujmę to inaczej: przeciętność powtarzana z miłością przestaje być przeciętna. Potem zgubiłem wątek. Wróciłem do mostu. Powiedziałem «tych mosty» i poprawiłem się bez przeprosin. Kiedy wyszedłem, kolejny zdający spytał, jak było. Chciałem powiedzieć: świetnie. Powiedziałem: przeciętnie. Roześmialiśmy się obaj, a on wszedł już spokojniejszy. | gula w gardle: клубок у горлі; doprecyzować: уточнити; nieszczęście: лихо; usprawiedliwiać: виправдовувати; zgubić wątek: загубити нитку; roześmiać się: розсміятися
+q: Od czego zaczyna wypowiedź? | Od doprecyzowania pojęcia | Od przeprosin | Od historii o babci
+q: Po co przywołuje chór? | Pokazuje, że nie wszędzie liczy się rekord | Lubi śpiewać | Zgubił wątek
+q: Jak radzi sobie z błędem? | Poprawia się i mówi dalej | Przeprasza trzy razy | Milknie
+q: Dlaczego na końcu mówi «przeciętnie»? | Żartobliwie wraca do tematu | Dostał złą ocenę | Nie zna innego słowa
+Y: Вилосуй тему й говори 5 хвилин: Czy warto być przeciętnym? | Zanim odpowiem … O ile … Ujmę to inaczej …
+Y: Відповідай на незручне запитання екзаменатора. | Bynajmniej … Nawiązując do …
+Y: Поясни графік або цитату без підготовки, 2 хвилини. | Autor zdaje się twierdzić …
+t: Уточнити: | doprecyzować | odprecyzować | sprecyzować się | dopisać #5
+t: Перше, що робиш із темою письма: | позначаєш жанр, адресата, обсяг | пишеш останнє речення | рахуєш коми #2
+t: «Скажу інакше»: | Ujmę to inaczej | Wezmę to inaczej | Umiem inaczej | Inaczej jest #5
+t: Монолог починаєш після: | короткого плану на 3-4 слова | повного тексту на папері | довгої тиші #4
+t: Nawiązując ___ pani uwagi | do | na | o | z #4
+t: Скільки часу лишити на перевірку? | близько чверті | жодного | половину #2
+s: ___ w sporcie liczy się rekord, o tyle w chórze nie. | O ile | O tyle | Im | Skoro #6
+s: «Аж ніяк» на закид: | Bynajmniej | Przynajmniej | Nawzajem | Owszem #6
+s: Не зрозумів запитання: | Nie jestem pewien, czy dobrze zrozumiałem | Co? | Dalej proszę #5
+s: Показник C1: | складна думка з дрібною помилкою | бездоганні речення з трьох слів | завчений есей #6
+s: Загубив нитку: | Wracając do pytania … | (тиша) | To wszystko, dziękuję #5
+s: Завчений готовий текст: | часто не відповідає темі й помітний | найкраща стратегія | обов'язковий #3
+s: List otwarty має: | публічного адресата й вимогу | лише привітання | таємний зміст #3
+W: Есе (350 слів) і доповідь (5 хвилин) на час, одного дня. | Теми: Czy warto być przeciętnym? і Miasto bez samochodów. Оціни себе за шістьма критеріями 0-5, перепиши найслабший абзац, перезапиши найслабшу хвилину.
+M: Відповідати на тему, до якої готувався, а не на поставлену.
+M: Вибачатися за кожну помилку.
+C: doprecyzować = уточнити; ująć inaczej = сказати інакше; nawiązując do uwagi = повертаючись до зауваги; zgubić wątek = загубити нитку думки; usprawiedliwiać = виправдовувати; przeciętność = пересічність; gula w gardle = клубок у горлі; wypowiedź = висловлювання; list otwarty = відкритий лист; esej = есе; roześmiać się = розсміятися; liczyć się = мати значення; temat do rozmowy = тема для розмови
+V: egzamin ustny = усний іспит; egzamin pisemny = письмовий іспит; kryterium oceny = критерій оцінювання; płynność mowy = плинність мовлення; bogactwo słownictwa = багатство словника; spójność = зв'язність; zwięzłość = стислість; trafność = влучність; zadanie maturalne = завдання матури; limit czasu = обмеження часу; plan wypowiedzi = план висловлювання; improwizować = імпровізувати; wybrnąć z = виплутатися з; gładko = гладко; zaciąć się = затнутися; pustka w głowie = порожнеча в голові; opanowanie = самовладання; pewność = певність; oddychać przeponą = дихати діафрагмою; rozgrzewka = розминка; samoocenianie = самооцінювання; mocna strona = сильна сторона; chór = хор; rekordzista = рекордсмен; wyróżnić się = вирізнитися; doskonałość = досконалість; ideał = ідеал; miernota = посередність; zadowalać się = задовольнятися; rosół = бульйон
+@pl78
+G: Завершуєш курс: повний пробний C1, чесний аналіз і план життя польською.
+P: Пробний іспит цілком | Один день, справжній час, справжні аркуші з certyfikatpolski.pl. Слухання, читання, граматика, письмо, запис мовлення. Наступного дня перевірка з ключем і чужим оком.
+P: Карта результатів | Відсоток для кожної частини, три типи помилок, одна причина для кожного. Слабку частину: 4 тижні по пів години. Решту: підтримка.
+P: Чек-лист граматики C1 | Рівні підрядності; модальність; керування; частки; префікси; узгодження; номіналізація; стилі; іронія. Для кожного пункту: приклад із власного тексту.
+P: Мова, яка живе | Щотижня: розділ книжки, одна передача, одна розмова, одна сторінка тексту. Щомісяця: щось нове: театр, лекція, лист до редакції.
+P: Польська і українська разом | Стережи обидві: не змішуй, але й не бійся. Перекладай уголос один абзац на тиждень у два боки. Хибні друзі стають справжніми.
+P: Останнє порівняння | Знайди перший запис або перше есе. Виправ як редактор і подякуй собі як учень.
+E: Słuchanie 81, czytanie 84, gramatyka 62, pisanie 70, mówienie 75 | Граматика: чотири тижні по карті C1.
+E: Nie tyle znam reguły, ile słyszę, że coś zgrzyta. | Не стільки …, скільки: ознака C1.
+E: Obym za rok śmiała się z dzisiejszych wątpliwości. | Побажання собі.
+X: Ostatniego dnia kursu profesor nie przyniósł testu. Przyniósł pudełko i oddał nam nasze pierwsze wypracowania, o których dawno zapomnieliśmy. «Nazywam się Taras. Mam brata. Lubię pies». Czytałem to zdanie i ściskało mnie w gardle, nie wiadomo czemu: wszystko się zgadzało, łącznie z psem. Profesor kazał nam poprawić błędy, a potem dopisać jedno zdanie temu, kto to pisał. W sali zrobiło się tak cicho, jak bywa tylko wtedy, gdy ktoś mówi do siebie. Nie tyle szukałem słów, ile wybierałem: miałem ich wreszcie za dużo. Napisałem: «Pies nadal żyje, brat się ożenił, a ty niedługo pokłócisz się po polsku i pogodzisz tego samego wieczoru; wtedy dopiero zrozumiesz, że umiesz». Oddałem kartkę. Profesor przeczytał, wziął ołówek i postawił przecinek, choć moim zdaniem niepotrzebnie. Spieraliśmy się o ten przecinek jeszcze na schodach. Miałem rację. Nie to było ważne, ale miałem rację. | ściskać w gardle: стискати в горлі; zgadzać się: збігатися, бути правдою; łącznie z: разом із; ożenić się: одружитися; pogodzić się: помиритися; wypracowanie: твір
+q: Co profesor przyniósł zamiast testu? | Pierwsze prace studentów | Nagrody | Nowe podręczniki
+q: Dlaczego Taras się wzruszył? | Zobaczył drogę, którą przeszedł | Zdechł mu pies | Dostał złą ocenę
+q: Co znaczy «miałem ich wreszcie za dużo»? | Mógł wybierać spośród wielu słów | Napisał za długi tekst | Miał za dużo błędów
+q: Dlaczego spór o przecinek jest ważny? | Spiera się po polsku jak równy z równym | Przecinek zmienia ocenę | Profesor się obraził
+Y: Перечитай свій перший текст і скажи його авторові одне речення. | Wtedy … Dziś … Niedługo …
+Y: Підсумуй два роки з польською за 3 хвилини. | Nie tyle …, ile … O ile na początku …, o tyle dziś …
+Y: Порадь тому, хто починає з нуля. | Na twoim miejscu … Bynajmniej nie …
+t: Nie ___ znam reguły, ile je słyszę. | tyle | ile | tylko | tak #3
+t: Lubię ___ (pies). | psa | pies | psem | psu #3
+t: Większość studentów ___ egzamin. | zdała | zdali | zdało | zdały #3
+t: Наступний крок за слабкої граматики: | чотири тижні за картою помилок | повторити все від A1 | не звертати уваги #2
+t: Należałoby ___ ten akapit. | skrócić | skracając | skrót | skrócono #3
+t: Для підтримки рівня щотижня читай: | розділ книжки, який цікавить | словник від A до Ż | лише правила #4
+s: ___ za rok śmiał się z tego! | Obym | Żebym się | Bodaj że | Skorom #3
+s: Zważywszy ___ to, że pada, zostańmy. | na | o | za | w #3
+s: Naczekałem się ___ (listy). | listów | listy | listami | listom #3
+s: Ustawa ___ zmianie. | uległa | poległa | podjęła | uległa się #3
+s: Pani dziekan ___ zgodę. | wyraziła | wyraził | wyrazili | wyraziło #3
+s: Miałby kłamać? виражає: | здивування | план | наказ #3
+s: Найкращий доказ C1: | сперечаєшся про відтінок і маєш рацію | знаєш назви всіх правил | не робиш жодної помилки #6
+W: Два тексти у форматі іспиту за один підхід: есе (350 слів) і лист до себе через рік (200 слів). | Есе: тема з архіву іспитів. Лист: що вмієш, чого боїшся, три звички на рік. Перевір обидва за особистим списком і порівняй із першим текстом курсу.
+M: Чекати дня, коли помилок не буде: він не настане, і це нормально.
+M: Кинути читати після іспиту.
+C: nie tyle, ile = не стільки, скільки; zgrzytać = скреготіти, муляти; łącznie z = разом із, включно з; ożenić się = одружитися (про чоловіка); pogodzić się = помиритися; wątpliwość = сумнів; wypracowania szkolne = шкільні твори; ściskać = стискати; niedługo = невдовзі; reguła = правило; zgadzać się = погоджуватися, збігатися; niepotrzebnie = марно, дарма; droga do celu = шлях до мети
+V: biegle = вільно, бездоганно; opanować język = опанувати мову; doskonalić się = удосконалюватися; mistrzostwo = майстерність; samodzielność = самостійність; utrzymać poziom = утримати рівень; zardzewieć = заіржавіти; odświeżyć = освіжити; oswoić się = освоїтися; zadomowić się = відчути себе вдома; nawyk = звичка; konsekwentnie = послідовно; mozół = копітка праця; owoc pracy = плід праці; podsumowanie = підсумок; rozliczyć się z = підбити рахунки з; wdzięczność = вдячність; na dobre = назавжди, остаточно; raz na zawsze = раз і назавжди; krok po kroku = крок за кроком; mieć z czegoś radość = радіти чомусь; ciekawość świata = допитливість; równy z równym = рівний з рівним; u siebie = у себе, вдома; pożegnanie = прощання; do zobaczenia = до побачення; ciąg dalszy nastąpi = далі буде; nowy rozdział = новий розділ; otwarte drzwi = відчинені двері; schody = сходи
