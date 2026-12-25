@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 15;
+const BUILD = 16;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -397,6 +397,7 @@ function say(t, l, r) {
   V.say = t + r; sents(t).forEach(x => { const o = new SpeechSynthesisUtterance(x); o.lang = VOICE[l]; if (v) o.voice = v; o.rate = r; sy.speak(o); });
 }
 const rev = (id, q, a) => `<details id="lv-${id}" data-lv="${id}"${V.open[id] ? ' open' : ''}><summary><span>${q}</span></summary><div class="ans">${a}</div></details>`;
+const lazy = (id, q, f) => V.open[id] ? rev(id, q, f()) : `<details id="lv-${id}" data-lv="${id}"><summary><span>${q}</span></summary></details>`;
 const SC = new Proxy({}, { get: (_, id) => S.marks?.m?.[id] });
 const numd = x => x.tasks.map((t, i) => ({ ...t, i }));
 const easy = x => { const a = numd(x); return a.some(t => t.d) ? a.filter(t => !t.d) : a.slice(0, Math.ceil(a.length / 2)); };
@@ -408,15 +409,15 @@ const mix = s => { let h = hash(s); h = Math.imul(h ^ h >>> 15, 2246822519); ret
 const shuf = (id, o) => o.map((t, n) => ({ t, n, h: mix(`${n}|${t}|${id}|${today()}|${V.tries[id] || 0}`) })).sort((a, b) => a.h - b.h);
 const pickOf = id => { const p = V.pick[id]; return p && p.k === today() ? p.n : p === undefined && markedNow(id) && SC[id] === 1 ? 0 : null; };
 const ruleOf = (u, p) => { const [k, n] = typeof p === 'string' ? p.split('.') : [u.id, p], x = LB[k] || (k === u.id ? les(u) : null), z = x?.points[n - 1]; return z ? { k, n: +n, z, x, u: unit(k) || u } : null; };
-const ruleBox = (u, p, id) => { const r = ruleOf(u, p); return r ? `<div class="rule"><p class="sm mut">Повтори правило. Тема «${esc(r.u.g || '')}»</p><h4>${fx(r.z.h, r.u.lang)}</h4><p>${fx(r.z.t, r.u.lang)}</p>${rev(id + '-th', 'Уся тема', expl(r.u, r.x.points))}</div>` : ''; };
+const ruleBox = (u, p, id) => { const r = ruleOf(u, p); return r ? `<div class="rule"><p class="sm mut">Повтори правило. Тема «${esc(r.u.g || '')}»</p><h4>${fx(r.z.h, r.u.lang)}</h4><p>${fx(r.z.t, r.u.lang)}</p>${lazy(id + '-th', 'Розібрати тему повністю: приклади, помилки, завдання', () => topic(r))}</div>` : ''; };
 const plain = t => t.toLowerCase().replace(/[\s.。]+/g, '');
 const opHtml = (id, o, n, u, d) => `<div class="op">${shuf(id, o).map((x, i) => { const c = n == null ? '' : x.n === 0 ? 'r' : x.n === n ? 'x' : ''; return `<button id="op-${id}-${i}" ${n == null ? `data-a="pick" data-v="${id}" data-n="${x.n}" ${d}` : 'aria-disabled="true"'}${c ? ` class="${c}"` : ''}>${c ? `<span aria-label="${c === 'r' ? 'Правильна відповідь' : 'Твоя відповідь'}">${c === 'r' ? '✓' : '✗'}</span> ` : ''}${fx(x.t, u.lang)}</button>`; }).join('')}</div>`;
 const expA = (t, u) => { const o = t.o[0], a = t.a.startsWith(o) && /^[.。:]\s*\S/.test(t.a.slice(o.length)) ? t.a.slice(o.length + 1).trim() : t.a; return plain(a) === plain(o) || plain(a) === '' ? '' : `<p>${fx(a, u.lang)}</p>`; };
 function choice(u, id, q, t, k, i, late) {
   const n = pickOf(id), m = SC[id], now = markedNow(id), d = `data-u="${u.id}" data-i="${i}" data-k="${k}"`;
   const tag = m == null ? '' : now ? m || n ? '' : ' <b class="no">перша відповідь: помилка</b>' : m ? '' : ' <b class="no">минулого разу помилка</b>';
-  const fb = n == null ? '' : n === 0 ? `<b class="ok">${m || !now ? 'Правильно' : 'Тепер правильно'}</b>${expA(t, u)}${m || k !== 't' ? '' : '<p class="sm mut">Завдання ще повернеться в повторенні, щоб правило закріпилося.</p>'}`
-    : `<b class="no">Неправильно</b><p>Правильна відповідь: <b>${fx(t.o[0], u.lang)}</b></p>${expA(t, u)}${k === 't' ? ruleBox(u, t.p, id) : late || ''}<div class="row"><button class="go" id="ag-${id}" data-a="again" data-v="${id}">Спробувати ще раз</button></div>`;
+  const fb = n == null ? '' : n === 0 ? `<b class="ok">${m || !now ? 'Правильно' : 'Тепер правильно'}</b>${expA(t, u)}${m || !'tg'.includes(k) ? '' : '<p class="sm mut">Завдання ще повернеться в повторенні, щоб правило закріпилося.</p>'}`
+    : `<b class="no">Неправильно</b><p>Правильна відповідь: <b>${fx(t.o[0], u.lang)}</b></p>${expA(t, u)}${k === 't' && !/-e\d+$/.test(id) ? ruleBox(u, t.p, id) : late || ''}<div class="row"><button class="go" id="ag-${id}" data-a="again" data-v="${id}">Спробувати ще раз</button></div>`;
   return `<div class="qz"><p id="qz-${id}">${q}${tag}</p>${opHtml(id, t.o, n, u, d)}<div class="fb" role="status">${fb}</div></div>`;
 }
 const HOW = 'Обери відповідь, перевірка одразу. Якщо помилився, прочитай правило під завданням і спробуй ще раз.';
@@ -444,16 +445,35 @@ function verdict(u, ids) {
 /* Правила, на яких спіткнувся в завданнях ids. */
 function badRules(u, ids) {
   const x = les(u), a = {}; for (const id of ids) if (SC[id] === 0) { const r = ruleOf(u, x?.tasks[+id.match(/\d+$/)[0]]?.p); if (r) a[r.k + r.n] = r; }
-  const l = Object.values(a); return l.length ? `<h4>Повтори ці правила</h4><div>${l.map(r => rev(`${u.id}-br${r.k}${r.n}`, fx(r.z.h, r.u.lang), `<p>${fx(r.z.t, r.u.lang)}</p>`)).join('')}</div>` : '';
+  const l = Object.values(a); return l.length ? `<h4>Повтори ці правила</h4><div>${l.map(r => lazy(`${u.id}-br${r.k}${r.n}`, fx(r.z.h, r.u.lang), () => topic(r))).join('')}</div>` : '';
 }
-/* Завдання, де остання відповідь неправильна. Зникають, коли відповідь правильна в інший день. */
+/* Повна тема одного правила: пояснення, приклади, розбір помилок і свої завдання (points[n].more). Де окремого матеріалу ще немає, береться весь урок. */
+const PQ = r => r.z.more?.q || [], pid = (r, i) => `${r.k}-g${r.n * 100 + i}`, solved = r => PQ(r).filter((_, i) => SC[pid(r, i)] === 1).length;
+function topic(r, own = []) {
+  const { u, x, z } = r, l = u.lang, m = z.more, q = PQ(r), skip = own.map(w => w.u.id + '.' + w.t.i), same = t => t.p === r.n;
+  const rest = q.length ? [] : numd(x).filter(t => t.o && !skip.includes(u.id + '.' + t.i)).sort((a, b) => same(b) - same(a)).slice(0, 6);
+  const parts = [
+    ['Правило', `<p>${fx(z.t, l)}</p>${m ? m.d.map(t => `<p>${fx(t, l)}</p>`).join('') : ''}`],
+    [m ? 'Приклади з розбором' : 'Приклади з уроку', `<div class="mis">${m ? m.e.map(e => `<p class="exm"><b>${fx(e[0], l)}</b><br>${fx(e[1], l)}</p>`).join('') : exs(u, x.examples)}</div>`],
+    ['Часті помилки', m ? `<div class="mis">${m.b.map(e => `<div class="exm"><p><span class="no" aria-label="Неправильно">✗</span> <s>${fx(e[0], l)}</s></p><p><span class="ok" aria-label="Правильно">✓</span> <b>${fx(e[1], l)}</b></p><p>${fx(e[2], l)}</p></div>`).join('')}</div>` : errs(u, x)],
+    ...(own.length ? [['Завдання, де ти помилився', own.map(w => quiz(w.u, [w.t], 'e').replace('>1. ', '>')).join('')]] : []),
+    ['Завдання до теми', q.length ? `<p class="mut">Правильно з першої спроби: ${solved(r)} з ${q.length}</p>${q.map((t, i) => choice(u, pid(r, i), `${i + 1}. ${fx(t.q, l)}`, t, 'g', r.n * 100 + i)).join('')}` : quiz(u, rest, 'e')]];
+  return `<div class="tpc">${parts.map(([h, b], i) => `<section><h4>${i + 1}. ${h}</h4>${b}</section>`).join('')}</div>`;
+}
+/* Завдання, де остання відповідь неправильна. Тема зникає, коли відповідь правильна в інший день і розв'язано 80% завдань теми. */
 function weak() {
   const m = S.marks?.m || {}, dd = S.marks?.d || {}, by = {};
   for (const id in m) {
     const z = /^(.+)-([a-z]+)(\d+)$/.exec(id), t = z && !['q', 'y', 'lq', 'wq', 'wt', 'wm'].includes(z[2]) && LB[z[1]]?.tasks[z[3]]; if (!t?.o || m[id] == null) continue;
     const k = z[1] + '|' + z[3], d = dd[id] ?? -1, c = by[k]; if (!c || d > c.d || d === c.d && !m[id]) by[k] = { id: z[1], i: +z[3], d, ok: m[id], t, l: z[1].slice(0, 2) };
   }
-  const g = {}; for (const w of Object.values(by)) { const now = dd[`${w.id}-e${w.i}`] === DN(); if (w.ok && !now) continue; const u = unit(w.id); if (!u) continue; const r = ruleOf(u, w.t.p); if (!r) continue; const k = r.k + '-' + r.n; (g[k] ||= { k, r, l: w.l, d: -1, n: 0, a: [] }).a.push({ u, t: { ...w.t, i: w.i } }); g[k].n += !w.ok; g[k].d = Math.max(g[k].d, w.d); }
+  const g = {}; for (const w of Object.values(by)) {
+    const u = unit(w.id), r = u && ruleOf(u, w.t.p); if (!r) continue;
+    const k = r.k + '-' + r.n, e = dd[`${w.id}-e${w.i}`], now = e === DN(), hit = !w.ok || now, q = PQ(r).length, was = S.marks?.r?.[k] != null || e <= 360 || !w.ok;
+    const need = was && q > 0 && solved(r) < Math.ceil(q * .8), busy = was && PQ(r).some((_, i) => dd[pid(r, i)] === DN());
+    if (!hit && !need && !busy) continue;
+    const z = g[k] ||= { k, r, l: w.l, d: -1, n: 0, a: [] }; if (hit) z.a.push({ u, t: { ...w.t, i: w.i } }); z.n += !w.ok; z.need = need; z.d = Math.max(z.d, w.d);
+  }
   return Object.values(g).sort((a, b) => b.d - a.d);
 }
 /* Першого уроку повторювати нічого: крок з'являється лише після пройденої теми. */
@@ -626,7 +646,7 @@ function soon() {
   const p = [ex && ex >= t ? `<b>Іспит з англійської B2</b> ${left(diff(t, ex))}` : ex && GOAL('en') > 60 ? 'Дата іспиту B2 минула. У розділі «План» постав англійській 60 хвилин' + (TL.includes('jp') ? ', а японській 30.' : '.') : '', uni && uni >= t ? `<b>Навчання в університеті</b> ${left(diff(t, uni))}` : '', ...ev.map(e => `<b>${esc(e.n)}</b> ${left(diff(t, e.dt))}, ${fmt(e.dt)}`)].filter(Boolean), old = local && start() && diff(S.settings.bk || start(), t) >= 7;
   return freshBox() + (p.length ? `<div class="note">${p.map(x => `<p>${x}</p>`).join('')}</div>` : '') + (old ? '<div class="note row sp"><p>Минув тиждень без резервної копії. Завантаж файл і поклади його на Google Диск.</p><button id="bk7" data-a="backup">Завантажити копію</button></div>' : '');
 }
-const weakNote = () => { const n = weak().filter(g => g.n && TL.includes(g.l)).length; return n ? `<p class="note">Теми, де були помилки: ${n}. <a href="#errors" style="color:inherit">Повторити правила</a></p>` : ''; };
+const weakNote = () => { const n = weak().filter(g => (g.n || g.need) && TL.includes(g.l)).length; return n ? `<p class="note">Теми, де були помилки: ${n}. <a href="#errors" style="color:inherit">Повторити правила</a></p>` : ''; };
 function vToday() {
   const t = today(), k = V.date || t, st = start();
   const total = ALL.reduce((s, l) => s + mins(k, l), 0), off = ALL.filter(l => !TL.includes(l));
@@ -776,18 +796,20 @@ function vTests() {
   return `<div><h2>Перевірки та іспити</h2><p class="mut">Іти далі можна, коли тест написано на 75% і вище. Якщо менше, повтори слабкі теми.</p></div>
   <div class="two"><form id="fevent"><h3>Іспити й терміни</h3><label class="f">Що складати<input id="vn" data-draft required value="${val('vn')}" placeholder="Іспит B2, подання документів"></label><div class="row" style="align-items:end"><label class="f" style="flex:1">Дата<input type="date" id="vd" data-draft required value="${val('vd')}"></label><button class="go" id="vadd"${dis()}>Додати</button></div></form>
   <div><h3 style="margin-bottom:12px">Найближчі</h3>${ev.map(e => `<div class="li"><label class="ck"><input type="checkbox" id="ev-${esc(e.id)}" data-a="evok" data-v="${esc(e.id)}"${e.ok ? ' checked' : ''}${dis()}><span>${esc(e.n)}<span class="sm mut"><br>${esc(fmt(e.dt, { day: 'numeric', month: 'long', year: 'numeric' }))}</span></span></label><button class="lk" id="vx-${esc(e.id)}" data-a="delev" data-v="${esc(e.id)}">Видалити</button></div>`).join('') || '<p class="mut">Термінів поки немає. Додай дату мовного тесту й подання документів.</p>'}</div></div>
-  <div class="two"><form id="ftest"><h3>Записати результат тесту</h3><div class="g3">${langSel('tl', 'Напрям')}<label class="f">${tl === 'ec' ? 'Предмет' : 'Рівень'}<select id="tv" data-draft>${opts.map(v => `<option value="${esc(v)}"${V.draft.tv === v ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></label><label class="f">Результат, %<input type="number" id="ts" data-draft min="0" max="100" required value="${val('ts')}"></label><label class="f">Дата<input type="date" id="td" data-draft value="${val('td')}" aria-describedby="tdh"></label></div><p class="sm mut" id="tdh">Без дати запишеться сьогоднішній день.</p><label class="f">Слабкі місця<input id="tn" data-draft value="${val('tn')}" placeholder="Еластичність, аудіювання"></label><div><button class="go" id="tadd"${dis()}>Записати</button></div></form>
+  <div class="two"><form id="ftest"><h3>Записати результат тесту</h3><div class="g3">${langSel('tl', 'Напрям')}<label class="f">${tl === 'ec' ? 'Предмет' : 'Рівень'}<select id="tv" data-draft>${opts.map(v => `<option value="${esc(v)}"${V.draft.tv === v ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></label><label class="f">Результат, %<input type="number" id="ts" data-draft min="0" max="100" required value="${val('ts')}"></label><label class="f">Дата<input type="date" id="td" data-draft value="${val('td')}" aria-describedby="tdh"></label></div><p class="sm mut" id="tdh">Без дати запишеться сьогоднішній день.</p><label class="f">Слабкі місця<input id="tn" data-draft value="${val('tn')}" placeholder="${{ ec: 'Еластичність, відсотки', en: 'Артиклі, аудіювання', pl: 'Відмінки, вид дієслова', jp: 'Частки, кандзі' }[tl]}"></label><div><button class="go" id="tadd"${dis()}>Записати</button></div></form>
   <div><h3 style="margin-bottom:12px">Історія</h3>${list.map(t => `<div class="li"><div><span class="tag ${lk(t.l)}">${LN[lk(t.l)]}</span><b>${esc(t.lv)}: ${esc(t.sc)}%</b><p class="sm mut">${esc(fmt(t.dt, { day: 'numeric', month: 'long', year: 'numeric' }))}${t.n ? '. ' + esc(t.n) : ''}</p></div><button class="lk" id="td-${esc(t.id)}" data-a="deltest" data-v="${esc(t.id)}">Видалити</button></div>`).join('') || '<p class="mut">Поки жодного тесту. Почни з пробного іспиту B2 з англійської.</p>'}</div></div>
   <div class="two">${TL.map(l => `<div class="lang ${l}"><h3>${LN[l]}</h3><div>${l === 'ec' ? subjects().map(n => `<div class="li"><b>${esc(n)}</b><span>${best('ec', n)}</span></div>`).join('') : COURSE[l].levels.map(v => `<div class="li"><div><b>${label(v)}</b><p class="sm">${v.check}</p></div><span>${best(l, v.id)}</span></div>`).join('')}</div></div>`).join('')}</div>`;
 }
 function weakBox(f) {
   const a = weak().filter(inLang(f)); if (!a.length) return '';
-  return `<div><h3>Теми, де ти помилявся: ${a.length}</h3><p class="mut">Відкрий тему, прочитай правило й дай відповіді ще раз. Тема зникне звідси після правильної відповіді в інший день.</p><div class="stepv wk">${a.slice(0, 60).map(g => { const id = 'wk-' + g.k, u = g.r.u; return `<details id="lv-${id}" data-lv="${id}"${V.open[id] ? ' open' : ''}><summary><span><span class="tag ${g.l}">${LN[g.l]}</span><b>${fx(g.r.z.h, u.lang)}</b><span class="sm mut"><br>${esc(u.g)}<br>${g.n ? `Завдань із помилкою: ${g.n}` : 'Тепер усе правильно'}</span></span></summary>${V.open[id] ? `<div class="ans"><p>${fx(g.r.z.t, u.lang)}</p>${g.a.map(w => quiz(w.u, [w.t], 'e').replace('>1. ', '>')).join('')}</div>` : ''}</details>`; }).join('')}</div></div>`;
+  return `<div><h3>Теми, де ти помилявся: ${a.length}</h3><p class="mut">Відкрий тему й пройди її від початку: правило, приклади, часті помилки, завдання. Вона зникне звідси, коли ти виправиш помилку в інший день і розв’яжеш більшість завдань.</p><div class="stepv wk">${a.slice(0, 60).map(g => { const id = 'wk-' + g.k, u = g.r.u; return `<details id="lv-${id}" data-lv="${id}"${V.open[id] ? ' open' : ''}><summary><span><span class="tag ${g.l}">${LN[g.l]}</span><b>${fx(g.r.z.h, u.lang)}</b><span class="sm mut"><br>${esc(u.g)}<br>${g.n ? `Завдань із помилкою: ${g.n}` : g.need ? `Помилку виправлено. Завдання до теми: ${solved(g.r)} з ${PQ(g.r).length}` : 'Тему розібрано'}</span></span></summary>${V.open[id] ? `<div class="ans">${topic(g.r, g.a)}</div>` : ''}</details>`; }).join('')}</div></div>`;
 }
+/* Приклад у полях «Записати помилку» мовою обраного напряму. */
+const EXE = { ec: ['Demand rose: a movement along the curve', 'Demand rose: the curve shifted right', 'demand and quantity demanded are different'], en: ['I live here since 2023', 'I have lived here since 2023', 'since + Present Perfect'], pl: ['Słucham muzykę', 'Słucham muzyki', 'słuchać + родовий відмінок'], jp: ['コーヒーがのみます', 'コーヒーをのみます', 'のむ + を'] };
 function vErrors() {
-  const f = V.ef || 'all', all = items('e-', 'e').sort((a, b) => b.a - a.a), list = all.filter(inLang(f));
+  const ex = EXE[V.draft.el] || EXE[TL[0]], f = V.ef || 'all', all = items('e-', 'e').sort((a, b) => b.a - a.a), list = all.filter(inLang(f));
   return `<div class="row sp"><div><h2>Журнал помилок</h2><p class="mut">Помилка одразу потрапляє в картки, щоб ти згадав правильний варіант сьогодні, завтра і пізніше.</p></div><div class="row">${[['all', 'Усі'], ...TL.map(l => [l, LN[l]])].map(([v, n]) => `<button id="ef-${v}" data-a="elang" data-v="${v}" aria-pressed="${f === v}">${n}</button>`).join('')}</div></div>
-  ${weakBox(f)}<div class="two"><form id="ferr"><h3>Записати помилку</h3>${langSel('el', 'Напрям')}<label class="f">Як я сказав або написав<input id="ew" data-draft required value="${val('ew')}" placeholder="Słucham muzykę"></label><label class="f">Як правильно<input id="er" data-draft required value="${val('er')}" placeholder="Słucham muzyki"></label><label class="f">Чому<input id="en" data-draft value="${val('en')}" placeholder="słuchać + родовий відмінок"></label><div><button class="go" id="eadd"${dis()}>Записати</button></div></form>
+  ${weakBox(f)}<div class="two"><form id="ferr"><h3>Записати помилку</h3>${langSel('el', 'Напрям')}<label class="f">Як я сказав або написав<input id="ew" data-draft required value="${val('ew')}" placeholder="${ex[0]}"></label><label class="f">Як правильно<input id="er" data-draft required value="${val('er')}" placeholder="${ex[1]}"></label><label class="f">Чому<input id="en" data-draft value="${val('en')}" placeholder="${ex[2]}"></label><div><button class="go" id="eadd"${dis()}>Записати</button></div></form>
   <div><h3 style="margin-bottom:12px">Записано: ${list.length}</h3>${list.slice(0, 200).map(e => `<div class="li"><div><span class="tag ${esc(e.l)}">${esc(LN[e.l])}</span><s class="mut">${esc(e.w)}</s><p><b>${esc(e.r)}</b></p>${e.n ? `<p class="sm mut">${esc(e.n)}</p>` : ''}</div><button class="lk" id="xe-${e.id}" data-a="delerr" data-v="${e.id}">Видалити</button></div>`).join('') || '<p class="mut">Помилок поки немає. Після тесту або розмови запиши сюди 3-5 найчастіших.</p>'}</div></div>`;
 }
 
@@ -874,8 +896,9 @@ const ACT = {
   say: (v, b) => say(v, b.dataset.l, +b.dataset.r || 1),
   pick: (v, b) => {
     const n = +b.dataset.n, ok = n ? 0 : 1, k = b.dataset.k, id = k === 'c' ? `${b.dataset.u}-c${b.dataset.i}` : v; V.pick[v] = { n, k: today() };
-    if (!markedNow(id)) patch('marks', { m: { [id]: ok }, d: { [id]: DN() } });
+    if (!markedNow(id)) { const r = !ok && k === 't' && ruleOf(unit(b.dataset.u), les(unit(b.dataset.u))?.tasks[+b.dataset.i]?.p); patch('marks', { m: { [id]: ok }, d: { [id]: DN() }, ...(r ? { r: { [r.k + '-' + r.n]: DN() } } : {}) }); }
     if (!ok && k === 't') { const u = unit(b.dataset.u), t = les(u)?.tasks[+b.dataset.i]; if (t && !cards().some(c => c.l === u.lang && c.f === t.q)) addCards([{ l: u.lang, f: t.q, b: t.a }]); }
+    if (!ok && k === 'g') { const u = unit(b.dataset.u), i = +b.dataset.i, t = les(u)?.points[Math.floor(i / 100) - 1]?.more?.q[i % 100]; if (t && !cards().some(c => c.l === u.lang && c.f === t.q)) addCards([{ l: u.lang, f: t.q, b: t.a }]); }
     if (!ok && k === 'w') { const u = unit(b.dataset.u), w = allW(les(u))[+b.dataset.i]; if (w && !cards().some(c => c.l === u.lang && c.f === w.f)) addCards([{ l: u.lang, f: w.f, b: w.b }]); }
     toEl = ok ? null : 'ag-' + v;
   },
@@ -928,7 +951,7 @@ document.addEventListener('change', async e => {
   else if (t.id === 'gm') { patch('settings', { g: { [V.planL]: +t.value } }); render(); }
   else if (t.id === 'uni' || t.id === 'exam') { patch('settings', { [t.id]: t.value || null }); dirty = true; }
   else if (t.id === 'setn') { V.set[V.draft.cl || TL[0]] = +t.value; render(); }
-  else if (t.id === 'cl') render(); else if (t.id === 'tl') { clean('tv'); render(); }
+  else if (t.id === 'cl' || t.id === 'el') render(); else if (t.id === 'tl') { clean('tv'); render(); }
   else if (t.id === 'rst' && t.files[0]) {
     let d; try { d = JSON.parse(await t.files[0].text()); } catch { }
     t.value = ''; if (d?.app !== LS || !isO(d.data)) return toast('Це не резервна копія цієї сторінки');

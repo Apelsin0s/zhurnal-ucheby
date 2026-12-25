@@ -1,0 +1,420 @@
+@en1.1
+D: The exam has two separate parts, and you must pass both. A brilliant speaking test does not repair a weak written part. That is why you train all four skills every week, not only grammar.
+D: Learn the shape of the paper before you learn tricks: how many parts there are, how many times you hear each recording, how many words you must write. Then nothing surprises you on the day, and all your energy goes into English.
+E: Written part: 82 out of 150. Speaking: 21 out of 50. | The result is not a pass: speaking is below 25.
+E: Written part: 76 out of 150. Speaking: 30 out of 50. | A pass: both parts are above the line.
+E: Before I register, I check which organisation gives the certificate. | ESOL is a type of exam, not the name of one company.
+B: I got 90% in speaking, so I can skip writing. | I need 50% in each part. | The parts are counted separately.
+B: I will learn the format on the exam day. | I do an official sample paper first. | Reading the instructions for the first time costs minutes that you do not have.
+t: You have 80 for the written part and 22 for speaking. The result: | not a pass | a pass | a pass with merit ~ Speaking needs 25 out of 50.
+t: How long is the written part in total? | 2 hours 40 minutes | 1 hour | 5 hours
+t: Reading and writing together take | 2 hours 10 minutes | 30 minutes | 13 minutes
+t: The speaking exam is | separate, about 13 minutes | part of listening | not required
+t: Before registering you should first | check the format on the official website | buy ten textbooks | wait for the results
+@en1.2
+D: Time is a skill, and you can train it. Work with a clock from the first week: set a timer for each task and stop when it rings, even in the middle of a sentence. After three or four attempts you will feel how long ten minutes are.
+D: If a question takes more than two minutes, it is stealing points from the next ones. Put a mark next to it, choose the most likely answer and move on. You can return at the end.
+E: 60 minutes for reading, 65 for writing, 5 for checking: 130 minutes. | The plan fills the whole time, and checking is part of it.
+E: I crossed out A and D, and I chose B. | With two options left your chance is 50%, not 25%.
+E: Question 7: ? I'll come back to it. | A mark on the paper saves you from thinking about it.
+B: I stayed on question 5 until I understood it. | I marked question 5 and answered the other ten. | One question is worth the same as another.
+B: I left three answers empty. | I guessed the three answers. | An empty answer never brings a point.
+t: You have no idea about question 12. What do you do? | rule out two options and choose | leave it empty | spend ten minutes on it
+t: Which task do you do first? | the easiest one | the longest one | the last one on the paper
+t: How much time is planned for checking? | about 5 minutes | 40 minutes | none
+t: The timer rings, but the paragraph is not finished. In training you | stop and see how much is missing | go on for an hour | throw the text away ~ In this way you learn your real speed.
+t: You write slowly. The best cure is | writing against the clock every week | learning rare words | reading the rules again
+@en1.3
+D: A score tells you how much is wrong. Only the reason tells you what to do. Take each mistake and ask: did I know this word? Did I know this rule? Did I have time? If all three answers are yes, it was carelessness.
+D: Then count. If twelve of twenty mistakes are words, more grammar will not help you. Choose one cure for the biggest group and use it for two weeks before you measure again.
+E: He go to work. I know this rule! | Carelessness: a checklist helps, not a new lesson.
+E: I didn't know the word reluctant. | A word: put it on a card with a whole sentence.
+E: The last five answers are empty. | Time: train with a clock.
+B: I made 20 mistakes, so my English is bad. | 12 of my 20 mistakes are words. | The second sentence tells you what to do tomorrow.
+B: I know this mistake, so I won't write it down. | I write it down with the reason. | A mistake that you do not write down comes back.
+t: You know the rule, but you wrote «she work». The cure: | a checklist | a new textbook | a timer
+t: You did not reach the last text. The cure: | practice against the clock | cards | a grammar lesson
+t: You have never seen the word «thorough». The cure: | a card with a sentence | a checklist | breathing exercises
+t: You confused «for» and «since» because nobody had explained them. The reason is | a rule | time | carelessness
+t: 14 of 20 mistakes are words. For the next two weeks you mostly | learn words in sentences | revise tenses | write essays without a dictionary
+@en1.4
+D: An essay answers one question. Write your answer before you start: one sentence on a draft. Every paragraph must support this sentence. If a paragraph does not support it, the paragraph is about something else, even if it is interesting.
+D: Test your plan like this: read only the first sentence of each paragraph. Together they should make a short, logical text. If they do, the reader will never get lost.
+E: Introduction: Many people work from home. I believe it helps most employees. | The topic in your own words and then your answer.
+E: Firstly, working from home saves time. For example, my sister used to spend two hours a day on trains. | One reason, one example.
+E: To sum up, home working gives people time and quiet, and the advantages are stronger. | A summary without a new idea.
+B: In conclusion, it also saves petrol. | In conclusion, it saves time and money. | A new reason belongs to a paragraph, not to the conclusion.
+B: One paragraph about time, money and health. | Three ideas, three paragraphs. | One paragraph carries one idea.
+t: Where do you give your answer to the question? | in the introduction | only in the last line | nowhere
+t: Which sentence can stand in a conclusion? | Overall, the advantages are stronger. | Another reason is the price. | For example, my friend moved to Berlin.
+t: Paragraph 2 contains two different reasons. You should | divide it | add a third one | delete the introduction
+t: What follows a reason? | an example | a greeting | a new topic
+t: The introduction repeats the task word for word. Better: | say it in your own words | copy it twice | leave out the topic
+@en2.1
+D: Use the Present Simple when the sentence is true in general, not only at this moment. Ask yourself: is it a habit, a fact or a timetable? Then the time of speaking does not matter: Water boils at 100 degrees is true at night too.
+D: The form is simple, but the -s is easy to lose. In a statement the -s stands on the verb: she works. In a question or a negative do takes it: does she work, she doesn't work. There is only one -s in the sentence. After ch, sh, s, x and o add -es: watches, goes. Study: studies, but play: plays.
+E: My brother works at night, so he sleeps in the morning. | A habit; he takes -s twice.
+E: Does the shop open on Sundays? | Does has the -s, so open has none.
+E: The film starts at eight. | A timetable: the future with a present form.
+E: She doesn't watch television. | Doesn't + the basic form.
+B: She don't like coffee. | She doesn't like coffee. | He, she, it: doesn't.
+B: Does he works here? | Does he work here? | The -s is already in does.
+B: I am work in a bank. | I work in a bank. | Do not put am before a simple verb.
+t: My sister ___ (teach) maths. | teaches | teach | teachs | is teach
+t: ___ your parents live near you? | Do | Does | Are | Is
+t: The bus ___ at 6.40 every day. | leaves | leave | is leave | leaving
+t: He ___ meat. | doesn't eat | don't eat | doesn't eats | isn't eat
+t: How often ___ to the gym? | does she go | does she goes | she goes | is she go
+t: Which sentence is a fact, true at any time? | The sun rises in the east. | The sun is shining. | I'm looking at the sun.
+@en2.2
+D: The Present Continuous is a photograph: something is in progress, unfinished, temporary. Compare: I live in Kyiv (my home) and I'm living in Kyiv this year (for now). The same action, but you show it as temporary.
+D: The form needs two parts: am, is or are, and the verb with -ing. If one of them is missing, the sentence is broken. Spelling: make: making; sit: sitting; lie: lying. For the future it means that something is already arranged with another person or in your calendar.
+E: I can't talk now, I'm driving. | At this moment.
+E: She's working from home this week. | Temporary: normally she goes to the office.
+E: More and more people are learning Polish. | A change that is happening.
+E: We're having dinner with Olha on Friday. | An arrangement: Olha knows about it.
+B: I working now. | I'm working now. | The verb be is missing.
+B: Look! It rains. | Look! It's raining. | You see it at this moment.
+B: What do you do tonight? | What are you doing tonight? | A plan for tonight is an arrangement.
+t: Be quiet, the baby ___. | is sleeping | sleeps | sleeping | sleep
+t: I usually walk, but this week I ___ the bus. | am taking | take | taking | takes
+t: Prices ___ quickly these days. | are rising | rise always | rising | is rising
+t: What ___ on Saturday? Are you free? | are you doing | do you | you are doing | did you do
+t: You ___ always ___ my pens! (annoyed) | are, taking | do, take | have, take | is, taking
+t: He's ___ on the sofa. (lie) | lying | lieing | laying up | lie
+@en2.3
+D: An action has a beginning, and you can stop it: run, cook, write. A state simply is: know, like, belong. You cannot say Stop knowing it! That is a good test: if you cannot tell somebody to stop doing it right now, the verb is a state, and it stays in the Simple even with now.
+D: The groups: thinking (know, believe, remember, understand), feelings (like, love, hate, want, need, prefer), possession (have, own, belong), being (be, seem, cost, weigh, contain).
+E: I understand you now. | A state, although now is in the sentence.
+E: This bike belongs to my cousin. | Possession.
+E: I don't need anything at the moment. | At the moment does not change need.
+B: I'm needing your help. | I need your help. | Need is a state.
+B: Are you believing him? | Do you believe him? | Believe is a state.
+B: This bag is costing 50 euros. | This bag costs 50 euros. | Cost is a state.
+t: I ___ what you mean now. | understand | am understanding | understanding | understands
+t: ___ a glass of water? | Do you want | Are you wanting | You are want | Does you want
+t: This house ___ to my aunt. | belongs | is belonging | belong | is belong
+t: Which verb is NOT a state? | write | know | own | contain
+t: He ___ tired today. | seems | is seeming | seem | seeming
+t: We ___ your name at the moment. | don't remember | aren't remembering | not remember | don't remembering
+@en2.4
+D: Some verbs live in both groups. As a state they describe an opinion, a possession or a quality. As an action they describe what you are doing. Replace the verb: if have means own, it is a state; if it means eat, take or experience, it is an action.
+D: Useful pairs: think (believe, consider), see (understand, meet), taste (have a flavour, try), smell (have a smell, put your nose to it), be (He is rude: his character; He is being rude: only now).
+E: This soup tastes salty. The cook is tasting it. | A quality; an action.
+E: What do you think of my plan? What are you thinking about? | An opinion; a process in your head.
+E: He's being very quiet today. | Unusual behaviour: he is not normally quiet.
+B: I'm having two brothers. | I have two brothers. | Have = own: a state.
+B: We have a great time here! (now) | We're having a great time here! | Have = experience: an action.
+B: I'm thinking that you are right. | I think that you are right. | An opinion is a state.
+t: I ___ about changing my job. | am thinking | think | thinks | am think
+t: She can't come to the phone, she ___ a shower. | is having | has | have | having
+t: The milk ___ strange. | smells | is smelling | smell | smelling
+t: I ___ the dentist on Monday. | am seeing | see | seeing | sees
+t: Why ___ so silly today? You're usually serious. | are you being | are you be | do you be | you are
+t: I ___ what you mean. | see | am seeing | sees | seeing
+@en2.5
+D: The place of these words is fixed. Before the main verb: I never drink tea. After be: She is never late. Between an auxiliary and the verb: I have never seen it; I don't usually cook. In a question they stand after the subject: Do you often travel?
+D: Longer expressions go to the end: every day, twice a week, once a month, from time to time. The scale: always, usually, often, sometimes, rarely, hardly ever, never. Rarely, hardly ever and never are already negative, so the verb stays positive.
+E: He is always tired on Mondays. | After be.
+E: We hardly ever eat out. | Almost never; no don't.
+E: I go running three times a week. | A long expression stands at the end.
+B: I go often to the cinema. | I often go to the cinema. | Before the main verb.
+B: I don't never smoke. | I never smoke. | One negative is enough in English.
+B: She always is late. | She is always late. | After be.
+t: Put «usually» in: I get up at seven. | I usually get up at seven. | I get usually up at seven. | I get up at usually seven.
+t: He ___ late. | is never | never is | isn't never | doesn't never
+t: Which is the rarest? | hardly ever | often | sometimes | usually
+t: Do ___ travel for work? | you often | often you | you are often | often
+t: I visit my grandmother ___. | twice a month | two in month | twice the month's | two times of month
+t: I have ___ to London. | never been | been never | never be | not never been
+@en3.1
+D: Tell a story with two tools. The Past Simple moves the story forward: came in, sat down, opened the letter. The Past Continuous paints what was around: it was snowing, people were waiting. If you can ask «What happened next?», use the Simple. If you ask «What was going on?», use the Continuous.
+D: A typical pattern: a long action is cut by a short one. While or when + the long action, and the short one in the Simple. Two long actions at the same time: While I was cooking, he was reading.
+E: I was walking home when I saw the accident. | The walk is the background, seeing is the event.
+E: She got up, washed and left. | Three events in order.
+E: At nine o'clock we were still working. | In progress at a certain time.
+B: When I was opening the door, the cat ran out. (one short moment) | When I opened the door, the cat ran out. | Two events, one after the other.
+B: While I cooked, the phone was ringing once. | While I was cooking, the phone rang once. | The long action is Continuous, the short one Simple.
+B: I was knowing him well. | I knew him well. | State verbs do not take -ing in the past either.
+t: I ___ TV when the lights went out. | was watching | watched | am watching | were watching
+t: He ___ the window and called us. | opened | was opening | opens | has open
+t: What ___ at ten last night? | were you doing | did you | you did | was you doing
+t: While we ___ for the bus, it started to snow. | were waiting | waited once | was waiting | wait
+t: She came in, ___ down and began to cry. | sat | was sitting | sits | sitting
+t: Which sentence describes the background? | The birds were singing. | The bird flew away. | The bird sat on my hand.
+@en3.2
+D: Imagine that you are already in the past and you look even further back. That earlier event takes had + the third form: The train had left when we got there. Without had the order changes: The train left when we got there means that it left at that moment.
+D: You need it when you tell events not in their real order, often after when, because, already, by the time. If you tell them in order, the Past Simple is better: We got there and the train left.
+E: I was hungry because I hadn't eaten all day. | The reason came earlier.
+E: By the time the doctor arrived, the pain had stopped. | First the pain stopped, then the doctor came.
+E: She recognised me although we had met only once. | The meeting was before.
+B: When we arrived, the film already started. | When we arrived, the film had already started. | The start was before our arrival.
+B: I had got up, had washed and had left. | I got up, washed and left. | Events in order need no Past Perfect.
+B: He had went home. | He had gone home. | After had use the third form.
+t: He was sad because he ___ his keys. | had lost | has lost | loses | was lost by
+t: By the time I woke up, everybody ___. | had left | has left | leaves | was leave
+t: I ___ never ___ the sea before that summer. | had, seen | have, saw | was, seeing | had, saw
+t: The room was dirty. Nobody ___ it for weeks. | had cleaned | cleans | has clean | had clean
+t: We had dinner and then ___ for a walk. | went | had gone | go | had went
+t: Which happened first? «When I came, Ira had left.» | Ira left | I came | at the same time
+@en3.3
+D: Used to describes a past that is closed: it was true for a long time, and now it is not. So there is always a hidden sentence: I used to smoke = I smoked, and now I don't. It exists only in the past: for the present say I usually smoke.
+D: The spelling trap: in a statement used to, but after did: use to. Did you use to live here? I didn't use to worry. Do not use it with a number or an exact period: I lived there for two years, I went there three times.
+E: This shop used to be a cinema. | It is not a cinema any more.
+E: Did your parents use to argue? | After did there is no d.
+E: I didn't use to like olives, but now I love them. | A change of taste.
+B: I use to go to bed at ten now. | I usually go to bed at ten now. | Used to has no present.
+B: I used to live there for three years. | I lived there for three years. | With an exact period use the Past Simple.
+B: Did she used to work here? | Did she use to work here? | Did already shows the past.
+t: There ___ a park here, now there is a car park. | used to be | use to be | was used to | is used to be
+t: Did you ___ long hair? | use to have | used to have | using to have | use have
+t: I ___ like coffee, but now I drink it every day. | didn't use to | didn't used | don't use to | wasn't used
+t: He ___ to Spain twice last year. | went | used to go | would go | use to go
+t: She ___ gets up at six these days. | usually | used to | use to | would
+t: «I used to play the piano» means that now | I don't play | I play a lot | I am learning
+@en3.4
+D: Would paints memories: repeated actions that you can almost see. My grandfather would sit by the window and tell stories. It usually needs a time frame first: when I was a child, every summer, on Sundays. Start with used to, then continue with would.
+D: States are impossible with would: be, have (possess), live, like, know. For them use used to or the Past Simple. Test: if you cannot do it five times, would is wrong.
+E: On Sundays we would drive to my aunt's house, and she would bake a cake. | Repeated actions in a frame.
+E: I used to have a dog. Every morning he would wake me up. | First a state, then a repeated action.
+E: When I was small, I used to be shy. | Be is a state: no would.
+B: I would live in Odesa as a child. | I used to live in Odesa as a child. | Live is a state.
+B: She would have long hair. | She used to have long hair. | Possession is a state.
+B: Yesterday I would go to the shop. | Yesterday I went to the shop. | One event: Past Simple.
+t: Every winter we ___ skating on the lake. | would go | would going | would went | would be
+t: As a child I ___ afraid of dogs. | used to be | would be | would being | use to be
+t: My grandmother ___ us stories before bed. | would tell | would told | would telling | would to tell
+t: They ___ a red car. (possession, not now) | used to have | would have | would had | use having
+t: Which sentence is possible with would? | He walked to school every day. | He knew my father. | He was tall.
+t: Last night I ___ a strange noise. | heard | would hear | used to hear | would heard
+@en3.5
+D: Look at what stands before used. No verb be: used to + verb, a past habit. With be: be used to + noun or -ing: something is normal for me. With get: the process of becoming normal. In the last two to is a preposition, so the verb takes -ing.
+D: Be and get can stand in any tense: I was used to it, I'm getting used to it, you will get used to it. Used to do has only one form. In Ukrainian: раніше робив; звик; звикаю.
+E: I used to drive a van. | I did it in the past.
+E: I'm used to driving a van. | It is normal for me.
+E: You'll get used to the noise. | It will become normal; after to comes a noun.
+B: I'm used to get up early. | I'm used to getting up early. | After be used to: -ing.
+B: I used to living alone. | I'm used to living alone. | Be is missing.
+B: I'm used to play football as a child. | I used to play football as a child. | A past habit: no be.
+t: She's a nurse. She ___ at night. | is used to working | used to work | is used to work | uses to work
+t: It was hard at first, but I ___ to the cold. | got used | used | was use | get using
+t: When we were students, we ___ on noodles. | used to live | were used to live | got used to live | are used to living
+t: I can't get used to ___ on the left. | driving | drive | drove | drives
+t: Are you used to ___? | the climate | live here | work | be alone
+t: «He is used to spicy food» means | it is normal for him | he ate it in the past | he hates it
+@en4.1
+D: Ask one question: does the sentence say when, and is that time finished? If yes, Past Simple. If the time is not said or is still going on, and you care about the result or experience, Present Perfect. I lost my key yesterday. I've lost my key (so I can't get in now).
+D: A conversation often starts in the Present Perfect and continues in the Past Simple: Have you ever been to Italy? Yes, I went there in May. The food was great. As soon as you have a time in your head, change to the Past Simple.
+E: I've broken my arm. | The result is now: I can't write.
+E: I broke my arm when I was ten. | A finished time.
+E: Shakespeare wrote 37 plays. My friend has written two. | Shakespeare is dead, his time is finished. The friend may write more.
+B: I have seen him yesterday. | I saw him yesterday. | Yesterday is finished.
+B: Did you ever eat sushi? (in your life) | Have you ever eaten sushi? | Your life is not finished.
+B: When have you arrived? | When did you arrive? | When asks about a finished moment.
+t: I ___ my homework. Can I go out now? | have finished | finished yesterday | finish | had finish
+t: We ___ to Rome in 2018. | went | have gone | have been | go
+t: ___ ever ___ a horse? | Have you, ridden | Did you, rode | Have you, rode | Are you, ridden
+t: What time ___ up today? | did you get | have you got | you got | do you got
+t: She ___ three books, and she's writing a fourth. | has written | wrote in 2010 | writes | had wrote
+t: Oh no! I ___ my wallet. I can't pay. | have lost | lose | was losing | had lost
+@en4.2
+D: Time words choose the tense for you. Learn them in two boxes. Finished box: yesterday, last week, ago, in 2019, when I was. Open box: ever, never, already, yet, just, so far, recently, since, for, today, this week. Some belong to both: this morning at 10 o'clock is open, at 5 p.m. it is finished.
+D: Places: already and just stand between have and the third form: I've just eaten. Yet stands at the end of questions and negatives: Have you finished yet? Not yet. Ever goes in questions, never in statements without not.
+E: I've already paid. | Earlier than you expected.
+E: Have you spoken to him yet? | I expect that you will.
+E: So far we have collected 200 euros. | Until now; the number may grow.
+B: I've finished it two days ago. | I finished it two days ago. | Ago = Past Simple.
+B: I haven't already called her. | I haven't called her yet. | In negatives: yet.
+B: I just have arrived. | I have just arrived. | Between have and the verb.
+t: She ___ left. You can still catch her. | has just | just has | has yet | is just
+t: Have you done the washing-up ___? | yet | ago | since | last
+t: I met her three years ___. | ago | before now since | for | already
+t: We haven't had any problems so ___. | far | long since | now | yet
+t: Which word needs the Past Simple? | last month | recently | never | so far
+t: I ___ three cups of coffee so far today. | have drunk | drink | drink since | had drink
+@en4.3
+D: Both words answer the question how long, but they look at time differently. For measures a length: for two hours, for a week, for ages. Since names the starting point: since Monday, since 2021, since I was a child. Test: if you can count it (two, five, many), use for. If you can put a date or an event there, use since.
+D: If the situation continues, English needs the Present Perfect, not the Present Simple as in Ukrainian: Я живу тут п'ять років = I have lived here for five years. After since the event itself is in the Past Simple: since I moved. If the situation is over, use the Past Simple with for: I lived there for a year.
+D: With actions such as work, live, study, wait both forms are possible: I have worked here since May, I have been working here since May. With state verbs only the Simple form: I have known her for years.
+E: I have known Marta since 2015. | 2015 is the starting point; know is a state.
+E: We have been waiting for forty minutes. | Forty minutes is a length; we are still waiting.
+E: He has been happier since he changed his job. | An event after since, in the Past Simple.
+E: She worked there for ten years. | Past Simple: she does not work there now.
+B: I live here since 2020. | I have lived here since 2020. | It started in the past and continues: Present Perfect.
+B: I have been here since three days. | I have been here for three days. | Three days is a length.
+B: How long do you know her? | How long have you known her? | From the past until now.
+t: I haven't eaten ___ breakfast. | since | for | from | during
+t: They have been married ___ 25 years. | for | since | from | by
+t: He ___ in this office since March. | has worked | works | worked | is working
+t: How long ___ a car? | have you had | do you have | are you having | did you have now
+t: She has played the violin since she ___ six. | was | has been | is | had been being
+t: «I lived in Lviv for two years» means that | I don't live there now | I still live there | I am moving there
+t: Correct: «I know him since five years». | I have known him for five years. | I know him for five years. | I have known him since five years.
+@en4.4
+D: The Continuous shows the activity itself: how long it has gone on or why you look like this. The Simple shows the result: what is finished, how many, how much. I've been reading all day (my eyes hurt). I've read the book (I know the end).
+D: The form: have or has + been + -ing. Do not use it with state verbs: I've known, not I've been knowing. Do not use it with a number of finished things: I've made three calls.
+E: Your hands are dirty. Have you been repairing the car? | We see the trace of an activity.
+E: I've repaired the car. You can drive now. | The result.
+E: It has been snowing since morning. | It is still snowing.
+B: I've been writing five emails. | I've written five emails. | A quantity: Simple.
+B: She is studying since noon. | She has been studying since noon. | Since needs the Perfect.
+B: I've been knowing it for years. | I've known it for years. | Know is a state.
+t: Sorry I'm late. ___ long? | Have you been waiting | Do you wait | Are you wait | Did you waiting
+t: I ___ six chapters so far. | have read | have been reading | read since | am reading
+t: Why are you so red? I ___ in the sun. | have been sitting | have sat down | sit | am sat
+t: He ___ here for years. (know the place) | has known it | has been knowing it | is knowing it | knows it since
+t: They ___ the house all week, and it isn't finished. | have been painting | painted yesterday | have paint | are painted
+t: Somebody ___ my cake! There's nothing left. | has eaten | has been eating | is eating | eats
+@en4.5
+D: The letter answers three silent questions: What do you want? Why are you suitable? Why us? Give each one a paragraph. In the middle paragraph choose one skill and prove it with a result: not I am responsible, but I looked after a budget of 2,000 euros.
+D: The style is formal: no contractions, no exclamation marks, full sentences. The ending depends on the beginning: a surname at the start, Yours sincerely at the end; no name, Yours faithfully.
+E: I am writing to apply for the position of shop assistant advertised on your website. | What, and where you saw it.
+E: In my last job I served about eighty customers a day. | A proof with a number.
+E: I would welcome the chance to discuss my application at an interview. | A confident ending.
+B: Hi! I want this job. | Dear Hiring Manager, I am writing to apply for the position of … | Formal greeting and purpose.
+B: I am communicative, creative and stress-resistant. | I trained four new colleagues last year. | Facts are stronger than adjectives.
+t: You begin «Dear Ms Nowak». You finish: | Yours sincerely | Yours faithfully | Bye
+t: The first sentence says | which position you are applying for | how old you are | what you had for breakfast
+t: I am writing to apply ___ the position of … | for | to | on | at
+t: Which is formal? | I am available for an interview. | I'm free whenever! | Call me maybe.
+t: The best proof that you are organised: | I planned three events for 100 people. | I am very organised. | Everybody likes me.
+@en5.1
+D: Will is born at the moment of speaking. The phone rings: I'll get it! You did not plan it a minute ago. It is also the form for promises, offers, refusals (The car won't start) and for predictions that come from your opinion: I think you'll love it.
+D: The form never changes: he will, they will, and after it the basic verb without to. Negative: won't. With think put the negative first: I don't think he'll come, not I think he won't come.
+E: It's cold here. I'll close the window. | A decision now.
+E: I won't tell anybody, I promise. | A promise.
+E: I don't think it will be difficult. | The negative goes to think.
+B: The phone! I'm going to answer it. | The phone! I'll answer it. | You decide at this moment.
+B: She will to call you. | She will call you. | After will there is no to.
+B: It won't probably rain. | It probably won't rain. | Probably stands before won't.
+t: These bags look heavy. I ___ you. | 'll help | 'm helping | help | going to help
+t: I don't think they ___. | will win | won't win | win tomorrow | to win
+t: He ___ probably be late. | will | is | does | going
+t: My computer ___ start! | won't | doesn't to | not will | isn't
+t: I promise I ___ you every day. | will call | call | will to call | am called
+t: Which one is a decision at the moment? | OK, I'll have the soup. | I'm having lunch with Eva at one. | I'm going to learn to cook this year.
+@en5.2
+D: Both speak about plans, but the distance is different. Going to: the plan is in my head. Present Continuous: the plan is in the calendar, somebody else knows, a ticket is bought. I'm going to learn to dance (an intention). I'm starting on Monday (the place is booked).
+D: For predictions: going to if you see the signs now: Look at that ladder, he's going to fall! Will if it is only your opinion: I think he'll be a good teacher. The Present Continuous is not used for predictions at all.
+E: I'm going to change my job this year. | An intention.
+E: I'm changing jobs in May. I've signed the contract. | An arrangement.
+E: Be careful! You're going to drop it. | You see it coming.
+B: Look at the sky! It will rain. | Look at the sky! It's going to rain. | There is a sign now.
+B: It is raining tomorrow. | It will rain tomorrow. | Nobody can arrange the weather.
+B: I going to visit her. | I'm going to visit her. | Do not lose am, is, are.
+t: We ___ the Kovals at seven. The table is booked. | are meeting | will meet maybe | meet us | going to
+t: She has bought paint. She ___ the kitchen. | is going to paint | will paint I think | paints | going to paint
+t: He's driving too fast! He ___ an accident. | is going to have | is having | has | will having
+t: ___ anything on Friday evening? (plans) | Are you doing | Will you | Do you | Did you do
+t: One day I ___ a book. (an intention) | am going to write | am writing | write | going write
+t: Which cannot be arranged? | It will snow. | I'm flying at six. | We're having a party.
+@en5.3
+D: Two uses. First, official timetables: trains, films, courses: The lesson begins at nine. Second, and more important, after time words. The sentence has two halves. The half with when, if, as soon as, until, before, after takes a present form. The other half takes will: I'll text you when I land.
+D: Ukrainian says «коли приїду», with a future form, so your hand writes will. Train the pattern the other way round too: When I land, I'll text you. Question words are different: I don't know when he will come (= at what time) is correct, because it is a question, not a condition.
+E: As soon as she finishes, we'll go. | Present after as soon as.
+E: Don't open it until I say so. | Until + present.
+E: Do you know when the shop will open? | An indirect question: will is possible.
+B: When I will be in London, I'll visit you. | When I'm in London, I'll visit you. | No will after when.
+B: If it will rain, we'll stay. | If it rains, we'll stay. | No will after if.
+B: I'll wait until you will come. | I'll wait until you come. | No will after until.
+t: I'll tell her when I ___ her. | see | will see | saw | am seen
+t: If you ___, you'll miss the train. | don't hurry | won't hurry | not hurry | didn't hurried
+t: The match ___ at 8.45 tonight. | starts | start | will starting | is start
+t: We'll have dinner after the guests ___. | arrive | will arrive | arrived will | are arrive
+t: ___ you leave, turn off the lights. | Before | Until will | While to | During
+t: I'm not sure when he ___ back. (an indirect question) | will be | is being | be | will
+@en5.4
+D: Stand at a point in the future and look. If the action is in the middle, use will be doing: At ten tomorrow I'll be sitting in the exam. If the action is behind that point, use will have done: By twelve I'll have finished. The point is usually named: at ten, this time next week, by Friday.
+D: By means not later than, and it pushes you to the Perfect. Until means all the time up to: I'll be working until six. I'll have finished by six. In Ukrainian both are до, so be careful.
+E: Don't call at eight, I'll be putting the children to bed. | In progress at eight.
+E: By the end of the month she'll have saved 500 euros. | Finished before the point.
+E: This time next year we'll be living in Warsaw. | In progress at that point.
+B: By June I will finish the course. | By June I will have finished the course. | By + a finished result: Perfect.
+B: This time tomorrow I will fly over the Alps. | This time tomorrow I'll be flying over the Alps. | In progress at that moment.
+B: I'll have finished until Friday. | I'll have finished by Friday. | A deadline: by.
+t: At 9 p.m. I ___ the match, so don't phone. | will be watching | will have watched | watch | will watching
+t: By 2030 they ___ the bridge. | will have built | will be build | build | will building
+t: This time on Sunday we ___ on the beach. | will be lying | will have lain | lie | will lie being
+t: I'll be at work ___ five. | until | by | to until | since
+t: Please send the form ___ Friday. (deadline) | by | until | for since | at
+t: She'll have left ___ we get there. | by the time | until | while | during
+@en5.5
+D: Good speakers do not only say what will happen but how sure they are. A scale: will definitely (100%), will probably, is likely to, may or might (about 50%), probably won't, definitely won't. In an essay this caution makes you sound more reliable, not weaker.
+D: Word order: definitely and probably stand after will but before won't. Likely is an adjective, so it needs be: Prices are likely to rise. Its opposite is unlikely: They are unlikely to agree.
+E: The team will definitely need more money. | Sure.
+E: Winters are likely to become warmer. | Probable, academic.
+E: She may not have time. | Possible; may not has no short form.
+B: Prices likely will rise. | Prices are likely to rise. | Be likely to + verb.
+B: He will may come. | He may come. | Two modal verbs cannot stand together.
+B: They won't probably agree. | They probably won't agree. | Probably goes before won't.
+t: The weather ___ to change tomorrow. | is likely | likely | will likely be | is probably that
+t: She ___ pass: she has studied for months. (100%) | will definitely | might | definitely will not | is unlikely to
+t: I'm not sure. I ___ come later. | might | will definitely | am | must to
+t: They ___ agree: they hate the idea. | probably won't | won't probably | will probably | likely
+t: It's very cloudy, but it is ___ to snow in May. | unlikely | not probable that | hardly will | impossibly
+t: Which is the most careful prediction? | Rents may rise. | Rents will rise. | Rents are going to rise.
+@en6.1
+D: You do not read a menu, a novel and a contract in the same way. Before you start, ask what you need. The idea of the text? Skim. One fact? Scan. An exact answer to a question? Read closely, but only two or three sentences.
+D: Train each speed separately. Skimming: 60 seconds for 300 words, then close the text and say what it was about. Scanning: find five numbers in 30 seconds. If you always read slowly, you never finish.
+E: Title, first sentences, last paragraph: a text about the cost of sleep. | Skimming gives you a map.
+E: Which year did she move? I look only for four digits. | Scanning: the eye searches for a shape.
+E: The answer is near «however», so I read these two sentences twice. | Close reading in one place.
+B: I read the whole text slowly and then the questions. | I skim the text, then read slowly only where the answer is. | You save about half of the time.
+B: I stop at every unknown word. | I go on and see if I need the word. | Many unknown words do not matter for the questions.
+t: You need the price of a ticket. You | scan | skim | read closely from the beginning
+t: You want to know what an article is about. You | skim | scan | translate it
+t: Two options look alike. Now you | read closely | skim again | guess at once
+t: Which part do you read when you skim? | the first sentence of each paragraph | every word | only the numbers
+t: Scanning works best for | names, dates, numbers | the author's feelings | the main idea
+@en6.2
+D: Your own answer comes before the options. If you look at A, B, C and D first, each of them starts to sound reasonable, because they are written to do exactly that. If you already have an answer in your head, you only look for the option that matches.
+D: Underline the key word of the question: why, how, according to, the main reason. Many mistakes are correct facts from the text that answer a different question.
+E: Question: Why did she leave? My answer: she wanted more time. Option C: She needed a better balance. | The option says the same in other words.
+E: Option A is true, but it tells us when, not why. | A true fact, a wrong answer.
+E: According to the writer, … | Your own opinion does not count.
+B: I read the options first and look for them in the text. | I find the place, answer and then compare. | Options are traps before you have an answer.
+B: The option is true in real life, so I choose it. | The text says it, so I choose it. | Only the text matters.
+t: What do you do right after reading the question? | underline the key word | choose an option | read the next question
+t: When do you look at the options? | after your own answer | before the text | never
+t: An option gives a true fact but answers another question. It is | wrong | right | half right
+t: «According to the writer» means that you need | the writer's opinion | your opinion | a general truth
+t: You can't find the place. First look for | a synonym of the key word | the longest word | the title again
+@en6.3
+D: The test checks meaning, so the right answer usually hides behind other words. Expect synonyms: buy: purchase, get; difficult: a challenge. If an option repeats a rare word from the text, be suspicious and check what the sentence around it says.
+D: Words of degree change everything. The text says most people, the option says everybody: wrong. The text says rarely, the option says never: wrong. Underline always, never, only, all, most, some in the options.
+E: Text: Few customers complained. Option: Most customers were satisfied. | A correct paraphrase.
+E: Text: He hardly slept. Option: He slept hard. | The same word, another meaning.
+E: Text: It can help. Option: It always helps. | Too strong.
+B: The option has the word «train» and the text has it too, so it is right. | I check what the text says about the train. | The same word is not the same meaning.
+B: «Some» and «all» are almost the same. | One changed word makes the option false. | Degree words decide.
+t: Text: «The hotel wasn't cheap.» The right option: | The hotel was rather expensive. | The hotel was cheap. | The hotel was the most expensive in town.
+t: Text: «She seldom eats meat.» The right option: | She doesn't eat meat often. | She never eats meat. | She loves meat.
+t: Which word in an option should make you careful? | always | sometimes | often
+t: Text: «reduce waste». A paraphrase: | throw away less | waste time | produce more
+t: Text: «Most students agreed.» Which option is false? | Every student agreed. | The majority agreed. | Some students did not agree.
+@en6.4
+D: A text is a chain. Every sentence holds the one before it with a small hook: this, such, he, there, however, as a result. When a sentence is missing, first read what stands before and after the gap. What must the missing link contain: a person, a contrast, a reason?
+D: Then test the hooks in the options. If the sentence begins with They, somebody in the plural must stand just before the gap. If it begins with However, the ideas before and after must be opposite. At the end read the whole paragraph once.
+E: She bought an old boat. ___ It needed a new engine. Missing: Unfortunately, it was in terrible condition. | It = the boat; the engine explains the condition.
+E: However, not everybody was pleased. | Before this sentence somebody was pleased.
+E: This decision changed his life. | A decision stands in the sentence before.
+B: The topic is the same, so the sentence fits. | The pronoun «they» has nobody to point to, so it doesn't fit. | Hooks decide, not the topic.
+B: I read only the sentence before the gap. | I read before and after. | The next sentence often gives the proof.
+t: The missing sentence begins with «These animals». Before the gap there must be | animals | one person | a place
+t: Before the gap: «The film was long.» After: «I almost cried at the end.» Missing: | However, it was never boring. | As a result, I left early. | It costs ten euros.
+t: «For this reason» needs before it | a cause | an example | a question
+t: The option starts with «He». Before the gap there are only two women. The option | doesn't fit | fits | fits if it is long
+t: What do you do last? | read the complete paragraph | count the words | change the first answer
+@en6.5
+D: You will always meet unknown words, at C1 too. The skill is to get enough meaning and go on. Four clues: the part of speech (it stands after a, so it is a noun), the parts of the word (un-, -less, -er), the neighbours, and the feeling: good or bad.
+D: Often the text explains the word itself: after a comma, after or, after such as, or by contrast after but. Decide quickly: does the question need this word? If not, forget it.
+E: He was usually talkative, but that evening he was taciturn. | But: the opposite of talkative, so quiet.
+E: The kitchen was spotless. | Spot + less: without spots, so very clean.
+E: They crossed the creek, a small stream behind the farm. | The explanation follows the comma.
+B: I don't know one word, so I don't understand the text. | I know it is something bad, and that is enough. | A rough meaning often answers the question.
+B: I guess from the sound: actual = актуальний. | Actual means real. | False friends look familiar: check the context.
+t: «The soil was so arid that nothing grew.» Arid means | dry | wet | rich
+t: «A sleepless night»: he | didn't sleep | slept well | slept less than five hours exactly
+t: «She was frugal: she never wasted a penny.» Frugal is | careful with money | generous | poor
+t: «He felt uneasy.» The feeling is | negative | positive | neutral
+t: The unknown word is not needed for any question. You | move on | open a dictionary | read the text again

@@ -39,6 +39,28 @@ for f in sorted(glob.glob('lessons/*.txt')):
             except Exception as e: ok=False; v+=f' ({e})'
             if not ok: bad.append(f'{f}:{n} НЕВЕРНО {v}')
         else: bad.append(f'{f}:{n} ? {line[:50]}')
+# Полные темы по одному правилу: lessons/deep/*.txt, «@en4.3», затем D: абзац, E: пример | разбор, B: неверно | верно | почему, t: задание | верно | неверно… ~ пояснение
+DEEP={}
+for f in sorted(glob.glob('lessons/deep/*.txt')):
+    cur=None
+    for n,line in enumerate(open(f,encoding='utf8').read().split('\n'),1):
+        if not line.strip(): continue
+        if line[0]=='@':
+            i,_,p=line[1:].strip().partition('.'); cur=dict(d=[],e=[],b=[],q=[]); DEEP[line[1:].strip()]=cur
+            if i not in L or not 1<=int(p)<=len(L[i]['points']) or 'more' in L[i]['points'][int(p)-1]: bad.append(f'{f}:{n} нет правила или повтор {line}'); continue
+            L[i]['points'][int(p)-1]['more']=cur; continue
+        k,_,v=line.partition(': '); z=[c.strip() for c in v.split(' | ')]
+        if k=='D': cur['d'].append(v)
+        elif k=='E' and len(z)==2: cur['e'].append(z)
+        elif k=='B' and len(z)==3: cur['b'].append(z)
+        elif k=='t':
+            body,_,ex=v.partition(' ~ '); z=[c.strip() for c in body.split(' | ')]
+            if len(z)<3 or len(set(z[1:]))<len(z)-1 or '' in z: bad.append(f'{f}:{n} {line[:60]}'); continue
+            cur['q'].append(dict(q=z[0],a=z[1]+('' if not ex else ('' if z[1][-1] in '.?!' else '.')+' '+ex.strip()),o=z[1:]))
+        else: bad.append(f'{f}:{n} ? {line[:60]}')
+for k,c in DEEP.items():
+    if len(c['d'])<2 or len(c['e'])<3 or len(c['b'])<2 or len(c['q'])<5: bad.append(f'{k} неполная тема '+str({a:len(b) for a,b in c.items()}))
+print('полных тем',len(DEEP),'правил всего',{l:sum(len(x['points']) for i,x in L.items() if i[:2]==l) for l in('en','pl')})
 # Слова без повторов внутри языка
 seen={}; dup=0
 for i in sorted(L,key=lambda i:(i[:2],int(i[2:]))):

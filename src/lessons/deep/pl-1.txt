@@ -1,0 +1,465 @@
+@pl1.1
+D: Щоб знайти наголос, рахуй склади з кінця. У слові стільки складів, скільки голосних звуків: ko-le-ga три, наголос на le. Коли слово стає довшим, наголос переїжджає разом із закінченням: stu-DENT-ka, але stu-dent-KA-mi. Літера i перед голосною складу не утворює: sio-stra це два склади.
+D: Є невеликі винятки, їх чути в новинах: слова на -yka, -ika в ретельній вимові мають наголос на третьому складі з кінця: ma-te-MA-ty-ka. У розмові поляки часто наголошують і тут передостанній, тож помилка не страшна.
+E: ko-BIE-ta | Три склади, наголос на другому: жінка.
+E: te-LE-fon | В українській телефОн, у польській передостанній склад.
+E: do-BRA-noc | Наголос не на кінці, хоч і хочеться.
+B: dzię-ku-JĘ | dzię-KU-ję | Останній склад у польській майже ніколи не наголошений.
+B: tele-FON | te-LE-fon | Звичка з української: слово схоже, наголос інший.
+t: Наголос у слові «szkoła» падає на склад | szko | ła | обидва
+t: Наголос у слові «Ukraina»: | i | U | na | kra
+t: Наголос у слові «dobranoc»: | bra | do | noc
+t: Скільки складів у слові «siostra»? | 2 | 3 | 4 ~ i після s лише пом'якшує.
+t: studentka, але studentkami: наголос | переходить на ka | лишається на dent | переходить на mi
+t: Де правильно позначено наголос? | mu-ZE-um | MU-ze-um | mu-ze-UM
+@pl1.2
+D: Дві літери, один звук. Не читай sz як «сз»: побачив s і z поруч, скажи одне тверде «ш». Так само cz це одне тверде «ч», твердіше за українське, язик трохи відтягнутий назад. dż як «дж» у слові «джміль»: dżem, dżinsy.
+D: ż і rz звучать однаково, але пишуться по-різному, тож слово вчи одразу з написанням. Підказка: де в українській «р», у польській часто rz: річка: rzeka, море: morze, три: trzy. Де в українській «ж», там зазвичай ż: жінка: żona, жаба: żaba.
+E: szukać [шукачь] | шукати.
+E: czekolada [чеколада] | шоколад: спочатку cz, а не sz.
+E: krzesło [кшесуо] | Після k букви rz читаються як sz.
+E: rzeka, morze | В українській «р», тому rz.
+B: trzy [трзи] | trzy [тши] | Після t букви rz читаються як sz.
+B: żeka | rzeka | Річка: українське «р» дає rz.
+B: czas [цзас] | czas [час] | cz це один звук.
+t: Як читається «przepraszam»? | [пшепрашам] | [пржепразам] | [преправам]
+t: «sz» читається як | ш | сз | ч
+t: Море по-польськи: | morze | może | mosze ~ może означає «може».
+t: Яке слово починається зі звука «ж»? | rzeka | szkoła | czas
+t: У якому слові rz читається як sz? | trzeba | rzeka | morze
+t: «dż» звучить як у слові | джміль | дзвін | жито
+@pl1.3
+D: Польська має два ряди шиплячих: тверді (sz, cz, ż, dż) і м'які (ś, ć, ź, dź). Різниця міняє слово: czy [чи] означає «чи», а ci [ці, м'яке] означає «тобі»; prosię [просє] «порося», а proszę «прошу».
+D: Правопис: перед приголосною або в кінці слова ставимо рисочку: ćma, koń, gość. Перед голосною замість рисочки пишемо i: siostra, ciemny. Перед самим звуком i рисочка не потрібна: zima, cicho.
+E: środa [сьрода] | середа: ś перед приголосною.
+E: dziękuję [дзєнкує] | dzi перед голосною: м'який один звук.
+E: gość, goście | гість, гості: у кінці ść, перед голосною ści.
+B: śostra | siostra | Перед голосною пишемо si, а не ś.
+B: dzień [дзієнь, два склади] | dzień [дзєнь, один склад] | i тут лише знак м'якості.
+B: proszę [просє] | proszę [проше] | sz тверде, не плутай із prosię.
+t: Як правильно написати «тітка»? | ciocia | ćocia | czocia
+t: У якому слові є м'який звук? | zima | żona | czas
+t: «День» по-польськи: | dzień | dźeń | dżeń
+t: Чому в «środa» стоїть ś, а не si? | далі приголосна | далі голосна | так коротше
+t: Скільки складів у «ciemny»? | 2 | 3 | 1
+t: «ś» найближче до українського | сь | ш | з
+@pl1.4
+D: Носові голосні залежать від наступного звука. Перед p, b: om, em: kąpać [компачь], zęby [земби]. Перед t, d, c, cz: on, en: mądry [мондри], pięć [пєньчь, м'яко]. Перед s, z, sz, w, f, ch вимова справді носова: wąski, język, mąż.
+D: У кінці слова ą лишається носовим: idą, z mamą, а ę майже завжди просто e: idę [іде], proszę [проше]. Перед l, ł носовість зникає: wziął [взьол], zaczęli [зачелі]. Саме ą дає різницю між «я» і «вони»: robię, robią.
+E: są, idą, mają | ą в кінці: форма «вони».
+E: ręka [ренка], rąk | В одному слові ę і ą можуть мінятися: ręka, але множина rąk.
+E: pięć, piąty | П'ять і п'ятий: теж чергування.
+B: dziękuję [дженкуєн] | dziękuję [дженкує] | ę в кінці звучить як e.
+B: ząb [занб] | ząb [зомп] | Перед b носовий звук дає om.
+B: ja robią | ja robię | «Я»: -ę, «вони»: -ą.
+t: Як читається «ręce»? | [ренце] | [реце] | [рємбе]
+t: «ą» перед b, p звучить як | om | on | a
+t: «Вони йдуть»: | idą | idę | ida
+t: Як у кінці слова звучить ę в розмові? | e | en | on
+t: У слові «mądry» чуємо | on | om | en
+t: «Я роблю»: | robię | robią | robie
+@pl1.5
+D: Найбільша пастка: ł і l. ł звучить як коротке «у» (англійське w): była [биуа], а l завжди трохи м'яке, як у «ля, лі»: lampa. Різниця міняє слово: łata і lata.
+D: Не плутай w і ł очима: w читається як українське «в». Друга пастка: y та i. y як українське «и»: ty [ти], my [ми], а i як «і». ó читається точно як u, а пишеться часто там, де в іншій формі слова є o: stół, stoły, як «стіл, столи». ch і h звучать однаково.
+E: ładny, była, stół | ł: губи округлені, як для «у».
+E: być [бичь], bić [бічь] | бути і бити: різниця лише у звуках y та i.
+E: stół, stoły | ó міняється на o, як «стіл, столи».
+B: mały [мали] | mały [мауи] | ł не л.
+B: co [ко] | co [цо] | c завжди «ц».
+B: gura | góra | Пиши ó, коли є споріднене слово з o.
+t: «ł» звучить як | англійське w | українське ль | українське в на зубах
+t: «Стіл» по-польськи: | stół | stul | stoł
+t: Як читається «woda»? | [вода] | [уода] | [фода]
+t: «co» читаємо | [цо] | [ко] | [со]
+t: Яка пара звучить однаково? | ch і h | y та i | ł і l
+t: «Ти» по-польськи: | ty | ti | tyj
+@pl1.6
+D: Вибір привітання залежить від часу та стосунків. З незнайомими, у крамниці, на роботі: Dzień dobry, увечері Dobry wieczór, на прощання Do widzenia. З друзями: Cześć (привіт і бувай), Hej, на прощання Na razie, Pa. Dobranoc кажуть лише перед сном.
+D: Звертання Pan, Pani вимагає дієслова в третій особі, як «він, вона»: Czy pan mówi po polsku? Дослівно «чи пан говорить». До кількох людей: Państwo: Czy państwo mówią po ukraińsku? Казати ty незнайомій дорослій людині неввічливо.
+E: Dzień dobry pani! | До жінки в крамниці.
+E: Cześć, Marek! Co słychać? | До друга: як справи?
+E: Jak się pan ma? | Ввічливе «як ви маєтеся» до чоловіка.
+B: Cześć! (до лікаря) | Dzień dobry! | Cześć лише на «ти».
+B: Czy pan mówisz po angielsku? | Czy pan mówi po angielsku? | Після pan дієслово як після «він».
+B: Dobranoc! (заходиш у гості о 20.00) | Dobry wieczór! | Dobranoc це «на добраніч».
+t: Ти заходиш у банк о 10 ранку: | Dzień dobry | Cześć | Dobranoc
+t: Прощаєшся з лікарем: | Do widzenia | Pa | Hej
+t: Czy pani ___ po polsku? | mówi | mówisz | mówię
+t: Вітаєшся з другом: | Cześć | Dobranoc | Do widzenia
+t: Звертання до групи незнайомих людей: | państwo | pan | wy, cześć
+t: Перед сном кажуть | Dobranoc | Dobry wieczór | Dzień dobry
+@pl2.1
+D: Українською кажемо «я студент» і нічого не бракує. У польській без jestem речення зламане. Уяви старе українське «я є студент»: саме так думає поляк. Форму треба знати напам'ять, бо займенник зазвичай не кажуть.
+D: Займенник ja, ty додають лише для наголосу чи порівняння: Ja jestem z Ukrainy, a on jest z Polski. Oni кажуть про групу, де є хоч один чоловік, one про жінок, дітей і речі.
+E: Jestem zmęczony. | Я втомлений. Жінка: Jestem zmęczona.
+E: Jesteście w domu? | Ви вдома? Особа видна з форми.
+E: Anna i Ola są w pracy. One są w pracy. | Самі жінки: one.
+B: Ja student. | Jestem studentem. | Потрібне дієслово być.
+B: Oni jest w domu. | Oni są w domu. | Вони: są.
+B: My jesteście z Ukrainy. | My jesteśmy z Ukrainy. | Ми: jesteśmy.
+t: Skąd ___, Olha? | jesteś | jest | jesteście
+t: Ja ___ z Ukrainy. | jestem | jest | są
+t: Marek i Ewa ___ w domu. | są | jest | jesteśmy
+t: My ___ gotowi. | jesteśmy | jesteście | są
+t: Czy pan ___ lekarzem? | jest | jesteś | jestem
+t: Ola i Anna: займенник | one | oni | ona
+@pl2.2
+D: Рід дивись за закінченням, а не за українським перекладом, бо він може відрізнятися. Приголосна: чоловічий; -a: жіночий; -o, -e, -ę, -um: середній. Перевір словом «цей»: ten dom, ta kawa, to okno.
+D: Де рід інший, ніж в українській: ten problem чоловічий (проблема), ten adres (адреса), ta twarz жіночий. Чоловіки на -a лишаються чоловічого роду: ten kolega, ten kierowca, ten tata. Жіночі на приголосну треба запам'ятати: ta noc, ta sól, ta krew, ta rzecz, а також усі на -ość: ta miłość.
+E: ten problem | В українській жіночий, у польській чоловічий.
+E: to muzeum, to imię | Середній рід на -um та -ę.
+E: ta noc, dobra noc | Приголосна, але жіночий.
+B: ta problema | ten problem | У польській слово закінчується на приголосну.
+B: ta kolega | ten kolega | Йдеться про чоловіка.
+B: ten miłość | ta miłość | Слова на -ość жіночі.
+t: ___ książka | ta | ten | to
+t: ___ okno | to | ta | ten
+t: ___ kierowca (водій) | ten | ta | to
+t: ___ sól | ta | ten | to
+t: ___ adres | ten | ta | to
+t: Яке слово середнього роду? | imię | noc | tata
+@pl2.3
+D: To в цій конструкції незмінне: не ta jest, не ten jest. Міняється лише дієслово: один предмет: to jest, кілька: to są. To jest moja siostra. To są moje siostry.
+D: Порівняй: To jest student (вказуєш і називаєш: називний відмінок) і On jest studentem (кажеш, хто він: орудний). У розмові jest часто пропускають: To mój brat. Питання: Kto to? Co to? Без відповіді «так» або «ні» слово czy не потрібне.
+E: Co to jest? To jest klucz. | Питаємо про предмет.
+E: Kto to jest? To jest moja mama. | Питаємо про людину.
+E: To są nasze dokumenty. | Кілька: są.
+B: Ta jest moja siostra. | To jest moja siostra. | To незмінне.
+B: To jest moi rodzice. | To są moi rodzice. | Батьки: множина.
+B: To jest studentem. | To jest student. | Після to jest називний.
+t: ___ to jest? To jest telefon. | Co | Kto | Czy
+t: To ___ moje książki. | są | jest | jesteśmy
+t: ___ to jest? To jest nasz nauczyciel. | Kto | Co | Jaki
+t: To jest ___. | Polka | Polką | Polkę
+t: ___ jest mój dom. | To | Ten | Ta
+t: To jest lekarz. = On jest ___. | lekarzem | lekarz | lekarza
+@pl2.4
+D: Czy стоїть на самому початку, решта речення не змінюється: Jesteś zmęczony. Czy jesteś zmęczony? У розмові czy часто пропускають і лише піднімають голос. Якщо є питальне слово (kto, co, gdzie, kiedy, skąd, jak), czy не потрібне.
+D: Nie завжди перед дієсловом і окремо: nie jestem, nie wiem. Коротка відповідь: Tak, jestem або Nie, nie jestem: перше nie відповідає на питання, друге заперечує дієслово. З прикметниками nie пишеться разом: niedobry, niedrogi.
+E: Czy to jest twój telefon? Nie, to nie jest mój telefon. | Питання і повне заперечення.
+E: Gdzie jesteś? | Є gdzie, тож без czy.
+E: Nie jestem głodny. | Nie стоїть перед дієсловом.
+B: Czy gdzie mieszkasz? | Gdzie mieszkasz? | Одного питального слова досить.
+B: Jestem nie z Polski. | Nie jestem z Polski. | Nie перед дієсловом.
+B: Niejestem gotowy. | Nie jestem gotowy. | З дієсловом окремо.
+t: ___ jesteś z Kijowa? Tak. | Czy | Gdzie | Kto
+t: ___ mieszkasz? W Warszawie. | Gdzie | Czy | Co
+t: «Я не студент»: | Nie jestem studentem. | Jestem nie student. | Niejestem studentem.
+t: Czy to jest kawa? Nie, ___ herbata. | to jest | nie jest | czy jest
+t: ___ jesteś? Z Ukrainy. | Skąd | Gdzie | Czy
+t: Правильна коротка відповідь: Jesteś głodny? | Nie, nie jestem. | Nie, jestem nie. | Nie czy.
+@pl2.5
+D: Для жінки майже завжди є окрема форма. Часте закінчення -ka: Polak, Polka; nauczyciel, nauczycielka; student, studentka. Якщо чоловіча форма на -iec, жіноча на -ka або -nka: Ukrainiec, Ukrainka; Niemiec, Niemka. Є винятки: Czech, Czeszka; Włoch, Włoszka; Rosjanin, Rosjanka.
+D: Велика літера: люди за національністю та мешканці країн: Polak, Ukrainka. Мала: прикметники й мови: język polski, kuchnia ukraińska, mówię po polsku. Мешканці міст з малої: warszawiak, krakowianin.
+E: Olena jest Ukrainką, a Piotr jest Polakiem. | Національність з великої, після jest орудний.
+E: Mówię po ukraińsku i po polsku. | Про мову: po + -u, з малої.
+E: Ona jest lekarką, on jest inżynierem. | Для деяких професій жіночої форми в розмові може не бути: pani inżynier.
+B: Ona jest Ukrainiec. | Ona jest Ukrainką. | Потрібна жіноча форма і орудний.
+B: Mówię Polski. | Mówię po polsku. | Про мову кажемо po polsku.
+B: ukrainiec | Ukrainiec | Національність з великої.
+t: Marek jest z Polski. To jest | Polak | Polka | polski
+t: Hanna jest z Ukrainy. To jest | Ukrainka | Ukrainiec | ukraińska
+t: Жіноча форма до nauczyciel: | nauczycielka | nauczycielem | nauczyca
+t: Anna mówi ___ | po polsku | Polska | Polak
+t: Де правильна велика літера? | To jest Niemiec. | Język Polski. | Mówię po Ukraińsku.
+t: Жіноча форма до lekarz: | lekarka | lekarza | lekarzka
+@pl3.1
+D: Як упізнати групу: дивись на форми «я» і «ти». Тут «я» має -ę, «ти» має -esz. Дієслова на -ować найпростіші: забери -ować, додай -uję, -ujesz: pracować: pracuję; gotować: gotuję; kupować: kupuję. «Вони»: -ują.
+D: Є дієслова з несподіваною основою, їх вчать по дві форми: pisać: piszę, piszesz; iść: idę, idziesz; jechać: jadę, jedziesz; pić: piję, pijesz. Знаєш «я» і «ти», знаєш усі інші: «він», «ми», «ви» йдуть за «ти», а «вони» за «я».
+E: Pracuję w biurze. | pracować без -owa-.
+E: Piszesz list? | pisać: s переходить у sz.
+E: Oni kupują chleb. | «Вони»: -ują.
+B: Ja pracowam. | Ja pracuję. | -owa- зникає, з'являється -uj-.
+B: Oni pracuję. | Oni pracują. | «Вони»: -ą.
+B: On gotowa obiad. | On gotuje obiad. | -ować: -uje.
+t: Ja ___ w szkole. (pracować) | pracuję | pracowam | pracuje
+t: Co ty ___? (gotować) | gotujesz | gotowasz | gotuję
+t: Oni ___ kawę. (pić) | piją | piję | pić
+t: My ___ owoce. (kupować) | kupujemy | kupowamy | kupują
+t: Olena ___ ekonomię. (studiować) | studiuje | studiowa | studiuję
+t: Wy ___ list. (pisać) | piszecie | pisacie | piszemy
+@pl3.2
+D: Друга група: «я» теж має -ę, але «ти» має -isz або -ysz. Після твердих sz, cz, ż, rz пишемо y: uczysz, słyszysz, leżysz. Після решти i: robisz, mówisz, lubisz. «Вони»: -ą: robią, uczą.
+D: У формі «я» звук часто змінюється: chodzić: chodzę, chodzisz; prosić: proszę, prosisz; płacić: płacę, płacisz; lubić: lubię. В українській так само: ходжу, прошу, плачу.
+E: Lubię muzykę. Lubisz sport? | lubić: я -ię, ти -isz.
+E: Chodzę na siłownię, a ty nie chodzisz. | dz у «я», dzi у «ти».
+E: Dzieci uczą się czytać. | «Вони» після cz: -ą.
+B: Ty mówiesz szybko. | Ty mówisz szybko. | Тут -isz, а не -esz.
+B: Oni robiją obiad. | Oni robią obiad. | Без зайвого j.
+B: Ja prosię o kawę. | Ja proszę o kawę. | s у «я» переходить у sz.
+t: Ja ___ po ukraińsku. (mówić) | mówię | mówim | mówi
+t: Ty ___ się polskiego. (uczyć) | uczysz | uczesz | uczisz
+t: Oni ___ kawę. (lubić) | lubią | lubię | lubiją
+t: Ja ___ do pracy pieszo. (chodzić) | chodzę | chodzię | chodzam
+t: Co wy ___? (robić) | robicie | robiecie | robimy
+t: Kto ___? (płacić) | płaci | płace | płacy
+@pl3.3
+D: Третя група найлегша: основа не змінюється, лише додаєш -m, -sz, нічого, -my, -cie, -ją: czytać: czytam, czytasz, czyta. Так працюють: mieszkać, znać, kochać, pytać, słuchać, oglądać, czekać, śpiewać.
+D: Українська рука пише «чита-ю», тому ja czytaję це типова помилка. У «я» буде -am. А в «вони» якраз -ją: czytają. Окремо запам'ятай mieć: mam, masz, ma, mamy, macie, mają: i зникає.
+E: Mieszkam w Warszawie. | mieszkać: -am.
+E: Oni oglądają film. | «Вони»: -ają.
+E: Masz czas? Nie, nie mam. | mieć змінюється, як ця група.
+B: Ja czytaję książkę. | Ja czytam książkę. | «Я»: -am.
+B: Oni mam dom. | Oni mają dom. | «Вони»: mają.
+B: Ty mieszkajesz tutaj? | Ty mieszkasz tutaj? | «Ти»: -asz.
+t: Ja ___ muzyki. (słuchać) | słucham | słuchaję | słucha
+t: Oni ___ w Krakowie. (mieszkać) | mieszkają | mieszkam | mieszkaję
+t: Czy ty ___ Annę? (znać) | znasz | znajesz | zna
+t: My ___ dwa psy. (mieć) | mamy | miemy | mają
+t: Na kogo wy ___? (czekać) | czekacie | czekajecie | czekamy
+t: Marta ___ telewizję. (oglądać) | ogląda | oglądaje | oglądam
+@pl3.4
+D: Група маленька, але дієслова дуже часті: rozumieć, umieć, wiedzieć, jeść. «Я» має -em, «ти» -esz. Пастка у «вони»: rozumieją, umieją, але wiedzą, jedzą.
+D: Не плутай три дієслова: wiedzieć: знати факт: Wiem, gdzie on jest. Znać: бути знайомим: Znam Annę, znam to miasto. Umieć: вміти щось робити: Umiem pływać. Підказка: після znać стоїть іменник, після wiedzieć речення.
+E: Nie wiem, kto to jest. | Далі речення: wiedzieć.
+E: Znam dobrą restaurację. | Далі іменник: znać.
+E: Umiesz gotować? | Вміння: umieć + інфінітив.
+B: Ja rozumię. | Ja rozumiem. | «Я»: -em.
+B: Wiem Annę. | Znam Annę. | Людину знаємо: znać.
+B: Oni wiedzieją. | Oni wiedzą. | wiedzieć: wiedzą.
+t: Nie ___, gdzie jest bank. (я) | wiem | znam | umiem
+t: Czy ___ tego pana? | znasz | wiesz | umiesz
+t: Oni nie ___ po polsku. (rozumieć) | rozumieją | rozumią | rozumiem
+t: Ja ___ śniadanie o ósmej. (jeść) | jem | jeszę | jedzę
+t: Dzieci ___ lody. (jeść) | jedzą | jemy | jeją
+t: Marek ___ grać na gitarze. | umie | zna | wie
+@pl3.5
+D: Się не приклеєне до дієслова, як українське «-ся», а стоїть окремо. Його улюблене місце друге в реченні: Jak się nazywasz? Gdzie się uczysz? Якщо перед дієсловом нічого немає, się йде після нього: Uczę się. Першим у реченні бути не може.
+D: Слова частоти зазвичай стоять перед дієсловом: Często czytam. З nigdy, nikt, nic дієслово має ще й nie, як в українській: Nikt nie wie. Nic nie robię.
+E: Nazywam się Olena. | Мене звати, дослівно «називаюся».
+E: Rano zawsze się spieszę. | Się перед дієсловом, бо початок зайнятий.
+E: Rzadko oglądam telewizję. | Рідко: без nie.
+B: Się uczę polskiego. | Uczę się polskiego. | Się не стоїть першим.
+B: Nigdy piję kawę. | Nigdy nie piję kawy. | Потрібне друге заперечення.
+B: Uczęsię w domu. | Uczę się w domu. | Пишемо окремо.
+t: Jak ___? | się nazywasz | nazywaszsię | nazywa się ty
+t: Nigdy ___ mięsa. | nie jem | jem | jem nie
+t: «Я вчуся вдома»: | Uczę się w domu. | Się uczę w domu. | Uczę w domu się ja.
+t: «Іноді» по-польськи: | czasami | często | rzadko
+t: Nikt ___ tego. | nie rozumie | rozumie | nie rozumieją
+t: Найрідше: | rzadko | często | zawsze
+@pl4.1
+D: Орудний відмінок (narzędnik) відповідає на «ким? чим?» і працює майже так само, як в українській: працюю вчителем, цікавлюся музикою, їду автобусом. Головна різниця: після być він обов'язковий, коли називаєш, ким людина є: Jestem Ukrainką, а в українській «я українка».
+D: Прості випадки, коли після być орудного немає: прикметник без іменника: Jestem zmęczony; конструкція to jest: To jest mój brat; ім'я: Jestem Anna. Перевір: чи можна спитати «ким він є?» Якщо так і далі іменник, став орудний.
+E: Mój ojciec jest kierowcą. | Професія: орудний.
+E: Ona jest dobrą matką. | Прикметник змінюється разом з іменником.
+E: Jestem Tomasz. Jestem lekarzem. | Ім'я в називному, професія в орудному.
+B: Jestem student. | Jestem studentem. | Після być з іменником орудний.
+B: To jest studentem. | To jest student. | Після to jest називний.
+B: Jestem głodnym. | Jestem głodny. | Сам прикметник стоїть у називному.
+t: On jest ___. | lekarzem | lekarz | lekarza
+t: To jest ___. | nauczycielka | nauczycielką | nauczycielkę
+t: Ona jest ___. | zmęczona | zmęczoną | zmęczonym
+t: Jestem ___. (українець) | Ukraińcem | Ukrainiec | Ukraińca
+t: Chcę być ___. | aktorem | aktor | aktora
+t: Яке речення правильне? | Jestem Marta, jestem studentką. | Jestem Martą, jestem studentka. | To jest studentką.
+@pl4.2
+D: Правило просте: чоловічий і середній мають -em, жіночий -ą. Після k та g вставляється i: Polakiem, chłopakiem, rogiem. Але після ch просто -em: dachem. Чоловіки на -a (kolega, kierowca, dentysta) змінюються, як жіночі: kolegą, kierowcą, dentystą.
+D: Інколи з основи випадає e: Ukrainiec: Ukraińcem, ojciec: ojcem, pies: psem, Niemiec: Niemcem. Так само в українській: українець, українцем. Середній на -ę: imię: imieniem.
+E: Interesuję się sportem i muzyką. | Чоловічий -em, жіночий -ą.
+E: Jestem Polakiem, a mój szwagier Niemcem. | k + iem; e випало.
+E: On jest dobrym kolegą. | kolega: -ą, а прикметник чоловічий.
+B: Jestem Polakem. | Jestem Polakiem. | Після k: -iem.
+B: On jest kierowcem. | On jest kierowcą. | Слово на -a: -ą.
+B: Piszę długopisą. | Piszę długopisem. | Чоловічий: -em.
+t: Jadę ___. (tramwaj) | tramwajem | tramwają | tramwaju
+t: Kawa z ___. (cukier) | cukrem | cukierem | cukrą
+t: Mój brat jest ___. (dentysta) | dentystą | dentystem | dentysta
+t: Idę z ___. (pies) | psem | piesem | psą
+t: Rozmawiam z ___. (matka) | matką | matkem | matkę
+t: On jest ___. (Polak) | Polakiem | Polakem | Polaką
+@pl4.3
+D: Гарна новина: у множині рід не важливий, усі мають -ami: z kolegami, z siostrami, z psami. В українській так само: з друзями, з сестрами. Прикметник має -ymi або -imi: z dobrymi kolegami.
+D: Винятки з -mi вчи як готові слова: ludźmi (людьми), dziećmi (дітьми), pieniędzmi (грошима), braćmi (братами), przyjaciółmi (друзями), gośćmi (гостями), końmi (кіньми). Усі вони дуже часті.
+E: Rozmawiam z sąsiadami. | Чоловічий: -ami.
+E: Ona pracuje z dziećmi. | Виняток: -mi.
+E: Jesteśmy przyjaciółmi. | Після być теж орудний.
+B: Pracuję z ludziami. | Pracuję z ludźmi. | Виняток.
+B: Jesteśmy studentem. | Jesteśmy studentami. | «Ми»: множина.
+B: Płacę pieniędzami. | Płacę pieniędzmi. | Виняток на -mi.
+t: Oni są ___. (nauczyciel) | nauczycielami | nauczycielem | nauczyciele
+t: Mieszkam z ___. (rodzice) | rodzicami | rodzicem | rodziców
+t: Bawię się z ___. (dzieci) | dziećmi | dzieciami | dziecięmi
+t: Jesteśmy ___. (Polka) | Polkami | Polką | Polki
+t: Idę na kawę z ___. (przyjaciele) | przyjaciółmi | przyjacielami | przyjaciele
+t: Chleb z ___. (pomidor) | pomidorami | pomidormi | pomidory
+@pl4.4
+D: Прикметник бере той самий відмінок, що й іменник. Чоловічий і середній: -ym, а після k, g та м'яких -im: dobrym, wysokim, tanim, drogim. Жіночий: -ą, без жодних змін: dobrą, wysoką. Множина: -ymi, -imi.
+D: Так само змінюються присвійні: moim bratem, moją siostrą, naszym domem, naszą szkołą, moimi rodzicami. Питання: jakim? jaką? jakimi?
+E: Jestem dobrym kucharzem. | Чоловічий: -ym.
+E: Piję kawę z zimnym mlekiem. | Середній так само.
+E: Idę do kina z moją młodszą siostrą. | Усі слова в орудному.
+B: On jest dobry lekarzem. | On jest dobrym lekarzem. | Прикметник теж змінюється.
+B: Ona jest dobrym lekarką. | Ona jest dobrą lekarką. | Жіночий: -ą.
+B: On jest wysokym mężczyzną. | On jest wysokim mężczyzną. | Після k пишемо i.
+t: Marek jest ___ studentem. | dobrym | dobry | dobrą
+t: Anna jest ___ nauczycielką. | młodą | młodym | młoda
+t: Mieszkam z ___ rodzicami. | moimi | moim | moi
+t: Chleb z ___ serem. | białym | białą | biały
+t: Jadę ___ samochodem. (drogi) | drogim | drogym | drogą
+t: Kawa z ___ mlekiem. (ciepły) | ciepłym | ciepłą | ciepłe
+@pl4.5
+D: Прийменник z має два значення. «Разом з» бере орудний: z mamą. «Звідки» бере родовий: z Polski, z domu. Без прийменника орудний показує засіб: piszę długopisem, jadę pociągiem. Не кажи jadę na autobusie чи z autobusem.
+D: Де щось розташоване: nad (над), pod (під), przed (перед), za (за), między (між) + орудний: pod stołem, przed domem, między oknem a drzwiami. Пішки: iść pieszo або na piechotę.
+E: Kanapka z szynką i serem. | З чим: обидва слова в орудному.
+E: Spotkajmy się przed kinem. | Місце: де.
+E: Interesuję się historią. | interesować się + орудний.
+B: Jadę z autobusem. | Jadę autobusem. | Транспорт без прийменника.
+B: Herbata z cytryna. | Herbata z cytryną. | З чим: орудний.
+B: Interesuję się o muzyce. | Interesuję się muzyką. | Без прийменника.
+t: Jadę do pracy ___. | metrem | w metrze jadąc | z metrem
+t: Pies śpi pod ___. | stołem | stół | stołu
+t: Herbata z ___. | cukrem | cukier | cukru
+t: Czym się ___? Sportem. | interesujesz | lubisz | znasz
+t: Kot siedzi za ___. (kanapa) | kanapą | kanapę | kanapy
+t: Idę do kina z ___. (Anna) | Anną | Anny | Annę
+@pl5.1
+D: Знахідний (biernik) показує, на що спрямована дія: купую що? бачу кого? Працює, як в українській. Дієслова, які його вимагають: mieć, lubić, kupować, czytać, pisać, widzieć, znać, jeść, pić, oglądać, prosić o, czekać na.
+D: Дві пастки. Słuchać бере родовий: słucham muzyki. І після заперечення знахідний перетворюється на родовий: mam czas, але nie mam czasu. Про це докладно в темі про родовий.
+E: Kupuję chleb i kawę. | Що? Чоловічий без змін, жіночий -ę.
+E: Proszę o rachunek. | Просити про рахунок: o + знахідний.
+E: Czekam na autobus. | czekać na + знахідний.
+B: Lubię kawa. | Lubię kawę. | Прямий об'єкт: -ę.
+B: Czekam autobus. | Czekam na autobus. | Потрібен прийменник na.
+B: Słucham muzykę. | Słucham muzyki. | Słuchać + родовий.
+t: Czytam ___. | książkę | książka | książką
+t: Proszę ___ wodę. | o | na | do
+t: Oglądam ___. (film) | film | filmu | filmem
+t: Czekam ___ siostrę. | na | o | za
+t: Pijemy ___. | herbatę | herbata | herbaty z
+t: Яке дієслово НЕ бере знахідного? | słuchać | kupować | widzieć
+@pl5.2
+D: Лише жіночий рід на -a дійсно змінюється: іменник -ę, а прикметник і займенник -ą: moją dobrą koleżankę. Різні закінчення поруч, і саме тут найбільше помилок: czarną kawę, не czarnę kawę. Слово pani має -ą: znam panią Annę.
+D: Жіночі на приголосну, середні та уся нежива множина виглядають, як у словнику: kupuję sól, mam duże mieszkanie, czytam książki. Прикметник при жіночому слові на приголосну все одно -ą: dobrą noc, świeżą sól.
+E: Mam nową pracę. | Прикметник -ą, іменник -ę.
+E: Kupuję świeże mleko. | Середній без змін.
+E: Znam tę panią. | ta: tę, pani: panią.
+B: Piję czarnę kawę. | Piję czarną kawę. | Прикметник: -ą.
+B: Mam siostrą. | Mam siostrę. | Іменник: -ę; siostrą це орудний.
+B: Kupuję solę. | Kupuję sól. | На приголосну: без змін.
+t: Mam ___ siostrę. | młodszą | młodszę | młodsza
+t: Kupuję ___. (woda) | wodę | wodą | woda
+t: Mam małe ___. | mieszkanie | mieszkaniem | mieszkanię
+t: Znam ___ Marię. | panią | panię | pani
+t: Lubię ___ zupę. | gorącą | gorącę | gorąca
+t: Proszę o ___. (sól) | sól | solę | solą
+@pl5.3
+D: Спитай «хто?» чи «що?». Живі чоловічі істоти (людина, тварина) беруть -a: mam brata, kota, psa. Предмети лишаються: mam komputer. Прикметник іде слідом: mam nowy komputer, mam dobrego brata.
+D: Дрібна пастка: у розмові деякі неживі слова теж беруть -a: jem banana, jem pomidora, gram w tenisa, tańczę walca. Назви фруктів, ігор і танців запам'ятовуй готовими фразами. Чоловіки на -a мають -ę: znam kolegę.
+E: Widzę stół. Widzę kota. | Неживе і живе.
+E: Mam starszego brata i młodszą siostrę. | Прикметник: -ego і -ą.
+E: Gram w tenisa. | Ігри: -a.
+B: Mam brat. | Mam brata. | Живе: -a.
+B: Kupuję nowego telefonu. | Kupuję nowy telefon. | Неживе без змін.
+B: Znam dobry lekarza. | Znam dobrego lekarza. | Прикметник теж змінюється.
+t: Mam ___. (pies) | psa | pies | psem
+t: Kupuję ___. (chleb) | chleb | chlebem | chlebu
+t: Znam tego ___. (student) | studenta | student | studentem
+t: Mamy ___ kota. | małego | mały | małym
+t: Widzę ___ dom. | duży | dużego | dużym
+t: Znam twojego ___. (kolega) | kolegę | kolega | kolegi
+@pl5.4
+D: Систему видно, якщо розкласти: 1-10 вчимо напам'ять; 11-19: число + naście (dwanaście, piętnaście, szesnaście, dziewiętnaście); 20: dwadzieścia, 30 і 40: -dzieści, -ści: trzydzieści, czterdzieści; 50-90: число + dziesiąt. Складені кажемо як в українській: trzydzieści pięć.
+D: Сотні: sto, dwieście, trzysta, czterysta, потім -set: pięćset, sześćset. Зверни увагу: czternaście (14) без «ry», piętnaście (15) без «ć», szesnaście (16), dziewiętnaście (19). Рід має значення для 1 і 2: jeden dom, jedna kawa, jedno piwo; dwa domy, dwie kawy.
+E: 47: czterdzieści siedem | 40 + 7.
+E: 365: trzysta sześćdziesiąt pięć | 300 + 60 + 5.
+E: dwie herbaty, dwa soki | Жіночий: dwie, решта: dwa.
+B: 14: czterynaście | czternaście | «ry» випадає.
+B: dwa kawy | dwie kawy | Жіночий рід: dwie.
+B: 50: pięćdzieści | pięćdziesiąt | Від 50: -dziesiąt.
+t: 15: | piętnaście | pięćnaście | pięćdziesiąt
+t: 60: | sześćdziesiąt | szesnaście | sześćdzieści
+t: 200: | dwieście | dwasta | dwaset
+t: ___ kobiety (2) | dwie | dwa | dwaj
+t: 43: | czterdzieści trzy | czternaście trzy | czterdziesiąt trzy
+t: 500: | pięćset | pięćsta | pięćdziesiąt
+@pl5.5
+D: Форма слова złoty залежить від останнього числа. 1: złoty. Закінчується на 2, 3, 4: złote (2, 3, 4, 22, 33, 104). Решта: złotych: 5-21, 25-31, 100. Пастка: 12, 13, 14 теж złotych, бо це «-naście». І 21 złotych, а не złoty: форма złoty лише для самої одиниці.
+D: Grosz так само: 1 grosz, 2 grosze, 5 groszy. У крамниці почуєш: Ile to kosztuje? Ile płacę? Dwadzieścia trzy pięćdziesiąt: 23,50. Złoty змінюється, як прикметник, тому й форма схожа на «золотих».
+E: 3 zł: trzy złote | Як «три золоті».
+E: 12 zł: dwanaście złotych | -naście: złotych.
+E: 21 zł: dwadzieścia jeden złotych | Не злякайся: тут złotych.
+B: pięć złote | pięć złotych | Від 5: złotych.
+B: trzynaście złote | trzynaście złotych | 13 не те саме, що 3.
+B: dwadzieścia dwa złotych | dwadzieścia dwa złote | Остання цифра 2: złote.
+t: 4 ___ | złote | złoty | złotych
+t: 1 ___ | złoty | złote | złotych
+t: 34 ___ | złote | złotych | złoty
+t: 14 ___ | złotych | złote | złoty
+t: 21 ___ | złotych | złoty | złote
+t: 50 ___ (копійок) | groszy | grosze | grosz
+@pl6.1
+D: Родовий (dopełniacz) відповідає на «кого? чого?». П'ять приводів: 1) заперечення: nie mam czasu; 2) немає: nie ma mleka; 3) кількість: szklanka wody, dużo ludzi; 4) чий: telefon brata; 5) після прийменників do, z, od, bez, dla, u, obok.
+D: Плюс кілька дієслів: słuchać muzyki, szukać pracy, uczyć się polskiego, potrzebować pomocy, bać się psa. Заперечення важливе лише там, де у ствердженні був знахідний: Lubię kawę: Nie lubię kawy. Якщо був інший відмінок, він не змінюється: Interesuję się sportem: Nie interesuję się sportem.
+E: Idę do sklepu. | do + родовий.
+E: Szukam pracy. | szukać + родовий.
+E: Nie jem mięsa. | jem mięso, але nie jem mięsa.
+B: Nie mam czas. | Nie mam czasu. | Після заперечення родовий.
+B: Idę do sklep. | Idę do sklepu. | do + родовий.
+B: Nie jestem studenta. | Nie jestem studentem. | Тут був орудний, він лишається.
+t: Lubię herbatę, ale nie lubię ___. | kawy | kawę | kawa
+t: Kawa bez ___. | cukru | cukrem | cukier
+t: To jest samochód ___. (brat) | brata | bratem | brat
+t: Kilo ___. (ser) | sera | ser | serem
+t: Nie interesuję się ___. | sportem | sportu | sport
+t: Szukam ___. (mieszkanie) | mieszkania | mieszkanie | mieszkaniem
+@pl6.2
+D: Жіночий на -a: зазвичай -y: szkoły, wody, mamy. Після k, g пишемо -i, бо ky, gy в польських словах не буває: Polski, matki, nogi, drogi. Після м'яких також -i: babcia: babci, kuchnia: kuchni. Після c, cz, sz, rz, ż: -y: ulicy, pracy.
+D: Прикметник і займенник мають одну форму для родового: -ej: mojej dobrej siostry, tej nowej pracy. Після k, g: -iej: wysokiej, drogiej. Жіночі на приголосну: -y або -i: noc: nocy, sól: soli.
+E: Nie mam pracy. | praca: c + y.
+E: Jestem z Polski. | Polska: k + i.
+E: Idę do mojej starszej siostry. | Прикметники: -ej.
+B: Jestem z Polsky. | Jestem z Polski. | Після k: -i.
+B: Nie lubię czarnej kawę. | Nie lubię czarnej kawy. | Обидва слова в родовому.
+B: Idę do moja mama. | Idę do mojej mamy. | do + родовий.
+t: Nie mam ___. (woda) | wody | wodę | wodi
+t: Jestem z ___. (Ukraina) | Ukrainy | Ukrainę | Ukraini
+t: Dom ___. (matka) | matki | matky | matką
+t: Idę do ___ szkoły. (nowa) | nowej | nową | nowa
+t: Szukam ___. (praca) | pracy | praci | pracę
+t: Prezent dla ___. (babcia) | babci | babcy | babcię
+@pl6.3
+D: Середній рід і чоловічі живі мають -a: do okna, bez mleka, od brata, dla psa. Прикметник: -ego: dobrego, małego, після k, g: -iego: wysokiego, drogiego. Для живих чоловічих форма така сама, як у знахідному: widzę brata, nie ma brata.
+D: Чоловіки на -a, як завжди, змінюються за жіночим зразком: kolega: kolegi, kierowca: kierowcy, tata: taty. Середній на -um у однині не змінюється: do muzeum, z centrum.
+E: Kawa bez mleka. | mleko: mleka.
+E: To jest pokój mojego młodszego brata. | -ego в обох прикметниках.
+E: Idę do muzeum. | -um: без змін.
+B: Kawa bez mleko. | Kawa bez mleka. | bez + родовий.
+B: Dom mój brata. | Dom mojego brata. | Присвійний теж змінюється.
+B: Idę do kolega. | Idę do kolegi. | kolega: kolegi.
+t: Nie ma ___. (piwo) | piwa | piwo | piwu
+t: Prezent dla ___. (syn) | syna | syn | synu
+t: Szukam ___ lekarza. | dobrego | dobry | dobrej
+t: Jadę do ___. (centrum) | centrum | centra | centruma
+t: Telefon ___. (kolega) | kolegi | kolega | kolegę
+t: Nie mam ___ dziecka. (małe) | małego | małe | małej
+@pl6.4
+D: Тут поляки самі іноді сперечаються, тож не шукай залізного правила. Допоміжні орієнтири. -u: те, чого не можна взяти в руку (czasu, problemu, strachu), речовини й маса (cukru, soku, piasku), запозичення (telefonu, internetu, autobusu). -a: інструменти, посуд, частини тіла, місяці, міста, фрукти: noża, nosa, maja, Krakowa, banana.
+D: Українська часто підказує: цукру: cukru, часу: czasu, хліба: chleba, Києва: Kijowa. Не завжди: столу: stołu, сиру: але sera. Вчи слово з nie ma: nie ma czasu, nie ma chleba.
+E: Nie mam czasu ani telefonu. | Абстрактне і запозичене: -u.
+E: Jadę do Krakowa. | Міста: зазвичай -a.
+E: Kawałek chleba i sera. | Два часті винятки: -a.
+B: Nie mam czasa. | Nie mam czasu. | czas: -u.
+B: Jadę do Krakowu. | Jadę do Krakowa. | Польські міста: -a.
+B: Kilo sera i cukra. | Kilo sera i cukru. | cukier: cukru.
+t: Szklanka ___. (sok) | soku | soka | sok
+t: Nie ma ___. (chleb) | chleba | chlebu | chleb
+t: Jadę do ___. (Kijów) | Kijowa | Kijowu | Kijów
+t: Nie mam ___. (telefon) | telefonu | telefona | telefon
+t: Pierwszy ___. (maj) | maja | maju | maj
+t: Wracam do ___. (dom) | domu | doma | dom
+@pl6.5
+D: Коли кажемо, що чогось десь немає, jest перетворюється на nie ma, а не на nie jest: Jest mleko: Nie ma mleka. W domu jest Anna: W domu nie ma Anny. Форма ma не змінюється ніколи: Nie ma ludzi.
+D: Nie jest лишається, коли заперечуєш ознаку або роль, а не присутність: On nie jest lekarzem, Mleko nie jest zimne. Минулий час: nie było mleka, майбутній: nie będzie mleka, теж із родовим.
+E: Są bilety? Nie, nie ma biletów. | Множина, а форма та сама: nie ma.
+E: Anny nie ma w pracy. | Її тут немає: родовий.
+E: Anna nie jest w złym humorze. | Стан, а не відсутність.
+B: Nie jest chleba. | Nie ma chleba. | Відсутність: nie ma.
+B: Nie są bilety. | Nie ma biletów. | Для множини так само.
+B: Marek nie ma w domu. | Marka nie ma w domu. | Хто відсутній, стоїть у родовому.
+t: W lodówce ___ masła. | nie ma | nie jest | nie są
+t: Nie ma ___. (kawa) | kawy | kawa | kawę
+t: On ___ studentem. | nie jest | nie ma | nie są
+t: ___ nie ma w domu. (mama) | Mamy | Mama | Mamę
+t: Tu ___ problemu. | nie ma | nie jest | nie mam jest
+t: Wczoraj nie ___ mleka. | było | był | ma był
