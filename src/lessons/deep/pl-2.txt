@@ -1,0 +1,445 @@
+@pl7.1
+D: Прикметник відповідає роду іменника: nowy dom, nowa praca, nowe auto. Чоловічий закінчується на -y, але після k та g пишемо i: wysoki, drogi, polski. Є також м'які основи: tani, ostatni, głupi. Середній після k, g: -ie: wysokie, drogie.
+D: Питання jaki? jaka? jakie? теж узгоджується: Jaki to film? Jaka to książka? Jakie to auto? Після jest прикметник стоїть у називному: Ten dom jest nowy.
+E: Jaka jest twoja praca? Ciekawa. | praca жіночого роду: jaka, twoja, ciekawa.
+E: To jest drogie mieszkanie. | Середній після g: -ie.
+E: Mam wysoki dom i małe okno. | Кожен прикметник за своїм іменником.
+B: wysoky dom | wysoki dom | Після k пишемо i.
+B: duża problem | duży problem | problem чоловічого роду.
+B: droge wino | drogie wino | Після g: -ie.
+t: To jest ___ dzień. (dobry) | dobry | dobra | dobre
+t: ___ miasto (duży) | duże | duży | duża
+t: ___ kawa (drogi) | droga | drogia | drogie
+t: ___ to samochód? | Jaki | Jaka | Jakie
+t: ___ piwo (polski) | polskie | polske | polski
+t: Moja siostra jest ___. (wysoki) | wysoka | wysokia | wysoki
+@pl7.2
+D: Місце прикметника міняє зміст. Перед іменником: якість, твоя оцінка: dobra kuchnia. Після іменника: тип, назва, термін: kuchnia polska, język angielski, muzyka klasyczna. Перевір питанням: «яка?» (оцінка) чи «якого виду?» (тип).
+D: В українській ми кажемо «польська мова», тому рука пише polski język. Польською це звучить дивно: завжди język polski. Так само: szkoła podstawowa, sok pomarańczowy, dworzec główny.
+E: Lubię kuchnię włoską. | Вид кухні: після іменника.
+E: To jest ładna kuchnia. | Оцінка: перед іменником.
+E: Proszę sok jabłkowy. | Який саме сік: вид.
+B: Uczę się polskiego języka. | Uczę się języka polskiego. | Назва мови: прикметник після.
+B: To jest film dobry. | To jest dobry film. | Оцінка стоїть перед іменником.
+t: «Англійська мова»: | język angielski | angielski język | język angielska
+t: «Гарний день»: | ładny dzień | dzień ładny | ładna dzień
+t: «Апельсиновий сік»: | sok pomarańczowy | pomarańczowy sok | sok pomarańczowa
+t: Прикметник після іменника показує | вид | якість | колір очей
+t: «Початкова школа»: | szkoła podstawowa | podstawowa szkoła | szkoła podstawowy
+@pl7.3
+D: Mój, twój, nasz, wasz узгоджуються з річчю, а не з власником: mój brat, moja siostra, moje dziecko. А jego, jej, ich не змінюються ніколи, у жодному відмінку: z jego bratem, dla jej siostry.
+D: Для pan і pani беремо родовий: Czy to pana samochód? Czy to pani dom? У діловому листі буває і Pański. Ще є swój: коли річ належить тому, хто діє: Marek myje swój samochód (власний). Marek myje jego samochód: чийсь інший.
+E: Nasza szkoła i nasze mieszkanie. | За родом іменника.
+E: To jest jej mąż, a to jego żona. | Не змінюються.
+E: Czy to pani torebka? | Ввічливо до жінки.
+B: jeja siostra | jej siostra | jej не змінюється.
+B: Mój mama | Moja mama | mama жіночого роду.
+B: Czy to twój samochód, proszę pani? | Czy to pani samochód? | До незнайомої не twój.
+t: To jest ___ dziecko. (мій) | moje | mój | moja
+t: To jest ___ siostra. (його) | jego | jegoa | jej
+t: Gdzie jest ___ szkoła? (ваша) | wasza | wasz | wasze
+t: Czy to ___ telefon? (ввічливо до чоловіка) | pana | pan | twój
+t: To są Kowalscy, a to ___ dom. | ich | jego | ichi
+t: Anna kocha ___ męża. (свого) | swojego | jej swój | swoja
+@pl7.4
+D: У множині польська ділить світ на дві групи. Якщо серед людей є чоловік: moi, dobrzy, wysocy, młodzi. Усе інше (жінки, діти, тварини, речі): moje, dobre, wysokie, młode. В українській «мої» одне на всіх, тож питай себе: хто в групі?
+D: У чоловічій групі звук часто міняється: dobry: dobrzy, wysoki: wysocy, młody: młodzi, mały: mali, duży: duzi. Поки що досить впізнавати їх і вміти сказати про родину.
+E: moi bracia, moje siostry | Чоловіки: moi, жінки: moje.
+E: moi rodzice, moje dzieci | rodzice: є чоловік. dzieci: друга група.
+E: nowe książki, nowe psy | Речі й тварини: -e.
+B: moje bracia | moi bracia | Брати: чоловіча група.
+B: moi dzieci | moje dzieci | dzieci не належать до чоловічої групи.
+B: dobre studenci | dobrzy studenci | Чоловіча група: dobrzy.
+t: To są ___ rodzice. | moi | moje | mój
+t: To są ___ siostry. | moje | moi | moja
+t: ___ książki (нові) | nowe | nowi | nowy
+t: Moi bracia są ___. | wysocy | wysokie | wysoki
+t: ___ dzieci (наші) | nasze | nasi | nasza
+t: ___ koledzy (добрі) | dobrzy | dobre | dobry
+@pl7.5
+D: Опис людини: вік, зріст, волосся, очі, характер. Вік з дієсловом mieć: Mam 25 lat. Після чисел на 2, 3, 4 (крім 12, 13, 14): lata: 22 lata, 34 lata. Решта: lat: 25 lat, 21 lat, 13 lat. Один: rok.
+D: Зовнішність теж з mieć: Mam brązowe oczy, ona ma długie włosy. Зріст: Mam 180 centymetrów wzrostu або Jestem wysoki. Родина: rodzice, rodzeństwo, dziadkowie, wujek, ciocia, kuzyn, kuzynka.
+E: Moja córka ma trzy lata. | 3: lata.
+E: Mój dziadek ma siedemdziesiąt lat. | 70: lat.
+E: Mam dwoje rodzeństwa: brata i siostrę. | rodzeństwo: брати й сестри разом.
+B: Jestem 30 lat. | Mam 30 lat. | Вік: mieć.
+B: Mam 24 lat. | Mam 24 lata. | Остання цифра 4: lata.
+B: Mam 12 lata. | Mam 12 lat. | -naście: lat.
+t: Ile masz ___? | lat | lata | rok
+t: On ma 32 ___. | lata | lat | roki
+t: Ona ma 21 ___. | lat | rok | lata
+t: Marek ___ niebieskie oczy. | ma | jest | są
+t: «Rodzeństwo» це | брати і сестри | батьки | родичі чоловіка
+t: Dziecko ma jeden ___. | rok | lat | lata
+@pl8.1
+D: Місцевий відмінок (miejscownik) ніколи не стоїть сам, лише після w, na, o, po, przy. Найчастіше він відповідає на «де?»: w szkole, na stole. З o означає «про»: Myślę o tobie, film o miłości. З po: «після» (po obiedzie) або «по» (chodzę po parku).
+D: Не плутай місце і напрямок. Де? jestem w pracy (місцевий). Куди? idę do pracy (родовий) або na pocztę (знахідний). Українська теж це розрізняє: у школі, до школи.
+E: Mieszkam w Krakowie. | Де: місцевий.
+E: Rozmawiamy o pracy. | Про що: o + місцевий.
+E: Po lekcji idę do domu. | po lekcji: місцевий, do domu: родовий.
+B: Jestem do domu. | Jestem w domu. | Де: w, а do означає напрямок.
+B: Mówię pro film. | Mówię o filmie. | «Про»: o + місцевий.
+B: Mieszkam w Kraków. | Mieszkam w Krakowie. | Після w потрібне закінчення.
+t: Jestem ___ pracy. | w | do | z
+t: Rozmawiamy ___ wakacjach. | o | pro | na temat z
+t: Książka leży ___ stole. | na | do | od
+t: ___ obiedzie piję kawę. | Po | Do | Z
+t: Gdzie mieszkasz? | W Warszawie. | Do Warszawy. | Z Warszawy.
+t: Який прийменник НЕ бере місцевого? | do | przy | o
+@pl8.2
+D: Закінчення -e пом'якшує попередню приголосну. Це схоже на українське «рука, в руці; нога, на нозі»: ręka: w ręce, noga: na nodze. Вивчи головні пари: t: ci (kwiat: na kwiecie), d: dzi (woda: w wodzie), r: rz (rower: na rowerze), ł: l (stół: na stole), st: ści (miasto: w mieście), k: c, g: dz, ch: sz (лише жіночий).
+D: Губні b, p, w, f, m, а також n, s, z додають i: sklep: w sklepie, zupa: w zupie, okno: w oknie, klasa: w klasie. Іноді міняється і голосна: miasto: w mieście, las: w lesie, obiad: po obiedzie.
+E: Jestem w szkole. | szkoła: ł переходить у l.
+E: Jadę na rowerze. | rower: r переходить у rz.
+E: Mieszkam w Polsce. | Polska: sk переходить у sc.
+B: w miaste | w mieście | st переходить у ści, a в e.
+B: w Polske | w Polsce | k у жіночому: c.
+B: na stołe | na stole | ł: l.
+t: w ___ (Warszawa) | Warszawie | Warszawe | Warszawy
+t: na ___ (rower) | rowerze | rowere | roweru
+t: w ___ (woda) | wodzie | wode | wody
+t: na ___ (droga) | drodze | drogie | drogi
+t: w ___ (las) | lesie | lasu | lase
+t: o ___ (matka) | matce | matke | matkie
+@pl8.3
+D: Коли -e «не лізе», беремо -u. Це чоловічі та середні слова на k, g, ch (park: w parku, róg: na rogu, jabłko: w jabłku) і на м'які або затверділі: hotel: w hotelu, pokój: w pokoju, morze: w morzu, plac: na placu, mieszkanie: w mieszkaniu.
+D: Жіночі після м'яких: -i: kuchnia: w kuchni, stacja: na stacji. Після c, cz, sz, rz, ż: -y: ulica: na ulicy, praca: w pracy, plaża: na plaży. Винятки з -u, які треба просто знати: w domu, o panu, o synu.
+E: Czekam w hotelu. | l: м'яка, -u.
+E: Dzieci są w parku. | k у чоловічому: -u.
+E: Mama jest w kuchni. | Жіночий м'який: -i.
+B: w parkie | w parku | Чоловічий на k: -u.
+B: w dome | w domu | Виняток: -u.
+B: na ulice | na ulicy | Де: -y; ulicę це «куди».
+t: w ___ (bank) | banku | bankie | banke
+t: w ___ (dom) | domu | domie | dome
+t: w ___ (praca) | pracy | praci | prace
+t: na ___ (lotnisko) | lotnisku | lotniskie | lotnisko
+t: w ___ (pokój) | pokoju | pokoje | pokoi
+t: na ___ (stacja) | stacji | stacju | stacje
+@pl8.4
+D: W: усередині, у замкненому просторі: w domu, w sklepie, w banku, w szpitalu; а також країни й міста: w Polsce, we Lwowie. Na: поверхня, відкритий простір, подія, деякі установи: na stole, na ulicy, na koncercie, na lekcji, na poczcie, na uniwersytecie, na lotnisku.
+D: Напрямок теж має пару. Де w, там куди зазвичай do + родовий: w sklepie, do sklepu. Де na, там куди na + знахідний: na poczcie, na pocztę. Вчи одразу парою. Перед групою приголосних w стає we: we Wrocławiu, we wtorek.
+E: Jestem na dworcu. Idę na dworzec. | Де і куди: обидва рази na.
+E: Jestem w kinie. Idę do kina. | Де: w, куди: do.
+E: Studiuję na uniwersytecie. | Установа з na.
+B: Idę w sklep. | Idę do sklepu. | Куди: do.
+B: Jestem w poczcie. | Jestem na poczcie. | poczta: завжди na.
+B: Idę do koncertu. | Idę na koncert. | Подія: na.
+t: Jestem ___ lekcji. | na | w | do
+t: Idę ___ szkoły. | do | w | na
+t: Jesteśmy ___ koncercie. | na | w | do
+t: Idę ___ pocztę. | na | do | w
+t: Mieszkam ___ Wrocławiu. | we | w | na
+t: Pracuję ___ biurze. | w | na | do
+@pl8.5
+D: Щоб спитати дорогу: Przepraszam, jak dojść do dworca? (пішки) або Jak dojechać do centrum? (транспортом). У відповіді почуєш наказовий або proszę + інфінітив: Proszę iść prosto, potem skręcić w lewo.
+D: Орієнтири: na rogu (на розі), obok banku (поруч), naprzeciwko szkoły (навпроти), za mostem (за), przed kościołem (перед), na skrzyżowaniu (на перехресті), na światłach (на світлофорі). Obok і naprzeciwko беруть родовий.
+E: Proszę iść prosto, a potem skręcić w prawo. | Прямо, потім направо.
+E: Bank jest obok apteki. | obok + родовий.
+E: Trzeba przejść przez ulicę. | przez + знахідний.
+B: Jak dojść do dworzec? | Jak dojść do dworca? | do + родовий.
+B: Skręcić na lewo | Skręcić w lewo | Повернути: w lewo; na lewo каже, де щось стоїть.
+B: Jak dojść autobusem? | Jak dojechać autobusem? | Транспорт: dojechać.
+t: Proszę iść ___. (прямо) | prosto | prawo | prosty
+t: Skręcić ___ prawo | w | na | do
+t: Apteka jest naprzeciwko ___. | szkoły | szkołą | szkole
+t: Jak ___ do centrum metrem? | dojechać | dojść | iść
+t: Bank jest ___ rogu. | na | w | przy do
+t: Przejść ___ ulicę | przez | obok | za
+@pl9.1
+D: Година по-польськи це порядковий числівник: «котра» і «п'ята». Jest piąta. В офіційному часі (вокзал, телебачення) використовують 24 години: siedemnasta czterdzieści. У розмові зазвичай 12: piąta po południu.
+D: Після 20: dwudziesta (20), dwudziesta pierwsza (21), dwudziesta druga (22), dwudziesta trzecia (23), północ (24, опівніч), południe (12, полудень). Хвилини просто називають: ósma piętnaście.
+E: Która godzina? Jest dziewiąta. | 9.00.
+E: Pociąg odjeżdża o osiemnastej dwadzieścia. | Розклад: 18.20.
+E: Jest pierwsza w nocy. | Перша година ночі.
+B: Ile jest godzina? | Która jest godzina? | Питаємо «котра».
+B: Jest pięć. (година) | Jest piąta. | Порядковий числівник.
+B: Jest dwadzieścia pierwsza. | Jest dwudziesta pierwsza. | Обидві частини порядкові.
+t: 7.00: Jest ___. | siódma | siedem | siódmy
+t: ___ jest godzina? | Która | Ile | Jaki
+t: 21.00: | dwudziesta pierwsza | dwadzieścia jeden godzina | dwudziesta jeden
+t: 12.00 удень: | południe | północ | połowa
+t: 4.00: | czwarta | cztery | czwarty
+t: 8.15: ósma ___ | piętnaście | piętnasta | pięćnaście
+@pl9.2
+D: Котра і о котрій мають різні форми. Jest piąta (називний), але o piątej (місцевий): закінчення -ej. Так само od і do: od piątej do szóstej. Przed і po: przed ósmą, po ósmej.
+D: Розмовний час. Wpół do + година, яка наближається: wpół do ósmej: 7.30. Після: kwadrans po piątej: 5.15, dziesięć po piątej. До: za kwadrans szósta: 5.45, za pięć ósma: 7.55. Після za ... година в називному.
+E: Zaczynam pracę o dziewiątej. | o + -ej.
+E: Spotkajmy się o wpół do siódmej. | 6.30.
+E: Film trwa od ósmej do dziesiątej. | od, do: -ej.
+B: Wstaję o siódma. | Wstaję o siódmej. | Після o: -ej.
+B: 7.30: wpół do siódmej | 7.30: wpół do ósmej | Названо наступну годину, як «пів на восьму».
+B: w ósmej | o ósmej | «О котрій»: o.
+t: O której? O ___. (10.00) | dziesiątej | dziesiąta | dziesięć
+t: Wpół do trzeciej: | 2.30 | 3.30 | 3.00
+t: 5.45: za kwadrans ___ | szósta | szóstej | piąta
+t: Pracuję od ósmej ___ szesnastej. | do | po | za
+t: Dziesięć po ___ (8.10) | ósmej | ósma | dziewiątej
+t: 7.55: | za pięć ósma | pięć po ósmej | wpół do ósmej
+@pl9.3
+D: Дні тижня пишуться з малої літери. «Коли?»: w + знахідний: w poniedziałek, we wtorek, w środę, w czwartek, w piątek, w sobotę, w niedzielę. Жіночі (środa, sobota, niedziela) мають -ę.
+D: Регулярно: w poniedziałki, w soboty, co środę, w każdy piątek. Діапазон: od poniedziałku do piątku. Інші слова: dzisiaj, jutro, pojutrze, w weekend, rano, po południu, wieczorem, w nocy.
+E: W sobotę idę do kina. | sobota: sobotę.
+E: We wtorki mam polski. | Щовівторка: множина.
+E: Sklep jest otwarty od poniedziałku do soboty. | od, do + родовий.
+B: w środa | w środę | Знахідний: -ę.
+B: na poniedziałek mam lekcję (у понеділок) | w poniedziałek mam lekcję | Коли: w.
+B: w wtorek | we wtorek | Перед wt: we.
+t: ___ piątek mam wolne. | W | Na | O
+t: W ___ (niedziela) | niedzielę | niedziela | niedzieli
+t: ___ wtorek | we | w | o
+t: Od ___ do piątku | poniedziałku | poniedziałek | poniedziałka
+t: Щосуботи: | w soboty | w sobotę jeden | na soboty
+t: Післязавтра: | pojutrze | jutro | wczoraj
+@pl9.4
+D: Це три найкорисніші дієслова: з ними можна сказати майже все, додаючи інфінітив: Mogę zapytać? Chcę zapłacić. Muszę iść. «Я» і «вони»: mogę, mogą; muszę, muszą; chcę, chcą. У móc звук g стоїть лише в «я» та «вони», у решті ż: możesz, może.
+D: Chcę звучить прямо, як «я хочу»; ввічливіше chciałbym (чоловік), chciałabym (жінка). Заперечення musieć: Nie musisz означає «не зобов'язаний», а заборона: Nie możesz або Nie wolno.
+E: Czy możesz mi pomóc? | móc + інфінітив.
+E: Chciałabym kawę z mlekiem. | Ввічливе прохання жінки.
+E: Nie musisz czekać. | Можеш не чекати.
+B: Ja możę. | Ja mogę. | «Я»: g.
+B: On musie pracować. | On musi pracować. | «Він»: musi.
+B: Chcę idę do domu. | Chcę iść do domu. | Після chcę інфінітив.
+t: Ja nie ___ dzisiaj przyjść. (móc) | mogę | możę | może
+t: My ___ już iść. (musieć) | musimy | musiemy | muszą
+t: Oni ___ kupić dom. (chcieć) | chcą | chcę | chcieją
+t: Czy ty ___ powtórzyć? | możesz | mogesz | może
+t: Ona musi ___. | pracować | pracuje | pracowała
+t: «Не зобов'язаний»: | nie musisz | nie możesz | nie chcesz
+@pl9.5
+D: Można, trzeba, warto, wolno не змінюються і не мають підмета: Można tu usiąść? Trzeba kupić bilet. Не кажи ja trzeba. Якщо хочеш назвати людину, скажи muszę, mogę або mam. Після них завжди інфінітив.
+D: Ввічливе прохання: Czy mógłby pan powtórzyć? (до чоловіка), Czy mogłaby pani powtórzyć? (до жінки). Простіше: Proszę powtórzyć. Заборони на табличках: Zakaz wstępu, Nie wolno palić.
+E: Czy można tu parkować? | Чи можна.
+E: Trzeba zadzwonić do lekarza. | Треба, без особи.
+E: Czy mogłaby mi pani pomóc? | Прохання до жінки.
+B: Ja trzeba iść. | Muszę iść. | trzeba не має особи.
+B: Można palę tutaj? | Można tutaj palić? | Потрібен інфінітив.
+B: Czy mógłby pani powtórzyć? | Czy mogłaby pani powtórzyć? | До жінки: mogłaby.
+t: Tu nie ___ palić. | można | może | mogę
+t: ___ kupić bilet przed podróżą. | Trzeba | Musi ja | Mogą
+t: Czy ___ pan mówić wolniej? | mógłby | mogłaby | mogłabym
+t: ___ zobaczyć to muzeum. (варто) | Warto | Wart | Warte
+t: Warto ___ ten film. | obejrzeć | obejrzę | obejrzał
+t: «Мені треба йти»: | Muszę iść. | Trzeba ja iść. | Można iść.
+@pl10.1
+D: Минулий час показує одразу дві речі: хто і якої статі. Чоловік: byłem, robiłem, жінка: byłam, robiłam. Рецепт: візьми форму «він» (robił) і додай: -em, -eś для чоловіка; форму «вона» (robiła) і додай -m, -ś для жінки.
+D: Українське «я робив» не має закінчення особи, тому ти захочеш сказати ja robił. Поляк почує «я, він робив». Займенник зайвий, закінчення обов'язкове. Pan, pani: Co pan robił? Co pani robiła?
+E: Wczoraj pracowałem do ósmej. | Говорить чоловік.
+E: Gdzie byłaś? Czytałam w parku. | Розмова з жінкою.
+E: Dziecko spało. | Середній: -ło.
+B: Ja robił obiad. | Robiłem obiad. | Для «я» потрібне -em або -am.
+B: Anna czytał książkę. | Anna czytała książkę. | Жінка: -ła.
+B: Olu, gdzie pracowałeś? | Olu, gdzie pracowałaś? | До жінки: -łaś.
+t: (жінка) Wczoraj ___ film. | oglądałam | oglądałem | oglądała
+t: (чоловік) ___ list. | Pisałem | Pisałam | Pisał
+t: Marek, co ___? | robiłeś | robiłaś | robił
+t: Mama ___ obiad. | gotowała | gotował | gotowałam
+t: Dziecko ___. (płakać) | płakało | płakała | płakał
+t: Co pani wczoraj ___? | robiła | robiłaś | robił
+@pl10.2
+D: Być: był + -em: byłem, była + -m: byłam. Mieć: форма «він» miał, тож miałem, miałam. Ці два дієслова складають половину розповідей: Byłem w pracy, Miałem spotkanie.
+D: Вік і стан у минулому: Miałem dziesięć lat (мені було), Byłam zmęczona. Відсутність: nie było + родовий, без роду: Nie było czasu, Nie było Marka w domu. Середній рід: było zimno, było wesoło.
+E: Byłam chora i nie miałam siły. | Говорить жінка.
+E: Wczoraj było ciepło. | Погода: було.
+E: Kiedy miałem pięć lat, mieszkałem na wsi. | Вік: mieć.
+B: Ja był w kinie. | Byłem w kinie. | Потрібне закінчення особи.
+B: On mieł czas. | On miał czas. | e переходить в a.
+B: Nie był czasu. | Nie było czasu. | Відсутність: nie było.
+t: (чоловік) Wczoraj ___ w domu. | byłem | byłam | był
+t: (жінка) ___ dużo pracy. | Miałam | Miałem | Miała
+t: Wczoraj ___ zimno. | było | był | była
+t: Nie ___ chleba. | było | był | miał
+t: Anno, gdzie ___? | byłaś | byłeś | była
+t: Mój brat ___ psa. | miał | mieł | miała
+@pl10.3
+D: Дієслова на -eć у минулому однини мають -ał: chcieć: chciał, widzieć: widział, wiedzieć: wiedział, musieć: musiał, rozumieć: rozumiał, mieć: miał, siedzieć: siedział. Інфінітив має e, а форма a.
+D: Не кажи chcieł чи widzieł: перед ł тут завжди a. Але у множині з чоловіками e повертається: chcieli, про це наступна тема.
+E: Nie wiedziałam, że jesteś w domu. | wiedzieć: wiedziała + m.
+E: Musiałem długo czekać. | Мав, мусив.
+E: Widziałeś mój telefon? | Питання до чоловіка.
+B: Chciełem kawę. | Chciałem kawę. | Перед ł: a.
+B: Ona rozumieła wszystko. | Ona rozumiała wszystko. | -ała.
+B: Musiełam iść. | Musiałam iść. | -ała.
+t: (чоловік) ___ zapytać. (chcieć) | Chciałem | Chciełem | Chcałem
+t: Ola nie ___, gdzie jest klucz. (wiedzieć) | wiedziała | wiedzieła | wiedziałam
+t: (жінка) Wczoraj ___ pracować. (musieć) | musiałam | musiełam | musiała
+t: On nie ___ pytania. (rozumieć) | rozumiał | rozumieł | rozumiała
+t: Czy ty, Piotrze, ___ ten film? (widzieć) | widziałeś | widzieliś | widziałaś
+t: Babcia ___ w fotelu. (siedzieć) | siedziała | siedzieła | siedział
+@pl10.4
+D: Iść: чоловік szedł, жінка szła, тож szedłem, але szłam: e є лише в чоловічій однині. Так само всі дієслова з префіксом: poszedłem, poszłam; przyszedłem, przyszłam; wyszedłem, wyszłam. Jeść: jadł, jadła. Móc: mógł, mogła: ó лише в «він».
+D: Порівняй зі знайомим: «ішов, ішла», «міг, могла», «їв, їла». Чоловіче «міг» має іншу голосну, ніж «могла», у польській те саме: mógł, mogła. Наголос: перед закінченням: SZE-dłem.
+E: Poszłam do sklepu, a on poszedł do domu. | Жінка і чоловік.
+E: Nie mogłem spać. | Чоловік: mogłem з o.
+E: Co jadłaś na śniadanie? | До жінки.
+B: Szłem do pracy. (чоловік) | Szedłem do pracy. | Чоловік: szedł + em.
+B: Szedłam do domu. | Szłam do domu. | Жінка: szła + m.
+B: Ona mógła przyjść. | Ona mogła przyjść. | ó лише в mógł.
+t: (жінка) Wczoraj ___ do kina. (pójść) | poszłam | poszedłam | poszłem
+t: (чоловік) ___ zupę. (jeść) | Jadłem | Jedłem | Jadł
+t: On nie ___ przyjść. (móc) | mógł | mogł | mogła
+t: Ona ___ do pracy pieszo. (iść) | szła | szedła | szedł
+t: (чоловік) ___ o piątej. (wyjść) | Wyszedłem | Wyszłem | Wyszłam
+t: (жінка) Nie ___ znaleźć klucza. | mogłam | mógłam | mogłem
+@pl10.5
+D: Точний час: wczoraj, przedwczoraj, wczoraj wieczorem, dzisiaj rano. З zeszły (минулий): w zeszłym tygodniu, w zeszłym roku, w zeszłym miesiącu (місцевий), але дні: w zeszły piątek, w zeszłą sobotę (знахідний).
+D: Temu стоїть після: dwa dni temu, tydzień temu, rok temu, dawno temu. Для жіночих слів знахідний: godzinę temu, minutę temu. Послідовність у розповіді: najpierw (спершу), potem (потім), później (пізніше), na końcu або w końcu (нарешті).
+E: Byłem tam trzy lata temu. | temu в кінці.
+E: W zeszłym roku mieszkałam we Lwowie. | Рік: місцевий.
+E: Najpierw pracowałem, a potem oglądałem mecz. | Порядок подій.
+B: temu dwa dni | dwa dni temu | temu стоїть після.
+B: w zeszły tydzień | w zeszłym tygodniu | Тиждень: місцевий.
+B: godzina temu | godzinę temu | Знахідний: -ę.
+t: Dwa lata ___ | temu | przed temu | wcześniej od
+t: W zeszłym ___ (rok) | roku | rok | roki
+t: W ___ sobotę | zeszłą | zeszłej | zeszłym
+t: Позавчора: | przedwczoraj | pojutrze | wczoraj
+t: ___ jadłem śniadanie, a potem poszedłem do pracy. | Najpierw | W końcu | Temu
+t: ___ temu dzwoniła mama. (godzina) | Godzinę | Godzina | Godziną
+@pl11.1
+D: Головне питання: чи є в групі хоч один чоловік? Так: oni, byli, robili (кінець -li). Ні: one, były, robiły (кінець -ły). Dzieci, psy, samochody, kobiety: завжди -ły. Kobiety i jeden mężczyzna: -li.
+D: Rodzice, ludzie, państwo належать до першої групи: Rodzice przyjechali, Ludzie czekali, Państwo Nowakowie byli. А dzieci до другої: Dzieci bawiły się.
+E: Marek i Anna pojechali do Gdańska. | Є чоловік: -li.
+E: Anna i Ewa pojechały do Gdańska. | Лише жінки: -ły.
+E: Dzieci spały, a rodzice rozmawiali. | Дві групи в одному реченні.
+B: Dzieci bawili się. | Dzieci bawiły się. | dzieci: -ły.
+B: Rodzice były w domu. | Rodzice byli w domu. | rodzice: -li.
+B: Kobiety pracowali. | Kobiety pracowały. | Лише жінки: -ły.
+t: Studenci ___ książki. | czytali | czytały | czytał
+t: Moje siostry ___ w domu. | były | byli | była
+t: Psy głośno ___. | szczekały | szczekali | szczekał
+t: Ludzie ___ na autobus. | czekali | czekały | czekało
+t: Ola, Ewa i Piotr ___ obiad. | gotowali | gotowały | gotował
+t: Dzieci ___ lody. | jadły | jedli | jadł
+@pl11.2
+D: «Ми» і «ви» складаються так само: форма «вони» + закінчення: robili + śmy, robiły + śmy; robili + ście, robiły + ście. Тож спершу обери групу, а потім додай -śmy (ми) або -ście (ви).
+D: Дві подруги про себе: byłyśmy, група, де є чоловік: byliśmy. До пари або групи незнайомих людей: Czy państwo byli w Krakowie? (третя особа).
+E: Wczoraj byliśmy w teatrze. | Група з чоловіком.
+E: Byłyśmy z mamą w sklepie. | Дві жінки.
+E: Chłopaki, co robiliście? | До хлопців.
+B: My robili obiad. | Robiliśmy obiad. | Потрібне -śmy.
+B: Dziewczyny, gdzie byliście? | Dziewczyny, gdzie byłyście? | Лише дівчата: -łyście.
+B: Czy państwo byliście w hotelu? | Czy państwo byli w hotelu? | У ретельній мові після państwo третя особа.
+t: (чоловік і жінка) ___ film. | Oglądaliśmy | Oglądałyśmy | Oglądali my
+t: (дві подруги) ___ w kawiarni. | Byłyśmy | Byliśmy | Byli
+t: Marku i Olu, co ___? | robiliście | robiłyście | robiliśmy
+t: Ania i ja (жінка) ___ razem. | pracowałyśmy | pracowaliśmy | pracowały
+t: Dziewczyny, kiedy ___? | wróciłyście | wróciliście | wróciłyśmy
+t: Moi bracia ___ w Polsce. | byli | były | byliśmy
+@pl11.3
+D: Дієслова на -eć мають дві голосні: a перед ł і e перед l. Тому mieć: miał, miała, miały, але mieli; chcieć: chciał, chciały, але chcieli. Запам'ятай так: м'яке l тягне за собою e.
+D: Отже в множині: mieliśmy, але miałyśmy; chcieliście, але chciałyście. Так само: wiedzieć: wiedzieli, wiedziały; rozumieć: rozumieli, rozumiały; siedzieć: siedzieli, siedziały.
+E: Chcieliśmy kupić bilety. | l: e.
+E: Dziewczyny chciały kupić bilety. | ł: a.
+E: Rodzice nie wiedzieli o tym. | Чоловіча група: -eli.
+B: Oni miali czas. | Oni mieli czas. | Перед l: e.
+B: One chcieły spać. | One chciały spać. | Перед ł: a.
+B: Musialiśmy iść. | Musieliśmy iść. | Перед l: e.
+t: Oni ___ duży dom. (mieć) | mieli | miali | miały
+t: Kobiety ___ czekać. (musieć) | musiały | musieli | musieły
+t: (чоловіки) Nie ___ o tym. (wiedzieć) | wiedzieliśmy | wiedzialiśmy | wiedziałyśmy
+t: Dzieci ___ lody. (chcieć) | chciały | chcieli | chcieły
+t: Studenci nie ___ pytania. (rozumieć) | rozumieli | rozumiali | rozumiały
+t: (дві жінки) ___ szczęście. (mieć) | Miałyśmy | Mieliśmy | Miełyśmy
+@pl11.4
+D: Iść у множині втрачає ed: szli, szły. З префіксами так само: poszli, poszły; przyszli, przyszły; wyszli, wyszły. Jeść: jedli (e перед l), jadły (a перед ł). Móc: mogli, mogły: ó зникає.
+D: Тут же jechać: jechali, jechały; pojechali, pojechały: правильне. Різниця: iść пішки, jechać транспортом.
+E: Poszliśmy na spacer. | Група з чоловіком.
+E: Dziewczyny jadły pizzę. | Лише жінки: jadły.
+E: Nie mogli przyjść. | Вони (є чоловік) не могли.
+B: Oni szedli do domu. | Oni szli do domu. | Множина: szli.
+B: Oni jadli obiad. | Oni jedli obiad. | Перед l: e.
+B: Oni mógli pomóc. | Oni mogli pomóc. | ó лише в mógł.
+t: Chłopcy ___ do szkoły. (iść) | szli | szedli | szły
+t: Moje koleżanki ___ do kina. (pójść) | poszły | poszli | poszedły
+t: (чоловіки) ___ kolację. (jeść) | Jedliśmy | Jadliśmy | Jadłyśmy
+t: Kobiety nie ___ wejść. (móc) | mogły | mogli | mógły
+t: Goście ___ o ósmej. (przyjść) | przyszli | przyszły | przyszedli
+t: Dzieci ___ zupę. (jeść) | jadły | jedli | jedły
+@pl11.5
+D: Подорож: куди і де мають різні відмінки. Гори: w góry (куди), w górach (де). Море: nad morze, nad morzem. Озеро: nad jezioro, nad jeziorem. Місто: do Gdańska, w Gdańsku. Закордон: za granicę, za granicą.
+D: Наголос: у формах на -śmy, -ście за нормою не рухається: BY-li-śmy, ro-BI-li-śmy. У розмові багато хто наголошує передостанній склад, тож тебе зрозуміють, але в диктора почуєш норму.
+E: W lecie pojechaliśmy nad morze. | Куди: знахідний.
+E: Byliśmy nad morzem dwa tygodnie. | Де: орудний.
+E: Wynajęliśmy mieszkanie w centrum. | Винайняли житло.
+B: Pojechaliśmy na morze. (відпочивати) | Pojechaliśmy nad morze. | Узбережжя: nad.
+B: Byliśmy w góry. | Byliśmy w górach. | Де: місцевий.
+B: Lecieliśmy na samolocie. | Lecieliśmy samolotem. | Транспорт в орудному.
+t: Jedziemy ___ góry. | w | do | nad
+t: Wakacje spędziliśmy nad ___. | morzem | morze | morzu
+t: Pojechali ___ Gdańska. | do | w | nad
+t: Podróżowaliśmy ___. (pociąg) | pociągiem | na pociągu | pociąg
+t: Byłyśmy w ___. (góry) | górach | góry | górami
+t: Jedziemy ___ jezioro. | nad | na | do
+@pl12.1
+D: Перед кожним минулим реченням вирішуй: процес чи результат? Czytałem książkę: я був зайнятий читанням, може й не дочитав. Przeczytałem książkę: дочитав до кінця. Українське «читав» і «прочитав» працює так само, тож довіряй своєму чуттю.
+D: Де чуття може підвести: заперечення. Nie zrobiłem: мав зробити, але не зробив. Nie robiłem: не займався цим узагалі. І запит про досвід: Czytałeś tę książkę? це питання про факт, недоконаний.
+E: Robiłem obiad, kiedy zadzwonił telefon. | Процес, який перервала одна подія.
+E: Zrobiłem obiad. Siadajcie! | Результат готовий.
+E: Oglądałaś ten film? | Факт досвіду.
+B: Wczoraj zrobiłem zakupy dwie godziny. | Wczoraj robiłem zakupy dwie godziny. | Тривалість: недоконаний.
+B: Już pisałem list, możesz go wysłać. | Już napisałem list, możesz go wysłać. | Готово: доконаний.
+t: Codziennie ___ gazetę. | czytałem | przeczytałem | przeczytam
+t: Już ___ tę książkę. Oddaję ci ją. | przeczytałam | czytałam | czytam
+t: ___ list przez godzinę. | Pisałem | Napisałem | Napiszę
+t: Nagle ___ telefon. | zadzwonił | dzwonił | dzwoni często
+t: Kiedy wszedłem, mama ___. | gotowała | ugotowała | ugotuje
+t: Яке речення каже, що обід готовий? | Ugotowałam obiad. | Gotowałam obiad. | Gotuję obiad.
+@pl12.2
+D: Префікс зазвичай не можна вгадати, тому вчи слово одразу парою: robić, zrobić. Найчастіші префікси: z-, na-, prze-, po-, u-, wy-. Часто вони збігаються з українськими: написати, прочитати (prze-), зробити, випити. Але: ugotować: зварити, zjeść: з'їсти, zapłacić: заплатити, kupić: купити.
+D: Друга група міняє суфікс: недоконаний довший: kupować, kupić; dawać, dać; pokazywać, pokazać; zapraszać, zaprosić; odpowiadać, odpowiedzieć; zaczynać, zacząć; wracać, wrócić.
+E: Zwykle kupuję tutaj, ale wczoraj kupiłam tam. | Пара kupować, kupić.
+E: Pisałem długo i w końcu napisałem. | Процес і результат.
+E: Zamykam okno. Zamknąłem okno. | zamykać, zamknąć.
+B: Zgotowałem zupę. | Ugotowałem zupę. | Префікс u-.
+B: Wczoraj kupowałem jeden chleb i wróciłem. | Wczoraj kupiłem jeden chleb i wróciłem. | Одна завершена дія.
+B: Proczytałem | Przeczytałem | Польський префікс prze-.
+t: Пара до pisać: | napisać | spisać się | popisać
+t: Пара до czytać: | przeczytać | proczytać | zczytać
+t: Пара до kupować: | kupić | skupować | kupywać
+t: Пара до gotować: | ugotować | zgotowywać | nagotowić
+t: Пара до dawać: | dać | dajać | podawać
+t: Пара до pić: | wypić | zpić | napijać
+@pl12.3
+D: Це як в українській «говорити, сказати» і «брати, взяти»: слова зовсім різні. Mówić, powiedzieć; brać, wziąć; widzieć, zobaczyć; kłaść, położyć; oglądać, obejrzeć; znajdować, znaleźć. Вчи форму «я» доконаного: powiem, wezmę, zobaczę, położę, obejrzę, znajdę.
+D: Форми минулого: powiedziałem, powiedziała; wziąłem, wzięła; znalazłem, znalazła. Wziąć вимагає уваги: wziąłem (чоловік), wzięłam (жінка).
+E: Co on powiedział? Nic, zawsze mało mówi. | Одна пара у двох реченнях.
+E: Wezmę parasol. | Візьму: майбутнє.
+E: Wczoraj obejrzeliśmy cały film. | До кінця.
+B: On mówił mi jedno słowo i wyszedł. | On powiedział mi jedno słowo i wyszedł. | Один раз: powiedzieć.
+B: Ja wezmam to. | Ja wezmę to. | «Я»: wezmę.
+B: Wczoraj wziąłam książkę. (жінка) | Wczoraj wzięłam książkę. | Жінка: wzięła + m.
+t: Пара до mówić: | powiedzieć | pomówać | zmówać
+t: (чоловік) ___ klucze i wyszedłem. | Wziąłem | Brałem codziennie | Wzięłam
+t: Пара до oglądać: | obejrzeć | oglądnąć się | zobaczać
+t: Jutro ci ___. (сказати) | powiem | mówię | powiedziałem
+t: Пара до kłaść: | położyć | pokłaść się | kładać
+t: Nagle ___ znajomego. (побачив) | zobaczyłem | widywałem | oglądałem
+@pl12.4
+D: Доконане дієслово не може мати теперішнього часу, бо результат не буває «в процесі». Тому robię означає «роблю», а zrobię вже «зроблю», майбутнє. Закінчення ті самі, зміст різний, як і в українській.
+D: Майбутнє недоконаного складене: będę robić або będę robił, będę robiła. Після będę ніколи не став доконане: будь-яке będę zrobić зламане.
+E: Teraz piszę list. | Недоконаний, теперішній.
+E: Zaraz napiszę list. | Доконаний, майбутній: результат буде.
+E: Jutro będę pisać cały dzień. | Недоконаний, майбутній: процес.
+B: Teraz przeczytam gazetę. (у цю мить читаю) | Teraz czytam gazetę. | Теперішнє: лише недоконаний.
+B: Jutro będę zrobić zakupy. | Jutro zrobię zakupy. | Після będę доконане неможливе.
+t: Co teraz robisz? ___ obiad. | Gotuję | Ugotuję | Ugotowałem
+t: «Kupię» означає | куплю | купую | купував
+t: Jutro ___ do ciebie. (один раз) | zadzwonię | dzwonię teraz | będę zadzwonić
+t: Będę ___ całą noc. | pracować | popracować | zapracować
+t: Яке дієслово НЕ має теперішнього часу? | napisać | pisać | czytać
+@pl12.5
+D: Слова-підказки. Повторення і тривалість просять недоконаного: codziennie, często, zawsze, zwykle, długo, cały dzień, przez godzinę. Раптовість і результат просять доконаного: nagle, w końcu, już, od razu, w godzinę.
+D: Після дієслів фази і смаку (zaczynać, kończyć, przestać, lubić) завжди недоконаний інфінітив: Zaczynam pracować, Lubię czytać. Після chcę, muszę, mogę можливі обидва: Chcę czytać (заняття), Chcę przeczytać tę książkę (мета).
+E: Przez godzinę szukałem kluczy i w końcu je znalazłem. | Процес, потім результат.
+E: Przestań krzyczeć! | Після przestać недоконаний.
+E: Napisałam ten tekst w godzinę. | Скільки зайняв результат.
+B: Zacząłem przeczytać. | Zacząłem czytać. | Після zacząć недоконаний.
+B: Zawsze kupiłem tu chleb. | Zawsze kupowałem tu chleb. | Повторення.
+B: Lubię zjeść lody codziennie. | Lubię jeść lody. | Після lubić недоконаний.
+t: Zawsze ___ kawę rano. | piłem | wypiłem | wypiję
+t: W końcu ___ pracę! | znalazłem | szukałem | znajdowałem
+t: Lubię ___. | gotować | ugotować | ugotuję
+t: Kończę ___. | pracować | popracować | zapracować
+t: Przez cały dzień ___ w domu. | sprzątałam | posprzątałam | posprzątam
+t: Nagle ktoś ___ drzwi. | otworzył | otwierał zwykle | otwiera często

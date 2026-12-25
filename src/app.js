@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 16;
+const BUILD = 17;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -671,7 +671,7 @@ function vToday() {
 let QX = null;
 function taskOf(c) {
   if (c.u) return null;
-  if (!QX) { QX = new Map(); for (const id in LB) LB[id].tasks.forEach((t, i) => t.o && QX.set(`${id.slice(0, 2)}|${t.q}|${t.a}`, { id, i, t })); }
+  if (!QX) { QX = new Map(); for (const id in LB) LB[id].points.forEach((z, n) => z.more?.q.forEach((t, i) => QX.set(`${id.slice(0, 2)}|${t.q}|${t.a}`, { id, i: 'g' + ((n + 1) * 100 + i), t: { ...t, p: n + 1 } }))); for (const id in LB) LB[id].tasks.forEach((t, i) => t.o && QX.set(`${id.slice(0, 2)}|${t.q}|${t.a}`, { id, i, t })); }
   return QX.get(`${c.l}|${c.f}|${c.b}`) || null;
 }
 const cardPick = c => { const p = V.pick['card-' + c.id]; return p?.k === today() ? p.n : null; };
@@ -898,7 +898,7 @@ const ACT = {
     const n = +b.dataset.n, ok = n ? 0 : 1, k = b.dataset.k, id = k === 'c' ? `${b.dataset.u}-c${b.dataset.i}` : v; V.pick[v] = { n, k: today() };
     if (!markedNow(id)) { const r = !ok && k === 't' && ruleOf(unit(b.dataset.u), les(unit(b.dataset.u))?.tasks[+b.dataset.i]?.p); patch('marks', { m: { [id]: ok }, d: { [id]: DN() }, ...(r ? { r: { [r.k + '-' + r.n]: DN() } } : {}) }); }
     if (!ok && k === 't') { const u = unit(b.dataset.u), t = les(u)?.tasks[+b.dataset.i]; if (t && !cards().some(c => c.l === u.lang && c.f === t.q)) addCards([{ l: u.lang, f: t.q, b: t.a }]); }
-    if (!ok && k === 'g') { const u = unit(b.dataset.u), i = +b.dataset.i, t = les(u)?.points[Math.floor(i / 100) - 1]?.more?.q[i % 100]; if (t && !cards().some(c => c.l === u.lang && c.f === t.q)) addCards([{ l: u.lang, f: t.q, b: t.a }]); }
+    if (!ok && k === 'g') { const u = unit(b.dataset.u), i = +b.dataset.i, t = les(u)?.points[Math.floor(i / 100) - 1]?.more?.q[i % 100]; if (t && !cards().some(c => c.l === u.lang && c.f === t.q && c.b === t.a)) addCards([{ l: u.lang, f: t.q, b: t.a }]); }
     if (!ok && k === 'w') { const u = unit(b.dataset.u), w = allW(les(u))[+b.dataset.i]; if (w && !cards().some(c => c.l === u.lang && c.f === w.f)) addCards([{ l: u.lang, f: w.f, b: w.b }]); }
     toEl = ok ? null : 'ag-' + v;
   },
