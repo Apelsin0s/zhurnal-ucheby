@@ -1,0 +1,634 @@
+@en35.1
+D: Two steps. Move a negative or limiting expression to the front, then use question order: auxiliary + subject + verb. I have never seen such chaos: Never have I seen such chaos. If there is no auxiliary, add do, does or did: She rarely smiles: Rarely does she smile.
+D: The effect is weight, almost drama. That is why it belongs to speeches, essays and journalism. Over coffee it sounds like a joke.
+E: Never have I seen such courage. | have + I + seen: question order, but no question mark.
+E: Rarely does the committee agree. | Present Simple needs does.
+E: Seldom had the town been so quiet. | Past Perfect: had goes first.
+B: Never I have seen such chaos. | Never have I seen such chaos. | The auxiliary comes before the subject.
+B: Rarely she smiles. | Rarely does she smile. | Add does.
+t: Never ___ such a brave decision. | have we seen | we have seen | we saw | have seen we
+t: Rarely ___ about money. | does he speak | he speaks | he does speak | speaks he
+t: Inversion fits best in | a speech | a text to a friend | a shopping list
+t: Never before ___ so many people voted. | had | they had | did | was
+t: Seldom ___ the two sides agree. | did | they did | were | have
+@en35.2
+D: Expressions that call for inversion: never, rarely, seldom, at no time, in no way, under no circumstances, on no account, little (Little did he know), not only … but also, not until, hardly … when, no sooner … than.
+D: Not until 1990 did they publish it: the inversion waits for the main clause. Not until he left did we relax: he left keeps normal order, did we relax is inverted.
+E: Under no circumstances should you open this door. | A strict rule.
+E: No sooner had we sat down than the phone rang. | No sooner goes with than.
+E: Little did they know what was waiting for them. | They had no idea.
+B: No sooner had I arrived when it started. | No sooner had I arrived than it started. | No sooner … than, hardly … when.
+B: Not until did he leave we relaxed. | Not until he left did we relax. | Invert the main clause only.
+t: Hardly had I closed my eyes ___ the alarm rang. | when | than | that | until
+t: Not only ___ late, but he also forgot the tickets. | was he | he was | he did | has he
+t: Under no circumstances ___ this number. | should you share | you should share | you share | do share you
+t: Not until midnight ___ home. | did she get | she got | she did get | got she
+t: On no account ___ the machine. | must you touch | you must touch | you touch | touch must you
+t: Little ___ that he was being watched. | did he know | he knew | knew he | he did know
+@en35.3
+D: Only + time, way or condition at the front calls for inversion: Only then, Only later, Only by working together, Only when…, Only after…. The part after when or after is normal, the main clause is inverted.
+D: But look at what only describes. If it describes the subject, there is no inversion: Only Anna knew the code. Only two people came.
+E: Only then did I understand her silence. | Time: inversion.
+E: Only by listening can a leader learn. | Way: inversion.
+E: Only my brother remembered. | Only describes the subject: normal order.
+B: Only when the crisis ended he resigned. | Only when the crisis ended did he resign. | Invert the main clause.
+B: Only when did the crisis end he resigned. | Only when the crisis ended did he resign. | Not the clause after when.
+B: Only did Anna know. | Only Anna knew. | The subject needs no inversion.
+t: Only later ___ the truth. | did we learn | we learned | we did learn | learned we
+t: Only three students ___ the test. | passed | did pass they | did they pass | have they passed
+t: Only after he left ___ to cry. | did she begin | she began | began she did | she did begin
+t: Only by saving every month ___ buy a house. | can they | they can | they | do can they
+t: Only in summer ___ open. | is the museum | the museum is | does the museum is | the museum
+@en35.4
+D: So + adjective + be + subject + that: So great was the pressure that two managers left. Such + be + noun: Such was the noise that nobody could sleep. Both mean «настільки, що».
+D: After a place, a full verb moves in front of the noun, without do: On the wall hung a portrait. In the corner stood a piano. With a pronoun nothing moves: Here it comes. There he goes.
+E: So loud was the music that the windows shook. | So + adjective.
+E: Outside the door sat an old dog. | Place + verb + noun.
+E: Here comes the bus! Here it comes! | Noun after the verb, pronoun before it.
+B: On the wall did hang a portrait. | On the wall hung a portrait. | No do after a place.
+B: Here comes it. | Here it comes. | A pronoun stands before the verb.
+B: Such the noise was that we left. | Such was the noise that we left. | Such + be.
+t: So ___ that nobody could move. | cold was it | it was cold | was cold it | cold it did
+t: In the garden ___ an old apple tree. | stood | did stand | was stand | it stood
+t: There ___! (he, go) | he goes | goes he | does he go | he does goes
+t: ___ was his anger that he couldn't speak. | Such | So | How | As
+t: Here ___ your taxi. | comes | does come | it comes | come does
+@en35.5
+D: In formal English you can drop if and invert: Had I known (= If I had known), Were she to resign (= If she resigned), Should you need help (= If you need help). Only had, were and should do this.
+D: Negative: not stays after the subject and is never contracted: Had it not been for you (= якби не ти), not Hadn't it been for you.
+E: Had they listened, the accident would not have happened. | A past that cannot be changed.
+E: Should you have any questions, please contact us. | Polite business English.
+E: Were I in your place, I would wait. | An unreal present.
+B: Hadn't it been for the rain, we'd have won. | Had it not been for the rain, we'd have won. | No contraction.
+B: If had I known, I'd have called. | Had I known, I'd have called. | Either if or inversion.
+t: ___ you need more time, let us know. | Should | Would | Had | Did
+t: ___ I known, I would have helped. | Had | If | Have | Were
+t: ___ the company to close, 300 people would lose their jobs. | Were | Should | Had | Was if
+t: Had it ___ for her help, I would have failed. | not been | been not | n't been | not be
+t: Were he ___, he would tell us. | here | is here | been here if | being
+@en35.6
+D: Lighter tools for the same job. Do, does, did in a positive sentence: I do believe you. She did call! Fronting: move the object to the beginning: This I cannot accept. A what-clause: What matters is trust.
+D: Emphasis works only against a calm background. One strong device in a paragraph is enough: three in a row sound like a parody.
+E: He does work hard, you know. | Does + base verb: you correct a doubt.
+E: That film I have seen twice. | The object goes first.
+E: What surprises me is the price. | A what-clause.
+B: I do believed him. | I did believe him. | Did + base verb.
+B: Never have I seen… Rarely does one… So great was… (one paragraph) | One inversion, then plain sentences | Too much drama.
+t: She ___ tell me, I just forgot. | did | does told | do | was
+t: I ___ like your idea, but it's too expensive. | do | am | does | did liked
+t: How many strong devices fit in one paragraph? | one | five | as many as possible
+t: ___ matters most is honesty. | What | That | Which | It
+t: Which sentence puts the object first? | This I will never forget. | I will never forget this. | I did forget this.
+@en36.1
+D: An it-cleft splits one sentence into two parts, so that one word gets all the light: Money causes the delay: It is money that causes the delay. The rest of the sentence is known to everybody, the word after is is the news.
+D: Very often it corrects somebody: They met on Monday. No, it was on Tuesday that they met. For people use who or that.
+E: It was my aunt who taught me to read. | Not my mother.
+E: It is the price that worries me, not the quality. | A contrast.
+E: Was it you who called? | A question about the person.
+B: It was my aunt which taught me. | It was my aunt who taught me. | People: who or that.
+B: Is money that causes problems. | It is money that causes problems. | It cannot be left out.
+t: It was Marek ___ found the keys. | who | which | what | whom he
+t: ___ was in 2010 that they moved. | It | There | That | What
+t: It is the noise ___ I can't stand. | that | what | who | where
+t: «No, it was Anna who paid.» The speaker | corrects a mistake | asks a question | gives an order
+t: It ___ the children who broke it. | was | were | are | have been
+@en36.2
+D: After it is or it was you can put a subject, an object, a time, a place or a reason: It was in Lviv that they met. It was because of the rain that we stayed. Do not change the words that you move: keep the preposition.
+D: You cannot put a verb or an adjective there. For those use a what-cleft: What he did was leave. The verb be stays singular even before a plural: It is the children who suffer.
+E: It was yesterday that I saw him. | Time.
+E: It was from her that I heard the news. | The preposition moves too.
+E: It is small shops that lose most. | is + a plural noun.
+B: It are the parents who decide. | It is the parents who decide. | It is, always singular.
+B: It was cry that she did. | What she did was cry. | A verb needs what.
+B: It was in Kyiv where that we met. | It was in Kyiv that we met. | One linking word.
+t: It ___ my neighbours who complain. | is | are | am | be
+t: It was because of the fog ___ the flight was late. | that | why | because | what
+t: Which part can NOT follow «it was»? | a verb | a time | a place
+t: It was ___ Rome that they got married. | in | at the | (nothing) | which
+t: It was only last week that I ___ about it. | heard | have heard | hear | had been hear
+@en36.3
+D: What-clefts begin with the known part and keep the news for the end: I need a rest: What I need is a rest. You can feel the small pause before the new word, and it makes people listen.
+D: For a verb: What he did was call a lawyer (with or without to). For a whole event: What happened was that the lights went out. The verb be after the what-part is usually singular.
+E: What annoys me is the noise. | The news at the end.
+E: What she did was sell the house. | An action.
+E: What happened was that nobody read the email. | A whole event + that.
+B: That I need is a rest. | What I need is a rest. | What = the thing that.
+B: What I need it is a rest. | What I need is a rest. | No extra it.
+B: What he did was called a lawyer. | What he did was call a lawyer. | Base verb.
+t: ___ I want is some peace. | What | That | Which | It
+t: What he did was ___ the police. | call | called | calling | calls
+t: What happened was ___ the train stopped. | that | what | which | when it
+t: What surprises me ___ the silence. | is | are | it is | be
+t: What ___ need is a plan. | we | us | do we | are we
+@en36.4
+D: Longer openings name the type of news: The reason why I left was that…, The thing that worries me is…, The person who helped most was…, The place where we met was…, The first thing I did was….
+D: After The reason … is use that, not because. All I want is…: all means «єдине, що», so the verb is singular.
+E: The reason I called is that I need advice. | Reason … that.
+E: All I want is a quiet evening. | The only thing.
+E: The first thing she did was open the window. | An action: base verb.
+B: The reason is because I was ill. | The reason is that I was ill. | Reason and because say the same twice.
+B: All what I want is sleep. | All I want is sleep. | All, not all what.
+t: The reason why he left is ___ he was unhappy. | that | because | why | what
+t: All I need ___ five minutes. | is | are | am | have
+t: The person ___ helped me most was my coach. | who | which | what | whose
+t: ___ worries me is the cost. | The thing that | The thing what | Thing which it | That
+t: The first thing I did was ___ my mother. | call | called | calling to | I call
+@en36.5
+D: Turn the cleft round and the news comes first: A rest is what I need. In talk we mostly use short versions with this and that: That's why I called. This is where we disagree. That's what I mean. That was when it hit me.
+D: They are easy, natural, and they connect you with what was just said. Learn them as ready blocks.
+E: That's how it works. | Ось як це працює.
+E: This is where I used to live. | Place.
+E: That's what I'm talking about! | You agree strongly.
+B: That's because why I called. | That's why I called. | One word: why.
+B: That is what I live. (place) | That is where I live. | Place: where.
+t: I was ill. That's ___ I didn't come. | why | because | what | who
+t: This is ___ we met for the first time. | where | which | what | who
+t: Patience is ___ you need. | what | that | which | why
+t: That was ___ I realised my mistake. | when | which | what | who
+t: «That's exactly what I mean» expresses | agreement | a question | doubt
+@en36.6
+D: In an essay a cleft has two good places: the thesis and the turning point. It is not a lack of time that prevents us, but a lack of priorities. The pattern It is not X but Y that… cleans away a false idea and puts yours in its place.
+D: One or two on a page are enough. If every sentence has a spotlight, nothing is bright.
+E: It is not talent but practice that makes the difference. | not X but Y.
+E: What the figures fail to show is the human cost. | A turning point.
+E: What we need, therefore, is a new approach. | A conclusion.
+B: It is this that is what is important. | This is what matters. | Two clefts in one sentence.
+B: It is not money but trust who matters. | It is not money but trust that matters. | A thing: that.
+t: It is not money ___ time that we lack. | but | and | than | or not
+t: Where does a cleft work best in an essay? | in the thesis | in every sentence | in the list of sources
+t: What the report ignores ___ the cost of repairs. | is | are | it is | being
+t: How many clefts fit on one page? | one or two | ten | none is allowed
+t: «It is not X but Y that…» is useful to | replace a wrong idea | add a date | end a letter
+@en37.1
+D: Mixed conditionals join two times. Past cause, present result: If the bank had checked its clients (then), it would still exist (now). Read it as two facts: it did not check, and it does not exist.
+D: The signal words now, today, still in the second part tell you that the result is present, so would + base verb, not would have.
+E: If I had taken that job, I would live in Oslo now. | Then: I didn't. Now: I don't.
+E: If she had slept, she wouldn't be so tired today. | A present result.
+E: If they hadn't sold the flat, they would be rich now. | Past sale, present state.
+B: If I had taken the job, I would have lived there now. | If I had taken the job, I would live there now. | Now: would + base verb.
+B: If I took the job last year, I would live there now. | If I had taken the job last year, I would live there now. | Last year: had + third form.
+t: If you had eaten breakfast, you ___ hungry now. | wouldn't be | wouldn't have been | won't be | weren't
+t: If he ___ the map, we wouldn't be lost now. | had brought | brought | would bring | has brought
+t: «If I had saved, I would have a car now.» Do I have a car? | No | Yes | Nobody knows
+t: Which word signals a present result? | still | yesterday | in 2010
+t: If they had met earlier, they ___ married by now. | would be | will be | had been | would have be
+@en37.2
+D: The other mix: a permanent fact now, a result in the past. If I were more careful (I am not), I wouldn't have signed that contract (I signed). The first part describes a character or a lasting situation.
+D: Compare: If I had been more careful speaks about one day. If I were more careful speaks about the person in general.
+E: If he weren't so shy, he would have asked her. | He is always shy, he didn't ask.
+E: If I spoke Italian, I would have understood the joke. | I don't speak it, I missed the joke.
+E: If she didn't live so far away, she would have come. | A lasting situation.
+B: If I would speak Italian, I would have understood. | If I spoke Italian, I would have understood. | No would after if.
+B: If he weren't shy, he would ask her yesterday. | If he weren't shy, he would have asked her yesterday. | Yesterday: would have.
+t: If I ___ taller, I would have joined the team. | were | would be | am | have been
+t: If she weren't afraid of dogs, she ___ him in yesterday. | would have let | would let | will let | let
+t: «If he were honest, he would have told us.» He | didn't tell us | told us | will tell us
+t: If I ___ how to swim, I would have jumped in. | knew | would know | know | have known
+t: The if-part in this type describes | a lasting fact | one moment last year | a plan
+@en37.3
+D: Do not look for a table, look at the two times. Past cause, future result: If I had got the visa, I would be flying to Boston tomorrow. Each part takes the form that its own time needs.
+D: And some if-sentences are not unreal at all: If he left at six, he is already at home. Here if means «if it is true that», so normal tenses are used.
+E: If we had bought tickets, we would be going to the concert tonight. | A future result.
+E: If you studied biology, you know this word. | A real past: maybe you did.
+E: If she called, I didn't hear it. | Perhaps she really called.
+B: If he left at six, he would be at home. (I think he did leave) | If he left at six, he is at home by now. | A real condition: normal tense.
+B: If I had got the visa, I will fly tomorrow. | If I had got the visa, I would be flying tomorrow. | Unreal: would.
+t: If I hadn't broken my leg, I ___ next week. | would be skiing | will ski | had skied | am skiing
+t: If the parcel left on Monday, it ___ here by now. (likely) | is probably | had been | would have been being | were
+t: «If she called, I didn't hear it.» Did she call? | Perhaps | Certainly not | Certainly yes
+t: To choose the form you look at | the time of each part | the length of the sentence | the first letter
+t: If we had booked, we ___ in the front row tonight. | would be sitting | will be sitting | sit | sat
+@en37.4
+D: Would is not the only choice. Would: certain. Could: possible, you had the ability. Might: perhaps. If they had saved more, they could be living on their savings now. The wrong modal promises too much.
+D: The passive works too: The crisis might have been avoided if the bank had reacted. Might have + third form speaks about the past.
+E: If you had asked, I could have helped. | I was able to.
+E: If we had left earlier, we might have caught the train. | Perhaps.
+E: The fire could have been stopped. | A passive.
+B: If you had asked, I could help you yesterday. | If you had asked, I could have helped you yesterday. | Past: could have helped.
+B: It might have be avoided. | It might have been avoided. | Have been + third form.
+t: You are not sure about the result: | might | would | will certainly
+t: If he had trained, he ___ won. Perhaps. | might have | might | must | had
+t: The error could have ___ earlier. | been found | be found | found been | being found
+t: If I had known, I ___ you a room. (ability) | could have found | can find | could find have | could found
+t: Which one is the most certain? | would have won | might have won | could have won
+@en37.5
+D: If has many substitutes. Without + noun: Without the loan, they would be on the street. But for + noun: But for his help, I would have failed. Otherwise = if not: They got help; otherwise they would have gone bankrupt.
+D: For real conditions: provided that (за умови), as long as, assuming that (якщо припустити), unless (якщо не).
+E: But for the rain, it would have been perfect. | Якби не дощ.
+E: You can borrow it as long as you bring it back. | A real condition.
+E: Take a taxi; otherwise you'll be late. | Інакше.
+B: But for he helped, I would have failed. | But for his help, I would have failed. | But for + noun.
+B: Unless you don't hurry, you'll be late. | Unless you hurry, you'll be late. | Unless already has not inside.
+t: ___ your advice, I would have made a mistake. | Without | Unless | Otherwise | Provided
+t: Write it down; ___ you'll forget. | otherwise | unless | but for | provided
+t: I'll come ___ that you drive me home. | provided | without | otherwise | unless
+t: ___ for the seat belt, he would have died. | But | Unless | Without | If
+t: I won't go ___ you go too. | unless | otherwise | but for | without
+@en37.6
+D: «What if» about history is honest when you show the chain: event, mechanism, result. If the harvest had not failed, prices would have stayed low, and the protests might never have started. Each step must follow from the one before.
+D: Mark how sure you are: would probably, might well, it is hard to say whether. The further from the event, the weaker the word.
+E: Had the letter arrived a day earlier, the war might have been avoided. | Careful: might.
+E: It is hard to say whether the reform would have worked. | Honest doubt.
+E: Without cheap coal, factories would probably have grown more slowly. | Probably marks the limit.
+B: If he hadn't died, everything would be perfect today. | If he hadn't died, the reform would probably have continued. | One step, not everything.
+B: It would definitely have changed the world. | It might well have changed the region. | You cannot be definite.
+t: A good counterfactual shows | event, mechanism, result | only the result | only feelings
+t: Which one is the most careful? | might have avoided | would definitely have avoided | avoided
+t: It is hard to say ___ it would have worked. | whether | that | unless | what
+t: The further from the event, the | weaker the claim | stronger the claim | shorter the sentence
+t: The reform would ___ have failed. (не напевно) | probably | definitely | certainly | exactly
+@en38.1
+D: Hedging shows how sure you are. Coffee causes insomnia speaks about everybody, always. Coffee may cause insomnia in some adults is a claim that you can defend. A careful claim is stronger, because nobody can destroy it with one example.
+D: Test: can I think of one exception? If yes, the sentence needs a hedge.
+E: Social media can increase anxiety in teenagers. | Can: it happens, not always.
+E: This may explain the difference. | A possible explanation.
+E: Many studies point in the same direction. | Many, not all.
+B: Children who read are successful. | Children who read tend to do better at school. | One exception destroys the first claim.
+B: Everyone hates Mondays. | Many people dislike Mondays. | Not everyone.
+t: Which claim is easier to defend? | Sugar may affect concentration. | Sugar destroys the brain. | Sugar always makes you ill.
+t: Hedging shows | how sure you are | that you are lazy | that you are angry
+t: One exception exists. The claim needs | a hedge | capital letters | a joke
+t: Better in an essay: | Many people prefer… | Everybody prefers… | Nobody ever prefers…
+t: «Обережне формулювання» is | hedging | cleaving | fronting
+@en38.2
+D: Modal verbs are a scale. Will, must: I am almost sure. Should: I expect it. May, might, could: it is possible. Can: it sometimes happens. Can't: I am sure that it is impossible. Choose the weakest word that is still true.
+D: About the past add have + third form: They must have known. She may have left. He can't have seen us.
+E: Prices should fall in autumn. | I expect it.
+E: Stress can lead to headaches. | It sometimes happens.
+E: They can't have finished already. | Impossible in my opinion.
+B: He mustn't be at home, the lights are off. | He can't be at home, the lights are off. | The opposite of must (sure) is can't.
+B: She may left already. | She may have left already. | May have + third form.
+t: The lights are on. Somebody ___ be at home. | must | can't | mustn't | shall
+t: It ___ rain tomorrow, I'm not sure. | might | must | will certainly | can't
+t: He ___ have stolen it: he was in Spain. | can't | must | should | may
+t: The strongest of these is | will | might | could
+t: The past of «may know»: | may have known | may knew | might knew | may has known
+@en38.3
+D: Useful verbs: seem, appear, tend (to), suggest, indicate, imply. Patterns: Prices tend to rise. The drug appears to reduce pain. The results suggest that sleep matters. About an earlier time: appears to have reduced.
+D: Prove is too strong for one study. Say show, indicate, suggest, support the idea that.
+E: Older drivers tend to be more careful. | A general tendency.
+E: The data indicate that the method works. | Show, but not prove.
+E: The plan seems to have failed. | Now it seems, earlier it failed.
+B: The study proves that music makes you clever. | The study suggests that music may help concentration. | One study does not prove.
+B: Prices tend rising. | Prices tend to rise. | Tend to + verb.
+B: The results suggest to sleep more. | The results suggest that people should sleep more. | Suggest that.
+t: Children tend ___ languages quickly. | to learn | learning | learn | learned
+t: The results ___ that the drug is safe. | suggest | tend | appear | prove to
+t: He seems ___ the letter yesterday. | to have lost | to lose | losing | lost to
+t: For one small study the best verb is | suggests | proves | guarantees
+t: The effect ___ to be small. | appears | suggests | indicates | implies
+@en38.4
+D: Adverbs: probably, possibly, presumably (мабуть, логічно), apparently (як чути, схоже), roughly (приблизно), largely (здебільшого), to some extent (певною мірою). Quantity: some, many, most, a majority of, not all.
+D: Noun phrases: There is some evidence that…, It is likely that…, There is a possibility that…. Likely is an adjective: Prices are likely to rise.
+E: Apparently, the shop is closing. | I heard it.
+E: The plan was largely successful. | Mostly.
+E: Most of the students agreed. | Not all.
+B: Prices will likely to rise. | Prices are likely to rise. | Be likely to.
+B: The most people like music. | Most people like music. | No the in general.
+t: It is ___ that prices will fall. | likely | probably | maybe | possibly
+t: ___, they are getting divorced. I heard it from Ann. | Apparently | Roughly | Largely | Exactly
+t: There were ___ 200 people. (приблизно) | roughly | apparently | largely | hardly likely
+t: I agree to some ___. | extent | amount of | size | level up
+t: ___ people need eight hours of sleep. | Most | The most | Almost | Most of
+@en38.5
+D: Another way to limit a claim: name its source or its conditions. According to Smith, … In our sample, … Under these conditions, … It has been suggested that…. The reader sees where the claim begins and ends.
+D: According to is for other people's words, never for your own: not according to me, but in my view.
+E: According to the report, sales fell. | Another source.
+E: In our sample, women slept longer than men. | Only this group.
+E: It has been suggested that the letter is a fake. | You do not say that you believe it.
+B: According to me, it is wrong. | In my view, it is wrong. | According to: other sources.
+B: Women sleep longer. (study of 30 people) | In this group of 30 people, women slept longer. | A small group is not everybody.
+t: ___ to the police, nobody was hurt. | According | Due | Thanks | In accord
+t: Your own opinion: | In my view, | According to me, | It has been suggested by me
+t: A study of 20 nurses. The honest beginning: | In this group, | All people | Always,
+t: It has been ___ that he lied. | suggested | suggest | suggesting | suggests
+t: «Under these conditions» limits the claim to | a situation | a person | a price
+@en38.6
+D: One hedge in one claim. It may possibly perhaps suggest sounds as if you were afraid of your own text. Choose the best one and delete the rest.
+D: Facts need no hedge: Paris is the capital of France, Water boils at 100 degrees at sea level. If you hedge everything, the reader cannot see where the real doubt is.
+E: This may explain the result. | One hedge.
+E: The survey took place in May. | A fact, stated plainly.
+E: The effect is probably small. | One adverb.
+B: It could perhaps possibly be true. | It could be true. | One is enough.
+B: Two plus two may be four. | Two plus two is four. | A fact.
+t: Which is the best? | This might explain the delay. | This might perhaps possibly explain the delay. | It could maybe seem to explain it.
+t: Which sentence needs NO hedge? | The meeting was on 5 May. | Tourists love this city. | Phones make people lonely.
+t: You find three hedges in one claim. You | keep one | add one more | delete the claim
+t: Too many hedges make the writer look | afraid | expert | funny
+t: Which one is a double hedge? | It may possibly help. | It may help. | It possibly helps.
+@en39.1
+D: Nominalisation turns a verb or adjective into a noun: people consume more: an increase in consumption; the economy grew quickly: rapid economic growth. The action becomes a thing, and a thing can be measured, compared and linked.
+D: The adverb becomes an adjective: grew quickly: rapid growth. The subject often follows of: The prices fell: the fall of prices, or better, the fall in prices.
+E: They decided quickly. Their quick decision surprised us. | Verb: noun, adverb: adjective.
+E: He failed. His failure cost millions. | The noun carries the idea on.
+E: The population is ageing. The ageing of the population affects pensions. | A process as a thing.
+B: The quickly growth of the city | The rapid growth of the city | An adjective before a noun.
+B: The increase of prices sharply | The sharp increase in prices | Adjective first; increase in.
+t: «The town grew steadily» = ___ growth | steady | steadily | steadying | the steadily
+t: «They arrived late» = their late ___ | arrival | arriving time of | arrive | arrivation
+t: a fall ___ prices | in | of the | on | at
+t: Nominalisation turns a verb into | a noun | a question | an adverb
+t: «People consume more water» = higher water ___ | consumption | consuming of | consume | consumer
+@en39.2
+D: Learn the endings in groups. -tion, -sion: production, decision. -ment: development, agreement. -ance, -ence: performance, existence. -al: arrival, refusal. -ity: ability, security. -ness: weakness, awareness. -th: growth, strength, length.
+D: Many nouns look like the verb: a rise, a fall, a change, a cause, an increase (stress moves: an INcrease, to inCREASE).
+E: refuse: refusal; propose: proposal; approve: approval | -al.
+E: strong: strength; long: length; deep: depth | -th with a new vowel.
+E: aware: awareness; ill: illness | -ness with adjectives.
+B: the developing of the product (result) | the development of the product | -ment.
+B: his strongness | his strength | An irregular noun.
+B: the refusement | the refusal | refuse + -al.
+t: exist: | existence | existation | existment | existal
+t: able: | ability | ableness | ablement | ablety
+t: grow: | growth | growness | growment | growtion
+t: arrive: | arrival | arrivement | arrivation | arrivance
+t: decide: | decision | decidement | decidation | decidal
+t: perform: | performance | performment | performation | performal
+@en39.3
+D: A noun can hold a whole sentence inside. Prices rose by 9%. This increase led to protests. The reader sees at once that you are speaking about the same thing. This plus noun is the best glue in academic English.
+D: Useful nouns: this trend, process, shift, failure, decision, approach, problem, view. Avoid a lonely this if it is not clear what it means.
+E: The firm closed two offices. This decision surprised investors. | Decision = closed.
+E: More people work from home. This shift affects cafés. | Shift = change.
+E: Nobody checked the data. This failure had serious results. | Failure = did not check.
+B: Prices rose. It led to protests. | Prices rose. This increase led to protests. | The noun makes the link clear.
+B: The number of students fell. This increase is a problem. | The number of students fell. This decline is a problem. | The noun must match.
+t: Sales dropped by 5%. This ___ worried the owners. | decline | growth | ability | peak
+t: He refused to sign. This ___ cost him his job. | refusal | agreement | arrival | increase
+t: More people move to cities. This ___ is not new. | trend | object | price | letter
+t: Some say that taxes are too high. This ___ is popular. | view | shift of | event | amount
+t: «This» alone is weak because | it may be unclear what it means | it is too long | it is informal slang
+@en39.4
+D: Four quick changes make a text academic. No contractions: do not. No you: one can see, it can be seen. One-word verbs instead of phrasal verbs: go up: increase, find out: establish, look into: investigate, get: obtain, put off: postpone.
+D: Neutral words instead of emotional ones: a serious problem, not a terrible one; a significant change, not an amazing one.
+E: The team investigated the causes. | look into: investigate.
+E: The meeting was postponed. | put off: postpone.
+E: The results do not support this view. | No contraction.
+B: You can see that prices went up a lot. | It can be seen that prices increased significantly. | No you, one-word verb.
+B: It's an awful situation. | It is a serious situation. | Neutral.
+t: «find out» in academic style: | establish | get to know about | dig up
+t: «carry out an experiment» = | conduct an experiment | do up an experiment | make out an experiment
+t: Which is academic? | The causes are not clear. | The causes aren't clear. | Who knows the causes?
+t: «get information» = | obtain information | grab information | take out information
+t: Neutral for «a crazy rise»: | a sharp rise | an insane rise | a horrible rise
+@en39.5
+D: The passive hides the author, because the work matters more: The data were collected in 2024. It can be seen that…, It should be noted that…. Many journals also allow we: We argue that….
+D: Choose one way and keep it. A text that jumps from I to we to it is argued looks careless.
+E: The samples were stored at five degrees. | Who stored them is not important.
+E: It should be noted that the group was small. | A neutral comment.
+E: We collected the data in spring, and we checked them twice. | The same style all the way.
+B: I collected the data, and then they were analysed by us. | We collected the data and then analysed them. | One voice.
+B: The data was collecting in 2024. | The data were collected in 2024. | Passive: were + third form.
+t: The interviews ___ in May. | were conducted | conducted | were conducting | have conduct
+t: It ___ be noted that the sample was small. | should | is | has | does
+t: In academic English the passive is used because | the work is more important than the author | it is shorter | it is more emotional
+t: You start with «we». You | keep «we» to the end | change to «I» later | change every paragraph
+t: It can be ___ that the numbers fell. | seen | see | saw | seeing
+@en39.6
+D: Too many nouns kill a text: The implementation of the improvement of the situation is necessary. Who does what? Nobody knows. Say: We must improve the situation.
+D: A quick check: if a sentence has three nouns on -tion, -ment, -ance and its only verb is is, bring back an active verb.
+E: The discussion of the reduction of costs took place. = They discussed how to reduce costs. | People and verbs return.
+E: There was an improvement in his health. = His health improved. | Shorter.
+E: This decline worries economists. | One nominalisation, one strong verb: good.
+B: The realisation of the organisation of the event was successful. | The event was organised well. | A chain of nouns.
+B: We made a decision to make an investigation. | We decided to investigate. | Verbs are lighter.
+t: Which is the clearest? | We reduced costs. | A reduction of costs was the achievement. | The realisation of a reduction was done.
+t: Three -tion nouns and only «is» as a verb. You | bring back an active verb | add one more noun | delete the verb
+t: «Conduct an analysis of the data» can be | analyse the data | analysis the data | do analysing of data
+t: Nominalisation is good when it | links two ideas | hides what you mean | makes the text longer
+t: «There was a growth of sales» is better as | Sales grew. | Growth of sales existed. | The sales had a growing.
+@en40.1
+D: The Academic Word List has 570 word families that appear in every subject: analyse, approach, concept, context, derive, establish, evidence, factor, significant, vary. About every tenth word of an academic text comes from this list.
+D: So the profit is higher than with rare terms: factor will meet you on every page, a special term only in one course.
+E: significant: a significant difference | In statistics, history and economics.
+E: evidence: There is little evidence. | Uncountable: no evidences.
+E: approach: a new approach to teaching | Approach to.
+B: many evidences | a lot of evidence | Uncountable.
+B: a new approach of the problem | a new approach to the problem | Approach to.
+t: The Academic Word List contains about | 570 families | 50 words | 50,000 words
+t: There is no ___ that it works. | evidence | evidences | an evidence | evident
+t: a different approach ___ the topic | to | of | on | for of
+t: Which word is academic and general? | factor | photosynthesis | guys
+t: What share of an academic text do these words cover? | about 10% | about 90% | almost 0%
+@en40.2
+D: Learn a family, not a word. analyse (verb), analysis (noun), analyst (person), analytical (adjective). assume, assumption. define, definition. vary, variation, variable, various, variety. One root gives four or five words.
+D: Plurals of Greek and Latin nouns: analysis: analyses, hypothesis: hypotheses, crisis: crises, criterion: criteria, phenomenon: phenomena.
+E: This assumption is wrong. We assumed too much. | Noun and verb.
+E: Prices vary. There is some variation. | Verb and noun.
+E: Three analyses gave the same result. | Plural.
+B: We need to analysis the data. | We need to analyse the data. | A verb.
+B: This criteria is important. | This criterion is important. | One criterion, two criteria.
+t: They ___ the results. | analysed | analysis | analytical | analyst
+t: Your ___ is wrong. (assume) | assumption | assume | assuming of | assumement
+t: Two ___ (hypothesis) | hypotheses | hypothesises | hypothesis | hypothesi
+t: Prices ___ from shop to shop. | vary | various | variety | variable
+t: a clear ___ of the term | definition | define | definite | defining it
+t: She has an ___ mind. | analytical | analysis | analyst | analyse
+@en40.3
+D: Stress moves inside a family: ANalyse, aNALysis, anaLYTical; eCOnomy, ecoNOMic, eCOnomist; PHOtograph, phoTOgrapher, photoGRAphic. If you stress the wrong syllable, people may not understand you even if every sound is correct.
+D: Helpful rule: before -tion, -ic, -ity, -ical the stress falls on the syllable just before the ending: defiNItion, ecoNOMic, aBIlity, anaLYTical.
+E: PROduct, proDUCtion | -tion pulls the stress.
+E: Active: ACtive, acTIvity | -ity pulls the stress.
+E: deVElop, deVElopment | -ment does not move it.
+B: ECOnomic | ecoNOMic | Before -ic.
+B: deVELOPment on the last part: developMENT | deVElopment | -ment is never stressed.
+t: Stress in «economic»: | ecoNOMic | Economic (first) | economIC
+t: Stress in «analysis»: | aNALysis | ANalysis | analySIS
+t: Before -tion the stress falls | on the syllable just before it | on -tion itself | on the first syllable always
+t: Which ending does NOT move the stress? | -ment | -ity | -ic
+t: Stress in «photographer»: | phoTOgrapher | PHOtographer | photoGRApher
+@en40.4
+D: Academic words travel in company: conduct research, play a role in, have an impact on, a wide range of, a key factor in, consistent with, in this context, to a certain extent, establish a link between. Learn the whole phrase with its preposition.
+D: When you meet a new academic word, look left and right: which verb stands before it, which preposition after it? This is worth more than a translation.
+E: Diet plays an important role in health. | Play a role in.
+E: The results are consistent with earlier studies. | Consistent with.
+E: They established a link between noise and stress. | A link between A and B.
+B: make a research | conduct research | Uncountable, and conduct.
+B: have an impact in prices | have an impact on prices | Impact on.
+t: Education ___ a key role in this process. | plays | makes | does | takes
+t: This has an impact ___ the environment. | on | in | to | for
+t: a wide ___ of topics | range | row | line | lot
+t: The figures are consistent ___ our theory. | with | to | on | for
+t: They ___ research into sleep. | conducted | made | played | took up on
+@en40.5
+D: A summary is a small honest copy. First sentence: author, title, main claim: In «The Tired City» (2021), Lena Moss argues that…. Then three or four main points in your own words, in the original order. Present tense: she argues, shows, concludes.
+D: What does not belong: your opinion, examples, quotations, small numbers. Length: a third or a quarter of the original.
+E: The author then turns to the costs of the plan. | You follow the order.
+E: She concludes that cities need quiet zones. | The last point.
+E: Original 900 words: summary 230-300. | A quarter to a third.
+B: I think that the author is right. | The author argues that… | No opinion in a summary.
+B: For example, on page 4 a man called Tom… | The author illustrates this with several cases. | No separate examples.
+t: The first sentence contains | author, title, main claim | your opinion | a quotation
+t: Which one is allowed in a summary? | the main points | your own example | a joke
+t: The usual tense of a summary: | the present | the past perfect | the future
+t: The text has 1,000 words. The summary: | about 300 | about 900 | 20
+t: The order of the points is | the same as in the text | from funny to serious | alphabetical
+@en40.6
+D: Say is empty. Choose a verb that shows what the author does. argues, claims: defends an opinion. points out, notes: gives a fact. suggests: careful. concludes: a result. questions, challenges: doubts. Claims can also hint that you are not sure he is right.
+D: Patterns: argue that, point out that, conclude that; question + noun: She questions the results; criticise somebody for.
+E: Lee points out that the sample was small. | A fact.
+E: Novak questions this view. | Doubt + noun.
+E: The author claims that everyone benefits. | You keep a distance.
+B: The author says about pollution. | The author discusses pollution. | Discuss + noun.
+B: She suggests to change the law. | She suggests changing the law. | Suggest + -ing or that.
+t: The author is careful: he | suggests | insists | proves
+t: Smith ___ out that the data are old. | points | argues | says | makes
+t: She ___ the idea that money brings happiness. (doubts it) | questions | concludes | notes that | points
+t: The last part of the article: the author | concludes | introduces | greets
+t: He argues ___ the plan is too expensive. | that | about that | on | for it
+@en41.1
+D: The method section has one reader in mind: a person who wants to repeat your work in another city. So give who, how many, what, in what order, for how long, how it was measured. Vague words (some, a few, for a while) are forbidden here.
+D: No results and no opinions: these have their own sections.
+E: Forty nurses kept a sleep diary for 14 days. | Who, how many, what, how long.
+E: The temperature was measured every hour. | How often.
+E: Each interview lasted about 30 minutes. | A detail that can be repeated.
+B: Some people were asked some questions. | Forty students answered twelve questions. | Numbers, not some.
+B: The nurses slept badly, which is terrible. (method) | The nurses recorded their hours of sleep. | Results and feelings belong elsewhere.
+t: The method must allow another person to | repeat the study | enjoy the story | contact you
+t: Which sentence belongs to the method? | Sixty adults were interviewed. | Most adults were unhappy. | This is a sad result.
+t: Which is precise enough? | for 14 days | for a while | quite long
+t: What does NOT belong here? | the results | the number of people | the order of steps
+t: «Several people» is weak because | the number is missing | it is passive | it is too long
+@en41.2
+D: The usual form is the past passive: Participants were recruited, divided into two groups, and asked to…. Data were collected over six weeks. The active we is also accepted: We interviewed 40 students. Keep one style all the way.
+D: After asked and told the infinitive stays: Participants were asked to rate the pain from 1 to 10.
+E: The water was heated to 60 degrees. | Was + third form.
+E: Students were asked to write a short text. | Were asked to.
+E: The names were removed before the analysis. | Order is clear.
+B: Participants was divided in two groups. | Participants were divided into two groups. | Plural; divided into.
+B: The samples were took at noon. | The samples were taken at noon. | Third form.
+t: The questionnaire ___ online. | was completed | completed | was completing | were complete
+t: Participants were asked ___ a form. | to fill in | filling in | fill in | filled in
+t: The group was divided ___ three teams. | into | on | in of | by to
+t: The samples ___ every day. | were checked | was checked | checked were | were check
+t: The active version accepted in many journals: | We tested 30 samples. | You test 30 samples. | They say 30 samples.
+@en41.3
+D: Order words: initially (спочатку), subsequently (згодом), prior to (перед), following (після), simultaneously (одночасно), finally. Prior to and following are prepositions: Prior to the test, Following the interview.
+D: Subsequently is an adverb, so it stands alone: The group was tested. Subsequently, it was divided. Do not say subsequently the test for «after the test».
+E: Prior to the experiment, all phones were collected. | Before + noun.
+E: Following the lecture, students took a test. | After + noun.
+E: Both groups worked simultaneously. | At the same time.
+B: Prior the test, they rested. | Prior to the test, they rested. | Prior to.
+B: Subsequently the lunch, they wrote. | Following the lunch, they wrote. | Subsequently stands alone.
+t: ___ to the interview, they signed a form. | Prior | Before | Following | Initially
+t: ___ the training, their results improved. | Following | Subsequently | Finally | Prior
+t: They were weighed and ___ measured. (after that) | subsequently | prior to | following | initially of
+t: «Simultaneously» means | at the same time | very slowly | one by one
+t: ___, 60 people took part, but 10 left later. | Initially | Finally | Following | Prior to
+@en41.4
+D: The words of design: a sample (вибірка), a random sample, a control group, a variable (змінна), a hypothesis, a procedure. Verbs: assess (оцінити), monitor (спостерігати), ensure (забезпечити), select, measure.
+D: Plurals: one criterion, two criteria; one phenomenon, two phenomena; one hypothesis, two hypotheses. Data is often plural in science: The data were collected.
+E: The control group received no training. | You compare with it.
+E: The sample was selected randomly. | Everyone had the same chance.
+E: To ensure accuracy, each test was repeated. | Ensure + noun.
+B: a phenomena | a phenomenon | Singular.
+B: The control group got the new drug. | The control group got no drug or the usual one. | It is the group for comparison.
+t: The group without treatment is the | control group | sample size | variable group
+t: One ___ was age. | criterion | criteria | criterions | criterium of
+t: Our ___ is that sleep improves memory. | hypothesis | hypotheses | phenomenon of | procedure
+t: They ___ the patients' heart rate all night. | monitored | ensured | selected | assumed
+t: A ___ sample gives everyone the same chance. | random | control | variable | single
+@en41.5
+D: Every choice needs a reason: why interviews, why this age, why two weeks. Patterns: X was chosen because…, In order to ensure…, To minimise bias, …. Bias: упередженість, систематична похибка.
+D: Put the purpose first and the action second: To avoid mistakes, two people checked every answer. The subject of the main part can be passive.
+E: Interviews were chosen because they give deeper answers. | A reason.
+E: To minimise bias, the names were removed. | Purpose, action.
+E: In order not to influence the answers, we asked neutral questions. | Negative: in order not to.
+B: We used interviews. (no reason) | We used interviews because the topic was personal. | A choice needs a reason.
+B: For ensure quality, we checked twice. | To ensure quality, we checked twice. | To + verb.
+t: ___ avoid mistakes, each result was checked twice. | To | For | In order | So
+t: The questions were neutral in order ___ influence the answers. | not to | to not to | don't | no to
+t: Interviews were chosen ___ the topic was sensitive. | because | because of | due to | in order
+t: «Bias» is | a systematic error or unfairness | a type of graph | a small group
+t: A reason in the method makes it | convincing | longer without use | emotional
+@en41.6
+D: Say honestly what protects people and what limits your work. Participation was voluntary. Participants could leave at any time. All data were anonymous. The sample was small, which limits the conclusions.
+D: A limit is not a shame. The reader will find it anyway, and if you name it first, they trust you more. Add what could be done next: Future studies should include older adults.
+E: Written consent was obtained. | Письмова згода.
+E: The study covered only one city, so the results may not apply elsewhere. | A limit + hedge.
+E: Future research could use a larger sample. | The next step.
+B: Our study has no weak points. | The main limitation is the small sample. | Every study has limits.
+B: The names of the patients are: … | All data were anonymous. | Protect people.
+t: Participation was ___: nobody had to take part. | voluntary | volunteer | willing to | free will
+t: The main ___ is the small sample. | limitation | advantage | hypothesis | consent
+t: Written ___ was obtained from all participants. | consent | consist | content | contest
+t: Honest limits make the reader | trust you more | stop reading | angry
+t: The results may not ___ to other countries. | apply | limit | consent | include
+@en42.1
+D: Going up. Neutral: rise, increase, go up, climb. Fast: soar, surge, rocket, shoot up. After a fall: recover, rebound. The highest point: reach a peak of 9%, peak at 9%.
+D: Rise and raise. Rise (rose, risen) happens by itself: Prices rose. Raise (raised, raised) needs an object: The bank raised rates.
+E: Oil prices soared in March. | Fast and high.
+E: Sales recovered after the summer. | Up after a fall.
+E: Inflation peaked at 12%. | The top.
+B: The shop rose its prices. | The shop raised its prices. | With an object: raise.
+B: Prices have raised. | Prices have risen. | No object: rise.
+t: The government ___ taxes last year. | raised | rose | has rise | risen
+t: The temperature ___ by two degrees. | rose | raised | has raise | rised
+t: Unemployment peaked ___ 14%. | at | by | on | to
+t: «Prices surged» means that they went up | fast | slowly | a little
+t: After a bad year, sales ___. | recovered | peaked down | dipped up | bottomed
+@en42.2
+D: Going down. Neutral: fall (fell, fallen), drop, decline, decrease. Fast: plunge, plummet, collapse. Small and short: dip. The lowest point: bottom out, hit a low of.
+D: With an object: cut, lower, reduce: They cut taxes. Without: Taxes fell. Do not say They fell taxes.
+E: Shares plummeted after the news. | Very fast.
+E: Sales dipped in August but soon recovered. | Small and short.
+E: The company cut its costs by 10%. | With an object.
+B: The bank fell its rates. | The bank lowered its rates. | An object: lower, cut, reduce.
+B: Prices have fell. | Prices have fallen. | Third form.
+t: The shop ___ its prices for a week. | reduced | fell | declined itself | dropped down of
+t: Profits ___ by 80% in one day. (very fast) | plunged | dipped | levelled off | climbed
+t: «Sales dipped» means a fall that is | small and short | long and deep | the biggest ever
+t: Prices have ___ since May. | fallen | fell | falled | fall
+t: «The market bottomed out» means it | reached its lowest point | disappeared | reached the top
+@en42.3
+D: No change: remain stable, stay the same, level off (after a movement), flatten out, stagnate (long and bad). Movement up and down: fluctuate between 5 and 8, be volatile.
+D: Level off tells a story: first it moved, then it stopped. Remain stable: it did not move at all.
+E: After a sharp rise, prices levelled off in June. | Movement, then a flat line.
+E: The rate remained stable at 4%. | A flat line.
+E: The price fluctuated between 5 and 8 dollars. | Up and down.
+B: The price remained stably. | The price remained stable. | Remain + adjective.
+B: It fluctuated from 5 and 8. | It fluctuated between 5 and 8. | Between … and.
+t: Prices rose until May and then ___ off. | levelled | fluctuated | remained | peaked
+t: The number remained ___. | stable | stably | stability | stabled
+t: Up, down, up, down: the price | fluctuated | stagnated | levelled off
+t: The rate fluctuated between 3% ___ 6%. | and | to | from | until
+t: «Volatile» prices | change quickly and often | never change | are always low
+@en42.4
+D: Two patterns with the same meaning. Verb + adverb: Prices rose sharply. Adjective + noun: a sharp rise in prices. Changing between them saves you from repeating.
+D: Strength: sharply, dramatically, steeply (strong); steadily, gradually (calm, step by step); slightly, marginally (a little). Check with numbers: from 5 to 5.2 is slightly, not dramatically.
+E: Exports fell slightly. There was a slight fall in exports. | Two versions.
+E: Rents have increased steadily for ten years. | Step by step.
+E: a dramatic drop in temperature | Adjective + noun.
+B: Prices rose sharp. | Prices rose sharply. | An adverb with the verb.
+B: a sharply rise | a sharp rise | An adjective with the noun.
+t: Sales grew ___. | steadily | steady | steadiness | steadied
+t: a ___ increase in rent | slight | slightly | slightness | slighted
+t: From 100 to 101: the number rose | slightly | dramatically | steeply
+t: From 10 to 60 in a week: it rose | sharply | marginally | slightly
+t: There was a gradual ___ in demand. | decline | declined | declining sharply | declinely
+@en42.5
+D: One preposition changes the number. Rose from 5 to 8. Rose by 3 (різниця). Rose to 8 (кінцева точка). Nouns: an increase of 3%, a rise in prices. Levels: stood at 8, peaked at 9.
+D: Percent and percentage points: from 5% to 8% is a rise of 3 percentage points, but the number itself became 60 percent bigger. Newspapers often mix them up, and an economist must not.
+E: The price rose by 3 euros to 8 euros. | Difference, then level.
+E: There was an increase of 200 students. | Increase of + number.
+E: Support fell from 40% to 30%: ten percentage points. | A quarter of the supporters left.
+B: Prices rose on 5%. | Prices rose by 5%. | By.
+B: an increase of prices of 5% | an increase in prices of 5% | In what, of how much.
+t: From 10 to 12: it rose ___ 2. | by | to | on | at
+t: It started at 10 and rose ___ 12. | to | by | on | of
+t: a fall ___ unemployment | in | by | to | at
+t: a fall ___ 4% | of | in | to by | on
+t: From 10% to 15% is a rise of 5 | percentage points | percents | percent of points
+t: In 2020 the rate stood ___ 7%. | at | on | by | in
+@en42.6
+D: The structure: 1) one sentence about what the graph shows, in your own words, 2) the general trend, 3) details with numbers, grouped by similarity, 4) a comparison. No reasons unless the task asks for them.
+D: Do not walk through every year. Choose the start, the end, the highest, the lowest, and the point where something turned. Overall is a good word for the general trend.
+E: The graph illustrates how rents changed between 2010 and 2020. | Paraphrase.
+E: Overall, rents rose in all three cities. | The trend.
+E: Rents in Kyiv doubled, whereas those in Lviv grew by a third. | A comparison.
+B: In 2010 it was 5, in 2011 it was 6, in 2012 it was 6… | It rose from 5 to 9 over the decade. | Choose, do not list.
+B: Prices rose because the government is bad. | Prices rose sharply after 2015. | No causes, no opinions.
+t: Which word opens the general trend? | Overall, | For example, | Dear Sir,
+t: Which points do you choose? | start, end, highest, lowest | every single year | only the first one
+t: Reasons for the changes are given | only if the task asks | always | in the title
+t: How do you group details? | by similarity | alphabetically | by colour
+t: Prices in A doubled, ___ prices in B fell. | whereas | because | despite | so that

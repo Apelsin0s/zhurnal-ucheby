@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 19;
+const BUILD = 20;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -617,13 +617,20 @@ function queue() {
     const [l, f] = id.split('.'), u = TL.includes(l) && unitFor(l, k), m = pt(l)[f]; if (!u || !m) return null; const t = tasks(u, k);
     return { id, l, f, u, m, n: `${LN[l]}: ${f === 'l' ? low(t[0]) : f === 'h' ? 'домашнє завдання' : 'картки'}`, txt: f === 'l' ? t[1] : f === 'h' ? t[2] : '', done: !!day(k)[l]?.[f] };
   }).filter(Boolean);
+  /* Обраний предмет іде першим: урок, картки, домашнє. Решта лишається у звичному порядку. */
+  const of = x => x.l || 'fit', first = S.settings?.first, by = 'lch';
+  if (first) all.sort((a, b) => (of(b) === first) - (of(a) === first) || (of(a) === first && a.l ? by.indexOf(a.f) - by.indexOf(b.f) : 0));
   const sk = V.skip.filter(x => x.startsWith(k)).map(x => x.slice(11)), left = all.filter(x => !x.done);
   return { all, left: [...left.filter(x => !sk.includes(x.id)), ...sk.map(i => left.find(x => x.id === i)).filter(Boolean)] };
 }
 function nowBox() {
   const { all, left } = queue(), n = left[0]; if (!start()) return '';
   if (!n) return '<div class="now"><h3>На сьогодні все зроблено</h3><p>Відпочивай. Картки нагадають про себе, коли настане час.</p></div>';
-  return `<div class="now"><div><p>Зараз, справа ${all.length - left.length + 1} з ${all.length}</p><h3>${esc(n.n)}</h3>${n.u && n.f !== 'c' ? `<p>${esc(n.u.g)}</p>` : ''}</div><button class="go" id="fgo" data-a="fopen"${dis()}>Почати, ${n.m} хв</button></div>`;
+  return `<div class="now"><div><p>Зараз, справа ${all.length - left.length + 1} з ${all.length}</p><h3>${esc(n.n)}</h3>${n.u && n.f !== 'c' ? `<p>${esc(n.u.g)}</p>` : ''}</div><button class="go" id="fgo" data-a="fopen"${dis()}>Почати, ${n.m} хв</button>${pickFirst(left, n)}</div>`;
+}
+function pickFirst(left, n) {
+  const a = [...TL, 'fit'].filter(l => left.some(x => (x.l || 'fit') === l)); if (a.length < 2) return '';
+  return `<div class="row first" role="group" aria-labelledby="pf-h"><span id="pf-h">З чого почати:</span>${a.map(l => `<button id="pf-${l}" data-a="first" data-v="${l}" aria-pressed="${(n.l || 'fit') === l}"${dis()}>${LN[l] || 'Тренування'}</button>`).join('')}</div>`;
 }
 const clock = () => { const f = V.focus; if (!f) return ''; const ms = f.end ? f.end - Date.now() : f.left, s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${pad(s % 60)}`; };
 let actx = null, rang = false;
@@ -890,6 +897,7 @@ const ACT = {
   umat: v => { V.mat = V.mat === v ? null : v; }, fday: v => { V.fit = v; }, fok: () => { setFit(today(), { ok: !fitLog(today()).ok }); },
   fvar: (v, b) => { patch('settings', { fit: { [v]: +b.dataset.n } }); const l = fitLog(today()).x?.[v]; if (l) setFit(today(), { x: { [v]: { v: +b.dataset.n } } }); },
   fopen: () => { try { actx ||= new AudioContext(); actx.resume(); } catch { } const n = queue().left[0]; if (n) { openFocus(n.id); V.focus.end = Date.now() + V.focus.left; keep(); $('focus').scrollTop = 0; } },
+  first: v => { V.skip = V.skip.filter(x => !(x.slice(11) === v || x.slice(11).startsWith(v + '.'))); patch('settings', { first: v }); },
   fclose: () => { V.focus = null; keep(); }, fpause: () => { const f = V.focus; if (f.end) { f.left = Math.max(0, f.end - Date.now()); f.end = null; } else { try { actx ||= new AudioContext(); actx.resume(); } catch { } f.end = Date.now() + f.left; } keep(); },
   fdone: () => { flushAll(); passStep(); const id = V.focus.id, k = today(); if (id === 'fit') setFit(k, { ok: true }); else { const [l, f] = id.split('.'); if (!day(k)[l]?.[f]) ACT.tick(null, { checked: true, dataset: { l, f } }); } nextFocus(); },
   fstep: v => { flushAll(); if (+v > (V.focus.s || 0)) passStep(); window.speechSynthesis?.cancel(); V.focus.s = +v; keep(); $('focus').scrollTop = 0; },
