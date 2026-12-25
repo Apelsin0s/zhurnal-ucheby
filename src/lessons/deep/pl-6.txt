@@ -1,0 +1,477 @@
+@pl37.1
+D: Три слова для «бо, тому що»: bo (розмова), ponieważ (нейтральне й письмове), gdyż (книжне). Лише ponieważ може відкривати речення: Ponieważ padało, zostaliśmy w domu.
+D: Якщо після причини йде іменник, а не речення: z powodu + родовий для неприємного (z powodu choroby), dzięki + давальний для доброго (dzięki pomocy). Плутати їх смішно: «завдяки аварії».
+E: Nie przyszedłem, bo byłem chory. | Розмовне, у середині.
+E: Lot odwołano z powodu mgły. | Іменник у родовому.
+E: Zdałam dzięki tobie. | Давальний, добра причина.
+B: Bo padało, zostaliśmy w domu. | Ponieważ padało, zostaliśmy w domu. | Bo не відкриває речення.
+B: z powodu deszcz | z powodu deszczu | Родовий.
+B: Spóźniłem się dzięki korkowi. | Spóźniłem się z powodu korka. | Погана причина.
+t: ___ byłam zmęczona, poszłam spać. | Ponieważ | Bo | Gdyż
+t: Mecz odwołano z powodu ___. (burza) | burzy | burzę | burzą
+t: Znalazłem pracę dzięki ___. (kolega) | koledze | kolegi | kolegą
+t: Найрозмовніше слово: | bo | gdyż | ponieważ
+t: Pociąg się spóźnił ___ awarii. | z powodu | dzięki | ponieważ
+@pl37.2
+D: Наслідок: więc (тож) стоїть на початку другої частини: Padało, więc zostaliśmy. Dlatego (тому) теж: Padało, dlatego zostaliśmy. Книжні: zatem, w związku z tym, wobec tego.
+D: Dlatego і dlatego, że дивляться в різні боки. Dlatego веде до наслідку, dlatego że до причини: Zostałem dlatego, że padało.
+E: Nie mam czasu, więc nie pójdę. | Наслідок.
+E: Dlaczego płaczesz? Dlatego, że film był smutny. | Питання і відповідь.
+E: W związku z tym prosimy o kontakt. | Офіційний лист.
+B: Byłem chory, dlatego że nie przyszedłem. | Byłem chory, dlatego nie przyszedłem. | Наслідок: без że.
+B: Padało więc zostaliśmy. | Padało, więc zostaliśmy. | Кома перед więc.
+t: Zgubiłem klucz, ___ nie mogę wejść. | więc | bo | chociaż
+t: Nie poszła do pracy ___, że była chora. | dlatego | więc | zatem
+t: Книжний відповідник więc: | zatem | bo | ale
+t: Dlaczego się uczysz? ___, że lubię. | Dlatego | Więc | Zatem
+t: Sklep był zamknięty, ___ nic nie kupiłam. | dlatego | dlatego że | ponieważ
+@pl37.3
+D: «Хоча»: chociaż, choć, mimo że + ціле речення: Chociaż padało, poszliśmy. «Попри» + іменник: mimo + родовий: Mimo deszczu poszliśmy. «Попри це»: mimo to: Padało. Mimo to poszliśmy.
+D: Не став ale після chociaż: одного слова досить. Українське «незважаючи на»: також pomimo + родовий.
+E: Mimo że jest bogaty, żyje skromnie. | Речення.
+E: Mimo zmęczenia pracowała do nocy. | Іменник у родовому.
+E: Bolała mnie głowa. Mimo to zdałem. | Окреме речення.
+B: Chociaż padało, ale poszliśmy. | Chociaż padało, poszliśmy. | Без ale.
+B: Mimo deszcz graliśmy dalej. | Mimo deszczu graliśmy dalej. | Родовий.
+t: ___ jest zimno, dzieci bawią się na dworze. | Chociaż | Mimo | Więc
+t: Mimo ___ poszła do pracy. (choroba) | choroby | chorobę | choroba
+t: Był zmęczony. ___ pomógł nam. | Mimo to | Mimo że | Chociaż
+t: Kupił auto, ___ nie ma prawa jazdy. | mimo że | mimo | więc
+t: Яке речення правильне? | Choć jest drogo, kupię to. | Choć jest drogo, ale kupię to. | Choć drogo jest więc kupię.
+@pl37.4
+D: Ale нейтральне, lecz книжне, natomiast «натомість», zaś «же, а» (ставлять після першого слова), jednak «однак» (часто після підмета або дієслова). A зіставляє без конфлікту: Ja piję kawę, a on herbatę.
+D: Для есе: Z jednej strony …, z drugiej (strony) …; podczas gdy: тоді як: Ona pracuje, podczas gdy on śpi.
+E: Ja lubię góry, a żona woli morze. | Зіставлення: a.
+E: Mieszkanie jest małe, ale przytulne. | Протиставлення: ale.
+E: On jednak nie przyszedł. | jednak не першим.
+B: Ja jestem z Kijowa, ale ona z Odessy. (просте зіставлення) | Ja jestem z Kijowa, a ona z Odessy. | a без конфлікту.
+B: Z jednej strony tanio, z inną strony daleko. | Z jednej strony tanio, z drugiej strony daleko. | z drugiej.
+t: Ja gotuję, ___ ty zmywasz. | a | lecz | jednak
+t: Auto jest stare, ___ dobrze jeździ. | ale | a więc | bo
+t: Z jednej strony to dobra praca, z ___ jest daleko. | drugiej | inny | innej stronie
+t: Книжне «але»: | lecz | bo | i
+t: Ona się uczy, ___ on ogląda telewizję. | podczas gdy | mimo | dlatego
+@pl37.5
+D: Парні сполучники йдуть лише разом: nie tylko …, ale także (не лише, а й); zarówno …, jak i (як, так і); albo … albo; ani … ani (+ nie); im …, tym (що … то).
+D: Im і tym вимагають вищого ступеня: Im więcej czytam, tym lepiej rozumiem. Ani … ani вживаємо з nie при дієслові: Nie pije ani kawy, ani herbaty.
+E: Zarówno rodzice, jak i dzieci byli zadowoleni. | Обидві групи.
+E: Nie tylko śpiewa, ale także tańczy. | Додаємо.
+E: Im szybciej, tym lepiej. | Вищий ступінь двічі.
+B: Mam ani psa, ani kota. | Nie mam ani psa, ani kota. | Потрібне nie.
+B: Im dużo pracuję, tym jestem zmęczony. | Im więcej pracuję, tym bardziej jestem zmęczony. | Ступені.
+B: Zarówno Anna i Marek | Zarówno Anna, jak i Marek | Пара jak i.
+t: Zarówno zimą, ___ latem jest tu pięknie. | jak i | ale także | tak i
+t: Nie lubię ___ ryb, ani mięsa. | ani | albo | i
+t: ___ więcej ćwiczysz, tym lepiej mówisz. | Im | Czym | Tym
+t: Nie tylko mówi, ___ pisze po polsku. | ale także | jak i | ani
+t: ___ zostaniesz, albo idziemy razem. | Albo | Ani | Zarówno
+@pl37.6
+D: Кома перед że, żeby, bo, ponieważ, chociaż, więc, ale, a (зіставлення), który, gdy, jeśli завжди. Перед поодинокими i, oraz, lub, albo, ani коми немає. Якщо вони повторюються, кома перед другим: i kot, i pies.
+D: Складені сполучники не розривай: Poszedł, mimo że padało. Zostałem, dlatego że padało (кома перед dlatego). Але з наголосом на dlatego можна: Zostałem dlatego, że padało.
+E: Myślę, że zdążymy. | Перед że.
+E: Kupiłem chleb i mleko. | Перед i коми немає.
+E: Poszła, mimo że była chora. | Кома перед усім виразом.
+B: Kupiłem chleb, i mleko. | Kupiłem chleb i mleko. | Одне i.
+B: Poszła mimo, że padało. | Poszła, mimo że padało. | mimo że разом.
+t: Де правильно? | Wiem, że tu jesteś. | Wiem że, tu jesteś. | Wiem że tu jesteś.
+t: Де правильно? | Mam brata i siostrę. | Mam brata, i siostrę. | Mam, brata i siostrę.
+t: Де правильно? | Wyszedł, chociaż padało. | Wyszedł chociaż, padało. | Wyszedł chociaż padało.
+t: Де правильно? | Nie mam ani czasu, ani pieniędzy. | Nie mam, ani czasu ani pieniędzy. | Nie mam ani czasu ani, pieniędzy.
+t: Перед словом oraz кома | не ставиться | ставиться завжди | ставиться двічі
+@pl38.1
+D: Офіційний лист має сталу рамку. Угорі праворуч місце й дата: Lublin, 3 marca 2027 r. Далі звертання: Szanowni Państwo, коли імені не знаєш; Szanowna Pani, Szanowny Panie, коли знаєш, кому пишеш. Після нього кома, і текст з малої літери.
+D: Кінець: Z poważaniem (без коми!), новий рядок, ім'я. М'якше: Z wyrazami szacunku. До знайомих: Pozdrawiam. Звертання в кличному: Szanowny Panie Dyrektorze, Szanowna Pani Profesor.
+E: Szanowni Państwo, zwracam się z prośbą… | Кома, далі мала літера.
+E: Szanowna Pani Dyrektor, | Жінка: посада не змінюється.
+E: Z poważaniem / Olena Bondar | Без коми, підпис у новому рядку.
+B: Cześć, Pani Dyrektor! | Szanowna Pani Dyrektor, | Офіційний стиль.
+B: Szanowny Pan Kowalski, | Szanowny Panie, | Кличний, звичайно без прізвища.
+B: Z poważaniem, Jan Nowak | Z poważaniem Jan Nowak | Без коми.
+t: Не знаєш, хто читатиме: | Szanowni Państwo, | Drogi Panie, | Cześć wszystkim!
+t: До жінки: | Szanowna Pani, | Szanowny Pani, | Szanowna Pana,
+t: Кінець офіційного листа: | Z poważaniem | Buziaki | Na razie
+t: Після звертання з комою текст починаємо | з малої літери | з великої літери | з дати
+t: До чоловіка-директора: | Szanowny Panie Dyrektorze, | Szanowny Pan Dyrektor, | Szanowny Dyrektorem,
+@pl38.2
+D: Перше речення каже, навіщо ти пишеш. Piszę w sprawie + родовий: w sprawie reklamacji. Zwracam się z prośbą o + знахідний: o informację. W odpowiedzi na + знахідний: na ogłoszenie.
+D: Uprzejmie proszę o + знахідний (іменник) або інфінітив: Uprzejmie proszę o przesłanie dokumentów. Іменник на -nie, -cie робить прохання офіційним: o przesłanie, o rozpatrzenie, o potwierdzenie.
+E: Piszę w sprawie wynajmu mieszkania. | w sprawie + родовий.
+E: W odpowiedzi na ogłoszenie z 5 maja… | na + знахідний.
+E: Chciałabym ubiegać się o stanowisko asystentki. | Посада.
+B: Piszę o sprawie pracę. | Piszę w sprawie pracy. | Стала формула.
+B: Zwracam się z prośbą na informacje. | Zwracam się z prośbą o informacje. | prośba o.
+t: Piszę w sprawie ___. (reklamacja) | reklamacji | reklamację | reklamacją
+t: Zwracam się z prośbą ___ pomoc. | o | na | za
+t: W odpowiedzi ___ Państwa list… | na | do | o
+t: Uprzejmie proszę o ___ dokumentów. | przesłanie | przesłać | przesłany
+t: Chcę ubiegać się o ___ kelnera. | stanowisko | stanowiska | stanowiskiem
+@pl38.3
+D: Про досвід: Posiadam doświadczenie w + місцевий (w sprzedaży). Od trzech lat pracuję jako + називний: jako kucharz. Ukończyłem studia z + родовий: z ekonomii. Do moich obowiązków należało + підмет: należała obsługa klientów.
+D: Мови: Znam język polski na poziomie B1. Mówię biegle po ukraińsku. Програми: Znam program Excel. Obsługuję komputer.
+E: Pracuję jako kelnerka od dwóch lat. | jako + називний.
+E: Do moich obowiązków należało planowanie dostaw. | До обов'язків входило.
+E: Posiadam prawo jazdy kategorii B. | Водійські права.
+B: Pracuję jako kelnerem. | Pracuję jako kelner. | Після jako називний.
+B: Mam doświadczenie z sprzedaż. | Mam doświadczenie w sprzedaży. | w + місцевий.
+t: Pracowała jako ___. (tłumaczka) | tłumaczka | tłumaczką | tłumaczkę
+t: Mam doświadczenie w ___ z klientami. (praca) | pracy | pracę | pracą
+t: Znam angielski ___ poziomie B2. | na | w | o
+t: Ukończyłam studia ___ ekonomii. | z | o | na
+t: Do moich ___ należała obsługa kasy. | obowiązków | obowiązki | obowiązkami
+@pl38.4
+D: Мотиваційний лист відповідає: чому саме ти і чому саме ця фірма. Формули: Moim atutem jest…, Jestem przekonana, że…, Chciałbym rozwijać się w…, Państwa firma interesuje mnie, ponieważ….
+D: Риса без доказу порожня. Замість Jestem odpowiedzialny: Przez dwa lata odpowiadałem za kasę. Замість Lubię ludzi: Codziennie obsługiwałam około stu klientów.
+E: Moim atutem jest znajomość trzech języków. | Moim atutem: орудний.
+E: Przez rok odpowiadałam za zamówienia. | Доказ.
+E: Chciałbym rozwijać się w logistyce. | w + місцевий.
+B: Jestem bardzo dobry i odpowiedzialny. | Przez dwa lata odpowiadałem za kasę. | Доказ, а не похвала.
+B: Mój atut jest znajomość języków. | Moim atutem jest znajomość języków. | Орудний.
+t: ___ atutem jest dokładność. | Moim | Mój | Mnie
+t: Jestem przekonany, ___ poradzę sobie. | że | żeby | czy
+t: Найкращий доказ організованості: | Koordynowałem pracę pięciu osób. | Jestem zorganizowany. | Wszyscy mnie lubią.
+t: Odpowiadałam ___ zamówienia. | za | o | na
+t: Chcę rozwijać się w ___. (marketing) | marketingu | marketing | marketingiem
+@pl38.5
+D: У листі з пошани з великої пишемо Pan, Pani, Państwo, а також присвійні: Pana firma, Pani oferta, Państwa sklep. Дієслово в третій особі: Czy mogliby Państwo przesłać…?
+D: Готові фрази для кінця: W załączeniu przesyłam CV. Będę wdzięczna za odpowiedź. Chętnie odpowiem na pytania podczas rozmowy. Jestem do dyspozycji pod numerem….
+E: Dziękuję za Państwa odpowiedź. | Ваша відповідь.
+E: W załączeniu przesyłam CV i list motywacyjny. | У додатку.
+E: Czy mógłby Pan potwierdzić termin? | Третя особа.
+B: Dziękuję za wasz list. | Dziękuję za Państwa list. | Офіційне «ваш».
+B: Czy możecie Państwo przesłać… (у листі) | Czy mogliby Państwo przesłać… | Третя особа множини.
+t: Interesuje mnie ___ oferta. (ваша, до фірми) | Państwa | Wasza | Państwo
+t: W ___ przesyłam CV. | załączeniu | załącznikiem | załącz
+t: Będę wdzięczny ___ szybką odpowiedź. | za | o | na
+t: Czy ___ Pani zadzwonić? | mogłaby | mogłabyś | możesz
+t: Jestem do ___ pod numerem telefonu. | dyspozycji | dyspozycja | dyspozycję
+@pl38.6
+D: На співбесіді питання повторюються: Proszę opowiedzieć o sobie. Dlaczego chce pan u nas pracować? Jakie są pani mocne i słabe strony? Jakie ma pan oczekiwania finansowe? Kiedy może pani zacząć?
+D: Відповідь: факт, приклад, зв'язок із посадою, 30-60 секунд. Слабку сторону назви справжню й додай, що ти з нею робиш: Czasem pracuję zbyt wolno, dlatego planuję dzień co do godziny.
+E: Szukam pracy, w której mogę używać języków. | Чому ця робота.
+E: Mogę zacząć od pierwszego marca. | Чітка дата.
+E: Czy mogę zapytać o godziny pracy? | Твоє запитання.
+B: Nie mam słabych stron. | Czasem mówię za szybko, ale nad tym pracuję. | Чесно й з рішенням.
+B: Chcę dużo pieniędzy. | Oczekuję około sześciu tysięcy brutto. | Конкретно й спокійно.
+t: Proszę opowiedzieć ___ sobie. | o | na | od
+t: Moja ___ strona to cierpliwość. | mocna | mocno | silnie
+t: Dlaczego chce pan ___ nas pracować? | u | od | na
+t: Mogę zacząć ___ poniedziałku. | od | z | na
+t: Краща відповідь про слабкість: | Bywam nieśmiały, więc chodzę na kurs mówienia. | Nie mam wad. | Nie powiem.
+@pl39.1
+D: Державний іспит B1 має п'ять частин: rozumienie ze słuchu, rozumienie tekstów pisanych, poprawność gramatyczna, pisanie, mówienie. Щоб скласти, потрібно набрати не менше ніж половину балів у кожній. Одна провалена частина псує весь результат.
+D: Тому найслабшу частину тренуй найбільше. Перед записом перевір правила на офіційному сайті certyfikatpolski.pl: вони можуть змінюватися.
+E: Słuchanie 80%, gramatyka 45%. | Іспит не складено: граматика нижче половини.
+E: Mówienie: opis zdjęcia, monolog, rozmowa. | Три кроки усної частини.
+E: Pisanie: krótki i dłuższy tekst. | Два тексти.
+B: Mam średnio 60%, więc zdałem. | Mam ponad 50% w każdej części, więc zdałem. | Рахують кожну частину.
+B: Gramatyka jest ważniejsza niż mówienie. | Każda część musi być zaliczona. | Важать усі.
+t: Скільки частин в іспиті? | п'ять | дві | десять
+t: Мінімум у кожній частині: | 50% | 20% | 90%
+t: Czytanie 90%, pisanie 40%. Результат: | не складено | складено | складено з відзнакою
+t: «Rozumienie ze słuchu» це | аудіювання | читання | письмо
+t: Де перевірити чинні правила? | на офіційному сайті іспиту | у старому підручнику | у коментарях під відео
+@pl39.2
+D: Вісім тем трапляються в кожному іспиті: відмінки, вид, рух із префіксами, żeby, умовний спосіб, który, ступені порівняння, числівники, чоловічо-особова форма. Зроби по п'ять завдань на кожну, і побачиш, де слабко.
+D: Багато завдань просять перетворити речення: On nie ma czasu, więc nie przyjdzie: Gdyby miał czas, przyszedłby. Тренуй саме перетворення, а не лише вибір.
+E: Kupiłem dom. Dom jest stary. = Dom, który kupiłem, jest stary. | Który.
+E: «Zadzwoń!» = Poprosił, żebym zadzwonił. | Żeby.
+E: Anna jest wyższa niż Ewa. = Ewa jest niższa niż Anna. | Ступені.
+B: Gdyby miałby czas, przyszedłby. | Gdyby miał czas, przyszedłby. | By один раз.
+B: Dwa studenci zdali. | Dwaj studenci zdali. | Чоловіча форма.
+t: Nie mam pieniędzy, więc nie kupię. = Gdybym ___ pieniądze, kupiłbym. | miał | mam | miałbym
+t: «Poczekaj!» Poprosiła, żebym ___. | poczekał | poczekam | poczekać
+t: To jest kolega. Pracuję z nim. = kolega, ___ pracuję | z którym | którego | z którego
+t: ___ studentów zdało. (5) | Pięciu | Pięć | Piąty
+t: Ten film jest ___ niż tamten. (dobry) | lepszy | dobrzejszy | najlepszy
+@pl39.3
+D: Дієслово вирішує відмінок, тому вчи їх групами. Родовий: słuchać, szukać, używać, bać się, potrzebować. Давальний: pomagać, dziękować, ufać. Орудний: interesować się, zajmować się, być. Із прийменником: czekać na, prosić o, myśleć o.
+D: На іспиті в пропуску спершу знайди дієслово, потім прийменник, потім рід і число. Лише після цього пиши закінчення.
+E: Szukam nowego mieszkania. | szukać: родовий.
+E: Dziękuję rodzicom za pomoc. | Кому і за що.
+E: Interesuję się historią Polski. | Чим.
+B: Potrzebuję nowy paszport. | Potrzebuję nowego paszportu. | Родовий.
+B: Pomagam mojego brata. | Pomagam mojemu bratu. | Давальний.
+t: Boję się ___. (pająki) | pająków | pająki | pająkami
+t: Dziękuję ___ za radę. (lekarz) | lekarzowi | lekarza | lekarzem
+t: Marzę o ___. (urlop) | urlopie | urlop | urlopem
+t: Zajmuję się ___. (ogród) | ogrodem | ogród | ogrodu
+t: Używam tego ___ codziennie. (słownik) | słownika | słownik | słownikiem
+t: Czekam na ___. (siostra) | siostrę | siostry | siostrze
+@pl39.4
+D: Сорок хвилин: 5 план, 25 текст, 10 перевірка. У плані три пункти із завдання, по два слова на кожен. Не пиши чернетку повністю: на переписування не вистачить часу.
+D: Перевіряй по черзі, а не все разом: 1) чи відповів на всі пункти, 2) відмінки після дієслів, 3) вид і рід у минулому, 4) -ą, -ę, коми перед że і który.
+E: Plan: 1 gdzie, 2 co robiłem, 3 dlaczego polecam. | Шість слів плану.
+E: Ola poszła, nie poszedł. | Перевірка роду.
+E: Myślę, że… | Перевірка коми.
+B: Piszę brudnopis całego tekstu. | Piszę plan w punktach. | Немає часу переписувати.
+B: Kończę w ostatniej minucie. | Zostawiam 10 minut na sprawdzenie. | Перевірка дає бали.
+t: Скільки хвилин на перевірку? | 10 | 1 | 25
+t: Що перевіряєш першим? | чи є всі пункти завдання | коми | почерк
+t: У плані | кілька слів | повний текст | лише назва
+t: У якому реченні є помилка? | Wczoraj Anna poszedł do kina. | Wczoraj Anna poszła do kina. | Wczoraj Marek poszedł do kina.
+t: Де бракує коми? | Wiem że masz rację. | Lubię kawę i herbatę. | Idę do domu.
+@pl39.5
+D: Опис картинки: від загального до деталей. Na zdjęciu widzę… (хто, де), Na pierwszym planie… (попереду), W tle… (на тлі), Po lewej stronie…, Po prawej stronie…. Далі, що люди роблять, у теперішньому часі.
+D: Потім припущення: Wydaje mi się, że…, Prawdopodobnie…, Może…, Myślę, że są zmęczeni, bo…. Наприкінці зв'язок із собою: Też lubię….
+E: Na zdjęciu widzę rodzinę w parku. | widzę + знахідний.
+E: W tle widać jezioro. | widać + знахідний.
+E: Wydaje mi się, że to niedziela. | Припущення.
+B: Na zdjęcie widzę kobieta. | Na zdjęciu widzę kobietę. | Місцевий; знахідний.
+B: Człowiek siedzi i czytał. | Mężczyzna siedzi i czyta. | Один час: теперішній.
+t: Na ___ widzę plażę. | zdjęciu | zdjęcie | zdjęcia
+t: W ___ widać góry. | tle | tło | tłem
+t: Po lewej ___ stoi samochód. | stronie | strona | stronę
+t: ___ mi się, że oni są przyjaciółmi. | Wydaje | Wygląda | Myślę
+t: Na pierwszym ___ siedzi pies. | planie | plan | planem
+@pl39.6
+D: Українізми граматично виглядають правильно, тож їх важко побачити самому. Biorę udział (не приймаю участь), uczę się polskiego (родовий), dzwonię do mamy (не «мамі»), boli mnie głowa (знахідний), czekam na ciebie.
+D: Ще: robić zdjęcia, zdać egzamin (скласти), zdawać egzamin (складати), mieć rację, w porządku, na uniwersytecie, w Internecie, za dwa dni (через два дні), dwa dni temu.
+E: Zadzwonię do ciebie za godzinę. | до кого, через годину.
+E: Boli mnie ząb. | Знахідний: mnie.
+E: Biorę udział w konkursie. | Беру участь.
+B: Przyjmuję udział w kursie. | Biorę udział w kursie. | brać udział.
+B: Zadzwonię tobie przez godzinę. | Zadzwonię do ciebie za godzinę. | do + родовий; za.
+B: U mnie boli głowa. | Boli mnie głowa. | Без u.
+t: Dzwonię ___ babci. | do | na | (нічого)
+t: Boli ___ noga. (ja) | mnie | mi | u mnie
+t: Wrócę ___ dwa dni. | za | przez | po
+t: Biorę ___ w maratonie. | udział | część | uczestnika
+t: Uczę się ___. | polskiego | polski | polskim
+t: Czekam ___ ciebie od godziny. | na | (нічого) | do
+@pl40.1
+D: Візьми «вони» і додай -c: czytają: czytając, idą: idąc, mówią: mówiąc, piszą: pisząc. Це українське «читаючи, йдучи». Форма незмінна, ні роду, ні числа. Лише від недоконаних дієслів: дії тривають одночасно.
+D: Być: będąc (будучи), jeść: jedząc, wiedzieć: wiedząc. Не плутай: czytający (який читає, змінюється) і czytając (читаючи, не змінюється).
+E: Słuchając radia, zmywam naczynia. | Дві дії разом.
+E: Idąc do pracy, spotkałem sąsiada. | Коли йшов.
+E: Nie wiedząc, co robić, zadzwoniła do mamy. | Причина.
+B: Napisając list, płakała. | Pisząc list, płakała. | Лише недоконані.
+B: Czytający książkę, zasnęła. | Czytając książkę, zasnęła. | -ąc: як, коли.
+t: mówić: | mówiąc | mówąc | mówijąc
+t: iść: | idąc | iścząc | idziąc
+t: ___ kawę, czytam wiadomości. | Pijąc | Wypijąc | Pijący
+t: być: | będąc | bywszy | byjąc
+t: Форма на -ąc | не змінюється | змінюється за родами | лише у множині
+t: ___ telewizję, robi na drutach. | Oglądając | Obejrzając | Oglądana
+@pl40.2
+D: Від доконаних дієслів: -wszy після голосної (zrobił: zrobiwszy, przeczytał: przeczytawszy), -łszy після приголосної (wyszedł: wyszedłszy, usiadł: usiadłszy). Означає: спершу це, потім інше. Українське «зробивши, вийшовши».
+D: Це мова книжок. Упізнавай, але сам кажи інакше: Kiedy przeczytał list, wyszedł. Po przeczytaniu listu wyszedł.
+E: Przeczytawszy list, usiadła. | Прочитавши.
+E: Wyszedłszy z domu, poczuł mróz. | Вийшовши.
+E: Po powrocie do domu zadzwoniłem. | Розмовна заміна.
+B: Robiwszy obiad, usiadł. | Zrobiwszy obiad, usiadł. | Лише доконані.
+B: (у чаті) Zjadłszy obiad, piszę do ciebie. | Zjadłem obiad i piszę do ciebie. | У розмові просто.
+t: napisać: | napisawszy | napisałszy | napisąc
+t: usiąść (usiadł): | usiadłszy | usiadwszy | usiadąc
+t: Значення форми на -wszy: | спершу ця дія, потім інша | дві дії одночасно | майбутнє
+t: Zrobiwszy zakupy = | Po zrobieniu zakupów | Podczas zakupów | Przed zakupami
+t: Де ця форма природна? | у романі | у СМС другові | у магазині
+@pl40.3
+D: Золоте правило: хто робить першу дію, той робить і другу. Wracając do domu, spotkałem Annę: вертався я, зустрів я. Wracając do domu, padał deszcz означало б, що додому вертався дощ.
+D: Перевір: підстав «я» або «вона» в обидві частини. Якщо не сходиться, бери kiedy або gdy: Kiedy wracałem do domu, padał deszcz.
+E: Gotując obiad, śpiewała. | Готувала вона, співала вона.
+E: Kiedy gotowała obiad, zadzwonił telefon. | Різні підмети: kiedy.
+E: Jadąc rowerem, uważaj na dzieci. | Їдеш ти, пильнуй ти.
+B: Czytając książkę, zadzwonił telefon. | Kiedy czytałem książkę, zadzwonił telefon. | Телефон не читає.
+B: Będąc dzieckiem, mama czytała mi bajki. | Kiedy byłem dzieckiem, mama czytała mi bajki. | Дитиною був я.
+t: Яке речення правильне? | Idąc ulicą, zobaczyłem wypadek. | Idąc ulicą, zdarzył się wypadek. | Idąc ulicą, zaczęło padać.
+t: Яке речення правильне? | Kiedy spałem, padał śnieg. | Śpiąc, padał śnieg. | Śpiąc, śnieg mnie obudził.
+t: Wracając z pracy, ___. | kupiłam chleb | sklep był zamknięty | zgasło światło
+t: Підмети різні. Беремо | kiedy | -ąc | -wszy
+t: Ucząc się do egzaminu, ___. | piję dużo kawy | kawa jest potrzebna | czas szybko minął
+@pl40.4
+D: Дієприслівниковий зворот завжди відділяємо комою, навіть якщо це одне слово: Wyszedł, płacząc. Усередині речення дві коми: Anna, nie patrząc na mnie, wyszła.
+D: Nie з -ąc, -wszy пишемо окремо: nie wiedząc, nie patrząc. А з дієприкметниками (-ący, -ny, -ty) разом: niewidzący, nieznany. Українською так само: «не знаючи», «незнаний».
+E: Odpowiedział, nie podnosząc głowy. | Окремо і з комою.
+E: Marek, śmiejąc się, otworzył drzwi. | Дві коми.
+E: Wyszła, nie mówiąc do widzenia. | Кома перед nie.
+B: Niewiedząc, co robić, milczał. | Nie wiedząc, co robić, milczał. | Окремо.
+B: Siedziała czytając gazetę. | Siedziała, czytając gazetę. | Кома.
+t: Правильний запис: | nie patrząc | niepatrząc | nie-patrząc
+t: Де правильно? | Wyszedł, nie płacąc. | Wyszedł nie płacąc. | Wyszedł nie, płacąc.
+t: Скільки ком: «Ola śpiewając gotowała obiad»? | дві | жодної | одна
+t: ___ dróg, zgubił się. (не знаючи) | Nie znając | Nieznając | Nieznany
+t: «Непалець»: | niepalący | nie palący | nie paląc
+@pl40.5
+D: Готові фрази з -ąc живуть і в розмові: szczerze mówiąc (щиро кажучи), prawdę mówiąc, krótko mówiąc, ogólnie rzecz biorąc (загалом), biorąc pod uwagę + знахідний (зважаючи на), nie licząc + родовий (не рахуючи), zaczynając od + родовий.
+D: Вони мають власний підмет «я, той, хто говорить», тож правило одного підмета їх не стосується: Szczerze mówiąc, film był nudny. Кома після фрази обов'язкова.
+E: Szczerze mówiąc, nie lubię zimy. | Щиро кажучи.
+E: Biorąc pod uwagę cenę, to dobry hotel. | Зважаючи на.
+E: Nie licząc niedziel, pracuję codziennie. | Крім неділь: родовий.
+B: Szczerze powiedziawszy film był nudny. | Szczerze mówiąc, film był nudny. | Звична форма і кома.
+B: Biorąc na uwagę pogodę | Biorąc pod uwagę pogodę | pod uwagę.
+t: ___ mówiąc, nie wiem. | Szczerze | Szczery | Szczerą
+t: Biorąc ___ uwagę koszty, rezygnujemy. | pod | na | w
+t: Ogólnie ___ biorąc, jest dobrze. | rzecz | rzeczą | rzeczy są
+t: Nie licząc ___, zapłaciłem 100 złotych. (napiwek) | napiwku | napiwek | napiwkiem
+t: «Коротко кажучи»: | krótko mówiąc | mało mówiąc | szybko mówiący
+@pl40.6
+D: Портрет складної людини тримається на суперечності, а не на списку. Z jednej strony jest hojny, z drugiej liczy każdą złotówkę. Дві риси, які не пасують одна до одної, показують живу людину.
+D: Прийом: риса, вчинок, те, що ховається. Pod maską spokoju kryje się lęk. На людях одне, наодинці інше: Przy ludziach żartuje, w domu milczy.
+E: Wymagając wiele od innych, sam ciągle się spóźnia. | Суперечність.
+E: Sprawia wrażenie chłodnego, a pamięta o każdych urodzinach. | Враження і вчинок.
+E: Pod maską pewności siebie kryje się nieśmiałość. | Маска.
+B: Jest miły, mądry, wesoły, dobry i wysoki. | Jest wesoły przy ludziach, a w domu milczy. | Не список.
+B: Jest skomplikowany. | Pomaga wszystkim, ale sam nigdy nie prosi o pomoc. | Покажи вчинком.
+t: Найкраще речення для портрета: | Krzyczy na wszystkich, a potem płacze. | Jest dobry i miły. | Ma włosy i oczy.
+t: Z jednej strony odważna, z ___ boi się ciemności. | drugiej | drugą | inną
+t: Pod ___ spokoju kryje się gniew. | maską | maskę | maski
+t: Sprawia ___ pewnego siebie. | wrażenie | wrażeniem | wrażenia
+t: Рису найкраще показати | вчинком | трьома синонімами | датою народження
+@pl41.1
+D: Усі форми разом. -ący: який робить (piszący student). -ny, -ty: якого зробили (napisany list). -ąc: роблячи (pisząc). -wszy, -łszy: зробивши (napisawszy). Перші дві змінюються за відмінками, другі дві ні.
+D: Зворот скорочує підрядне: poeta, który urodził się w Wilnie: poeta urodzony w Wilnie; ludzie, którzy mieszkają tu: ludzie mieszkający tu. Такий обмін корисний для есе.
+E: uczniowie czekający na wyniki = którzy czekają | Діють самі.
+E: książka wydana w 1990 roku = którą wydano | Зазнала дії.
+E: Czekając na wyniki, piła kawę. | Чекаючи.
+B: poeta urodzący w Wilnie | poeta urodzony w Wilnie | Народжений: -ony.
+B: ludzie mieszkając tu | ludzie mieszkający tu | Які: -ący.
+t: kobieta, która śpiewa = kobieta ___ | śpiewająca | śpiewając | śpiewana
+t: dom, który zbudowano w 1900 roku = dom ___ w 1900 roku | zbudowany | budujący | zbudowawszy
+t: Яка форма не змінюється? | pisząc | piszący | napisany
+t: ___ list, wyszła na pocztę. (спершу написала) | Napisawszy | Napisana | Piszący
+t: Szukam osoby ___ po czesku. | mówiącej | mówiąc | mówionej
+@pl41.2
+D: Додаткова інформація, без якої речення зрозуміле, стоїть між комами: Lem, urodzony we Lwowie, studiował medycynę. Інформація, що визначає, про кого мова, без ком: Autorzy urodzeni we Lwowie często o nim piszą.
+D: Тест: викресли зворот. Якщо зміст речення лишився той самий, коми потрібні. Якщо стало незрозуміло, які саме, коми зайві.
+E: Moja babcia, wychowana na wsi, piekła chleb. | Додаткове.
+E: Dzieci wychowane na wsi rzadziej chorują. | Які саме діти.
+E: Warszawa, zniszczona w czasie wojny, została odbudowana. | Місто й так одне.
+B: Kopernik urodzony w Toruniu, studiował w Krakowie. | Kopernik, urodzony w Toruniu, studiował w Krakowie. | Дві коми, не одна.
+B: Osoby, palące, proszę na balkon. | Osoby palące proszę na balkon. | Які саме: без ком.
+t: Зворот лише додає факт. Коми: | дві | одна | жодної
+t: Як перевірити? | викреслити зворот | порахувати слова | прочитати назад
+t: Де правильно? | Mój brat, zmęczony pracą, zasnął. | Mój brat zmęczony, pracą zasnął. | Mój brat zmęczony pracą, zasnął.
+t: Де коми зайві? | Bilety, kupione przez internet, są tańsze od tych z kasy. | Anna, zaskoczona pytaniem, milczała. | Kraków, dawna stolica Polski, zachwyca.
+t: Власна назва зі зворотом зазвичай має | коми | дужки | крапку
+@pl41.3
+D: У книжках зворот стоїть перед іменником: wydana w 1961 roku powieść (видана 1961 року повість), pochodzący z biednej rodziny chłopiec. Читай так: знайди іменник, а вже потім повертайся до того, що перед ним.
+D: Сам пиши простіше: powieść wydana w 1961 roku. У розмові: powieść, którą wydano w 1961 roku. Зміст той самий, стиль інший.
+E: mieszkający w Paryżu malarz = malarz mieszkający w Paryżu | Книжне і нейтральне.
+E: napisany po francusku list = list napisany po francusku | Те саме.
+E: znany z poczucia humoru aktor | Спершу шукай: aktor.
+B: (у розмові) Kupiony wczoraj przeze mnie chleb jest twardy. | Chleb, który wczoraj kupiłem, jest twardy. | У розмові który.
+B: powieść w 1961 roku wydana była napisana | powieść wydana w 1961 roku | Порядок слів.
+t: Знайди головне слово: «opublikowany w maju przez gazetę artykuł» | artykuł | maju | gazetę
+t: Нейтральний варіант: | dom zbudowany z drewna | zbudowany z drewna przez dziadka dom | z drewna zbudowany dom był
+t: Де доречний книжний порядок? | у біографічній статті | у розмові з другом | у СМС
+t: urodzona w Kijowie pisarka = | pisarka urodzona w Kijowie | Kijów urodzony pisarką | pisarka rodząca Kijów
+t: Розмовний варіант звороту «napisana przez nią książka»: | książka, którą napisała | pisząca książka | napisawszy książkę
+@pl41.4
+D: Дієслова біографії з керуванням: pochodzić z + родовий, wychowywać się w, kształcić się w, debiutować + орудний (debiutowała tomem wierszy), zasłynąć jako + називний, poświęcić się + давальний, przyczynić się do + родовий, zostać + орудний, umrzeć na + знахідний.
+D: Не повторюй był, miał, robił: біографія звучить краще з точними дієсловами: założyć (заснувати), odkryć, objąć stanowisko (обійняти посаду), wyemigrować.
+E: Pochodził z rodziny lekarzy. | z + родовий.
+E: Poświęciła się nauce. | Давальний.
+E: Przyczynił się do rozwoju medycyny. | do + родовий.
+B: Poświęcił się nauką. | Poświęcił się nauce. | Чому: давальний.
+B: Umarł od gruźlica. | Umarł na gruźlicę. | na + знахідний.
+B: Zasłynęła jako aktorką. | Zasłynęła jako aktorka. | Після jako називний.
+t: Pochodziła z ___ rodziny. | biednej | biedną | biedna
+t: Został ___ uniwersytetu. (rektor) | rektorem | rektor | rektora
+t: Przyczynił się ___ odkrycia. | do | na | o
+t: Zmarł ___ raka. | na | przez | o
+t: Zasłynął jako ___. (kompozytor) | kompozytor | kompozytorem | kompozytora
+t: «Заснувала школу»: | Założyła szkołę. | Położyła szkołę. | Zasnęła w szkole.
+@pl41.5
+D: Події біографії в минулому доконаному: urodził się, ukończył, wyjechał, napisał. Тло в недоконаному: mieszkał, pracował, interesował się. Можна оживити розповідь теперішнім історичним: W 1939 roku ucieka do Paryża.
+D: Головне: в одному абзаці один вибір. Якщо почав теперішнім, тримайся його до кінця абзацу. Роки: w 1939 roku; w latach trzydziestych; w wieku dwudziestu lat.
+E: Mieszkał w Paryżu, gdzie poznał swoją żonę. | Тло і подія.
+E: W 1911 roku Skłodowska dostaje drugą Nagrodę Nobla. | Історичний теперішній.
+E: W wieku pięciu lat grała już na pianinie. | У віці п'яти років.
+B: W 1920 roku wyjeżdża i napisał książkę. | W 1920 roku wyjeżdża i pisze książkę. | Один час.
+B: Przez całe życie napisał listy do matki. (регулярно) | Przez całe życie pisał listy do matki. | Повторення: недоконаний.
+t: W 1890 roku ___ studia. (подія) | rozpoczęła | rozpocznie | rozpocząć
+t: Przez dziesięć lat ___ w szpitalu. (тло) | pracował | pracować | popracuje
+t: W ___ dwudziestu lat wyjechała. | wieku | wiek | roku
+t: W 1945 roku wraca do Polski i ___ pracę w szkole. | zaczyna | zaczął | zacząć
+t: w ___ sześćdziesiątych | latach | lata | roku
+@pl41.6
+D: Список дат не є біографією. Шукай поворот (що змінило життя), рішення (що людина обрала) і ціну (чим заплатила). Один такий момент вартий десяти дат.
+D: Фрази: Przełomem było… (переломом стало), Najbardziej uderza mnie…, Paradoksalnie…, Dziś pamiętamy go głównie z… (+ родовий), Zapłacił za to wysoką cenę.
+E: Przełomem było spotkanie z nauczycielem. | Перелом: орудний.
+E: Paradoksalnie sławę przyniosła mu książka, której nie lubił. | Парадокс.
+E: Dziś pamiętamy ją głównie z jednego wiersza. | z + родовий.
+B: Urodził się, uczył się, pracował, umarł. | Przełomem był wyjazd do Paryża: tam zrezygnował z medycyny. | Поворот і рішення.
+B: To był bardzo ważny człowiek. | Najbardziej uderza mnie jego upór: pisał, choć tracił wzrok. | Факт замість похвали.
+t: ___ było spotkanie z przyszłą żoną. | Przełomem | Przełom | Przełomu
+t: Pamiętamy go głównie z ___. (wiersze) | wierszy | wiersze | wierszami
+t: Що робить біографію живою? | рішення та його ціна | точний список шкіл | вага й зріст
+t: Najbardziej ___ mnie jej odwaga. | uderza | uderzam | uderzyć
+t: «Як не дивно, парадоксально»: | paradoksalnie | normalnie | zwykle
+@pl42.1
+D: Візьми пасивний дієприкметник і заміни закінчення на -o: zrobiony: zrobiono, napisany: napisano, otwarty: otwarto, przyjęty: przyjęto. Українське «зроблено, написано, відкрито» працює так само, тож форма має бути легкою.
+D: Форма одна для всіх: ні роду, ні числа, ні особи: Otwarto sklep, otwarto szkoły, otwarto muzeum.
+E: Znaleziono portfel. | Знайдено гаманець.
+E: Zamknięto ulicę. | Закрито вулицю.
+E: Zaproszono wielu gości. | Запрошено.
+B: Otwarta nową szkołę. | Otwarto nową szkołę. | Завжди -o.
+B: Zbudowany drogę. | Zbudowano drogę. | Завжди -no.
+t: kupiony: | kupiono | kupione | kupił
+t: zamknięty: | zamknięto | zamknieno | zamykało
+t: Wczoraj ___ nowy most. | otwarto | otwarty | otworzony
+t: znaleziony: | znaleziono | znalezło | znaleźto
+t: ___ wszystkie bilety. | Sprzedano | Sprzedany | Sprzedani
+@pl42.2
+D: Зміст: якісь люди зробили, хто саме, неважливо або невідомо. Тому форма улюблена в новинах та історії: W 1791 roku uchwalono konstytucję. Це лише минулий час.
+D: Діячем має бути людина. Про дощ, вітер, вогонь кажемо інакше: Drzewo złamało się na wietrze або Wiatr złamał drzewo. Złamano drzewo означає, що це зробили люди.
+E: Skradziono mi rower. | Хтось украв.
+E: Podano obiad. | Подали обід.
+E: Zabroniono wstępu. | Заборонено вхід.
+B: Jutro otwarto sklep. | Jutro zostanie otwarty sklep. | Лише минуле.
+B: Zniszczono dom przez burzę. | Burza zniszczyła dom. | Буря не людина.
+t: Форма на -no, -to означає, що дію виконали | люди | природа | машини самі
+t: Час цієї форми: | минулий | майбутній | теперішній
+t: Блискавка вдарила в дерево: | Piorun uderzył w drzewo. | Uderzono w drzewo piorunem. | Drzewo uderzono burzą.
+t: ___ mi telefon w autobusie. | Ukradziono | Ukradziony | Ukradł się
+t: W 1918 roku ___ niepodległość. | odzyskano | odzyska | odzyskany
+@pl42.3
+D: Іменник стоїть у знахідному, бо це додаток: Zbudowano szkołę (що? школу). Чоловічі живі: Zaproszono mojego brata. Заперечення дає родовий: Nie zbudowano szkoły.
+D: Українська теж каже «збудовано школу», тож довірся слуху, а не англійській. Підмета в такому реченні немає взагалі.
+E: Napisano wiele książek na ten temat. | wiele + родовий.
+E: Nie podjęto decyzji. | Заперечення: родовий.
+E: Aresztowano dwóch mężczyzn. | Чоловіки: знахідний = родовий.
+B: Zbudowano nowa szkoła. | Zbudowano nową szkołę. | Знахідний.
+B: Nie znaleziono dokumenty. | Nie znaleziono dokumentów. | Родовий.
+t: Otwarto ___. (nowa biblioteka) | nową bibliotekę | nowa biblioteka | nowej bibliotece
+t: Nie znaleziono ___. (sprawca) | sprawcy | sprawca | sprawcą
+t: Zatrzymano ___. (kierowca) | kierowcę | kierowca | kierowcą
+t: Zamknięto ___. (szkoły) | szkoły | szkół | szkołami
+t: Nie podano ___. (przyczyna) | przyczyny | przyczynę | przyczyna
+@pl42.4
+D: Ця форма не терпить ні przez, ні być. Якщо треба назвати автора, бери пасив: Rad został odkryty przez Marię Skłodowską-Curie. Якщо автор неважливий: Rad odkryto w 1898 roku.
+D: Українське «було відкрито» спокушає додати було. У польській було зайве: лише otwarto. А sklep był otwarty: це вже стан: магазин був відчинений.
+E: Szczepionkę wynaleziono w XVIII wieku. | Автора немає.
+E: Szczepionka została wynaleziona przez Jennera. | Автор: пасив.
+E: Sklep był otwarty do dwudziestej. | Стан, не подія.
+B: Było otwarto muzeum. | Otwarto muzeum. | Без було.
+B: Rad odkryto przez Curie. | Rad został odkryty przez Curie. | Автор потребує пасиву.
+t: Яке речення правильне? | Wybudowano szpital. | Było wybudowano szpital. | Wybudowano szpital przez miasto.
+t: Obraz ___ przez Matejkę. | został namalowany | namalowano | było namalowano
+t: Автор неважливий: | Obraz namalowano w 1878 roku. | Obraz namalowano przez kogoś. | Obraz był namalowano.
+t: Wczoraj ___ nowe metro. | otwarto | było otwarto | otwarto przez
+t: Bank ___ otwarty do piątej. (стан) | był | było | byli
+@pl42.5
+D: Чотири способи не назвати діяча. Otworzyli sklep: розмовне «відкрили». Otwarto sklep: новини, минуле. Sklep został otwarty (przez…): офіційне, можна назвати автора. Buduje się: процес тепер або загальна звичка.
+D: Від недоконаних дієслів форма на -no, -to теж можлива, тоді це процес у минулому: Śpiewano do rana. Mówiono o tym często. Dawniej pisano listy.
+E: Dawniej wierzono w duchy. | Процес, звичка.
+E: Teraz buduje się tu park. | Зараз: się.
+E: Droga została otwarta przez prezydenta. | Автор важливий.
+B: Teraz budowano tu szkołę. | Teraz buduje się tu szkołę. | Теперішнє: się.
+B: Dawniej napisano listy co tydzień. | Dawniej pisano listy co tydzień. | Звичка: недоконаний.
+t: Dawniej często ___ piesze wycieczki. | organizowano | organizowany | organizuje się
+t: Teraz ___ nową linię tramwajową. | buduje się | zbudowano | budowano
+t: Назвати автора можна в реченні | Most został zbudowany przez inżyniera Bema. | Most zbudowano. | Buduje się most.
+t: Розмовний варіант: | Zamknęli drogę. | Drogę zamknięto. | Droga została zamknięta.
+t: Na weselu ___ do rana. (tańczyć) | tańczono | tańczony | tańczyć
+@pl42.6
+D: Історія відкриття має схему: що думали раніше (Długo sądzono, że…), випадок або питання (Zauważono przypadkiem, że…), дослід (Przeprowadzono doświadczenie), доказ (Udowodniono, że…), наслідок (Dzięki temu wynaleziono…).
+D: Після sądzono, zauważono, udowodniono йде że з комою. Наприкінці скажи, що це змінило для людей сьогодні, інакше текст буде сухий.
+E: Długo sądzono, że Ziemia jest płaska. | Стара думка.
+E: Dopiero w XIX wieku udowodniono, że bakterie wywołują choroby. | dopiero: аж.
+E: Dzięki temu uratowano miliony ludzi. | Наслідок.
+B: Sądzono, żeby Ziemia była płaska. | Sądzono, że Ziemia jest płaska. | Думка: że.
+B: Zrobiono eksperyment, który udowodniono. | Przeprowadzono eksperyment i udowodniono, że teoria jest prawdziwa. | Дві окремі дії.
+t: Długo ___, że to niemożliwe. | sądzono | sądzony | sądzić
+t: ___ w XX wieku odkryto antybiotyki. (аж) | Dopiero | Nigdy | Jeszcze nie
+t: Przeprowadzono ___. | doświadczenie | doświadczeniem | doświadczeniu
+t: Odkryto to ___, podczas innego badania. | przypadkiem | przypadek | przypadkowi
+t: Dzięki ___ powstały nowe leki. (to) | temu | tego | tym

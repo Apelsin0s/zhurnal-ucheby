@@ -1,0 +1,471 @@
+@pl31.1
+D: Переказ у польській простий: час лишається той, що був у прямій мові. «Mam czas»: Powiedziała, że ma czas. «Zadzwonię»: Obiecał, że zadzwoni. Англійського зсуву часів тут немає.
+D: Міняй лише особу і, якщо треба, слова часу: jutro: następnego dnia, wczoraj: poprzedniego dnia, tutaj: tam. Кома перед że обов'язкова, а саме że пропускати не можна.
+E: «Jestem chory.» Powiedział, że jest chory. | Теперішній лишився.
+E: «Kupiliśmy dom.» Napisali, że kupili dom. | Минулий лишився, особа змінилась.
+E: Wiem, że masz rację. | Після wiedzieć теж że.
+B: Powiedział, że był chory. (він хворий зараз) | Powiedział, że jest chory. | Час не зсуваємо.
+B: Mówi że nie wie. | Mówi, że nie wie. | Кома.
+t: «Pracuję w banku.» Anna powiedziała, że ___ w banku. | pracuje | pracowała | pracuję
+t: «Przyjdę jutro.» Obiecał, że ___. | przyjdzie następnego dnia | przyszedł jutro | przyjdę następnego dnia
+t: «Mamy problem.» Powiedzieli, że ___ problem. | mają | mieli | mamy
+t: Де правильна кома? | Myślę, że tak. | Myślę że, tak. | Myślę że tak.
+t: «Nie wiem.» Odpowiedziała, że nie ___. | wie | wiedziała | wiem
+@pl31.2
+D: Прохання, наказ, бажання передаємо через żeby, а не że: «Zadzwoń!»: Poprosił, żebym zadzwonił. Закінчення особи сидить на żeby, дієслово має форму минулого: żebym, żebyś, żeby, żebyśmy, żebyście.
+D: Різниця сенсу: Powiedział, że przyjdziesz (повідомив факт) і Powiedział, żebyś przyszedł (сказав, щоб ти прийшов). Одне слово, а зміст інший.
+E: «Poczekajcie!» Prosiła, żebyśmy poczekali. | Прохання до нас.
+E: «Nie pal!» Lekarz powiedział, żebym nie palił. | Заборона: żebym nie.
+E: Mama chce, żebyś zadzwoniła. | До дівчини: zadzwoniła.
+B: Poprosił, że zadzwonię. | Poprosił, żebym zadzwonił. | Прохання: żeby.
+B: Chcę, żeby ty przyszłaś. | Chcę, żebyś przyszła. | Закінчення при żeby.
+t: «Pomóż mi!» Poprosiła, ___ jej pomógł. (я) | żebym | żebyś | że
+t: «Nie krzyczcie!» Powiedział, ___ nie krzyczeli. (ми) | żebyśmy | żebyście | że
+t: Chcę, żebyś ___, Marku. | poszedł | pójdziesz | poszłaś
+t: Яке речення передає прохання? | Powiedziała, żebym wrócił. | Powiedziała, że wrócę. | Powiedziała, że wróciłem.
+t: Prosił, żeby one ___. | zaczekały | zaczekali | zaczekają
+@pl31.3
+D: Спитай: хто хоче і хто робить? Та сама особа: інфінітив: Chcę wyjechać. Різні: żeby + особова форма: Chcę, żebyś wyjechał. З метою так само: Uczę się, żeby zdać (сам), Tłumaczę, żebyś zrozumiał (ти).
+D: Коли мета і підмет один, żeby лишається, а дієслово в інфінітиві: Wstałem wcześnie, żeby zdążyć. Після дієслів руху żeby часто випадає: Idę kupić chleb.
+E: Dzwonię, żeby zapytać o pracę. | Я дзвоню, я питаю.
+E: Dzwonię, żebyś się nie martwiła. | Дзвоню я, хвилюєшся ти.
+E: Wolę zostać w domu. | Одна особа.
+B: Chcę, żebym kupił auto. | Chcę kupić auto. | Та сама особа.
+B: Uczę się, żebym zdał. | Uczę się, żeby zdać. | Один підмет: інфінітив.
+t: Oszczędzam, żeby ___ mieszkanie. (сам) | kupić | kupiłem | kupię
+t: Mówię głośno, ___ wszyscy słyszeli. | żeby | żebym | że
+t: Chcę ___ wcześniej. (сам) | wyjść | żebym wyszedł | że wyjdę
+t: Rodzice chcą, ___ studiował. (я) | żebym | żeby | że
+t: Poszłam do lekarza, żeby ___ receptę. | dostać | dostałam | dostanę
+@pl31.4
+D: Непряме запитання вводить czy (так або ні) або саме питальне слово (gdzie, kiedy, dlaczego, ile). Порядок слів звичайний, знак питання зникає, кома обов'язкова: Zapytał, czy mam czas.
+D: Це корисно і для ввічливості: Nie wie pan, gdzie jest dworzec? Chciałabym zapytać, ile to kosztuje. Не став że перед czy.
+E: «Gdzie mieszkasz?» Zapytał, gdzie mieszkam. | Змінилась особа.
+E: «Czy lubisz kawę?» Zapytała, czy lubię kawę. | Так або ні: czy.
+E: Nie wiem, dlaczego on milczy. | Після nie wiem.
+B: Zapytał, że czy mam czas. | Zapytał, czy mam czas. | Без że.
+B: Zapytała, jeśli przyjdę. | Zapytała, czy przyjdę. | «Чи»: czy.
+t: «Masz psa?» Zapytał, ___ mam psa. | czy | że | jeśli
+t: «Kiedy wrócisz?» Zapytała, kiedy ___. | wrócę | wrócisz | wróciła
+t: Nie wiem, ___ to kosztuje. | ile | czy ile | że ile
+t: «Ile masz lat?» Lekarz zapytał, ile ___ lat. | mam | masz | ma
+t: Яке правильно? | Pytam, gdzie jest bank. | Pytam gdzie, jest bank. | Pytam, że gdzie jest bank.
+@pl31.5
+D: Дієслова з że (інформація): powiedzieć, odpowiedzieć, dodać, twierdzić, obiecać, przyznać, wyjaśnić, zauważyć. З żeby (вплив): prosić, radzić, chcieć, nalegać, zaproponować, а також powiedzieć у значенні «звелів».
+D: Kazać (звеліти), pozwolić (дозволити), zabronić (заборонити): кому + інфінітив: Szef kazał mi zostać. Mama pozwoliła mu iść. Zabronili nam palić.
+E: Przyznał, że się pomylił. | Факт: że.
+E: Radzę, żebyś odpoczął. | Порада: żeby.
+E: Lekarz zabronił mi pić kawę. | Кому + інфінітив.
+B: Kazał mnie czekać. | Kazał mi czekać. | Давальний: mi.
+B: Pozwoliła, że wyjdę. | Pozwoliła mi wyjść. | Кому + інфінітив.
+t: Szef kazał ___ zostać. (вона) | jej | ją | ona
+t: Twierdzi, ___ nic nie widział. | że | żeby | czy
+t: Rodzice pozwolili nam ___ na koncert. | pójść | pójdziemy | żebyśmy poszli
+t: Zaproponowała, ___ poszli do kina. (ми) | żebyśmy | że | żebyście
+t: Obiecał, że ___. | pomoże | pomógłby żeby | pomóc
+@pl31.6
+D: Передаючи чужу думку, покажи дистанцію: On twierdzi, że… (він стверджує), Podobno… (кажуть), Rzekomo… (нібито, з сумнівом), Według Anny… (на думку, + родовий), Jej zdaniem… . Своє: Moim zdaniem, Uważam, że… .
+D: У переказі сварки корисні дієслова: zarzucać komuś, że (закидати), zaprzeczać (заперечувати), zgadzać się, upierać się, że (наполягати на своєму).
+E: Podobno zamykają ten sklep. | Чутка.
+E: Według świadków kierowca jechał za szybko. | według + родовий, без коми.
+E: Zarzuca mu, że nigdy nie słucha. | Закидає.
+B: Według mnie zdaniem to błąd. | Moim zdaniem to błąd. | Один вислів.
+B: Podobno, że on wyjechał. | Podobno on wyjechał. | Без że.
+t: ___ lekarzy kawa nie szkodzi. | Według | Zdaniem o | Podobno
+t: ___ zdaniem to dobry pomysł. (моїм) | Moim | Mój | Mnie
+t: «Rzekomo» показує | сумнів | радість | наказ
+t: ___ jutro będzie strajk. (кажуть) | Podobno | Według | Że
+t: On ___, że nie był w domu. | twierdzi | podobno | według
+@pl32.1
+D: Який рід? Подивись назад, на слово перед комою. Який відмінок? Подивись уперед, на дієслово або прийменник. Kobieta, którą znam: рід жіночий (kobieta), відмінок знахідний (znam kogo?).
+D: Тест: розбий на два речення. To jest film. Widziałem ten film (знахідний): To jest film, który widziałem. To jest film. Boję się tego filmu (родовий): film, którego się boję.
+E: Dom, który kupiliśmy, jest stary. | Чоловічий, знахідний неживого.
+E: Kolega, któremu pomogłem, zdał egzamin. | Кому: давальний.
+E: Kobieta, która dzwoniła, to moja ciocia. | Підмет: називний.
+B: kobieta, która znam | kobieta, którą znam | Знахідний.
+B: Film który widziałem był dobry. | Film, który widziałem, był dobry. | Дві коми.
+t: Człowiek, ___ tu pracuje, jest miły. | który | którego | którym
+t: Książka, ___ czytam, jest ciekawa. | którą | która | której
+t: Student, ___ szukam, wyszedł. | którego | który | któremu
+t: Koleżanka, ___ dałam klucz, spóźni się. | której | którą | która
+t: To miasto, ___ lubię. | które | którego | który
+@pl32.2
+D: Który змінюється, як звичайний прикметник: którego, któremu, którym; której, którą. Лише множина ділиться: którzy для чоловічої групи, które для решти: ludzie, którzy; kobiety, które.
+D: Знахідний чоловічого: живе którego (brat, którego kocham), неживе który (dom, który kupiłem). Множина: studenci, których znam; książki, które znam.
+E: Sąsiedzi, którzy mieszkają obok, są głośni. | Чоловіча група.
+E: Psy, które szczekają, nie gryzą. | Тварини: które.
+E: Aktor, którego podziwiam, dostał nagrodę. | Живий, знахідний.
+B: ludzie, które przyszli | ludzie, którzy przyszli | Чоловіча група.
+B: dzieci, którzy się bawią | dzieci, które się bawią | Друга група.
+t: Kobiety, ___ tu pracują | które | którzy | która
+t: Turyści, ___ przyjechali | którzy | które | których
+t: Pies, ___ mamy | którego | który | któremu
+t: Telefon, ___ kupiłem | który | którego | którym
+t: Przyjaciele, ___ zaprosiłem | których | którzy | które
+@pl32.3
+D: Прийменник стоїть перед który, а кома перед прийменником: człowiek, z którym rozmawiam; dom, w którym mieszkam. Прийменник обирає відмінок, як завжди: o + місцевий, z + орудний, do + родовий.
+D: Українською так само: «людина, з якою я говорю». Прийменник не можна залишити в кінці, як в англійській.
+E: To jest firma, dla której pracuję. | dla + родовий.
+E: Problem, o którym mówisz, jest poważny. | o + місцевий.
+E: Ludzie, z którymi mieszkam, są mili. | z + орудний множини.
+B: dom w, którym mieszkam | dom, w którym mieszkam | Кома перед прийменником.
+B: dziewczyna, którą rozmawiam z | dziewczyna, z którą rozmawiam | Прийменник попереду.
+t: Hotel, ___ mieszkaliśmy, był tani. | w którym | w którego | którym w
+t: Kolega, ___ czekam, spóźnia się. | na którego | na którym | którego
+t: Sprawa, ___ piszę | o której | o którą | której
+t: Szkoła, ___ chodziłem | do której | do którą | w której do
+t: Przyjaciółka, ___ byłam w kinie | z którą | z której | którą
+@pl32.4
+D: «Чий» у підрядному: родовий від który: chłopak, którego brat… (хлопець, брат якого), kobieta, której mąż…, ludzie, których dzieci…. Слово, що належить, стоїть одразу після: którego brat.
+D: Місце: gdzie замість w którym: miasto, gdzie się urodziłem. З узагальненням: ten, kto (той, хто), to, co (те, що), wszystko, co (усе, що).
+E: Pisarka, której książki uwielbiam, mieszka w Krakowie. | Чиї книжки.
+E: Zrób to, co mówiłem. | Те, що.
+E: Kto pyta, nie błądzi. | Прислів'я: хто питає, не блукає.
+B: aktor, który film widziałem | aktor, którego film widziałem | Чий: родовий.
+B: wszystko, które wiem | wszystko, co wiem | Після wszystko: co.
+t: Kobieta, ___ syn jest lekarzem | której | która | którą
+t: Sąsiad, ___ pies szczeka | którego | który | którym
+t: To wszystko, ___ mam. | co | które | że
+t: Ten, ___ czyta, wie więcej. | kto | co | które
+t: Wieś, ___ spędzam lato | gdzie | kto | co
+@pl32.5
+D: Скелет відгуку: назва й жанр, про що (opowiada o + місцевий), де і коли відбувається (akcja dzieje się w), гра акторів, що сподобалось, оцінка, кому радиш. По одному-два речення на пункт.
+D: Корисні слова: fabuła (сюжет), główny bohater, zakończenie, scenariusz, wzruszający (зворушливий), nudny, przewidywalny (передбачуваний), warto obejrzeć.
+E: Film opowiada o chłopcu, który szuka ojca. | opowiada o + місцевий.
+E: Główną rolę gra Dawid Ogrodnik. | Знахідний: rolę.
+E: Polecam ten film każdemu, kto lubi historię. | Що і кому.
+B: Film opowiada pro wojnę. | Film opowiada o wojnie. | o + місцевий.
+B: Mi się podobało aktorzy. | Podobali mi się aktorzy. | Дієслово за підметом.
+t: Film opowiada ___ miłości. | o | na | pro
+t: Akcja ___ się w Warszawie. | dzieje | robi | idzie
+t: ___ ten film wszystkim. | Polecam | Podoba | Opowiada
+t: Сюжет: | fabuła | rola | reżyser
+t: Najbardziej ___ mi się zakończenie. | podobało | podobała | podobał
+@pl32.6
+D: Два-три речення про сюжет, і зупинись перед поворотом. Далі твоя думка: що працює, що ні, чому. Відгук відповідає не на «що сталося?», а на «чи варто?».
+D: Щоб не видати фінал: Nie zdradzę zakończenia (не розкрию фіналу), Reszty nie zdradzę, Trzeba to zobaczyć samemu. Критика з доказом: Pierwsza połowa jest za długa: przez godzinę nic się nie dzieje.
+E: Bohaterka dostaje list i wyjeżdża. Reszty nie zdradzę. | Сюжет обірвано вчасно.
+E: Muzyka jest świetna, ale dialogi brzmią sztucznie. | Плюс і мінус.
+E: Mimo wad film warto obejrzeć. | Висновок.
+B: Na końcu on umiera. | Zakończenie jest zaskakujące. | Фінал не розкриваємо.
+B: Film jest fajny. | Film trzyma w napięciu do ostatniej minuty. | Конкретна думка.
+t: Скільки речень про сюжет? | 2-3 | 10 | жодного
+t: «Не розкрию фіналу»: | Nie zdradzę zakończenia. | Nie zapomnę końca. | Nie kończę filmu.
+t: Після сюжету йде | твоя думка | повний переказ фіналу | список акторів
+t: Відгук відповідає на питання | чи варто дивитися | хто купив квитки | скільки коштує кіно
+t: «Передбачуваний»: | przewidywalny | zaskakujący | wzruszający
+@pl33.1
+D: Ці слова не мають особи: Można, trzeba, warto, należy, wolno + інфінітив. Час додає być: można było, trzeba będzie. Należy офіційне: Należy wypełnić formularz.
+D: Nie trzeba: не потрібно, nie można: неможливо або не дозволено, nie wolno: заборонено, nie należy: не слід. Якщо хочеш назвати людину, візьми muszę, mogę, powinienem.
+E: Warto było czekać. | Минулий.
+E: Nie trzeba się spieszyć. | Немає потреби.
+E: Bilety należy zachować do kontroli. | Оголошення.
+B: Trzeba, że zadzwonię. | Trzeba zadzwonić. | Інфінітив.
+B: Można będę wejść? | Czy będzie można wejść? | Безособове: będzie.
+t: Wczoraj nie ___ wejść do muzeum. | można było | można był | mogło było
+t: Jutro ___ wstać wcześniej. | trzeba będzie | trzeba będę | trzeba jest był
+t: ___ zobaczyć Wawel. | Warto | Warte | Warta
+t: Не треба чекати: | Nie trzeba czekać. | Nie wolno czekać. | Nie można czekam.
+t: Офіційне «слід»: | należy | leży | należę
+@pl33.2
+D: Widać, słychać, czuć незмінні: Widać góry (знахідний), але Nie widać gór (родовий). Минулий: widać było, майбутній: będzie widać. Czuć: запах, смак, холод: Czuć dymem або Czuć dym.
+D: Ще одне значення: widać, że…: видно, що: Widać, że jesteś zmęczony. 
+E: Stąd dobrze widać zamek. | Знахідний.
+E: Nic nie słychać. | Нічого не чути.
+E: Widać, że się starasz. | Видно, що.
+B: Widać gór. | Widać góry. | Без заперечення знахідний.
+B: Nie słychać muzykę. | Nie słychać muzyki. | Заперечення: родовий.
+t: Z okna ___ morze. | widać | widzę się | widoczne
+t: Nie widać ___. (droga) | drogi | drogę | drogą
+t: Słychać ___. (muzyka) | muzykę | muzyki | muzyką
+t: Wczoraj ___ było góry. | widać | widział | widno
+t: ___, że jesteś szczęśliwa. | Widać | Widzi | Wygląda się
+@pl33.3
+D: Da się: технічно можливо: Da się to naprawić? Nie da się. Udało się: вийшло, вдалося: Udało mi się zdać egzamin. Людина в давальному, далі інфінітив. Майбутній: uda się: Mam nadzieję, że się uda.
+D: З іменником дієслово узгоджується: Udał mi się tort (вдався торт), Udała się impreza. З інфінітивом завжди udało.
+E: Nie udało nam się kupić biletów. | Нам не вдалося.
+E: Tego nie da się zrozumieć. | Неможливо.
+E: Uda ci się! | Тобі вдасться.
+B: Ja udałem się kupić bilet. | Udało mi się kupić bilet. | udać się gdzieś: вирушити.
+B: Udał mi się znaleźć pracę. | Udało mi się znaleźć pracę. | З інфінітивом: udało.
+t: ___ mi się zdać! | Udało | Udałem | Udała
+t: Nie ___ się otworzyć tych drzwi. | da | dam | daje mi
+t: Udało ___ się zasnąć. (вона) | jej | ją | ona
+t: Mam nadzieję, że się ___. | uda | udał | udaje być
+t: Ciasto mi się ___. | udało | udał | udała
+@pl33.4
+D: Коли неважливо, хто діє, польська каже się + третя особа однини: Tu się nie pali (тут не палять). Jak się to mówi po polsku? Mówi się, że…. В українській це «палять, кажуть».
+D: З іменником може бути знахідний (Robi się herbatę) або узгоджене дієслово (Buduje się dom, Budują się domy). Минулий: Mówiło się o tym. Майбутній: Będzie się o tym mówić.
+E: W Polsce na obiad je się zupę. | Прийнято їсти.
+E: Jak się pisze to słowo? | Як пишеться.
+E: Tu się nie parkuje. | Заборона.
+B: Jak to pisze się po polsku? | Jak to się pisze po polsku? | Się ближче до початку.
+B: Mówią się, że… | Mówi się, że… | Однина.
+t: Jak ___ to mówi? | się | sobie | siebie
+t: W Hiszpanii ___ się kolację późno. | je | jedzą | jem
+t: ___ się, że zima będzie ciężka. | Mówi | Mówią | Mówię
+t: Tu się nie ___. (палити) | pali | palą | palić
+t: Dawniej ___ się listy. | pisało | pisał | piszą by
+@pl33.5
+D: Стан: кому + się або слово стану: Jest mi zimno, Nudzi mi się, Chce mi się pić, Przykro mi. Про довкілля без особи: Jest ciemno, Zrobiło się zimno (похолодало), Robi się późno (пізнішає).
+D: Порівняй: Jestem zimny (на дотик) і Jest mi zimno. Ще: Śpi mi się dobrze (мені добре спиться), Dobrze mi się tu mieszka.
+E: Robi się późno, chodźmy. | Стає пізно.
+E: Dobrze mi się z tobą rozmawia. | Приємно говорити.
+E: Nie chce im się wstawać. | Їм не хочеться.
+B: Ja jestem nudno. | Nudzi mi się. | Стан: мені.
+B: Zrobił się ciemno. | Zrobiło się ciemno. | Середній рід.
+t: ___ się ciemno. (стає) | Robi | Robią | Zrobić
+t: Dobrze ___ się tu pracuje. (мені) | mi | mnie | ja
+t: Zrobiło ___ zimno. | się | sobie | mi być
+t: Chce ___ się jeść? (ти) | ci | cię | ty
+t: Jest nam bardzo ___. | miło | miły | mili
+@pl33.6
+D: Порада туристові без «ти»: Warto…, Najlepiej…, Lepiej nie…, Dobrze jest…, Nie ma sensu…. Усі з інфінітивом. Так порада звучить м'яко й для всіх.
+D: Конкретика робить пораду корисною: Najlepiej przyjść przed dziewiątą, bo potem jest kolejka. Lepiej nie płacić kartą na targu.
+E: Nie ma sensu brać taksówki, to dwa kroki. | Немає сенсу.
+E: Dobrze jest mieć przy sobie drobne. | Добре мати дрібні.
+E: Warto zacząć od Starego Miasta. | zacząć od.
+B: Lepiej nie pijesz tej wody. | Lepiej nie pić tej wody. | Інфінітив.
+B: Nie ma sensu, że czekasz. | Nie ma sensu czekać. | Інфінітив.
+t: Najlepiej ___ rano. | przyjść | przyjdziesz | przyszedł
+t: Nie ma ___ czekać. | sensu | sens | sensem
+t: ___ zacząć od muzeum. | Warto | Warte | Wart
+t: Lepiej ___ zostawiać rzeczy w aucie. | nie | bez | nie ma
+t: Dobrze ___ mieć mapę. | jest | są | być to
+@pl34.1
+D: Додаток -ś означає «якийсь, але не знаю або не кажу який»: ktoś, coś, gdzieś, kiedyś, jakiś, jakoś, skądś. Відмінюється перша частина, а -ś лишається в кінці: kogoś, komuś, kimś, czegoś, czymś.
+D: Kiedyś означає і «колись у минулому», і «колись у майбутньому». Jakiś може означати «приблизно»: jakieś dwadzieścia osób.
+E: Szukam kogoś, kto zna japoński. | Родовий: kogoś.
+E: Rozmawiała z kimś przez telefon. | Орудний: kimś.
+E: Kiedyś tu był las. | У минулому.
+B: Szukam ktoś do pracy. | Szukam kogoś do pracy. | Відмінюється.
+B: ktoś telefon dzwoni | czyjś telefon dzwoni | Чийсь: czyjś.
+t: ___ dzwonił do ciebie. | Ktoś | Kogoś | Komuś
+t: Chcesz ___ do picia? | coś | czegoś był | czymś
+t: Pożyczyłem parasol ___, ale nie pamiętam komu. | komuś | ktoś | kimś
+t: Boję się ___. (чогось) | czegoś | coś | czymś
+t: Położyłam klucze ___ w kuchni. | gdzieś | kiedyś | jakiś
+@pl34.2
+D: -kolwiek означає «будь-який, байдуже який»: Możesz usiąść gdziekolwiek. Відмінюється перша частина: kogokolwiek, komukolwiek, czegokolwiek, jakiegokolwiek. Порівняй: Ktoś przyszedł (конкретний), Ktokolwiek przyjdzie (хай хто прийде).
+D: Byle має відтінок зневаги: byle co (аби що), byle jak (абияк), byle kto (перший-ліпший). Нейтральне «будь-хто» також każdy.
+E: Zadzwoń o jakiejkolwiek porze. | Будь-якої пори.
+E: Cokolwiek zrobisz, będę z tobą. | Хай що зробиш.
+E: On ubiera się byle jak. | Абияк.
+B: Weź cośkolwiek. | Weź cokolwiek. | Без -ś.
+B: Zapytaj ktokolwiek. | Zapytaj kogokolwiek. | Знахідний.
+t: Możesz przyjść ___. (будь-коли) | kiedykolwiek | kiedyś | nigdy
+t: ___ to zrobił, był mądry. (хай хто) | Ktokolwiek | Ktośkolwiek | Nikt
+t: Nie ufaj ___. (першому-ліпшому) | byle komu | byle kto | byle kogo z
+t: Weź ___ książkę. | jakąkolwiek | jakakolwiek | jakiejkolwiek
+t: Zrobił to ___ jak, trzeba poprawić. | byle | jakoś | niby
+@pl34.3
+D: Подвійне заперечення обов'язкове: nikt, nic, nigdy, nigdzie, żaden + nie при дієслові. Може бути й більше: Nikt nigdy nic mi nie powiedział. Усі ці слова відмінюються: nikogo, nikomu, z nikim, o nikim; niczego, niczemu, niczym.
+D: Прийменник стоїть перед цілим словом: z nikim, do niczego, u nikogo. Żaden узгоджується: żaden dom, żadna kobieta, żadne dziecko, żadnego problemu.
+E: Nie rozmawiałem z nikim. | Прийменник попереду.
+E: Nie mam żadnego pomysłu. | Родовий після заперечення.
+E: Nigdy nikomu o tym nie mówiłam. | Кілька заперечень.
+B: Nikt wie. | Nikt nie wie. | Потрібне nie.
+B: ni z kim | z nikim | Прийменник не розриває слово.
+t: ___ nie przyszedł. | Nikt | Nikogo | Ktoś
+t: Nie widzę ___. (nikt) | nikogo | nikt | nikomu
+t: Nie myślę o ___. (nic) | niczym | nic | niczego
+t: Nie mam ___ pytań. | żadnych | żadne | żaden
+t: Nigdy ___ palę. | nie | bez | ani
+t: Nie ufam ___. (nikt) | nikomu | nikogo | nikim
+@pl34.4
+D: Частина групи: niektórzy (чоловіча група), niektóre (решта); kilku, kilka; wielu, wiele; większość + родовий: większość ludzi uważa (однина). Niewielu: небагато.
+D: «Обидва»: obaj (два чоловіки), obie (дві жінки), oba (середній і чоловічий не про людей), oboje (чоловік і жінка): Oboje pracują w szpitalu.
+E: Niektórzy goście już wyszli. | Чоловіча група.
+E: Większość studentów mieszka w akademiku. | Однина.
+E: Mama i tata, oboje są nauczycielami. | Чоловік і жінка.
+B: Niektóre ludzie tak myślą. | Niektórzy ludzie tak myślą. | ludzie: перша група.
+B: Większość ludzi myślą… | Większość ludzi myśli… | Однина.
+t: ___ kobiety wolą herbatę. | Niektóre | Niektórzy | Niektóra
+t: ___ osób nie głosowało. (багато) | Wiele | Wielu | Wielka
+t: Większość sklepów ___ zamknięta. | jest | są | byli
+t: Anna i Marek, ___ są z Kijowa. | oboje | obaj | obie
+t: ___ siostry studiują. (обидві) | Obie | Obaj | Oboje
+t: ___ mężczyzn czekało. (кілька) | Kilku | Kilka | Kilkoro
+@pl34.5
+D: Każdy + однина: każdy student, każda kobieta, każde dziecko; відмінюється: każdego dnia, w każdym domu. Wszyscy: усі люди (з чоловіком), wszystkie: усі жінки, речі, діти, wszystko: все.
+D: Inny: інший, не такий; drugi: другий, той інший із двох: Jeden brat mieszka tu, drugi w Kanadzie. Pozostali: решта людей, pozostałe: решта речей. Reszta + родовий.
+E: Każdego ranka piję wodę. | Родовий часу.
+E: Wszystkie okna są otwarte. | Речі.
+E: Wszystko będzie dobrze. | Все.
+B: Wszystkie ludzie wiedzą. | Wszyscy ludzie wiedzą. | Чоловіча група.
+B: Każdy dni | Każdy dzień | Однина.
+t: ___ dzieci lubią lody. | Wszystkie | Wszyscy | Wszystko
+t: ___ już wyszli. (усі, люди) | Wszyscy | Wszystkie | Wszystko
+t: W ___ pokoju jest okno. | każdym | każdy | każdego
+t: Zjadłem ___. (все) | wszystko | wszyscy | wszystkich
+t: Jeden but jest tu, a gdzie ___? | drugi | inny pan | pozostali
+@pl34.6
+D: Розповідь про традиції: Zgodnie z tradycją (z + орудний), Zwykle, Od pokoleń (з покоління в покоління), Na Wielkanoc, W Wigilię. Дієслово часто з się: W Wigilię śpiewa się kolędy.
+D: Про минуле без особи: Wierzono, że…, Uważano, że…, Dawniej robiono…. Порівняння з собою: U nas, w Ukrainie, robi się inaczej.
+E: W Wigilię je się dwanaście potraw. | Прийнято.
+E: Zgodnie z tradycją zostawia się puste miejsce przy stole. | zgodnie z.
+E: Na Wielkanoc maluje się jajka. | На Великдень: na + знахідний.
+B: Zgodnie tradycji | Zgodnie z tradycją | z + орудний.
+B: W Wigilia | W Wigilię | Знахідний часу.
+t: Zgodnie z ___ zaczynamy po pierwszej gwieździe. | tradycją | tradycji | tradycję
+t: ___ Wigilię śpiewa się kolędy. | W | Na | O
+t: Dawniej ___, że to przynosi szczęście. | wierzono | wierzą | wierzyć
+t: Різдво по-польськи: | Boże Narodzenie | Wielkanoc | Sylwester
+t: ___ nas robi się inaczej. | U | Od | Na
+@pl35.1
+D: Два дієслова, два погляди. Być + дієприкметник: стан (Drzwi są zamknięte) або процес (Dom jest budowany). Zostać + дієприкметник доконаного: подія, зміна: Drzwi zostały zamknięte o ósmej.
+D: Перевір питанням. «Який він зараз?»: jest. «Що сталося?»: został. Zostać у теперішньому пасиві не вживають, майбутній: zostanie: Wyniki zostaną ogłoszone jutro.
+E: Bank jest zamknięty w niedzielę. | Стан.
+E: Bank został zamknięty w 2020 roku. | Подія.
+E: Ulica jest właśnie remontowana. | Процес, недоконаний.
+B: List został pisany wczoraj. | List został napisany wczoraj. | Zostać + доконаний.
+B: Most został otwarty jutro. | Most zostanie otwarty jutro. | Майбутнє: zostanie.
+t: Paczka ___ wysłana wczoraj. | została | jest być | zostanie
+t: Sklep ___ zamknięty do poniedziałku. (стан) | jest | zostaje się | zostać
+t: Wyniki ___ ogłoszone jutro. | zostaną | zostały | są były
+t: Dom jest ___ od roku. (процес) | budowany | zbudowany będzie | budować
+t: Після zostać потрібне дієслово | доконане | недоконане | будь-яке
+@pl35.2
+D: Форма: від основи інфінітива. -ać: -any: czytany, napisany. -ić, -yć, -eść: -ony: zrobiony, kupiony, znaleziony, часто з чергуванням: zaprosić: zaproszony, zapłacić: zapłacony. Односкладові та -ąć, -rzeć, -uć: -ty: umyty, wzięty, otwarty, zepsuty.
+D: Українська схожа: написаний, зроблений, відкритий, узятий, зіпсутий. Довірся їй і стеж за польським написанням.
+E: zepsuty telefon | zepsuć: -ty.
+E: zaproszeni goście | zaprosić: s: sz.
+E: zamknięte okno | zamknąć: ą: ę.
+B: otworzony sklep | otwarty sklep | Особлива форма.
+B: zaprosiony gość | zaproszony gość | s: sz.
+t: kupić: | kupiony | kupity | kupany
+t: zamknąć: | zamknięty | zamknony | zamknąty
+t: napisać: | napisany | napiszony | napisaty
+t: zapłacić: | zapłacony | zapłacany | zapłacity
+t: umyć: | umyty | umyony | umywany raz
+t: znaleźć: | znaleziony | znaleźty | znalezany
+@pl35.3
+D: Обидві частини узгоджуються з підметом: list został wysłany, paczka została wysłana, zaproszenie zostało wysłane, listy zostały wysłane. У чоловічій групі: zostali + -ani, -eni, -ci: zostali zaproszeni, zatrzymani, przyjęci.
+D: Чергування: -ony: -eni (zaproszony: zaproszeni, zmęczony: zmęczeni), -ty: -ci (przyjęty: przyjęci). Для жінок і речей: -one, -ane, -te.
+E: Sprawcy zostali zatrzymani. | Злочинці (чоловіки).
+E: Wszystkie bilety zostały sprzedane. | Речі.
+E: Studentki zostały przyjęte. | Жінки.
+B: Studenci zostały zaproszone. | Studenci zostali zaproszeni. | Чоловіча група.
+B: Paczka został wysłany. | Paczka została wysłana. | Жіночий рід.
+t: Goście zostali ___. | zaproszeni | zaproszone | zaproszony
+t: Okna zostały ___. | umyte | umyci | umyty
+t: Dziecko zostało ___. | znalezione | znaleziony | znaleziona
+t: Kandydaci zostali ___. | przyjęci | przyjęte | przyjęty
+t: Szkoła ___ otwarta. | została | został | zostało
+@pl35.4
+D: Виконавець: przez + знахідний: przez policję, przez młodego architekta, przeze mnie. Українською тут орудний («поліцією»), тож рука напише policją. Орудний у польській лише для матеріалу або сили: pokryty śniegiem, napisany ołówkiem.
+D: Якщо виконавець відомий або неважливий, не називай його. Якщо він головний, краще активне речення.
+E: Obraz został namalowany przez Matejkę. | przez + знахідний.
+E: Ziemia pokryta jest liśćmi. | Чим: орудний.
+E: List napisany ręcznie, ołówkiem. | Засіб.
+B: Dom został zbudowany moim dziadkiem. | Dom został zbudowany przez mojego dziadka. | Особа: przez.
+B: Miasto zostało zniszczone przez ogniem. | Miasto zostało zniszczone przez ogień. | przez + знахідний.
+t: Książka została napisana ___ Lema. | przez | od | z
+t: Film został nakręcony przez ___. (kobieta) | kobietę | kobietą | kobiety
+t: Dach pokryty jest ___. (śnieg) | śniegiem | przez śnieg | śniegu
+t: Zostałem zaproszony przez ___. (dyrektor) | dyrektora | dyrektorem | dyrektorowi
+t: To zostało zrobione ___ mnie. | przeze | przez | od
+@pl35.5
+D: У розмові поляк уникне пасиву. Замість Most został otwarty: Otworzyli most, Most otwarto (новини), Buduje się most (процес). Вибір залежить від стилю: офіційно: został, розмовно: активне.
+D: Форма на -no, -to лише про минуле й лише про людей: zbudowano, otwarto. Форма з się про будь-який час: buduje się, budowało się, będzie się budować.
+E: Znowu podnieśli ceny. | Розмовно: «підняли».
+E: Otwarto nową linię metra. | Новини.
+E: Tu się sprzedaje bilety. | Процес, загально.
+B: Obiad został zjedzony przeze mnie. (удома) | Zjadłem obiad. | У розмові активне.
+B: Otwarto przez ministra. | Most został otwarty przez ministra. | Автор: пасив.
+t: Найрозмовніше: | Otworzyli nowy sklep. | Nowy sklep został otwarty. | Otwarto nowy sklep.
+t: Buduje ___ nową szkołę. | się | sobie | jest
+t: ___ drogę w maju. (новини) | Zamknięto | Zamknięty | Zamykany
+t: Для офіційного тексту: | Wniosek został rozpatrzony. | Popatrzyli na papier. | Już zerknęli.
+t: Форма на -no, -to про | минуле | майбутнє | теперішнє
+@pl35.6
+D: Перше речення новини відповідає на: хто, що, де, коли: Wczoraj wieczorem w Gdańsku zatrzymano dwóch mężczyzn. Далі деталі, причини, реакція. Найважливіше на початку: читач може не дочитати.
+D: Джерела: Jak informuje policja, Według świadków, Jak podaje PAP. Своєї думки немає, оцінних слів немає: не «жахлива аварія», а wypadek, w którym zginęły dwie osoby.
+E: W sobotę na trasie A4 zderzyły się dwa samochody. | Коли, де, що.
+E: Według świadków kierowca jechał za szybko. | Джерело.
+E: Przyczyny wypadku bada policja. | Кінець: що далі.
+B: Straszna tragedia! Musicie to przeczytać! | W pożarze zginęła jedna osoba. | Факт без емоцій.
+B: Moim zdaniem kierowca był winny. | Policja bada przyczyny wypadku. | Без власної думки.
+t: Перше речення каже | хто, що, де, коли | думку автора | висновок
+t: Jak ___ policja, nikt nie ucierpiał. | informuje | mówimy | według
+t: ___ świadków padał deszcz. | Według | Jak | Przez
+t: Чого в новині немає? | власної думки | дати | місця
+t: Wczoraj ___ sprawcę napadu. | zatrzymano | zatrzymany | zatrzymać
+@pl36.1
+D: Візьми «вони» і додай -cy: robią: robiący, śpią: śpiący, stoją: stojący. Значення: той, що робить це зараз: śpiące dziecko: дитина, яка спить. Відмінюється, як прикметник: śpiącego dziecka, z śpiącym dzieckiem.
+D: Українська майже не має таких форм («сплячий» так, «читаючий» ні), а в польській їх утворюють від будь-якого недоконаного дієслова: ludzie czekający na autobus.
+E: Kobieta stojąca przy oknie to moja szefowa. | Яка стоїть.
+E: Szukam osoby mówiącej po ukraińsku. | Родовий.
+E: Nie budź śpiącego psa. | Відмінюється.
+B: czytacy | czytający | Від «вони»: czytają.
+B: Widzę człowiek idący. | Widzę idącego człowieka. | Узгоджується.
+t: pracować: | pracujący | pracowający | pracujący się
+t: mówić: | mówiący | mówijący | mówący
+t: chłopiec ___ na rowerze | jadący | jedący | jechający
+t: Pomagam osobom ___ pracy. | szukającym | szukające | szukających
+t: ___ woda jest czysta. (płynąć) | Płynąca | Płynący | Płynięta
+@pl36.2
+D: Пасивний дієприкметник як прикметник: zniszczony las, wyrzucone śmieci, zamknięty sklep. Узгоджується в роді, числі, відмінку: w zniszczonym lesie, bez zamkniętych okien. Утворення: -ny, -ony, -ty.
+D: Різниця з -ący: -ący діє сам (piszący student), -ny зазнав дії (napisany list). Переплутаєш, і зміст зміниться.
+E: Mam zepsuty rower. | Який зіпсували.
+E: Szukam zgubionego klucza. | Родовий.
+E: Kupiliśmy odnowione mieszkanie. | Оновлене.
+B: piszący list leży na stole | napisany list leży na stole | Лист не пише сам.
+B: w zniszczony lesie | w zniszczonym lesie | Місцевий.
+t: ___ okno (zamknąć) | zamknięte | zamykające | zamknięty
+t: Nie jem ___ mięsa. (smażyć) | smażonego | smażącego | smażone
+t: ___ samochód stoi na parkingu. (ukraść) | Ukradziony | Kradnący | Ukradnięty
+t: zdjęcia ___ latem (zrobić) | zrobione | robiące | zrobieni
+t: rzeczy ___ przez policję (znaleźć) | znalezione | znajdujące | znalezieni
+@pl36.3
+D: Коротко: один дієприкметник перед іменником (płynąca woda, zgubiony klucz), зворот із залежними словами після (klucz zgubiony w parku, woda płynąca z gór). Так речення легше читати.
+D: Коми немає, якщо зворот каже, який саме: Osoby czekające na wizytę proszone są o ciszę. Коми є, якщо це лише додаткова інформація: Anna, zmęczona podróżą, zasnęła od razu.
+E: Bilety kupione w kasie są droższe. | Які саме: без ком.
+E: Mój ojciec, wychowany na wsi, znał wszystkie ptaki. | Додаткове: коми.
+E: Proszę zamknąć otwarte okno. | Одне слово попереду.
+B: kupiony wczoraj w sklepie obok mleko | mleko kupione wczoraj w sklepie obok | Довгий зворот після іменника.
+B: czekające osoby na autobus | osoby czekające na autobus | Не розривай зворот.
+t: Де природніше? | list napisany przez babcię | napisany przez list babcię | napisany list przez babcię
+t: Один дієприкметник зазвичай стоїть | перед іменником | у кінці речення | після крапки
+t: Ludzie ___ w tym domu są mili. | mieszkający | mieszkając | mieszkani
+t: Коли зворот каже, який саме предмет, коми | зазвичай немає | завжди дві | замінює крапка
+t: dom ___ w lesie | stojący | stojąc | stojącego
+@pl36.4
+D: Активного минулого («той, що загубив») у польській немає, тож кажи który: chłopak, który zgubił klucze. Форми на -ły існують лише від деяких дієслів, вивчених як прикметники: dorosły, były, przyszły, zmarły, zgniły, opuchły.
+D: Не утворюй нових: zgubiły chłopak неможливо. Były стоїть перед іменником: mój były mąż, była dyrektorka.
+E: Kobieta, która wygrała konkurs, jest z Lublina. | Лише który.
+E: Mój były szef otworzył firmę. | Колишній.
+E: zmarły pisarz | Померлий: готовий прикметник.
+B: wygrały zawodnik | zawodnik, który wygrał | Такої форми немає.
+B: przyjechały wczoraj gość | gość, który przyjechał wczoraj | Лише który.
+t: Człowiek, ___ zgubił portfel | który | zgubiły | którego
+t: Колишній чоловік: | były mąż | był mąż | przeszły mąż
+t: «Дорослий»: | dorosły | dorosłający | dorośnięty
+t: Uczeń, który ___, dostanie nagrodę. | wygrał | wygrały | wygrany
+t: w ___ roku (наступному) | przyszłym | przyszedłym | przychodzącym
+@pl36.5
+D: Дієприкметник може стати прикметником із власним значенням: interesujący (цікавий), gorący (гарячий), śpiący (сонний): Jestem śpiący: хочу спати. Такі форми мають ступені: bardziej interesujący.
+D: Nie з дієприкметником пишемо разом: niepalący, nieznany, niezapłacony. Окремо лише в протиставленні: nie znany, ale lubiany.
+E: Przedział dla niepalących. | Разом.
+E: Mamy niezapłacone rachunki. | Разом.
+E: Jestem śpiąca, idę do łóżka. | Сонна.
+B: nie pijący kolega | niepijący kolega | Разом.
+B: Film był interesowany. | Film był interesujący. | Цікавий: -ujący.
+t: Рахунок, за який не заплатили: | niezapłacony | nie zapłacony | bezpłacony
+t: Мені хочеться спати: Jestem ___. | śpiący | spany | śpiąc
+t: Dla mnie to bardzo ___ temat. | interesujący | interesowany | zainteresowany
+t: Jestem ___ tą ofertą. | zainteresowany | interesujący | interesowny
+t: ___ sprawca uciekł. (nieznany) | Nieznany | Nie znający | Bezznany
+@pl36.6
+D: Розмова про проблему має чотири кроки: проблема (Największym problemem jest…), причина (Przyczyną jest… , To wynika z…), наслідок (Skutkiem jest…, Prowadzi to do…), рішення (Trzeba…, Można temu zapobiec, segregując śmieci).
+D: Після być у таких фразах орудний стоїть спереду: Przyczyną jest hałas. Prowadzić do + родовий, wynikać z + родовий, zapobiegać + давальний.
+E: Smog wynika z palenia węglem. | wynikać z + родовий.
+E: Prowadzi to do chorób. | prowadzić do + родовий.
+E: Można temu zapobiec, jeżdżąc rowerem. | Чим: -ąc.
+B: Przyczyna jest brakiem wody. | Przyczyną jest brak wody. | Орудний: przyczyną.
+B: zapobiegać chorób | zapobiegać chorobom | Давальний.
+t: Największym ___ jest hałas. | problemem | problem | problemu
+t: To prowadzi ___ wypadków. | do | z | na
+t: Problem wynika ___ braku pieniędzy. | z | od | do
+t: Możemy pomóc, ___ mniej wody. | zużywając | zużywający | zużywać
+t: Trzeba ___ ruch samochodów. | ograniczyć | ograniczając | ograniczony
