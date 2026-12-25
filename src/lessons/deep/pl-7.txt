@@ -1,0 +1,629 @@
+@pl43.1
+D: Іменник із дієслова: візьми пасивний дієприкметник і додай -ie: czytany: czytanie, robiony: robienie, otwarty: otwarcie, podjęty: podjęcie. В українській так само: читання, відкриття.
+D: Рід завжди середній: to czytanie, tego czytania, w czytaniu, głośnym czytaniem. Множина майже не потрібна.
+E: Czytanie mnie uspokaja. | Підмет.
+E: Mam dość czekania. | dość + родовий.
+E: Po otwarciu sklepu było tłoczno. | po + місцевий: -u.
+B: robianie | robienie | Від robiony: robienie.
+B: ta czytanie | to czytanie | Середній рід.
+t: pisać: | pisanie | piszenie | pisacie
+t: otworzyć: | otwarcie | otwartie | otwarnie
+t: Nie lubię ___. (czekać) | czekania | czekanie | czekaniem
+t: Рід слова «pytanie»: | середній | жіночий | чоловічий
+t: podjąć: | podjęcie | podjęnie | podjącie
+@pl43.2
+D: Іменник зберігає вид дієслова. czytanie: сам процес, przeczytanie: дія до кінця. Тому Po przeczytaniu listu: коли лист уже прочитано, а Podczas czytania: поки читаєш.
+D: Підказка: після po і przed щодо результату зазвичай доконаний: po zjedzeniu, przed podpisaniem. Після podczas, w trakcie завжди недоконаний.
+E: Podejmowanie decyzji jest trudne. | Взагалі, звично.
+E: Podjęcie tej decyzji zajęło rok. | Одне рішення.
+E: Podczas pisania listu zadzwonił telefon. | Процес.
+B: Podczas przeczytania książki zasnąłem. | Podczas czytania książki zasnąłem. | Процес: недоконаний.
+B: Po czytaniu umowy podpisałem ją. (дочитав) | Po przeczytaniu umowy podpisałem ją. | Результат.
+t: Po ___ obiadu poszliśmy na spacer. | zjedzeniu | jedzenia | zjeść
+t: Podczas ___ egzaminu nie wolno rozmawiać. | pisania | napisania | pisać
+t: Przed ___ umowy przeczytaj ją. | podpisaniem | podpisywania | podpisać
+t: «Kupowanie» означає | процес | одну завершену покупку | покупця
+t: ___ tego domu trwało trzy lata. (процес) | Budowanie | Zbudować | Budując
+@pl43.3
+D: Те, що було в знахідному, стає родовим: czytać książkę: czytanie książki; kupić bilet: kupienie biletu. Українською теж: читання книжки.
+D: Усі інші відмінки лишаються на місці: pomagać uczniom: pomaganie uczniom; zarządzać firmą: zarządzanie firmą; czekać na autobus: czekanie na autobus.
+E: Sprzątanie mieszkania zajęło godzinę. | Родовий.
+E: Zarządzanie czasem to sztuka. | Орудний лишився.
+E: Dbanie o zdrowie się opłaca. | Прийменник лишився.
+B: czytanie książkę | czytanie książki | Родовий.
+B: zarządzanie firmy | zarządzanie firmą | Орудний лишається.
+t: pisanie ___ (listy) | listów | listy | listami
+t: pomaganie ___ (starsi) | starszym | starszych | starsi
+t: mycie ___ (ręce) | rąk | ręce | rękami
+t: interesowanie się ___ (sztuka) | sztuką | sztuki | sztukę
+t: słuchanie ___ (muzyka) | muzyki | muzykę | muzyką
+t: czekanie ___ odpowiedź | na | za | o
+@pl43.4
+D: Зворотне się лишається при іменнику: uczenie się, spotykanie się, spóźnianie się. Часто замість цього є простий іменник, і він звучить краще: nauka, spotkanie, spóźnienie, rozmowa, praca, wybór, sprzedaż.
+D: Різниця: nauka języka (навчання загалом), uczenie się słówek (сама діяльність).
+E: Uczenie się wieczorem jest dla mnie trudne. | Діяльність.
+E: Przepraszam za spóźnienie. | Готовий іменник.
+E: Sprzedaż biletów zaczyna się jutro. | Не sprzedawanie.
+B: Uczenie słówek zajmuje mi godzinę. (сам учу) | Uczenie się słówek zajmuje mi godzinę. | uczenie: коли вчиш інших.
+B: Mamy dziś rozmawianie z szefem. | Mamy dziś rozmowę z szefem. | Готовий іменник.
+t: spotkać się, одна подія: | spotkanie | spotkać | spotykany
+t: ___ się na pamięć mnie nudzi. | Uczenie | Uczyć | Nauka
+t: sprzedawać: готовий іменник | sprzedaż | sprzedawca | sprzedany
+t: Przepraszam za ___. (запізнення) | spóźnienie | spóźnianie | spóźniony
+t: wybierać: готовий іменник | wybór | wyborca | wybrany
+@pl43.5
+D: Іменник замінює ціле підрядне: Kiedy przyjadę: Po przyjeździe. Zanim wyjdę: Przed wyjściem. Nie pytając: Bez pytania. Żeby uzyskać: W celu uzyskania. Текст стає коротшим і офіційнішим.
+D: Відмінки: po + місцевий, przed + орудний, bez і w celu + родовий, podczas + родовий.
+E: Przed wyjściem zgaś światło. | Орудний.
+E: Wziął mój rower bez pytania. | Родовий.
+E: W celu uzyskania wizy należy złożyć wniosek. | Офіційно.
+B: Po przyjazd zadzwoń. | Po przyjeździe zadzwoń. | Місцевий.
+B: Bez pytaniem | Bez pytania | Родовий.
+t: Zanim zaśniesz = przed ___ | zaśnięciem | zaśnięcia | zasnąć
+t: Kiedy wróciłem = po ___ | powrocie | powrotu | powrót
+t: W ___ poprawy jakości… | celu | cel | celem na
+t: Podczas ___ zamku było zimno. | zwiedzania | zwiedzaniem | zwiedzać
+t: Wyszła bez ___. (pożegnanie) | pożegnania | pożegnaniem | pożegnaniu
+@pl43.6
+D: Опис посади складається з іменників. Обов'язки: Do zadań należy: prowadzenie dokumentacji, obsługa klientów, przygotowywanie ofert. Вимоги: znajomość języka angielskiego, umiejętność pracy w zespole, gotowość do wyjazdów. Пропозиція: Oferujemy: możliwość rozwoju, stałą umowę.
+D: Після znajomość, umiejętność, możliwość родовий; після gotowość, zdolność прийменник do + родовий.
+E: Wymagamy znajomości Excela. | wymagać + родовий.
+E: Umiejętność organizacji pracy | Родовий після umiejętność.
+E: Gotowość do nauki | do + родовий.
+B: znajomość język polski | znajomość języka polskiego | Родовий.
+B: gotowość na wyjazdy (у вимогах) | gotowość do wyjazdów | do + родовий.
+t: Do zadań ___: obsługa klientów. | należy | leży | musi
+t: umiejętność ___ w stresie (praca) | pracy | pracę | praca
+t: możliwość ___ (rozwój) | rozwoju | rozwój | rozwojem
+t: gotowość ___ pracy w weekendy | do | na | o
+t: Oferujemy stałą ___. | umowę | umowa | umowy
+t: prowadzenie ___ (księgowość) | księgowości | księgowość | księgowością
+@pl44.1
+D: Більшість складених прийменників бере родовий: według planu, wskutek błędu, zamiast obiadu, oprócz mnie, wzdłuż rzeki, spośród kandydatów, podczas lekcji, na podstawie danych, za pomocą klucza, w ramach projektu, na rzecz dzieci.
+D: Українською zamiast: «замість», oprócz: «крім», wobec: «щодо, перед», spośród: «з-поміж». Якщо сумніваєшся в офіційному прийменнику, став родовий: здебільшого вгадаєш.
+E: Oprócz ciebie nikt nie wie. | Крім тебе.
+E: Idziemy wzdłuż brzegu. | Уздовж.
+E: Na podstawie umowy mogę to oddać. | На підставі.
+B: zamiast obiad | zamiast obiadu | Родовий.
+B: oprócz mną | oprócz mnie | Родовий.
+t: według ___ (rozkład) | rozkładu | rozkład | rozkładem
+t: wzdłuż ___ (ulica) | ulicy | ulicę | ulicą
+t: za pomocą ___ (nóż) | noża | nóż | nożem
+t: podczas ___ (wojna) | wojny | wojnę | wojnie
+t: «Крім цього»: | oprócz tego | zamiast tego | wobec tego
+t: spośród ___ (uczniowie) | uczniów | uczniom | uczniami
+@pl44.2
+D: Давальний після прийменників рідкісний: dzięki (завдяки), wbrew (усупереч), przeciw, przeciwko (проти), ku (до, назустріч). Українська підказує: завдяки кому, всупереч чому.
+D: Увага: «проти» українською бере родовий, а przeciwko давальний: przeciwko wojnie, przeciwko nam. Ku живе у сталих виразах: ku mojemu zdziwieniu (на мій подив).
+E: Zrobił to wbrew radom lekarza. | Всупереч.
+E: Protestują przeciwko podwyżkom. | Проти чого: давальний.
+E: Ku naszej radości wygrali. | На нашу радість.
+B: przeciwko wojny | przeciwko wojnie | Давальний.
+B: dzięki twojej pomoc | dzięki twojej pomocy | Давальний.
+t: Jestem przeciwko ___. (zmiany) | zmianom | zmian | zmiany
+t: wbrew ___ (przepisy) | przepisom | przepisów | przepisami
+t: dzięki ___ (ona) | niej | ją | nią
+t: ku mojemu ___ (zdziwienie) | zdziwieniu | zdziwienia | zdziwieniem
+t: Zagłosował przeciw ___. (ustawa) | ustawie | ustawy | ustawę
+@pl44.3
+D: Орудний після складених із z: zgodnie z planem, w związku z podwyżką, w porównaniu z rokiem 2020, wraz z rodziną. Підказка: на кінці вислову стоїть z, а воно тут означає «з чим».
+D: Місцевий: po, przy, o, w, na: przy okazji (принагідно), po kryjomu (потай), w zależności od + родовий (залежно від). Знахідний: ponad miarę (понад міру).
+E: W porównaniu z Warszawą tu jest tanio. | Порівняно з.
+E: Zgodnie z umową płacę do dziesiątego. | Згідно з.
+E: Przy okazji kup mleko. | Принагідно.
+B: zgodnie z planu | zgodnie z planem | Орудний.
+B: w związku od podwyżki | w związku z podwyżką | w związku z.
+t: w związku z ___ (remont) | remontem | remontu | remont
+t: w porównaniu z ___ (ubiegły rok) | ubiegłym rokiem | ubiegłego roku | ubiegły rok
+t: zgodnie z ___ (prawo) | prawem | prawa | prawo
+t: «Потай»: | po kryjomu | po jasnemu | po polsku
+t: w zależności ___ pogody | od | z | na
+@pl44.4
+D: Одна причина, різне ставлення. dzięki tobie: завдяки тобі, добре. przez ciebie: через тебе, ти винен. z powodu deszczu: нейтрально. wskutek awarii: книжне «внаслідок». ze strachu, z radości: від почуття.
+D: Українське «через» треба розділяти: przez + знахідний лише коли хтось чи щось винне: Przez korek się spóźniłem.
+E: Przez ciebie nie spałam. | Докір.
+E: Drżał ze strachu. | Почуття: z, ze + родовий.
+E: Wskutek powodzi zamknięto most. | Книжне.
+B: Dzięki tobie zgubiliśmy się! (докір) | Przez ciebie zgubiliśmy się! | Погане: przez.
+B: Płakała od radości. | Płakała z radości. | Почуття: z.
+t: ___ ciebie wszystko się udało! | Dzięki | Przez | Z powodu
+t: ___ ciebie nie zdążyłem! (докір) | Przez | Dzięki | Wbrew
+t: Zbladł ___ złości. | ze | od | przez
+t: Lot odwołano z powodu ___. (mgła) | mgły | mgłę | mgłą
+t: Przez ___ spóźniłem się na lekcję. (korek) | korek | korka | korkiem
+t: «Внаслідок» книжне: | wskutek | dzięki | mimo
+@pl44.5
+D: Гроші й відмінки: wydawać na + знахідний (na jedzenie), oszczędzać na + знахідний, коли це мета (na wakacje), oszczędzać na + місцевий, коли скорочуєш витрати (na jedzeniu). Zalegać z + орудний: z czynszem. Dysponować + орудний: kwotą.
+D: Stać mnie na + знахідний: можу собі дозволити: Nie stać mnie na samochód. Brakuje mi + родовий: Brakuje mi pieniędzy, stu złotych.
+E: Oszczędzam na rower. | Мета.
+E: Nie warto oszczędzać na zdrowiu. | Скорочення витрат.
+E: Stać nas na wakacje. | Можемо дозволити.
+B: Nie stać mi na to. | Nie stać mnie na to. | Знахідний: mnie.
+B: Brakuje mi czas. | Brakuje mi czasu. | Родовий.
+t: Wydaję dużo na ___. (książki) | książki | książek | książkach
+t: Stać ___ na nowe buty? (ty) | cię | ci | ty
+t: Brakuje nam ___. (pieniądze) | pieniędzy | pieniądze | pieniędzmi
+t: Zalega z ___. (czynsz) | czynszem | czynszu | czynsz
+t: Oszczędzam na nowy ___. (мета) | komputer | komputerze | komputera
+@pl44.6
+D: Порада про бюджет: W ramach budżetu planuję…, Zamiast + родовий або інфінітив: Zamiast kupować nowe rzeczy, naprawiam stare. Oprócz tego…, Przede wszystkim….
+D: Підмет після zamiast з інфінітивом має бути той самий, що в головній частині. Кома відділяє такий зворот.
+E: Zamiast jeść na mieście, gotuję w domu. | Інфінітив.
+E: Zamiast samochodu kupiłem rower. | Родовий.
+E: Oprócz tego odkładam dziesięć procent pensji. | Відкладаю.
+B: Zamiast że kupuję kawę, robię ją w domu. | Zamiast kupować kawę, robię ją w domu. | Інфінітив.
+B: Zamiast kawą piję herbatę. | Zamiast kawy piję herbatę. | Родовий.
+t: Zamiast ___, zrób to teraz. (czekać) | czekać | czekasz | czekaniem
+t: W ___ budżetu mam 200 zł na rozrywkę. | ramach | ramy | ramą
+t: Zamiast ___ weź kanapkę. (obiad) | obiadu | obiad | obiadem
+t: ___ tego nie kupuję kawy na mieście. (крім) | Oprócz | Zamiast | Według
+t: Odkładam co miesiąc sto ___. | złotych | złote | złoty
+@pl45.1
+D: Повторення й звичка: недоконаний: Codziennie dzwonię, co roku jeździmy. Один раз із результатом: доконаний: Zadzwoniłem. Кількість разів без результату теж недоконаний: Dzwoniłem trzy razy, ale nie odbierałaś.
+D: Якщо ж тричі щоразу з результатом: Trzy razy zadzwoniłem do lekarza може означати «тричі додзвонився». Слово-підказка вирішує: zawsze, zwykle, co tydzień.
+E: Co tydzień kupuję kwiaty. | Звичка.
+E: Dzwoniłam do ciebie cały dzień! | Спроби.
+E: W końcu zadzwoniłam do urzędu. | Один раз, зроблено.
+B: Codziennie zadzwonię do mamy. | Codziennie dzwonię do mamy. | Звичка.
+B: Często kupiłem tu chleb. | Często kupowałem tu chleb. | Повторення.
+t: Zwykle ___ o siódmej. | wstaję | wstanę | wstać
+t: Wczoraj ___ nowy telefon. (один раз) | kupiłem | kupowałem | kupuję
+t: Co roku ___ nad morze. | jeździliśmy | pojechaliśmy | pojedziemy
+t: ___ trzy razy, ale nikt nie otworzył. | Pukałem | Zapukam | Pukać
+t: Слово «zawsze» зазвичай вимагає | недоконаного | доконаного | наказового
+@pl45.2
+D: Тривалість (dwa tygodnie, cały dzień, długo) потребує недоконаного: Czytałem tę książkę dwa tygodnie. Скільки часу пішло на результат: w + знахідний або za: доконаний: Przeczytałem ją w dwa dni.
+D: Досвід «чи доводилося»: недоконаний: Jadłeś już pierogi? Byłem w Rzymie. Питання про результат: Przeczytałeś? (дочитав?).
+E: Uczyłem się całą noc. | Тривалість.
+E: Nauczyłem się tego w godzinę. | Результат за годину.
+E: Widziałaś ten film? | Досвід.
+B: Napisałem list dwie godziny. | Pisałem list dwie godziny. | Тривалість.
+B: Czytałem tę książkę w dwa dni i oddałem. | Przeczytałem tę książkę w dwa dni i oddałem. | Результат.
+t: ___ obiad całą godzinę. | Gotowałam | Ugotowałam | Ugotuję
+t: ___ obiad w pół godziny. | Ugotowałam | Gotowałam | Gotować
+t: ___ kiedyś sushi? (досвід) | Jadłeś | Zjadłeś | Zjesz
+t: Długo ___ na odpowiedź. | czekałem | poczekam | zaczekam
+t: Książka jest gruba. ___ ją do końca? | Przeczytałeś | Czytałeś | Czytaj
+@pl45.3
+D: Недоконаний показує, що результат уже скасовано: Otwierałem okno (відчиняв, зараз зачинено). Доконаний: результат діє: Otworzyłem okno (воно відчинене). Українською так само: «брав» і «взяв».
+D: Типові пари: brać, wziąć; otwierać, otworzyć; włączać, włączyć; wchodzić, wejść; kłaść, położyć.
+E: Ktoś brał mój kubek, jest mokry. | Узяв і повернув.
+E: Ktoś wziął mój kubek, nie ma go. | Немає досі.
+E: Zimno tu. Otwierałeś okno? | Воно вже зачинене.
+B: Gdzie mój parasol? Kto go brał? (його немає) | Gdzie mój parasol? Kto go wziął? | Результат діє.
+B: Otwierałem okno, więc teraz jest otwarte. | Otworzyłem okno, więc teraz jest otwarte. | Результат.
+t: Światło się świeci. Kto je ___? | włączył | włączał | włącza
+t: Kurtka wisi na miejscu, ale jest mokra. Kto ją ___? | brał | wziął | weźmie
+t: Drzwi są otwarte. Ktoś je ___. | otworzył | otwierał | otwieram
+t: Otwierałem okno: зараз воно, найпевніше, | зачинене | відчинене | розбите
+t: Nie ma ciasta! Kto je ___? | zjadł | jadł | je
+@pl45.4
+D: Недоконаний може означати спробу, доконаний успіх: Zdawałem egzamin (складав), ale nie zdałem (не склав). Przekonywał mnie, ale nie przekonał. Rozwiązywałem zadanie godzinę i w końcu rozwiązałem.
+D: Така пара в одному реченні дає красивий, природний контраст. Її люблять екзаменатори.
+E: Szukałem kluczy, ale nie znalazłem. | Різні дієслова для процесу й результату.
+E: Długo namawiała mnie i w końcu namówiła. | Умовляла й умовила.
+E: Uczył się pływać, ale się nie nauczył. | Спроба без успіху.
+B: Zdałem egzamin, ale nie zdałem. | Zdawałem egzamin, ale nie zdałem. | Спроба: недоконаний.
+B: Znajdowałem klucze godzinę i znalazłem. | Szukałem kluczy godzinę i znalazłem. | Процес: szukać.
+t: ___ egzamin trzy razy i w końcu zdałem. | Zdawałem | Zdam | Zdałem
+t: Przekonywał mnie, ale mnie nie ___. | przekonał | przekonywał | przekona
+t: ___ pracy pół roku i znalazłem. | Szukałem | Znalazłem | Poszukam
+t: Zdawać egzamin означає | складати іспит | скласти іспит | провалити іспит
+t: Długo otwierał słoik i w końcu ___. | otworzył | otwierał | otwiera
+@pl45.5
+D: Префікс додає відтінок. po-: трохи: poczytać, posiedzieć, porozmawiać. za-: раптовий початок: zapłakać, zaśpiewać. do-: до кінця: doczytać, dojeść. prze-: увесь відрізок: przespać noc. na- się: удосталь: najeść się. roz- się: сильно почалося: rozpadać się.
+D: Українська має майже ті самі: почитати, заплакати, дочитати, проспати, наїстися. Довірся їй, а форму перевір.
+E: Posiedź ze mną chwilę. | Трохи посидь.
+E: Nagle dziecko zapłakało. | Початок.
+E: Przespałem cały film. | Весь фільм проспав.
+B: Doczytam trochę i pójdę spać. (трохи почитати) | Poczytam trochę i pójdę spać. | Трохи: po-.
+B: Najadłem dużo. | Najadłem się. | na- потребує się.
+t: ___ ze mną pięć minut! (трохи посидь) | Posiedź | Zasiedź | Przesiedź
+t: ___ książkę do końca i oddam ci ją. | Doczytam | Poczytam | Zaczytam
+t: Nagle ktoś ___ piosenkę. (початок) | zaśpiewał | dośpiewał | prześpiewał
+t: ___ się lodów, już nie mogę! | Najadłem | Podjadłem | Zajadłem
+t: ___ całą noc, nic nie słyszałem. | Przespałem | Dospałem | Pospałem się
+@pl45.6
+D: Кратні дієслова: дія час від часу: bywać (бувати), miewać (мати часом), jadać (їдати), czytywać, pisywać, siadywać. Стиль трохи книжний, але bywać і miewać живі: Bywam tam w piątki. Miewam gorsze dni.
+D: Zwykł + інфінітив: мати звичку: Zwykł wstawać o piątej. У розмові простіше: Zwykle wstawał o piątej.
+E: W dzieciństwie bywaliśmy u babci co niedzielę. | Бували.
+E: Miewam bóle głowy. | Час від часу.
+E: Nie jadam mięsa. | Взагалі не їм.
+B: Teraz bywam w domu. | Teraz jestem w domu. | bywać: не «зараз».
+B: Zwykł, że wstaje wcześnie. | Zwykł wstawać wcześnie. | Інфінітив.
+t: Rzadko ___ w teatrze. | bywam | jest | bądź
+t: «Miewam katar» означає | часом маю нежить | маю нежить зараз | мав раз у житті
+t: Dziadek ___ siadać przy oknie. | zwykł | zwykle | zwyczaj
+t: Nie ___ śniadań. (загалом) | jadam | zjem | zjadłam
+t: Кратна форма до czytać: | czytywać | czytnąć | poczytać
+@pl46.1
+D: Наказ без nie: одна конкретна дія: доконаний: Otwórz okno, Zamknij drzwi. Звичка або процес: недоконаний: Myj ręce przed jedzeniem, Pij dużo wody, Pisz częściej.
+D: Запрошення теж недоконане, бо воно тепле: Siadaj! Wchodź! Częstuj się! Bierz, proszę! Доконане Usiądź звучить нейтрально, як прохання.
+E: Podaj mi sól, proszę. | Один раз.
+E: Ucz się codziennie po trochu. | Звичка.
+E: Wchodź, wchodź, nie krępuj się! | Гостинно.
+B: Otwieraj teraz okno i zamknij za minutę. | Otwórz teraz okno i zamknij za minutę. | Одна дія.
+B: Umyj zęby dwa razy dziennie. | Myj zęby dwa razy dziennie. | Звичка.
+t: ___ mi książkę, leży obok. (одна дія) | Podaj | Podawaj | Podasz
+t: ___ więcej wody w upały. | Pij | Wypij | Napiłeś
+t: Гість на порозі: | Wchodź, proszę! | Wejdziesz. | Nie wchodź!
+t: ___ drzwi, zimno! | Zamknij | Zamykaj | Zamknąłeś
+t: ___ do mnie częściej! | Dzwoń | Zadzwoń | Dzwonisz
+@pl46.2
+D: Заборона: недоконаний: Nie otwieraj! Nie rób tego! Nie krzycz! З інфінітивом так само: Nie wolno palić. Proszę nie dotykać. Українська поводиться так само: «не відчиняй», «не чіпай».
+D: Ввічливо до дорослого: Proszę nie parkować tutaj. Niech pan nie parkuje tutaj.
+E: Nie kupuj tego, jest za drogie. | Порада не робити.
+E: Proszę nie karmić zwierząt. | Табличка.
+E: Nie martw się! | Не хвилюйся.
+B: Nie otwórz okna! | Nie otwieraj okna! | Заборона: недоконаний.
+B: Nie wolno dotknąć. (табличка) | Nie wolno dotykać. | Недоконаний.
+t: Nie ___ tego listu! (czytać) | czytaj | przeczytaj | czytać
+t: Proszę nie ___ zdjęć. | robić | zrobić | rób
+t: Nie ___ się, wszystko będzie dobrze. | martw | zmartw | martwić
+t: Nie ___ tak szybko! (jechać) | jedź | pojedź | dojedź
+t: Tu nie wolno ___. | palić | zapalić | pal
+@pl46.3
+D: Застереження від випадкового: доконаний: Nie zgub kluczy! Nie zapomnij! Nie spadnij! Nie spóźnij się! Людина цього не хоче, ти просиш пильнувати.
+D: Порівняй: Nie gub kluczy! (перестань постійно губити) і Nie zgub kluczy! (гляди не загуби). В українській так само: «не губи» і «не загуби».
+E: Uważaj, nie przewróć się! | Гляди не впади.
+E: Nie zapomnij o jutrzejszym spotkaniu. | Не забудь.
+E: Nie rozlej kawy! | Випадково.
+B: Nie zapominaj jutro paszportu! (один раз) | Nie zapomnij jutro paszportu! | Застереження.
+B: Uważaj, nie spadaj! | Uważaj, nie spadnij! | Ненавмисне.
+t: Ślisko! Nie ___ się! | przewróć | przewracaj | przewrócić
+t: Nie ___ zadzwonić do babci. | zapomnij | zapomnisz | zapomnieć
+t: Nie ___ biletu, trzymaj go w kieszeni. | zgub | gubisz | zgubić
+t: Застереження від ненавмисного: вид | доконаний | недоконаний | обидва завжди
+t: Nie ___ się na pociąg! | spóźnij | spóźnisz | spóźnić
+@pl46.4
+D: Nie zrobiłem: очікували, а результату немає: Nie zadzwoniłem do niej (мав, але ні). Nie robiłem: дії взагалі не було: Nie dzwoniłem do nikogo (не дзвонив). Перше звучить як провина, друге як факт.
+D: Jeszcze nie + доконаний: ще не зробив, але зроблю: Jeszcze nie przeczytałem. Nigdy nie + недоконаний: ніколи не доводилось: Nigdy nie paliłem.
+E: Nie kupiłem chleba, zapomniałem. | Мав купити.
+E: Nie kupowałem tego, to prezent. | Заперечення самої дії.
+E: Jeszcze nie skończyłam. | Ще буде.
+B: Jeszcze nie pisałem raportu, kończę jutro. (мав результат) | Jeszcze nie napisałem raportu, skończę jutro. | Очікуваний результат.
+B: Nigdy nie zapaliłem papierosów. | Nigdy nie paliłem papierosów. | Досвід.
+t: Obiecałeś zadzwonić i nie ___! | zadzwoniłeś | dzwonisz | dzwoniłbyś
+t: To nie ja! Ja tego nie ___. (не чіпав) | ruszałem | ruszę | rusz
+t: Jeszcze nie ___ pracy domowej. | zrobiłam | zrobię | robić
+t: Nigdy nie ___ na nartach. | jeździłem | pojadę | jeżdżący
+t: «Nie zrobiłem» часто звучить як | провина | похвала | запрошення
+@pl46.5
+D: Після nie musisz, nie trzeba, nie warto, nie wolno, nie należy: недоконаний: Nie musisz czekać. Nie warto wracać. Бо самої дії не потрібно.
+D: Після nie mogę у значенні «не виходить» доконаний: Nie mogę otworzyć słoika. Nie mogę znaleźć kluczy. А nie możesz zapomnieć: не можна забути.
+E: Nie musisz mi pomagać. | Непотрібно.
+E: Nie mogę zasnąć. | Не виходить.
+E: Nie trzeba kupować biletu. | Непотрібно.
+B: Nie musisz zaczekać. | Nie musisz czekać. | Недоконаний.
+B: Nie mogę otwierać tego słoika. (не виходить) | Nie mogę otworzyć tego słoika. | Результату немає: доконаний.
+t: Nie warto tam ___. | jechać | jedzie | jedź
+t: Nie mogę ___ okularów! | znaleźć | znajdować | znalazłem
+t: Nie musisz ___, mam zapasowy klucz. | wracać | wracasz | wracaj
+t: Nie trzeba się ___. | martwić | zmartwić | martw
+t: Nie mogę tego ___, za trudne. (не виходить) | zrozumieć | zrozumiem | rozumiesz
+@pl46.6
+D: Niech + третя особа: побажання й наказ через іншого: Niech pan usiądzie. Niech Ola zadzwoni. Niech nikt nie wchodzi. Форма для нас: -my: Chodźmy! Zróbmy przerwę! Nie traćmy czasu!
+D: Неправильні форми: weź (взяти), bądź (бути), miej (мати), daj, zrób, stój, pomóż, zdejmij, wstań, usiądź, powiedz, zjedz, idź, jedź.
+E: Bądź cicho! | бути.
+E: Weź parasol. | взяти.
+E: Niech pani poczeka chwilę. | Ввічливо.
+B: Weżmij to! | Weź to! | Коротка форма.
+B: Niech pan usiądź. | Niech pan usiądzie. | Третя особа.
+t: ___ grzeczny! (być) | Bądź | Bąć | Byj
+t: ___ na mnie, zaraz wracam. (czekać) | Czekaj | Czekasz | Czekać
+t: Niech Marek ___ chleb. (kupić) | kupi | kup | kupić
+t: ___ do kina! (ми, iść) | Chodźmy | Idzmy | Chodźcie my
+t: ___ mi! (pomóc) | Pomóż | Pomoż | Pomóc
+t: ___ kurtkę, tu jest ciepło. (zdjąć) | Zdejmij | Zdjąj | Zdejm
+@pl47.1
+D: Перше питання: чи може це статися? Може: jeśli + майбутній: Jeśli będę miał czas, przyjdę. Не може або дуже малоймовірно: gdyby + умовний: Gdybym miał czas, przyszedłbym.
+D: Вибір показує твоє ставлення: Jeśli wygram na loterii (граю, сподіваюся), Gdybym wygrał na loterii (мрію). Обидва правильні, зміст різний.
+E: Jeśli zadzwoni, powiem mu. | Можливо.
+E: Gdyby zadzwonił, powiedziałbym mu. | Навряд.
+E: Gdybym była ptakiem, latałabym. | Неможливо.
+B: Jeśli byłbym bogaty, kupiłbym jacht. | Gdybym był bogaty, kupiłbym jacht. | Нереальне: gdyby.
+B: Gdybym będę miał czas, przyjdę. | Jeśli będę miał czas, przyjdę. | Реальне: jeśli.
+t: ___ jutro będzie padać, zostaniemy. | Jeśli | Gdyby | Gdybyśmy
+t: ___ psy umiały mówić, świat byłby inny. | Gdyby | Jeśli | Jak będą
+t: Jeśli zdam, ___ przyjęcie. | zrobię | zrobiłem | robiłem
+t: Gdybym znał jej numer, ___ do niej. | zadzwoniłbym | zadzwonię | dzwoniłem
+t: «Gdybym wygrał» каже людина, яка | лише мріє | уже виграла | певна, що виграє
+@pl47.2
+D: Книжна форма минулого: gdybym był wiedział, byłbym przyszedł. Сучасна: gdybym wiedział, przyszedłbym, а минуле показує wtedy, wczoraj. Першу впізнавай, другу вживай.
+D: Де ще трапиться стара форма: у літературі, в есе, в урочистій промові. Поляк зрозуміє, але в розмові почує в ній книжку.
+E: Gdybyś był mi powiedział, byłbym ci pomógł. (książka) | Тодішня можливість.
+E: Gdybyś mi wtedy powiedział, pomógłbym ci. | Те саме сьогодні.
+E: Byłaby zdążyła, ale zgubiła bilet. | Книжне «встигла б».
+B: Gdybym wiedziałbym wczoraj | Gdybym wczoraj wiedział | by один раз.
+B: Gdybym jest wiedział | Gdybym był wiedział | У старій формі: był.
+t: Сучасний відповідник «gdybym był wiedział»: | gdybym wiedział | gdy wiem | jeśli będę wiedział
+t: Стара форма доречна | у літературі | в СМС | у магазині
+t: Gdybym ___ miał parasol, nie zmokłbym. | wtedy | jutro | pojutrze
+t: Gdyby była przyszła = | Gdyby wtedy przyszła | Kiedy przyjdzie | Jeśli przyjdzie
+t: Byłbym zapomniał! означає | мало не забув | давно забув | забуду завтра
+@pl47.3
+D: Закінчення особи завжди при by: у підрядній воно всередині gdybym, gdybyś, gdybyśmy; у головній або на дієслові (zrobiłbym), або відірване ближче до початку (Ja bym tego nie zrobił). Скрізь лише раз.
+D: Відірване -bym пишемо окремо від дієслова: chętnie bym poszedł. З сполучниками разом: żebym, gdybym, abym, jakbym.
+E: My byśmy to zrobili inaczej. | Відірване.
+E: Gdybyście chcieli, moglibyście zostać. | Ви.
+E: Jakbyś był głodny, w lodówce jest zupa. | Розмовне «якби, якщо».
+B: Ja bym nie kupiłbym tego. | Ja bym tego nie kupił. | Один раз.
+B: gdy byśmy mieli | gdybyśmy mieli | Разом.
+t: ___ chcieli, dalibyśmy radę. (ми) | Gdybyśmy | Gdybyście | Gdyby my
+t: Chętnie ___ poszła z wami. (я) | bym | by | byś
+t: Правильний запис: | żebyś | że byś | żeby ś
+t: Wy ___ tego nie zrozumieli. | byście | byśmy | bylibyście
+t: Ja na twoim miejscu ___ nie szedł. | bym | byłbym | by
+@pl47.4
+D: Умову можна сховати в іменнику або слові: Na twoim miejscu poszedłbym (якби я був тобою). Bez ciebie nie dałbym rady (якби не ти). W innym wypadku, w przeciwnym razie: інакше.
+D: Нереальне бажання з причиною: Kupiłbym, ale nie mam pieniędzy. Chętnie bym został, ale muszę iść: ввічлива відмова.
+E: Bez okularów nic bym nie przeczytała. | Без окулярів.
+E: Pospiesz się, w przeciwnym razie spóźnisz się. | Інакше.
+E: Poszłabym z wami, ale jestem chora. | Відмова з причиною.
+B: Na twoje miejsce poszedłbym. | Na twoim miejscu poszedłbym. | Місцевий.
+B: Bez tobą nie dałbym rady. | Bez ciebie nie dałbym rady. | Родовий.
+t: Na ___ miejscu nie dzwoniłbym. (twoje) | twoim | twoje | twojego
+t: Zapłać dziś, w ___ razie będzie kara. | przeciwnym | przeciwny | innego
+t: Chętnie bym ___, ale nie mogę. (чоловік) | został | zostałbym | zostanę
+t: Bez ___ zgubiłbym się. (mapa) | mapy | mapą | mapę
+t: Ввічлива відмова: | Poszłabym, ale pracuję. | Nie. | Nie chce mi się z tobą.
+@pl47.5
+D: Жаль: Szkoda, że nie przyszedłeś. Żałuję, że tego nie kupiłam. Докір: Mogłeś zadzwonić! (міг подзвонити), Trzeba było słuchać! (треба було слухати). Мрія: Gdybym tylko mógł!
+D: Oby + форма минулого або теперішнього: Oby nie padało! (аби не дощило), Obym zdążył! (аби я встиг). Українське «аби ж».
+E: Szkoda, że mieszkasz tak daleko. | Жаль про теперішнє.
+E: Trzeba było kupić bilet wcześniej. | Докір.
+E: Oby wszystko się udało! | Побажання.
+B: Żałuję, żeby nie poszedłem. | Żałuję, że nie poszedłem. | Після żałować: że.
+B: Oby że zdążymy! | Obyśmy zdążyli! | oby + закінчення.
+t: ___, że nie możesz przyjechać. | Szkoda | Szkodzi | Żałować
+t: ___ było zapytać! (докір) | Trzeba | Może | Szkoda
+t: ___ nie padało! | Oby | Żeby że | Gdy
+t: ___ mi powiedzieć wcześniej! (докір) | Mogłeś | Możesz | Musisz
+t: Żałuję, ___ sprzedałam ten rower. | że | żeby | gdyby
+@pl47.6
+D: «Мало не»: O mało nie spadłem ze schodów. Omal nie zemdlała. Попри nie, дія НЕ сталася: я не впав. Українське «мало не впав» працює так само.
+D: Mało brakowało, a …bym: Mało brakowało, a spóźnilibyśmy się. Ще: Byłbym zapomniał! (ледь не забув), раптова згадка.
+E: O mało nie zgubiłem paszportu. | Не загубив.
+E: Mało brakowało, a przegralibyśmy. | Не програли.
+E: Omal się nie rozpłakała. | Книжніше omal.
+B: O mało spadłem. | O mało nie spadłem. | Потрібне nie.
+B: Mało brakowało, że spadłem. | Mało brakowało, a spadłbym. | a + умовний.
+t: O mało ___ spóźniłem się na samolot. | nie | bez | że
+t: «O mało nie upadła»: чи впала вона? | ні | так | невідомо
+t: Mało brakowało, ___ zapomniałbym. | a | że | niż
+t: Mało brakowało, a ___ się. (ми) | zgubilibyśmy | zgubiliśmy | zgubimy
+t: ___ nie wpadł pod samochód. | Omal | Mało | Prawie
+@pl48.1
+D: Від певності до недовіри: wiadomo, że (відомо), podobno (кажуть), ponoć (кажуть, розмовне), rzekomo (нібито, я сумніваюся), jakoby (нібито, книжне). Вибір слова показує, чи віриш ти сам.
+D: Rzekomy як прикметник: rzekomy sprawca (гаданий винуватець), доки немає вироку. Після zaprzeczyć: Zaprzeczył, jakoby brał pieniądze.
+E: Podobno wyjechała do Norwegii. | Чутка, нейтрально.
+E: Rzekomo nic nie wiedział. | Автор не вірить.
+E: Wiadomo, że sklep zamknięto. | Факт.
+B: Podobno, że on jest chory. | Podobno on jest chory. | Без że.
+B: Rzekomo dziś jest piątek. | Dziś jest piątek. | Факт не потребує сумніву.
+t: Нейтральна чутка: | podobno | rzekomo | wiadomo
+t: Автор сумнівається: | rzekomo | wiadomo | oczywiście
+t: ___ sprawca czeka na proces. | Rzekomy | Podobny | Wiadomy
+t: Zaprzeczył, ___ znał ofiarę. | jakoby | podobno | wiadomo
+t: ___, że Ziemia krąży wokół Słońca. | Wiadomo | Podobno | Rzekomo
+@pl48.2
+D: Mieć + інфінітив як переказ: Miał powiedzieć, że odejdzie (він нібито сказав). Firma ma zwolnić sto osób (за повідомленнями, звільнить). Журналіст так захищається: не стверджує сам.
+D: Те саме mieć означає план: Mam jutro iść do lekarza. Контекст розрізняє: новина з джерелом або мій розклад.
+E: Do zdarzenia miało dojść w nocy. | Нібито сталося вночі.
+E: Minister ma podać się do dymisji. | За чутками, піде у відставку.
+E: Miałem zadzwonić, ale zapomniałem. | План: мав подзвонити.
+B: Miał powiedział, że… | Miał powiedzieć, że… | Інфінітив.
+B: Firma ma zwolni sto osób. | Firma ma zwolnić sto osób. | Інфінітив.
+t: Aktor ___ kupić wyspę. (кажуть) | miał | ma | miewa
+t: Miało ___ do kłótni. | dojść | doszło | dochodząc
+t: Навіщо новини вживають mieć? | щоб не стверджувати самим | щоб показати майно | щоб дати наказ
+t: Sklepy ___ być zamknięte w niedzielę. (план) | mają | miewają | są
+t: Mam jutro ___ egzamin. | zdawać | zdaję | zdałem
+@pl48.3
+D: Новина без джерела нічого не варта. Формули: według rzecznika (+ родовий), jak podaje PAP, powołując się na + знахідний, z nieoficjalnych informacji wynika, że…, anonimowe źródło twierdzi, że….
+D: Кома: Jak podaje policja, … (кома після вставної частини). Według policji … (без коми). Rzecznik: речник, жінка: rzeczniczka.
+E: Według rzeczniczki szpitala stan rannych jest stabilny. | Без коми.
+E: Gazeta powołuje się na anonimowe źródło. | na + знахідний.
+E: Z raportu wynika, że ceny spadły. | Зі звіту випливає.
+B: Według rzecznik | Według rzecznika | Родовий.
+B: powołując się o źródło | powołując się na źródło | na + знахідний.
+t: Jak ___ PAP, most zamknięto. | podaje | według | wynika
+t: Z raportu ___, że inflacja rośnie. | wynika | podaje | twierdzi
+t: Powołuje się ___ świadków. | na | o | z
+t: Według ___ (minister) | ministra | minister | ministrem
+t: Після «według policji» кома | не потрібна | завжди потрібна | замість крапки
+@pl48.4
+D: Дієслово мовлення видає позицію. poinformował: нейтральне. zapewnił: запевнив (хоче, щоб повірили). przyznał: визнав (неприємне). zaprzeczył: заперечив. ujawnił: розкрив таємне. zasugerował: натякнув. oskarżył o: звинуватив.
+D: Zaprzeczyć + давальний: zaprzeczył plotkom, або zaprzeczył, że / jakoby. Oskarżyć kogoś o + знахідний: o kradzież.
+E: Prezes przyznał, że popełnił błąd. | Неприємна правда.
+E: Dyrektor zapewnił, że nikt nie straci pracy. | Обіцянка.
+E: Oskarżono go o kradzież. | o + знахідний.
+B: Oskarżył go w kradzieży. | Oskarżył go o kradzież. | o + знахідний.
+B: Przyznał, że pada deszcz. | Powiedział, że pada deszcz. | przyznał: лише про неприємне для себе.
+t: «Визнав помилку»: | przyznał się do błędu | zapewnił błąd | ujawnił o błędzie
+t: Найнейтральніше: | poinformował | ujawnił | oskarżył
+t: Zaprzeczyła ___. (plotki) | plotkom | plotki | plotkami
+t: Oskarżyli ją ___ kłamstwo. | o | w | za
+t: Dziennikarz ___ tajne dokumenty. | ujawnił | zapewnił | zaprzeczył
+@pl48.5
+D: Ознаки маніпуляції: Szok! у заголовку, старе фото, немає дати, число без джерела, «naukowcy udowodnili» без імені науковця. Одна ознака: увага, три: не поширюй.
+D: П'ять питань: Kto to napisał? Kiedy? Skąd pochodzą dane? Kto jeszcze o tym pisze? Komu się to opłaca? (кому вигідно). Перевір фото зворотним пошуком.
+E: «Naukowcy udowodnili»: którzy, gdzie, kiedy? | Без джерела це порожнє.
+E: Zdjęcie pochodzi z 2015 roku, a nie z wczoraj. | Старе фото.
+E: Zanim udostępnisz, sprawdź źródło. | Перш ніж поширити.
+B: Dużo osób udostępniło, więc to prawda. | Sprawdziłem w dwóch niezależnych źródłach. | Популярність не доказ.
+B: Tytuł mówi wszystko. | Przeczytałem cały artykuł. | Заголовок часто обманює.
+t: Що таке ознака маніпуляції? | емоційний заголовок без фактів | дата публікації | ім'я автора
+t: «Кому вигідно?»: | Komu się to opłaca? | Kogo to płaci? | Kto to kupił?
+t: Перше, що роблю перед поширенням: | sprawdzam źródło | piszę komentarz | zmieniam zdjęcie
+t: ___ informacja (неправдива) | fałszywa | prawdziwa | sprawdzona
+t: Badania bez nazwiska autora są | podejrzane | wiarygodne | oficjalne
+@pl48.6
+D: Переказуючи промову, міняй дієслова: powiedział, dodał, podkreślił (наголосив), zaznaczył (зазначив), przypomniał (нагадав), zauważył (помітив), stwierdził (констатував). Повтор powiedział п'ять разів читати важко.
+D: Час не змінюй, особу зміни: «Obniżymy podatki»: Zapowiedział, że rząd obniży podatki. Між непрямою мовою став Jego zdaniem, Według niej.
+E: Podkreślił, że decyzja jest ostateczna. | Наголосив.
+E: Przypomniała, że termin mija w piątek. | Нагадала.
+E: Jego zdaniem reforma była potrzebna. | Без дієслова мовлення.
+B: Powiedział… Powiedział… Powiedział… | Powiedział… Dodał… Podkreślił… | Різні дієслова.
+B: Podkreślił o cenach. | Podkreślił, że ceny rosną. | podkreślić, że або що.
+t: «Наголосив»: | podkreślił | dodał | zapytał
+t: «Нагадала»: | przypomniała | zapomniała | wspomniała sobie
+t: «Zbudujemy most». Zapowiedział, że miasto ___ most. | zbuduje | zbudowało | zbudujemy
+t: ___ zdaniem to błąd. (його) | Jego | On | Niego
+t: ___, że nie zmieni zdania. (додав) | Dodał | Oddał | Podał
+@pl49.1
+D: Польська ставить нове в кінець. Do pokoju wszedł kot: ми дізнаємося хто. Kot wszedł do pokoju: ми дізнаємося куди. Порядок вільний, але не байдужий, як і в українській.
+D: Тест: постав питання. Kto wszedł? Wszedł kot. Dokąd wszedł kot? Kot wszedł do pokoju. Відповідь стоїть останньою.
+E: Na stole leży list. | Нове: лист.
+E: List leży na stole. | Нове: де.
+E: Tę książkę napisała moja siostra. | Нове: хто.
+B: (Kto dzwonił?) Mama dzwoniła. | Dzwoniła mama. | Відповідь у кінці.
+B: (Co kupiłeś?) Rower kupiłem. | Kupiłem rower. | Нове в кінці.
+t: Kto to zrobił? | Zrobił to Marek. | Marek zrobił to wczoraj. | Marek zrobił to w domu.
+t: Gdzie są klucze? | Klucze są w torbie. | W torbie są klucze i portfel. | Są klucze.
+t: Нова інформація стоїть | у кінці | на початку | де завгодно без різниці
+t: «W parku stała ławka.» Що нове? | лавка | парк | стояла
+t: Co kupiła Ola? | Ola kupiła kwiaty. | Kwiaty kupiła Ola. | Ola kwiaty.
+@pl49.2
+D: Короткі слова się, mi, ci, go, mu, by не мають наголосу й не люблять кінця речення. Вони тягнуться до другого місця: Wczoraj się spotkaliśmy. Bardzo mi się to podoba. Nie widziałem go.
+D: На початку вони теж неможливі: не Go widzę, а Widzę go або з наголосом Jego widzę. Якщо кілька: спершу давальний, потім się або знахідний: Podoba mi się, Dałem mu go.
+E: Dawno się nie widzieliśmy. | Друге місце.
+E: Nie chce mi się wstawać. | mi się.
+E: Boję się. | Два слова: інакше не можна.
+B: Wczoraj spotkaliśmy na ulicy przypadkiem się. | Wczoraj spotkaliśmy się przypadkiem na ulicy. | Не в кінці.
+B: Mi się podoba ten film. | Podoba mi się ten film. | Не на початку.
+t: Де природно? | Jak się nazywasz? | Jak nazywasz ty się? | Się jak nazywasz?
+t: Де природно? | Bardzo mi się podoba. | Bardzo podoba się mi. | Mi bardzo podoba się.
+t: На початку речення замість go: | jego | go | jemu go
+t: Dawno ___ nie widziałem. (ти) | cię | ty | tobie
+t: Czy możesz ___ pomóc? | mi | mnie | ja
+@pl49.3
+D: Прикметник перед іменником: ознака, оцінка: ciekawa książka, nowy dom. Після: вид, категорія, термін: język polski, prawo karne, kuchnia włoska, szkoła podstawowa. Українською скрізь перед, тож це треба вивчити.
+D: Разом: оцінка + іменник + категорія: dobra kuchnia włoska, stary dom towarowy. Зміна місця міняє зміст: panna młoda: наречена, młoda panna: молода дівчина.
+E: Uczę się języka polskiego. | Категорія.
+E: To trudny język. | Оцінка.
+E: Szukam dobrej szkoły muzycznej. | Обидва.
+B: polski język (назва предмета) | język polski | Категорія після.
+B: Mieszkam w domu dużym. | Mieszkam w dużym domu. | Ознака перед.
+t: Кримінальне право: | prawo karne | karne prawo | prawo karny
+t: Цікава книжка: | ciekawa książka | książka ciekawa jest | ciekawe książka
+t: Наречена: | panna młoda | młoda panna | panna nowa
+t: Початкова школа: | szkoła podstawowa | podstawowa szkoła | szkoła podstawą
+t: Добра італійська кухня: | dobra kuchnia włoska | kuchnia dobra włoska | włoska kuchnia dobrą
+@pl49.4
+D: Слово-підсилювач стоїть перед тим, що підсилює: Tylko ja wiem (ніхто інший), Ja tylko wiem (просто знаю), Wiem tylko to (нічого більше). Nawet dziecko to rozumie. Właśnie tutaj.
+D: To на початку: To Anna zadzwoniła: саме Анна. Dopiero: аж тепер, пізно: Dopiero wczoraj. Aż: аж, багато: aż sto osób. Już: уже, рано.
+E: Nawet szef się śmiał. | Навіть шеф.
+E: Przyszedł dopiero o dziesiątej. | Пізно.
+E: To właśnie jego szukam. | Саме його.
+B: Ja wiem tylko. (ніхто інший) | Tylko ja wiem. | Перед ja.
+B: Przyszło dopiero sto osób! (так багато) | Przyszło aż sto osób! | Багато: aż.
+t: ___ Marek zdał, nikt inny. | Tylko | Nawet | Dopiero
+t: Wróciła ___ po północy. (так пізно) | dopiero | już | nawet
+t: Czekałem ___ trzy godziny! (так довго) | aż | tylko | dopiero
+t: ___ Ola to powiedziała, a nie ja. (саме) | To | Ten | Aż
+t: To łatwe, ___ dziecko zrozumie. | nawet | dopiero | aż
+@pl49.5
+D: Прийоми промови. Трійця: było, jest, będzie. Повтор початку: Chcemy szkół. Chcemy szpitali. Chcemy pokoju. Риторичне запитання: Kto z nas nie popełnia błędów? Пауза: найдешевший і найсильніший прийом.
+D: Звертання: Szanowni Państwo, Drodzy przyjaciele, Panie i Panowie. Не вживай усі прийоми разом: досить двох на дві хвилини.
+E: Nie po to tu jesteśmy, żeby milczeć. | Не для того.
+E: Kto z nas nigdy nie kłamał? | Запитання без відповіді.
+E: Uczymy się dla siebie, dla dzieci, dla kraju. | Трійця.
+B: Trzy pytania, dwa cytaty i żart w jednym zdaniu. | Jedno pytanie. Pauza. | Менше сильніше.
+B: Cześć wszystkim, no więc… (урочисто) | Szanowni Państwo! | Стиль.
+t: Урочисте звертання: | Szanowni Państwo | No hej | Siema
+t: Скільки частин має класична трійця? | три | дві | десять
+t: Kto z nas nie marzy o spokoju? Це | риторичне запитання | наказ | цитата
+t: Після головного речення роби | паузу | вибачення | нове запитання одразу
+t: «Не для того»: | nie po to | nie na to | nie za to
+@pl49.6
+D: Дві хвилини мови: приблизно 220-250 слів. Склад: гачок (10 секунд), одна думка, одна історія, що її доводить, заклик. Друга думка потребує другої промови.
+D: Речення короткі, бо слухач не може повернутися назад. Прочитай уголос із секундоміром: на сцені ти говоритимеш швидше.
+E: Hak: Trzy lata temu nie znałem ani słowa po polsku. | Гачок із життя.
+E: Apel: Zacznijcie dziś, nie w poniedziałek. | Заклик.
+E: Dziękuję. | Одне слово наприкінці.
+B: Dziękuję za uwagę, dziękuję bardzo, to wszystko, dziękuję. | Dziękuję. | Один раз.
+B: Pięć tematów w dwie minuty | Jedna myśl i jedna historia | Слухач запам'ятає одне.
+t: Скільки слів у двох хвилинах? | близько 230 | близько 1000 | близько 50
+t: Скільки головних думок? | одна | п'ять | три різні теми
+t: Перші десять секунд: | гачок | подяка | список джерел
+t: Речення в промові мають бути | короткі | якомога довші | лише питальні
+t: Кінець промови: | заклик | вибачення | новий аргумент
+@pl50.1
+D: Додати думку: ponadto, poza tym (крім того), co więcej (ба більше), również, także, podobnie. Co więcej підсилює: друга думка важливіша за першу. Również стоїть перед словом, якого стосується: Również ceny wzrosły.
+D: Одного такого слова на абзац досить. Якщо кожне речення починається з ponadto, текст перетворюється на список.
+E: Rower jest tani. Co więcej, jest zdrowy. | Сильніша думка.
+E: Poza tym nie mam czasu. | Розмовніше.
+E: Również rodzice byli zadowoleni. | Також батьки.
+B: Ponadto… Ponadto… Ponadto… | Ponadto… Co więcej… | Не повторюй.
+B: Co więcej jest zdrowy | Co więcej, jest zdrowy | Після co więcej кома.
+t: «Ба більше»: | co więcej | im więcej | najwięcej
+t: «Крім того»: | poza tym | zamiast tego | mimo to
+t: ___ nauczyciele protestowali. (також) | Również | Równy | Więc
+t: Скільки слів-додавань на абзац? | одне | чотири | у кожному реченні
+t: Mieszkanie jest małe. ___, jest drogie. | Co więcej | Mimo to | Dlatego
+@pl50.2
+D: Протиставлення для письма: natomiast (натомість), jednak, jednakże (однак), z kolei (своєю чергою), tymczasem (тим часом, а насправді), przeciwnie (навпаки), w odróżnieniu od + родовий (на відміну від).
+D: Natomiast і jednak стоять часто після першого слова: Miasto rośnie, wieś natomiast pustoszeje. On jednak odmówił.
+E: W odróżnieniu od brata lubi czytać. | На відміну від.
+E: Obiecano podwyżki. Tymczasem ceny rosną. | А насправді.
+E: Nie jest leniwy. Przeciwnie, pracuje za dwóch. | Навпаки.
+B: w odróżnieniu brata | w odróżnieniu od brata | od + родовий.
+B: Z kolei od tego | Z kolei | Стале, без додатків.
+t: W odróżnieniu ___ siostry jest nieśmiały. | od | z | do
+t: Północ jest bogata, południe ___ biedne. | natomiast | przeciwnie | więc
+t: Nie jestem zły. ___, cieszę się! | Przeciwnie | Z kolei | Podobnie
+t: «Своєю чергою»: | z kolei | w kolejce | po kolei
+t: Mówił, że przyjdzie. ___ został w domu. | Tymczasem | Również | Ponadto
+@pl50.3
+D: Поступка: спершу визнай чуже, потім скажи своє. Wprawdzie…, ale… (щоправда), co prawda…, jednak…, owszem…, ale… (так, але). Друга частина головна: у ній твоя позиція.
+D: Wprawdzie завжди потребує пари: ale, lecz, jednak. Після chociaż пари не потрібно, хоча to jednak у книжках можливе.
+E: Wprawdzie jest drogo, ale jakość jest świetna. | Поступка + своє.
+E: Owszem, popełniłem błąd, ale go naprawiłem. | Так, але.
+E: Co prawda pada, jednak idziemy. | Щоправда.
+B: Wprawdzie jest drogo. (і крапка) | Wprawdzie jest drogo, ale warto. | Потрібна друга частина.
+B: Wprawdzie jakość jest świetna, ale jest drogo. (ти «за») | Wprawdzie jest drogo, ale jakość jest świetna. | Своє в кінці.
+t: ___ nie mam doświadczenia, ale szybko się uczę. | Wprawdzie | Ponieważ | Dlatego
+t: Wprawdzie jest zimno, ___ świeci słońce. | ale | więc | bo
+t: Твоя головна думка стоїть | у другій частині | у першій частині | у дужках
+t: «Так, але»: | owszem, ale | jasne, więc | nie, bo
+t: Co ___ jest późno, jednak zostanę. | prawda | prawo | prawdziwie
+@pl50.4
+D: Наслідок для письма: zatem, więc, dlatego też, w rezultacie, w związku z tym, tym samym (тим самим). Stąd: звідси: бере іменник без дієслова: Stąd obawy mieszkańców. Stąd wniosek, że….
+D: Перевір логіку: чи справді друге випливає з першого? Слово zatem не створить зв'язку, якого немає.
+E: Ceny wzrosły, w rezultacie ludzie kupują mniej. | У підсумку.
+E: Zabrakło pieniędzy, stąd opóźnienie. | Звідси затримка.
+E: Tym samym umowa straciła ważność. | Тим самим.
+B: Stąd się ludzie boją, bo… | Stąd obawy ludzi. | stąd + іменник.
+B: Lubię kawę, zatem Polska jest w Europie. | Lubię kawę, zatem kupiłem ekspres. | Логічний зв'язок.
+t: Droga jest zamknięta, ___ objazd. | stąd | ponieważ | choć
+t: «Тим самим»: | tym samym | tym razem | tamtym samym
+t: W ___ z tym prosimy o cierpliwość. | związku | związek | związkiem
+t: W ___ firma zbankrutowała. (у підсумку) | rezultacie | rezultat | rezultatem
+t: ___ wniosek, że trzeba działać. | Stąd | Skąd | Dokąd
+@pl50.5
+D: Порядок: po pierwsze, po drugie, po trzecie, wreszcie (нарешті). Важливість: przede wszystkim. Приклад: na przykład (np.), między innymi (m.in.). Пояснення: innymi słowy, to znaczy (tzn.). Тема: jeśli chodzi o + знахідний.
+D: Якщо сказав po pierwsze, читач чекає на po drugie. Не лишай його самого.
+E: Jeśli chodzi o cenę, to jest rozsądna. | Щодо ціни.
+E: Przede wszystkim dbaj o sen. | Передусім.
+E: Innymi słowy, nie stać nas na to. | Іншими словами.
+B: Po pierwsze jest tanio. (і більше нічого) | Po pierwsze, jest tanio. Po drugie, jest blisko. | Потрібне друге.
+B: Jeśli chodzi ceny | Jeśli chodzi o ceny | chodzi o.
+t: Jeśli chodzi ___ pogodę, było pięknie. | o | na | za
+t: «Передусім»: | przede wszystkim | przed wszystkimi | po wszystkim
+t: Після «po pierwsze» має бути | po drugie | mimo to | wprawdzie
+t: ___ słowy: to się nie uda. | Innymi | Inne | Innych
+t: Скорочення «між іншим, зокрема»: | m.in. | tzn. | itd.
+@pl50.6
+D: Есе «за і проти»: вступ із проблемою (без позиції або з питанням), абзац «за», абзац «проти», висновок із позицією. Одна думка на абзац, один доказ, один місток.
+D: Сильніший бік став другим: читач пам'ятає останнє. У висновку не повторюй усе, а скажи, що переважило й чому: Moim zdaniem przeważają zalety, ponieważ….
+E: Wstęp: Czy miasta powinny zakazać samochodów? | Проблема питанням.
+E: Zwolennicy podkreślają, że… | Прихильники.
+E: Przeciwnicy zwracają uwagę na… | Супротивники: na + знахідний.
+B: Zakończenie: Są plusy i minusy. | Moim zdaniem przeważają zalety, ponieważ… | Потрібна позиція.
+B: Jeden akapit: za, przeciw i wniosek. | Osobny akapit na każdą stronę. | Одна думка на абзац.
+t: Прихильники: | zwolennicy | przeciwnicy | świadkowie
+t: Zalety і wady це | переваги й недоліки | ціни й товари | початок і кінець
+t: Твоя позиція найчіткіше звучить | у висновку | у заголовку джерела | ніде
+t: Przeciwnicy zwracają uwagę ___ koszty. | na | o | za
+t: Moim zdaniem ___ zalety. | przeważają | przeważa | ważą się

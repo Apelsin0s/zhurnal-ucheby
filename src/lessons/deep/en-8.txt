@@ -1,0 +1,787 @@
+@en43.1
+D: Three fields on one page. Right, wide: notes during the lecture. Left, narrow: questions and key words, written afterwards. Bottom, five lines: a summary in your own words. During the lecture only the right field works.
+D: Why divide the page? Because the left side becomes a test: cover the right side, read the question, answer.
+E: Right: inflation ↑ → real wages ↓. Left: How does inflation affect wages? | A note becomes a question.
+E: Bottom: Moderate inflation hurts savers and helps debtors. | A summary.
+E: One page for one topic. | Easy to find later.
+B: I write on the left during the lecture. | I write on the right, and add questions later. | Two jobs at once kill attention.
+B: The summary copies the first line. | The summary says in my words what it was about. | Copying is not thinking.
+t: During the lecture you write | on the right | on the left | at the bottom
+t: The left column holds | questions and key words | full sentences | drawings only
+t: The summary is written | after the lecture | before the lecture | during the break of the exam
+t: What do you cover when you test yourself? | the right column | the left column | the date
+t: How long is the summary? | about five lines | two pages | one word
+@en43.2
+D: Write what you could not guess later: claims, definitions, numbers with units, one word for each example, arrows between ideas. Do not write full sentences: the lecturer speaks 130 words a minute, and you write 25.
+D: The lecturer tells you what matters: repeats it, slows down, writes it on the board, or says this is important.
+E: tax ↑ → smoking ↓ 4% (2019) | A claim, a number and a year.
+E: ex.: bread | One word brings back the whole example.
+E: Repeated twice: underline. | A signal.
+B: The lecturer said that when taxes rise, people usually… (full sentence) | tax ↑ → people buy less | Too slow otherwise.
+B: 15 | 15% of GDP | A number without a unit is useless.
+t: Which note is the best? | wages ↑ 3% in 2020 | wages did something | The lecturer spoke about wages for a while.
+t: An example needs | one word | five lines | no trace at all
+t: The lecturer repeats a sentence. It is | important | a mistake | a joke
+t: Numbers are written with | units | names | colours only
+t: Why not full sentences? | speech is faster than writing | paper is expensive | grammar is not needed in life
+@en43.3
+D: Signposts tell you what comes next. Today I'd like to look at: the topic. The key point here is: write it down. Let me give you an example: relax, one word. Having said that: the opposite is coming. To put it another way: the same idea again. To recap: check your notes.
+D: Train your ear to jump at these phrases. They are more useful than any new term.
+E: Having said that, there are exceptions. | Contrast.
+E: To recap, we have seen three causes. | Summary: count three in your notes.
+E: So what does this mean in practice? | The conclusion follows.
+B: «Having said that» = he finished | «Having said that» = a contrast follows | Be ready to write.
+B: I write the example in detail and miss the key point. | One word for the example, all attention to the key point. | Follow the signpost.
+t: «To put it another way» introduces | the same idea in other words | a new topic | a joke
+t: After «Having said that» you expect | a contrast | an example | the end of the lecture
+t: «To recap» means | to summarise | to continue | to correct
+t: «Let me give you an example»: you write | one word | everything | nothing ever
+t: «The key point here is…» You | write it down | take a break | look at your phone
+@en43.4
+D: Symbols save time: → leads to, ↑ ↓, = is, ≠ is not, e.g. (for example), i.e. (that is, тобто), vs, w/ with, w/o without, b/c because. Subject letters: Q, P, D, S. Add your own, but keep them constant.
+D: Do not mix e.g. and i.e.: e.g. gives some examples, i.e. explains the same thing again.
+E: P ↑ → Qd ↓ | The law of demand in five signs.
+E: fruit, e.g. apples | Some examples.
+E: the CPI, i.e. the consumer price index | The same thing explained.
+B: big cities, i.e. London | big cities, e.g. London | London is one example.
+B: Today w = with, tomorrow w = wages | w/ = with, W = wages, always | Constant signs.
+t: «That is, in other words»: | i.e. | e.g. | vs
+t: «For example»: | e.g. | i.e. | w/o
+t: w/o means | without | with | who
+t: S ↓ → P ↑ means: supply falls, so the price | rises | falls | stays the same
+t: b/c stands for | because | before | become
+@en43.5
+D: You forget most of a lecture in the first day, unless you return to it. So the same day: write the questions on the left, cover the right column, answer aloud, write the summary. Twenty minutes today save two hours in June.
+D: Next returns: after three days, after a week, before the exam. Each time only the left column and your memory.
+E: 18.00: cue questions. 18.10: answers aloud. 18.20: summary. | Twenty minutes.
+E: I could not answer question 3, so I marked it. | You found a gap in time.
+E: On Sunday I test the whole week. | A second return.
+B: I'll read my notes before the exam. | I test myself the same evening. | In June it is almost new material.
+B: I read the notes again and again. | I cover them and answer. | Recall is stronger than reading.
+t: When do you write the cue questions? | the same day | in June | before the lecture
+t: The best way to repeat: | cover and answer | read again | copy neatly
+t: You cannot answer one question. You | mark it and check it | delete it | give up
+t: The next return is after about | three days | a year | ten minutes only
+t: Notes that you never reread are | almost useless | enough for the exam | a summary
+@en43.6
+D: You will lose the thread, everybody does. Leave a gap, put a question mark, and go on listening. If you try to rebuild the lost sentence, you lose the next three as well.
+D: Afterwards repair the gap: ask a classmate, look at the slides, or ask the lecturer one precise question.
+E: P ↑ → ? → Q ↓ | A gap with a sign.
+E: Sorry, I missed the second cause. What was it? | A precise question.
+E: Compare notes with a classmate for five minutes. | Two people have different gaps.
+B: What did he say? (for two minutes) | «?» and I listen on. | The past sentence is gone.
+B: I didn't understand anything. (to the lecturer) | I didn't follow the step from price to quantity. | A precise question gets an answer.
+t: You missed a sentence. You | leave a gap and go on | stop writing | ask your neighbour at once
+t: A good question to the lecturer is | precise | «Can you repeat the lecture?» | «What?»
+t: When do you fill the gap? | after the lecture | during the next sentence | never
+t: What do you put in the gap? | a question mark | a drawing of a cat | a full stop
+t: Comparing notes helps because | the gaps are different | it is faster than listening | notes are secret
+@en44.1
+D: Five minutes before reading save half an hour later. Look at the title, headings, first and last paragraph, diagrams, questions at the end. Then say in one sentence what the chapter will be about.
+D: Write two questions that you want answered. A reader with questions sees answers, a reader without questions sees lines.
+E: Heading: Why wages are slow to fall. | You already know the problem.
+E: My question: Who loses when wages stay high? | A reason to read.
+E: The diagram on page 40 shows two curves. | The core of the chapter.
+B: I open page 1 and read. | I look over the whole chapter for five minutes first. | A map first.
+B: My question: What is written here? | My question: Why do firms not cut wages? | A real question.
+t: How long does the preview take? | about five minutes | an hour | a second
+t: What do you look at? | headings and diagrams | every footnote | only the page numbers
+t: After the preview you write | two questions | a summary | a quotation
+t: The last paragraph often contains | the conclusion | the title | the list of authors
+t: Questions before reading help you | notice the answers | read more slowly | skip the text
+@en44.2
+D: A topic says what the text is about: inflation. A thesis says what the author thinks about it: Moderate inflation helps wages to adjust. You can disagree with a thesis, you cannot disagree with a topic.
+D: Look for it at the end of the introduction: This chapter argues that…, We shall see that…. If it is not there, look in the conclusion.
+E: Topic: school uniforms. Thesis: Uniforms save parents money but do not improve results. | A claim.
+E: This chapter argues that… | A thesis comes.
+E: Can I say «I disagree»? Then it is a thesis. | A quick test.
+B: Thesis: The history of money | Thesis: Money grew out of debt, not out of trade. | A topic is not a thesis.
+B: The thesis is the first sentence. | The thesis is usually at the end of the introduction. | The first sentence is often a hook.
+t: Which one is a thesis? | Free buses reduce traffic. | Free buses | Buses in Europe
+t: Where do you usually find it? | at the end of the introduction | in the footnotes | in the title page
+t: Which phrase announces a thesis? | This chapter argues that | For example, | See page 12
+t: You can disagree with | a thesis | a topic | a page number
+t: «The causes of poverty» is | a topic | a thesis | evidence
+@en44.3
+D: A reason answers why. Evidence answers how do we know. Thesis: Cities should plant trees. Reason: trees make streets cooler. Evidence: in a study of 30 streets the difference was three degrees.
+D: Mark the margin: T thesis, R1 first reason, E1 its evidence, C counterargument. In five minutes the structure of the chapter is visible.
+E: R1: it saves time. E1: a survey of 500 workers. | A pair.
+E: E can be data, a case, an experiment, an expert. | Four kinds.
+E: R2 has no E2. | A weak place: the author gives no evidence.
+B: «Trees are good» is evidence. | «Trees are good» is a claim, the measurement is evidence. | Evidence shows how we know.
+B: I underline everything. | I mark T, R1, E1. | If everything is yellow, nothing is.
+t: «Because it reduces noise» is | a reason | evidence | a thesis
+t: «In a test of 40 schools noise fell by half» is | evidence | a reason | a topic
+t: C in the margin means | counterargument | chapter | copy
+t: A reason without evidence is | weak | proved | a definition
+t: Evidence answers the question | How do we know? | Who are you? | When does it end?
+@en44.4
+D: Authors leave signals. A claim: clearly, it follows that. Support: for instance, the data show. Contrast: critics argue, it might be objected that. Reply: this overlooks, however. Attitude: unfortunately, surprisingly, rightly.
+D: The most important trap: after critics argue comes not the author's opinion but the opposite one. Read on until the reply.
+E: Critics argue that the plan is too expensive. This overlooks the long-term savings. | First they, then the author.
+E: Surprisingly, sales rose. | The author did not expect it.
+E: It follows that prices must rise. | A conclusion.
+B: The author thinks the plan is too expensive. (after «Critics argue») | Critics think so; the author disagrees. | Whose opinion is it?
+B: «Unfortunately» is just a word. | «Unfortunately» shows the author's attitude. | A small word with an opinion.
+t: «It might be objected that…» introduces | the other side's view | the author's thesis | an example
+t: «This overlooks…» is | a reply to critics | a definition | a greeting
+t: Which word shows attitude? | unfortunately | therefore | firstly
+t: «The data show» signals | support | contrast | doubt
+t: After «Critics argue» you should | wait for the author's reply | stop reading | write down the thesis
+@en44.5
+D: Five questions test any argument. What is assumed but not said? Is a link presented as a cause? Is the sample typical? Who benefits? What would prove the author wrong?
+D: The commonest trick is number two. Ice cream sales and drownings rise together, but ice cream drowns nobody: hot weather causes both.
+E: Children with many books read better. | A link. Perhaps the parents' education causes both.
+E: The survey asked only students in the capital. | Not typical.
+E: The study was paid for by a sugar company. | Who benefits?
+B: They rise together, so one causes the other. | They rise together; a third factor may cause both. | A link is not a cause.
+B: The author is a professor, so it's true. | The evidence is strong, so I accept it. | Check the evidence, not the title.
+t: Umbrellas and wet streets appear together because of | rain | umbrellas | streets
+t: A survey among gym members about sport is | not typical of everybody | perfect | a random sample
+t: «Who benefits?» checks | the author's interest | the grammar | the date
+t: «What would prove it wrong?» If nothing could, the claim is | suspicious | excellent | proved
+t: An unspoken idea behind an argument is | an assumption | a footnote | a summary
+@en44.6
+D: The skeleton: thesis, each reason with its best evidence in one sentence, the counterargument with the reply, the conclusion. For a chapter of 20 pages that is about 150-200 words.
+D: Stay neutral: the author maintains, claims, concludes. Not: the truth is, not: I like that.
+E: Novak maintains that small firms create most jobs. | Neutral distance.
+E: She supports this with data from 12 countries. | Reason + evidence in one line.
+E: She admits that many small firms fail, but argues that new ones replace them. | Counterargument + reply.
+B: The truth is that small firms create jobs. | The author maintains that small firms create jobs. | It is her claim.
+B: On page 3 … on page 4 … on page 5 … | Thesis, reasons, reply, conclusion | Follow the logic, not the pages.
+t: A summary of an argument begins with | the thesis | an example | page 1
+t: Which verb is neutral? | maintains | lies | proves brilliantly
+t: How much evidence per reason? | the best piece | everything | none
+t: What goes with the counterargument? | the author's reply | your joke | a new thesis
+t: Which sentence does NOT belong? | I loved this chapter. | The author concludes that… | She supports this with data.
+@en45.1
+D: Plagiarism is using somebody's words or ideas without saying whose they are. Changing three words does not help. A perfect paraphrase without a source is plagiarism too, because the idea is still borrowed.
+D: What needs no source: common knowledge (Paris is the capital of France) and your own ideas and data. If in doubt, give the source.
+E: Prices are sticky downwards (Lis, 2019). | An idea with its owner.
+E: Water freezes at zero degrees. | Common knowledge: no source.
+E: Using your own old essay without saying so is also a problem. | Self-plagiarism.
+B: I changed the words, so I need no source. | I changed the words and named the source. | The idea is borrowed.
+B: I found it on the internet, it's free. | It has an author or an organisation, so I name it. | Free to read is not free to take.
+t: A good paraphrase without a source is | plagiarism | fine | common knowledge
+t: Which needs a source? | Firms with women on the board earn 5% more. | A week has seven days. | Kyiv is a city.
+t: You are not sure whether to cite. You | cite | don't cite | delete the sentence
+t: Copying a sentence and changing one word is | plagiarism | paraphrase | summary
+t: Whose idea needs no source? | your own | a friend's | a website's
+@en45.2
+D: Read twice, close the text, say the idea aloud, write it, then compare. If you look at the original while you write, you will only exchange words.
+D: Change the structure: start from another part, turn a verb into a noun, split a long sentence, change active into passive. Technical terms stay: inflation is inflation.
+E: Original: High rents push young people out of cities. Paraphrase: Young people are leaving cities because they cannot afford the rents (Koval, 2020). | A new structure.
+E: Because sleep improves memory…: The positive effect of sleep on memory… | Verb into noun.
+E: The word inflation stays. | A term has no synonym.
+B: High rents push young persons out of towns. | Many young people leave cities because of high rents. | Only words were changed in the first one.
+B: Inflation = the blowing up of prices | Inflation | Do not replace terms.
+t: The first step after reading twice: | close the text | copy the sentence | look for synonyms
+t: What do you change first of all? | the structure | the terms | the numbers
+t: Which word must stay? | GDP | big | show
+t: After writing you | compare with the original | delete the source | add new facts
+t: A paraphrase still needs | a source | quotation marks | the page of the dictionary
+@en45.3
+D: APA in the text has two forms. In brackets: Prices are sticky (Kowalska, 2021). As part of the sentence: Kowalska (2021) argues that prices are sticky. Two authors in brackets take &, in the sentence and: (Lis & Nowak, 2020), Lis and Nowak (2020).
+D: Three or more: (Kowalska et al., 2021). For a quotation add the page: (Kowalska, 2021, p. 14). Full stop after the bracket.
+E: Lis and Nowak (2020) found no effect. | Part of the sentence: and.
+E: No effect was found (Lis & Nowak, 2020). | In brackets: &.
+E: «Prices have a memory» (Kowalska, 2021, p. 14). | A quotation: page.
+B: Anna Kowalska (2021) argues… | Kowalska (2021) argues… | Surname only.
+B: Prices are sticky. (Kowalska, 2021) | Prices are sticky (Kowalska, 2021). | Full stop after the bracket.
+t: Four authors: | (Lis et al., 2020) | (Lis and friends, 2020) | (Lis, 2020, four)
+t: In brackets two authors are joined by | & | and | +
+t: A quotation also needs | a page number | the first name | the price of the book
+t: Which is correct? | Nowak (2018) claims that… | (Nowak) 2018 claims that… | Nowak, 2018 claims that…
+t: Where does the full stop stand? | after the bracket | before the bracket | in the bracket
+@en45.4
+D: The list at the end: surname, initials, year in brackets, title, source: Kowalska, A. (2021). The price of silence. Meadow Press. The order is alphabetical, by surname.
+D: The rule of two directions: everything cited in the text is in the list, and everything in the list is cited in the text. Books that you only read do not belong there.
+E: Lis, M. (2019). Slow prices. River Books. | A book.
+E: Kowalska before Lis before Nowak. | Alphabetical.
+E: Lis 2017 stands before Lis 2019. | The same author: by year.
+B: A. Kowalska, The price of silence, 2021 | Kowalska, A. (2021). The price of silence. Meadow Press. | Surname first, year in brackets.
+B: 1. Nowak 2. Kowalska (as in the text) | Kowalska, Nowak | Alphabetical in APA.
+t: What comes first? | the surname | the title | the year
+t: The order of the list is | alphabetical | by importance | by the number of pages
+t: A book you read but did not cite | is not in the list | must be in the list | goes first
+t: The year stands | in brackets after the name | at the very end | before the name
+t: Two works by Lis, 2015 and 2020: first | 2015 | 2020 | the longer one
+@en45.5
+D: Quote only if the exact words matter: a definition, a law, a phrase that cannot be said better. In all other cases paraphrase, because it shows that you understood. Quotations: not more than a tenth of the text.
+D: A quotation never stands alone. Introduce it, give it, comment on it: what does it show, why does it matter for your thesis?
+E: Keynes put it briefly: «In the long run we are all dead.» | Famous exact words.
+E: This remark reminds us that… | Your comment follows.
+E: The law defines a consumer as «…» | Legal words must be exact.
+B: A paragraph of three quotations | One quotation, two sentences of comment | The essay is yours.
+B: «Sales rose in 2020» (Lis, 2021, p. 3). | Sales rose in 2020 (Lis, 2021). | Nothing special in the words: paraphrase.
+t: You quote when | the exact words matter | you are in a hurry | you don't understand the text
+t: After a quotation comes | your comment | another quotation | the conclusion of the essay
+t: How much of the text can be quotations? | about a tenth | about a half | all of it
+t: Which one should be quoted? | a legal definition | a simple number | the weather
+t: Paraphrase shows that you | understood | have a good printer | agree with everybody
+@en45.6
+D: Pattern: source, then you. Kowalska (2021) found that rents rose. This suggests that supply is too small, but it does not explain why. The second part is your voice, and it brings the marks.
+D: Check the beginnings of your sentences. If five in a row start with names, the essay has no author. Start with the idea: Rents rise faster than wages (Kowalska, 2021; Lis, 2019).
+E: These results are hard to compare, because the samples differ. | Your judgement.
+E: Two studies agree on this point, but a third does not. | You connect sources.
+E: What nobody has asked is… | A gap that you found.
+B: Lis says… Nowak says… Kowalska says… | Lis and Nowak agree that…, whereas Kowalska doubts it. This difference may come from… | Connect and judge.
+B: I think so. | This suggests that…, because… | Your voice needs a reason, not «I».
+t: After a source comes | your interpretation | a new source at once | the end
+t: Which sentence is your own voice? | This does not explain the fall. | Lis (2019) found a fall. | «Prices fell» (Lis, 2019, p. 2).
+t: Five sentences start with names. You should | start with ideas | add more names | delete the sources
+t: «Whereas» helps to | compare sources | quote a source | thank a source
+t: What brings the marks? | your analysis | the number of names | long quotations
+@en46.1
+D: The question asks, the thesis answers. Should the state control rents? Weak: There are pros and cons. Strong: Rent control protects today's tenants at the expense of tomorrow's. It takes a side, gives a reason, and somebody could disagree.
+D: Test: put I disagree after it. I disagree that there are pros and cons sounds silly: so it is no thesis.
+E: Homework should be shorter, because tired pupils learn little. | Side + reason.
+E: Although trams are expensive, they are the cheapest way to move a city in the long run. | A concession inside.
+E: This essay will discuss homework. | Only an announcement, not a thesis.
+B: Social media has good and bad sides. | Social media helps shy teenagers more than it harms them. | Take a side.
+B: I will write about taxes. | Lower taxes on food help the poorest most. | Claim, not plan.
+t: Which one is a thesis? | Free museums attract mostly rich visitors. | Museums in my city. | Are museums free?
+t: A thesis can be | disputed | only admired | left out
+t: «There are pros and cons» is weak because it | takes no side | is too long | is rude
+t: What makes a thesis stronger? | a reason | an exclamation mark | a dictionary definition
+t: The thesis is | an answer to the question | the question again | a quotation
+@en46.2
+D: One paragraph, one idea: claim, explanation, evidence, link back to the thesis. 80-120 words. First sentence: the claim. Last sentence: so what?
+D: Say in five words what the paragraph is about. If you need the word and, you have two paragraphs.
+E: Claim: Rent control reduces the number of flats. Explanation: owners sell or stop building. Evidence: city X. Link: so future tenants pay the price. | Four parts.
+E: In five words: control means fewer new flats. | One idea.
+E: This shows that… | The link.
+B: A paragraph about costs and history and feelings | Three paragraphs | One idea each.
+B: For example, in Berlin… (first sentence) | Rent control reduces supply. In Berlin, for example,… | Claim first.
+t: What comes first in a paragraph? | the claim | the example | the source
+t: Your five-word summary contains «and». You | split the paragraph | add a third idea | delete everything
+t: The last sentence | links back to the thesis | opens a new topic | gives the page number
+t: A good length is about | 100 words | 10 words | 600 words
+t: Evidence stands | after the explanation | before the claim | in the title
+@en46.3
+D: Give the strongest version of the other side, not a caricature. Then concede a part and limit it: This is true in the short run; however, …. A reader who sees that you know the best objection trusts you.
+D: Place: before the conclusion, or inside each argument. Never as the last word: the last word is yours.
+E: Critics rightly point out that control helps people now. However, … | A fair beginning.
+E: This is true for large cities, but not for small towns. | You limit it.
+E: Even if costs rise, the benefits are larger. | Even if: a strong pattern.
+B: Only greedy owners are against it. | Owners fear that they will not be able to pay for repairs. | The real argument, not a caricature.
+B: Conclusion: On the other hand, critics say… | Critics first, your reply after | Do not finish with them.
+t: The counterargument should be | as strong as possible | as silly as possible | hidden
+t: After it you | concede a part and limit it | change your thesis | apologise
+t: Which phrase concedes? | It is true that | It is false that | Nobody says that
+t: Where should it NOT stand? | in the last sentence of the essay | before the conclusion | inside an argument
+t: A caricature of the other side makes you | less convincing | more convincing | funnier and right
+@en46.4
+D: Known first, new last. … builders build fewer flats. This shortage pushes up rents. The new thing at the end of one sentence becomes the known thing at the start of the next, and the reader glides along.
+D: Bare this is foggy: this what? Say this shortage, this rule, this fear. Linking words show logic, but they cannot create it.
+E: Many cafés closed. These closures left 200 people without work. | closed: closures.
+E: The city raised the tax. The rise angered drivers. | Verb: noun.
+E: However shows a contrast that already exists. | It is a sign, not glue.
+B: Prices rose. This is bad. | Prices rose. This rise hits pensioners most. | This + noun.
+B: He is tall. Therefore, he likes tea. | He is tall and likes tea. | Therefore needs real logic.
+t: The start of a sentence holds | known information | new information | a quotation
+t: «The firm cut 50 jobs. ___ shocked the town.» | This decision | It which | These
+t: Linking words | show logic | replace logic | are decoration
+t: «Rents doubled. This ___ forced families to leave.» | increase | decrease | building | opinion
+t: Bare «this» is weak because | the reader may not know what it means | it is too short | it is formal
+@en46.5
+D: Introduction: two sentences of context, the problem, the thesis. No dictionary (According to the Oxford dictionary, money is…), no beginning of the world (Since ancient times people…).
+D: Conclusion: what has been shown, why it matters, a limit or a wider question. No new evidence. It is not a copy of the introduction: you have walked a road together, so say where you have arrived.
+E: Rents in large cities have doubled in ten years. Many councils now want to limit them. | Context.
+E: The evidence suggests that limits help today and hurt tomorrow. | What was shown.
+E: Whether this holds for small towns remains an open question. | A limit.
+B: Since ancient times, people have lived in houses. | In ten years rents in Lviv have doubled. | Close to the topic.
+B: Conclusion: Moreover, a study from 2020 shows… | Conclusion: The studies discussed here suggest… | No new evidence.
+t: The introduction ends with | the thesis | an example | thanks
+t: Which opening is the weakest? | Since the dawn of time… | Last year rents rose by 20%. | Three councils have banned cars.
+t: The conclusion may contain | a limit of the argument | new evidence | a new thesis
+t: How is the conclusion different from the introduction? | it says what has been shown | it is copied | it is longer than the body
+t: A dictionary definition at the beginning is | a cliché | required | strong evidence
+@en46.6
+D: Three rounds, never all at once. 1: argument: does each paragraph support the thesis? 2: paragraphs: order, links, first sentences. 3: language: verbs, articles, repeated words. If you correct commas first, you may later delete the whole paragraph.
+D: Then cut ten per cent. Very, really, in order to, the fact that: most of them can go.
+E: Read only the first sentences: do they make a story? | A quick test for round 2.
+E: In order to understand: To understand. Due to the fact that: Because. | Shorter.
+E: Read it aloud: where you stumble, repair. | Your ear finds errors.
+B: I correct spelling first. | I check the argument first. | From big to small.
+B: 2,000 words because longer is better | 1,800 clear words | Cutting improves the text.
+t: Round one checks | the argument | commas | the font
+t: «Due to the fact that» = | because | despite | in fact
+t: You read only the first sentences of paragraphs to check | the order of ideas | spelling | sources
+t: How much do you cut? | about 10% | 90% | nothing
+t: A paragraph does not support the thesis. You | delete or change it | correct its commas | make it longer
+@en47.1
+D: Before the talks: look into the details (вивчити), go over the figures (переглянути), find out what they need (з'ясувати), draw up a draft (скласти), set up a meeting (призначити), line up an alternative (мати запасний варіант).
+D: The most important is the last one. If you have an alternative, you can say no.
+E: We need to look into their past projects. | Investigate.
+E: Our lawyer has drawn up a contract. | draw, drew, drawn.
+E: Let's go over the numbers once more. | Check again.
+B: Let's look after the details. | Let's look into the details. | look after: доглядати.
+B: She drew the contract. | She drew up the contract. | draw: малювати.
+t: ___ into the matter before you answer. | Look | Go | Draw | Set
+t: Can you ___ up a meeting for Monday? | set | go | look | find
+t: They have ___ up a list of questions. | drawn | drew | drawed | draw
+t: We must find ___ what they really want. | out | up | over | into
+t: Let's ___ over the figures again. | go | set | line | draw
+@en47.2
+D: At the table: bring up an issue (порушити), put forward a proposal (висунути), point out a problem (вказати), rule out (виключити), hold out for (триматися заради), back down (відступити), give in (поступитися), meet halfway (зустрітися посередині).
+D: Give in and back down mean that you lose something. Meet halfway sounds much better, and it means that both sides move.
+E: Nobody wanted to bring up the price. | Mention first.
+E: We can't rule out a delay. | It is possible.
+E: Shall we meet halfway: 9,000? | A compromise.
+B: They gave up to our demands. | They gave in to our demands. | give up: кинути.
+B: He brought the problem up it. | He brought up the problem. | One object.
+t: May I bring ___ one more point? | up | out | down | in
+t: She put ___ an interesting proposal. | forward | down to | out of | over
+t: The union held ___ for higher pay. | out | in | up to | down
+t: After ten hours he finally gave ___. | in | on | out to | over
+t: Let's meet ___. | halfway | the half | middle way of | half
+t: We can't rule ___ a strike. | out | off | in | up
+@en47.3
+D: Towards the end: weigh up the options (зважити), turn down an offer (відхилити), agree on terms, settle on a price (зупинитися на), sign off on (затвердити), go ahead (починати), call off (скасувати), fall through (зірватися).
+D: Call off needs a person: They called off the deal. Fall through happens by itself: The deal fell through.
+E: She turned down the job. | Rejected.
+E: The deal fell through at the last minute. | It failed by itself.
+E: You can go ahead with the order. | Permission.
+B: The deal called off itself. | The deal fell through. | By itself: fall through.
+B: We settled at a price. | We settled on a price. | settle on.
+t: They ___ down our offer. | turned | called | fell | went
+t: The plan fell ___ because of money. | through | off | out | over
+t: The match was called ___. | off | down | through | on
+t: The board must ___ off on the budget. | sign | call | turn | fall
+t: Let's weigh ___ the pros and cons. | up | off | on | down to
+t: Everything is ready. Go ___! | ahead | forward it | through | off
+@en47.4
+D: After the deal: follow up on (продовжити, нагадати), carry out (виконати), roll out (випускати поступово), phase out (поступово припинити), cut back on (скоротити витрати на), take on (наймати), lay off (звільняти), break down (зайти в глухий кут, зламатися).
+D: Opposites: take on, lay off; roll out, phase out.
+E: I'll follow up on this by email. | Return to it.
+E: The company is laying off 200 workers. | No work for them, not their fault.
+E: Plastic bags will be phased out by 2030. | Step by step.
+B: They carried on the plan. (виконали) | They carried out the plan. | carry on: продовжувати.
+B: Talks broke up because of the price. (глухий кут) | Talks broke down because of the price. | break up: розійтися, розлучитися.
+t: We need to cut ___ on travel. | back | off of | through | away
+t: The firm is growing and is taking ___ staff. | on | off | out | down
+t: The new app will be rolled ___ in May. | out | on | off | in
+t: The talks have ___ down. | broken | broke | breaking | break
+t: I'm writing to follow ___ on our call. | up | out | over | down
+t: They ___ off ten people in January. | laid | lay | lied | lain
+@en47.5
+D: Two groups. Separable: the object may stand in the middle: turn down the offer, turn the offer down. With a pronoun only the middle: turn it down. Inseparable: nothing in the middle: look into it, go over it, follow up on it.
+D: The dictionary shows it: turn sth down (separable), look into sth (inseparable).
+E: Call it off. | A pronoun in the middle.
+E: Look into it. | Inseparable.
+E: We drew the contract up in a day. | Also possible with a noun.
+B: Turn down it. | Turn it down. | The pronoun goes inside.
+B: Look it into. | Look into it. | Inseparable.
+t: The offer is bad. Let's ___. | turn it down | turn down it | it turn down | turn down to it
+t: There's a problem. I'll ___. | look into it | look it into | into look it | look it
+t: «phase sth out»: Plastic? They will ___. | phase it out | phase out it | it phase out | phase out of it
+t: Dictionary: «go over sth». Correct: | go over it | go it over | over go it | go it
+t: The meeting? We ___. | called it off | called off it | it called off | called of it
+@en47.6
+D: The past makes a wish softer: We were hoping for something closer to 9,000. Exchange: If you could deliver by May, we would be prepared to pay in advance. Polite refusal: I'm afraid that's not something we can do.
+D: Phrasal verbs are fine in talks. In the contract use one word: draw up: draft, turn down: reject, put off: postpone, call off: cancel.
+E: Would you be willing to extend the deadline? | willing to: готові.
+E: If you could lower the price, we would order more. | If you…, we….
+E: I'm afraid we can't accept that. | A soft no.
+B: We want 9,000. | We were hoping for something closer to 9,000. | Softer.
+B: No, impossible. | I'm afraid that's not something we can do. | Diplomatic.
+t: Would you be ___ to share the costs? | willing | wanting | agree | will
+t: If you could pay early, we ___ offer a discount. | would | will have | did | are
+t: In a contract, «call off» becomes | cancel | shout | stop up
+t: We were ___ for a lower price. | hoping | hope | hoped to | hopeful to
+t: «put off» in formal style: | postpone | propose | reject
+@en48.1
+D: The subject line decides when you are read. Formula: course, group, matter: ECON101, group 3: question about the essay deadline. No Hello, no Important!!!, no empty line.
+D: Imagine that the lecturer looks at 80 lines in the inbox. From yours they must see who you are and what you need.
+E: STAT200: absence on 12 March | Course + matter.
+E: Request for a meeting about my thesis | Clear.
+E: Re: ECON101 essay | An answer: keep the old line.
+B: Subject: Hi | Subject: ECON101, group 3: question about the deadline | Says nothing otherwise.
+B: Subject: URGENT!!! | Subject: STAT200: problem with the online test today | Name the matter.
+t: Which subject line is the best? | HIST110: late submission request | Help | Question
+t: What must it contain? | the course and the matter | a greeting | your age
+t: «URGENT!!!» is | rude and unclear | professional | required
+t: An empty subject line | may never be opened | saves time | looks modern
+t: You answer an email. The line | stays with Re: | changes to «Hello» | is deleted
+@en48.2
+D: Dear + title + surname: Dear Dr Nowak, Dear Professor Lis. You know no name: Dear Sir or Madam. Never Dear Professor Anna, never Hello teacher. If you don't know the title, look at the website.
+D: End: Kind regards (neutral), Yours sincerely (you used the name), Yours faithfully (Dear Sir or Madam). Then full name and student number.
+E: Dear Dr Nowak, | Title + surname, comma.
+E: Kind regards, / Ihor Koval / student no. 40215 | The end.
+E: Dear Sir or Madam, … Yours faithfully, | No name in both.
+B: Hello teacher! | Dear Dr Lis, | Title and surname.
+B: Dear Mr. Professor Lis, | Dear Professor Lis, | One title.
+t: You write to Professor Maria Lis: | Dear Professor Lis, | Dear Maria, | Dear Teacher,
+t: You know no name: | Dear Sir or Madam, | Dear Somebody, | Hey there,
+t: Dear Dr Nowak goes with | Yours sincerely | Yours faithfully | Hugs
+t: After your name you add | your student number | your photo | a joke
+t: You don't know the title. You | check the website | write «Mr or Dr?» | write no greeting
+@en48.3
+D: Three sentences do the job. Who you are and why you write: I am a first-year student in your Microeconomics course, and I am writing to ask whether…. The facts. The request with a date.
+D: The reader should understand the matter in ten seconds. Life story, weather and long excuses go out.
+E: I am writing to ask whether I could submit the essay on Friday. | One request.
+E: I was in hospital from 2 to 5 May; the certificate is attached. | Facts.
+E: Could you let me know by Wednesday? | A date.
+B: How are you? I hope the weather is nice and… | I am a student in group 3, and I am writing to ask… | The matter first.
+B: I have a problem. | I cannot open the file for task 4. | Name it.
+t: The first sentence says | who you are and why you write | how tired you are | what the weather is like
+t: I am writing to ask ___ I could change groups. | whether | that | do | about if
+t: A good request has | a date | three exclamation marks | five alternatives
+t: Facts take | 2-3 sentences | a page | no space at all
+t: «I have a problem with something» is weak because it | names nothing | is too polite | is too long
+@en48.4
+D: The ladder of politeness: Could you please send…? Would it be possible to…? I would be grateful if you could…. I was wondering whether you could…. The bigger the favour, the higher you climb.
+D: Avoid I want, you must, urgent, as soon as possible (to a lecturer). Say by when and why: by Friday, because the form is due on Monday.
+E: Could you please confirm the date? | A small favour.
+E: I would be grateful if you could write a reference for me. | A big one.
+E: I was wondering whether it would be possible to retake the test. | Careful.
+B: I want you to check my essay. | Would it be possible to look at my introduction? | Request, not order.
+B: I would be grateful if you send it. | I would be grateful if you could send it. | if you could.
+t: The most careful one: | I was wondering whether you could… | Send me… | You must…
+t: I would be ___ if you could help. | grateful | thanks | gratitude | thankfully
+t: Would it be possible ___ a copy? | to get | getting | get | that I get to
+t: Instead of «as soon as possible»: | by Friday, if possible | now!!! | when you wake up
+t: A reference letter is a big favour, so you use | a longer formula | an order | no greeting
+@en48.5
+D: Apology: name the mistake, one short reason, what you will do: I am sorry that I missed the seminar. I will send the task by tomorrow evening. Reminder: I am writing to follow up on my email of 3 May. Complaint: facts, effect, expectation.
+D: Angry? Write it, do not send it, sleep, delete. In the morning write three calm sentences.
+E: I apologise for the late submission. | apologise for + noun or -ing.
+E: I would appreciate a reply by Thursday. | A polite expectation.
+E: The heating has been off since Monday, and we cannot study in the room. | Fact + effect.
+B: Sorry, but my cat, and the bus, and my phone… | I apologise for missing the test. Could I take it next week? | No long excuses.
+B: You didn't answer me! | I am writing to follow up on my email of 3 May. | A calm reminder.
+t: I apologise ___ the delay. | for | about to | that | from
+t: A reminder begins: | I am writing to follow up on… | Why don't you answer? | Again me!
+t: In a complaint you give | facts, effect, expectation | insults | your life story
+t: You are angry. You | write a draft and wait | send it at once | use capital letters
+t: I would ___ a quick reply. | appreciate | thank | be glad of having to | like you
+@en48.6
+D: The dean's office reads by numbers: student number, case number, document, date. File names must speak: Koval_transcript.pdf, not scan0034.pdf. Please find attached my transcript.
+D: One email, one matter. If you ask two things, you usually get one answer.
+E: Please find attached the signed form. | A formal formula.
+E: With reference to case 2027/118, … | A case number first.
+E: Could you confirm that you have received it? | You close the matter.
+B: doc1_final_new2.pdf | Koval_application_2027.pdf | A name that speaks.
+B: One email: transcript, dormitory, scholarship and a complaint | Four short emails | One matter each.
+t: Please find ___ my certificate. | attached | attach | attaching | attachment
+t: The best file name: | Koval_certificate.pdf | scan1.pdf | new new.pdf
+t: Two different matters: | two emails | one long email | no email
+t: ___ reference to case 118, … | With | By | On | For
+t: Could you confirm that you ___ the form? | have received | are receive | receiving | have receive
+@en49.1
+D: Finish one sentence before you open any program: After my talk people will know, believe or do…. If you need two sentences, you have two talks. Seven minutes: about 850 words, 5-6 slides.
+D: Everything that does not serve this sentence goes out, even if it is interesting. Especially if it is interesting.
+E: After my talk people will check the date before they share news. | An action.
+E: Topic: sleep. Message: one more hour of sleep is worth more than one more hour of study. | Topic and message differ.
+E: Six slides for seven minutes. | About a minute each.
+B: My talk is about the economy of Poland, its history and food. | My talk shows why Polish shops close on Sundays. | One message.
+B: 25 slides in 7 minutes | 6 slides | Nobody can follow otherwise.
+t: Which one is a message? | Cities need fewer cars. | Cars | Transport in Europe
+t: Seven minutes of speech are about | 850 words | 100 words | 5,000 words
+t: You need two sentences for the message. You have | two talks | a perfect talk | no topic
+t: An interesting fact does not serve the message. It | goes out | goes first | gets its own slide
+t: What do you decide first? | the message | the colours | the last slide
+@en49.2
+D: The first ten seconds: a question, a number, an object, a scene. Then the promise: In the next seven minutes I'll show you…. Then the map: First…, then…, finally….
+D: My name is … and today I will tell you about … is what everybody says, so nobody hears it. Your name is on the slide.
+E: This cup of coffee costs four euros. The farmer gets two cents. | An object and numbers.
+E: By the end, you'll know how to spot a false graph. | A promise.
+E: First the problem, then two solutions. | A map.
+B: Sorry, I'm not a good speaker. | How many of you slept eight hours last night? | Never begin with an apology.
+B: Hello, my topic is water. | Hold up a glass: This will be more expensive than petrol. | A scene.
+t: Which is the best opening? | Raise your hand if you have ever lost a password. | My topic today is passwords. | Sorry, I'm nervous.
+t: After the hook comes | the promise | the questions | the end
+t: The map tells people | what comes in what order | where the exit is | your address
+t: In the next five minutes I'll ___ you how it works. | show | explain | say | tell to
+t: An apology at the start | weakens you | is polite and needed | is a hook
+@en49.3
+D: Listeners cannot turn back the page, so you must show the way. End of a part: So that's the problem. New part: Let's turn to the solution. Link: This brings me to…. Back: As I mentioned earlier…. Later: I'll come back to this.
+D: Having + third form closes one part and opens another: Having looked at costs, let's now consider the benefits.
+E: That brings me to my second point. | A link.
+E: Let's move on to the results. | A new part.
+E: I'll come back to this in a minute. | You park a question.
+B: Next. Next slide. Next. | So that's the cost. But who pays it? | A question as a bridge.
+B: Let's turn on the solution. | Let's turn to the solution. | turn on: увімкнути.
+t: Let's turn ___ the second question. | to | on | off | up
+t: This ___ me to my last point. | brings | takes up | comes | goes
+t: ___ looked at the problem, let's find a solution. | Having | Have | Had we | To have
+t: As I ___ earlier, prices rose. | mentioned | mention it | said you | told
+t: Transitions are needed because listeners | cannot turn back | are bored | read quickly
+@en49.4
+D: One slide, one idea. Few words, a big picture or one graph. If the slide can be understood without you, you are not needed. Never read it aloud: people read faster than you speak.
+D: Describe a graph in three steps: This chart shows…, As you can see…, What's striking is…. First what, then where to look, then why it matters.
+E: This chart shows rents from 2010 to 2020. | What.
+E: As you can see, the line jumps in 2016. | Where to look.
+E: What's striking is that wages did not move. | Why it matters.
+B: Ten lines of text in small letters | Three words and a photo | One idea.
+B: I read the slide aloud. | I say what is not on the slide. | You add.
+t: How many ideas on a slide? | one | five | as many as fit
+t: First you say | what the chart shows | your conclusion | where you bought it
+t: What's ___ is the fall in 2020. | striking | strike | struck | strikingly
+t: As you can ___, sales doubled. | see | look | watch | seeing
+t: Text on a slide should be | short | your whole speech | in tiny letters
+@en49.5
+D: One sentence, one pair of eyes. Pause before the key idea and after it. Speak slower than feels natural: nerves speed you up. Hands open, both feet on the floor.
+D: Rehearse aloud three times, standing, with a clock, once for a real person. Reading silently is not a rehearsal.
+E: And the price was… (pause) …zero. | The pause makes the word strong.
+E: I look at the left side, then at the right side, then at the back. | Everybody is included.
+E: Rehearsal 1: 9 minutes. Rehearsal 3: 7 minutes. | You find the length.
+B: I look at the screen. | I look at people. | They came to see you.
+B: I learn the text by heart. | I learn the order of ideas and the first sentence. | Forgetting one word is not a disaster then.
+t: Nerves usually make you speak | too fast | too slowly | in rhyme
+t: A pause before the key idea | makes it stronger | shows that you forgot | wastes time
+t: A real rehearsal is | aloud, with a clock | silent reading | thinking about it
+t: Where do you look? | at one person per sentence | at the ceiling | at the slide
+t: What do you learn by heart? | the first sentence | everything | nothing at all
+@en49.6
+D: Close the circle: go back to the opening scene, say the message in one sentence, make a request. So, back to my cup of coffee…. Then stop. No er, that's all.
+D: Questions: thank, repeat it in your own words, answer in 30 seconds. Don't know? That's a good question. I don't have the figure here, but I'll send it to you.
+E: So next time you see a graph, look at the axis first. | A request.
+E: So you're asking whether it works in small towns. | You repeat it: time to think.
+E: I'll check and get back to you. | Honest and professional.
+B: Er, that's all. Any questions? No? OK. | Next time you buy coffee, ask who grew it. Thank you. | A planned ending.
+B: I don't know. | I don't have the figure here, but I'll send it to you. | Offer a next step.
+t: A strong ending returns to | the opening | the longest slide | your name
+t: You repeat a question in order to | check it and win time | annoy the person | avoid it
+t: You don't know the answer. You | promise to send it | invent a number | leave
+t: How long is a good answer? | about 30 seconds | five minutes | one word
+t: I'll ___ back to you on that. | get | give | bring | do
+@en50.1
+D: Join in with a link to the speaker before you: Going back to what Marta said, … I'd like to pick up on that point. A link shows that you listened, and it gives you a second to breathe.
+D: To enter politely: Could I come in here? Can I just add something? Do not wait for a silence: in a lively seminar there is none.
+E: Going back to what Ihor said about wages, I think… | Link + idea.
+E: Can I just add one thing? | A short entry.
+E: I'd like to pick up on Olena's example. | You develop it.
+B: (waiting for 40 minutes) | Could I come in here? | Nobody will invite you.
+B: My opinion is different topic. | On a slightly different point, … | Announce a new direction.
+t: Could I ___ in here? | come | go | get up | enter to
+t: Going back ___ what you said… | to | on | at | for
+t: I'd like to pick up ___ that point. | on | off | at | for
+t: Linking to the previous speaker shows that you | listened | are bored | want to stop them
+t: You want to say something new: | On a slightly different point, | Shut up a moment, | Whatever,
+@en50.2
+D: Exactly alone is silence. Agree and add: a reason, an example, a consequence. Exactly, and there's also the question of cost. I'd go along with that, because…. That's a fair point, and it also explains….
+D: You can agree with a part: I agree with the first part, but I'm not sure about the second.
+E: Absolutely, and the same happens in schools. | A new example.
+E: I'd go along with that up to a point. | Partly.
+E: That's a fair point, and it explains why rents fell. | A consequence.
+B: Yes. I agree. | Yes, and it's also true for small towns. | Add something.
+B: I'm agree with Olena. | I agree with Olena. | Agree is a verb.
+t: I'd go ___ with that. | along | on | by | through
+t: Agreement is useful when you | add something | repeat it louder | say only «yes»
+t: That's a ___ point. | fair | fairly | fairness | just now
+t: «Up to a point» means | partly | completely | never
+t: Exactly, ___ there's also the problem of time. | and | but not | or | because of
+@en50.3
+D: The formula: respect, turn, reason. I take your point, but the data show something else. I see it slightly differently, because…. Isn't it also possible that…? A question is the softest disagreement.
+D: Attack the claim, not the person: That argument has a weak point, not You don't understand.
+E: I'm not entirely convinced that it would work. | Not entirely: softer.
+E: Isn't it also possible that people simply had less money? | A question with another idea.
+E: I take your point, but the sample was tiny. | Respect, but, reason.
+B: You're wrong. | I see it slightly differently. | The idea, not the person.
+B: I don't agree. (silence) | I'm not convinced, because the study is from 1990. | A reason.
+t: I'm not entirely ___ that it's true. | convinced | convincing | convince | conviction
+t: I ___ your point, but… | take | make | do | hold up
+t: The softest disagreement is | a question | an order | laughter
+t: Which attacks the person? | You don't get it. | The claim is weak. | The data are old.
+t: After «but» comes | a reason | an apology | a joke
+@en50.4
+D: Clarifying is not a weakness. Could you expand on that? What exactly do you mean by «efficient»? So, if I understand you correctly, you're saying that…. Half of all quarrels in seminars are about different meanings of one word.
+D: Check with a yes or no question: Are you saying that all taxes are bad?
+E: What do you mean by «poor» here? | One word can start a quarrel.
+E: Sorry, could you expand on the second point? | More detail.
+E: So you're saying it depends on the country? | A check.
+B: What? | Sorry, I didn't catch the last part. | Precise and polite.
+B: I don't understand nothing. | I don't quite follow the second step. | One negative, one precise place.
+t: What exactly do you mean ___ «fair»? | by | with | under | for
+t: Could you ___ on that? | expand | expend | extend it | explain
+t: If I ___ you correctly, you prefer option B. | understand | am understanding | understanding | understood to
+t: «Are you saying that…?» helps to | check the meaning | win the argument | change the topic
+t: I didn't ___ the last word. | catch | take on | keep | hold
+@en50.5
+D: Someone interrupts: If I could just finish. I'll come to that in a second. Said with a smile, it works. Someone is quiet: Ihor, you worked in a shop, what's your view? Give the person a reason, not only a name.
+D: The group is lost: I think we're drifting away from the question. Shall we go back to…?
+E: Let me just finish this point. | Calm and firm.
+E: Olena, you've read the other article. Does it say the same? | A reason to speak.
+E: Interesting, but let's come back to the text. | You steer.
+B: Don't interrupt me! | If I could just finish. | Softer, the same meaning.
+B: Ihor, say something! | Ihor, you lived in Spain. Is it the same there? | A concrete question.
+t: If I could just ___. | finish | finishing | to finish | finished it
+t: I'll ___ to that in a second. | come | arrive | go up | reach
+t: We're drifting ___ from the topic. | away | off to | out | by
+t: The best way to invite a quiet person: | ask a question they can answer | say «speak!» | ignore them
+t: The talk has left the topic. You say: | Shall we go back to the question? | I'm bored. | Whatever.
+@en50.6
+D: The text is the referee: According to the article we read, …. The author would probably say…. On page 12 she makes exactly this point. With a text in hand you speak with more authority than with I feel.
+D: Summing up is a gift to the group: So we seem to agree on the causes, but we still disagree about the solution.
+E: On page 4 the author gives a different number. | A precise place.
+E: So we seem to agree on two points. | seem: careful.
+E: The open question is who should pay. | What remains.
+B: I read somewhere that… | According to the second article, … | A source.
+B: So I won. | So we agree on the facts but not on the solution. | A summary, not a victory.
+t: According ___ the text, wages fell. | to | with | on | by
+t: We still disagree ___ the solution. | about | at | for | to
+t: A good summary names | agreement and disagreement | the winner | your marks
+t: The author would ___ say that… | probably | probable | probability | be probably
+t: Which has more authority in a seminar? | a place in the text | a feeling | a rumour
+@en51.1
+D: English has beats. They fall on content words: nouns, main verbs, adjectives, adverbs. Grammar words between them shrink: can /kən/, for /fə/, and /ən/, of /əv/, to /tə/. That is why you do not hear them: they are almost not there.
+D: Practise by tapping the table: CATS chase MICE. The CATS have been CHAsing the MICE. Two or three beats, almost the same time.
+E: a CUP of TEA: /ə kʌp ə ti:/ | of loses its v.
+E: I can SWIM: /kən/. I CAN'T swim: full vowel. | Weak = yes, strong = no.
+E: FISH and CHIPS: /ən/ | and becomes one sound.
+B: I CAN SWIM (each word strong) | I can SWIM | Otherwise it sounds like can't.
+B: A cup OF tea | a CUP of TEA | Grammar words are weak.
+t: Which word is normally weak? | for | house | run
+t: Strong beats fall on | content words | articles | prepositions
+t: In «bread and butter» the word «and» sounds like | /ən/ | /ænd/ with stress | /end/
+t: Which is stressed: I've BOUGHT a CAR | bought, car | I've, a | a only
+t: You hear /aɪ kən gəʊ/. The person | can go | can't go | has gone
+@en51.2
+D: Words flow together. Consonant + vowel: turn it off: tur-ni-toff; an apple: a-napple. Two vowels get a small w or y: go away: gowaway; I agree: Iyagree. T and d disappear between consonants: next week: neks week.
+D: Speak without stopping between words, and you will also hear better: your ear learns what your mouth can do.
+E: pick it up: pi-ki-tup | Consonant + vowel.
+E: last night: las night | t disappears.
+E: do it: dowit | A small w.
+B: Turn. It. Off. | tur-ni-toff | No breaks.
+B: I heard «a napple», a new word? | an apple | Linking.
+t: «an old egg» sounds like | a-nol-degg | an / old / egg | a-old-egg
+t: In «next door» the sound that disappears: | t | n | d
+t: Between «go» and «on» you hear a small | w | r | b
+t: Between «she» and «asks» you hear a small | y | w | t
+t: Linking happens most when a word ends in a consonant and the next begins with | a vowel | the same letter only | a capital letter
+@en51.3
+D: In many pairs the stress changes the part of speech: noun first, verb last: a REcord, to reCORD; an EXport, to exPORT; a PREsent, to preSENT; an INcrease, to inCREASE; a PERmit, to perMIT.
+D: Before -tion, -ic, -ity, -ian the stress falls right before the ending: eduCAtion, ecoNOmic, aBIlity, muSIcian.
+E: We exPORT steel. EXports are growing. | Verb, noun.
+E: She'll preSENT the PREsent. | Both in one sentence.
+E: PHOtograph, phoTOgraphy, photoGRAPHic | The stress moves.
+B: a reCORD (noun) | a REcord | A noun: first part.
+B: ECOnomic | ecoNOmic | Before -ic.
+t: The noun «increase» is stressed on | the first part | the second part | both equally
+t: They want to ___ the show. (verb) | reCORD | REcord | RECORD on both
+t: ability: | aBIlity | Ability (first) | abiliTY
+t: You need a ___ to park here. (noun) | PERmit | perMIT | permitTED
+t: Before -tion the stress is | just before the ending | on -tion | on the first letter
+@en51.4
+D: Normally the last content word is the strongest: I bought a new CAR. If you move the beat, you change the meaning: I bought a NEW car (not an old one). I bought it: with the beat on I, it was me and not my brother.
+D: So stress corrects, contrasts and answers: What did you buy? A CAR. Did you sell it? No, I BOUGHT it.
+E: I didn't say HE stole it. | Somebody else did.
+E: I didn't say he STOLE it. | Maybe he borrowed it.
+E: I'd like TEA, not coffee. | A contrast.
+B: (Who paid?) Marta PAID. | MARTA paid. | The answer is stressed.
+B: Every word is strong. | One word is the strongest. | Otherwise the message is lost.
+t: «I wanted the RED one.» You say it because | they gave you another colour | they gave you two | you wanted to buy
+t: Who called? | ANNA called. | Anna CALLED. | ANNA CALLED TODAY.
+t: Normally the strongest is | the last content word | the first word | the article
+t: «I didn't say YOU broke it.» means | somebody else broke it | you repaired it | nobody broke it
+t: Did you walk? No, I ___. | DROVE here | drove HERE | drove here (no beat)
+@en51.5
+D: Falling: facts, certainty, wh-questions: Where do you LIVE? Rising: yes or no questions, lists before the last item: milk, bread, and EGGS (falls). Fall-rise: but…: It's GOOD… (but). It is the melody of polite doubt.
+D: Ukrainian intonation can sound flat or stern in English. Start higher and let the voice move more, especially in thank you, please, hello.
+E: Are you READY? (up) | Yes or no.
+E: I LIKE it… (fall-rise) | You wait for «but».
+E: What's your NAME? (down) | A wh-question.
+B: Thank you. (flat and low) | THANK you! (high, then falling) | Flat sounds cold.
+B: Where do you live? (strongly up) | Where do you live? (down) | Up sounds surprised.
+t: «Do you smoke?» goes | up | down | nowhere
+t: «Why did you call?» usually goes | down | up | up and up
+t: «It's nice…» with fall-rise means | but there is something | it's perfect | it's a question
+t: In a list the last item | falls | rises | is silent
+t: To sound friendlier, start | higher | lower | louder only
+@en51.6
+D: Pairs worth training: ship and sheep (short i, long smiling ee), bed and bad (open the mouth wide for a), vest and west (teeth on the lip for v, round lips for w), sink and think (tongue between the teeth).
+D: Final voiced sounds: dog is not dock. Do not make the g loud, make the vowel longer: do-og. bag, back; leave, leaf.
+E: I live here. I leave here. | Short, long.
+E: a white vest in the west | v, w.
+E: three trees | th, t.
+B: I sink so. | I think so. | Tongue between the teeth.
+B: Have a sit! | Have a seat! | A long, smiling ee: seat.
+t: In «west» the lips are | round | on the teeth | closed tight
+t: «dog» and «dock» differ mostly in | the length of the vowel | the first sound | the stress
+t: Which has a long vowel? | sheep | ship | shop
+t: For «th» the tongue is | between the teeth | at the back | behind the lips closed
+t: «bad» compared with «bed»: the mouth is | more open | more closed | the same
+t: Which pair is short, long? | live, leave | leave, live | sheep, ship
+@en52.1
+D: The economy is a body. It can be healthy, sick, recovering: healthy growth, an ailing industry (хвора галузь), a chronic deficit, a recovery. Money is blood or medicine: to inject money, to bleed cash (втрачати гроші щодня). Problems are infectious: contagion.
+D: If you know the picture, you can guess a phrase that you have never seen: The patient is stable: no quick improvement.
+E: The state injected two billion into the banks. | Money as medicine.
+E: The airline is bleeding cash. | Losses every day.
+E: Banks catch a cold: small problems in the banks. | A headline.
+B: bleeding cash = real blood on money | bleeding cash = losing money fast | A picture.
+B: The government injected in the bank. | The government injected money into the bank. | inject sth into.
+t: An «ailing industry» is | in trouble | very modern | very big
+t: «Contagion» in finance means | problems spread to others | a medical test | profits
+t: The company is ___ cash. | bleeding | blooding | sicking | hurting
+t: They injected money ___ the economy. | into | on | at | to
+t: A «chronic deficit» | lasts for a long time | ends tomorrow | is a good sign
+@en52.2
+D: Money is water: liquid assets (ліквідні), to dry up (вичерпатися), a flood of imports, to keep afloat (триматися на плаву), to drown in debt. The economy is a sea with weather: headwinds (перешкоди), tailwinds (сприятливі умови), to weather the storm (перечекати бурю).
+D: A rising tide lifts all boats: growth helps everybody. Critics answer: only those who have a boat.
+E: Loans have dried up. | No more loans.
+E: The shop is barely keeping afloat. | It survives, but only just.
+E: Exporters face strong headwinds. | Difficulties.
+B: The firm weathered. | The firm weathered the storm. | It needs an object.
+B: to keep on float | to keep afloat | A fixed phrase.
+t: To ___ the storm means to survive a crisis. | weather | rain | swim | wind
+t: Credit has dried ___. | up | off | out of | down
+t: «Headwinds» are | difficulties | profits | new managers
+t: They are drowning in ___. | debt | profit | success
+t: Liquid assets can be | quickly turned into cash | drunk | never sold
+@en52.3
+D: The economy is a machine or a car. The engine of growth, to overheat (перегрітися), to fuel inflation (підживлювати), to put the brakes on spending (гальмувати), to jump-start (запустити), a soft landing (спад без кризи), a hard landing.
+D: Direction words help: accelerate, slow down, stall (заглухнути), be back on track.
+E: Tourism is the engine of growth here. | The main force.
+E: Higher wages may fuel inflation. | Make it stronger.
+E: The central bank hopes for a soft landing. | Cooling without a crisis.
+B: to put brakes in spending | to put the brakes on spending | brakes on.
+B: The economy overheated, so unemployment is very high. | The economy overheated, so prices are rising fast. | Overheating: too much demand.
+t: Cheap credit can ___ inflation. | fuel | brake | land | cool
+t: A «soft landing» is | a slowdown without a crisis | a plane accident | a sudden boom
+t: They put the ___ on public spending. | brakes | wheels | engines | seats
+t: The recovery has ___. (стала, заглухла) | stalled | jump-started | overheated
+t: To «jump-start» the economy is to | get it moving | stop it | measure it
+@en52.4
+D: Animals. A bull market rises (the bull throws you up), a bear market falls (the bear strikes down). Bullish: optimistic, bearish: pessimistic. A cash cow: reliable profit. A white elephant: expensive and useless. A black swan: rare and unexpected.
+D: Hawks want high interest rates to stop inflation, doves want low ones to help jobs. A paper tiger looks dangerous but is not.
+E: Investors are bullish about green energy. | They expect growth.
+E: The new stadium is a white elephant. | Costs millions, stands empty.
+E: The old software is still their cash cow. | Steady money.
+B: a bear market = prices rise | a bear market = prices fall | The bear strikes down.
+B: Hawks want cheap money. | Doves want cheap money. | Hawks are strict.
+t: Prices rise for months: it's a | bull market | bear market | swan market
+t: An empty, expensive airport is a | white elephant | cash cow | black swan
+t: Who wants higher interest rates? | hawks | doves | bears only
+t: A product that brings steady money: | a cash cow | a paper tiger | a white elephant
+t: I'm ___ about this company: it will grow. | bullish | bearish | bully
+t: A rare event nobody expected: | a black swan | a paper tiger | a dove
+@en52.5
+D: Idioms with money: cost an arm and a leg (дуже дорого), make ends meet (зводити кінці з кінцями), tighten one's belt (затягнути пасок), be in the red (мати збитки), be in the black (мати прибуток), cook the books (підробляти звітність), throw good money after bad.
+D: Do not change the words inside an idiom, only the person and the tense: He tightened his belt, they are tightening their belts.
+E: They can hardly make ends meet. | Not enough money.
+E: After three years we are finally in the black. | Profit.
+E: The director went to prison for cooking the books. | False accounts.
+B: It costs a leg and an arm. | It costs an arm and a leg. | A fixed order.
+B: to make the ends to meet | to make ends meet | No the, no to.
+t: They are in the ___: they lose money. | red | black | green | dark
+t: This phone cost an arm and a ___. | leg | hand | foot | head
+t: We have to ___ our belts. | tighten | cook | cut | throw
+t: «Cook the books» is | a crime | a recipe | a course
+t: On this salary I can't make ends ___. | meet | to meet | meeting | met up
+t: You repair an old car again and again. You throw good money after ___. | bad | worse | red | old
+@en52.6
+D: Headline grammar: no articles, no be, present for the past, to for the future. Bank to cut jobs: A bank is going to cut jobs. Minister resigns: A minister has resigned. Workers fired: Workers have been fired.
+D: Short verbs: axe (скоротити), slash (урізати), woo (приваблювати), probe (розслідування), hit (вдарити по), soar, row (сварка), bid (спроба). First the picture, then the fact.
+E: Airline axes 500 jobs | An airline has cut 500 jobs.
+E: City woos investors | It tries to attract them.
+E: Police probe bank | The police are investigating a bank.
+B: «Bank to cut jobs» = the bank has already cut jobs | = the bank is going to cut jobs | to: future.
+B: «Row over tax» = a line of people | = an argument about tax | row: сварка.
+t: «Shop to close» means it | will close | has closed | never closes
+t: «Prices slashed» means that prices were | cut a lot | raised | printed
+t: «Mayor resigns» in normal English: | The mayor has resigned. | The mayor resigns every day. | Mayor will resign maybe.
+t: «Probe» in a headline is | an investigation | a problem | a prize
+t: «200 workers sacked»: which words are missing? | have been | to be | will
+t: To «woo» customers is to | attract them | frighten them | count them
