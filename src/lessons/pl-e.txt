@@ -1,0 +1,480 @@
+@pl40
+G: Поєднуєш дії в одне речення: czytając, wyszedłszy, і описуєш складний характер.
+P: На -ąc: одночасно | Від форми «вони» + -c: robią: robiąc; idą: idąc; pisząc, mówiąc, jedząc, będąc. Лише від недоконаних дієслів. Słuchając muzyki, gotuję obiad: слухаючи.
+P: На -wszy, -łszy: раніше | Лише від доконаних: zrobił: zrobiwszy; przeczytał: przeczytawszy; після приголосного -łszy: wyszedł: wyszedłszy; usiadł: usiadłszy. Книжне. У розмові: Kiedy wyszedł, … або Po wyjściu ….
+P: Один підмет | Виконавець обох дій той самий: Wracając do domu, spotkałem Annę. Помилка: Wracając do domu, padał deszcz: дощ не вертався. Правильно: Kiedy wracałem, padał deszcz.
+P: Кома й заперечення | Зворот завжди відділяємо комою: Nie mówiąc ani słowa, wyszedł. Nie з дієприслівником пишемо окремо: nie wiedząc, nie patrząc.
+P: Сталі звороти | szczerze mówiąc: щиро кажучи; ogólnie rzecz biorąc: загалом; krótko mówiąc: коротко; biorąc pod uwagę; nie licząc: не рахуючи; prawdę mówiąc: правду кажучи; zaczynając od.
+P: Портрет складної людини | Не список рис, а суперечність: Wymagając wiele od innych, od siebie wymaga jeszcze więcej. Z jednej strony …, z drugiej …. Pod maską spokoju kryje się ….
+E: Nie znając języka, bał się odezwać. | Не знаючи мови, він боявся озватися.
+E: Zamknąwszy drzwi na klucz, odetchnęła z ulgą. | Замкнувши двері, вона полегшено зітхнула. Спершу одне, потім друге.
+E: Szczerze mówiąc, nie wiem, co o niej myśleć. | Щиро кажучи, не знаю, що про неї думати.
+X: Mój dziadek naprawiał ludziom dachy, bojąc się wysokości. Dowiedziałem się o tym dopiero, mając trzydzieści lat. Wchodząc na drabinę, zawsze śpiewał, i cała wieś uważała go za człowieka wesołego. Szczerze mówiąc, wesoły nie był. W domu potrafił milczeć przez dwa dni, siedząc przy oknie i ostrząc ołówki. Wymagając od innych punktualności, sam spóźniał się na każdy obiad. Skąpiąc na buty dla siebie, płacił za podręczniki dzieci sąsiada, nie mówiąc o tym nikomu. Babcia, zapytana, za co go kochała, odpowiadała: «Za to, czego nie powiedział». Kiedyś, przeglądając jego papiery, znalazłem zeszyt. Na każdej stronie była data, adres domu i jedno słowo: «Bałem się». Policzyłem te strony. Było ich czterysta dwanaście. Zamknąwszy zeszyt, wyszedłem na podwórko i długo patrzyłem na dachy. Ogólnie rzecz biorąc, nadal są suche. | dach: дах; drabina: драбина; ostrzyć: гострити; skąpić na: шкодувати грошей на; przeglądać: переглядати; podwórko: подвір'я
+q: Czego bał się dziadek? | Wysokości | Ludzi | Ciszy
+q: Dlaczego ludzie uważali go za wesołego? | Śpiewał na drabinie | Opowiadał żarty | Często się śmiał w domu
+q: Komu pomagał w tajemnicy? | Dzieciom sąsiada | Babci | Właścicielom domów
+q: Co było zapisane na każdej stronie zeszytu? | Data, adres i słowa «Bałem się» | Ceny dachów | Piosenki
+Y: Опиши людину, у якій живуть дві протилежності. | Z jednej strony … Wymagając … Szczerze mówiąc …
+Y: Як ти поєднуєш справи? | Gotując, słucham … Jadąc do pracy, …
+Y: Чого ти боявся і все одно робив? | Bojąc się …, mimo to …
+t: ___ (słuchać) muzyki, sprzątam mieszkanie. | Słuchając | Słuchawszy | Słuchający | Słuchany #1
+t: ___ (zamknąć) drzwi, odetchnęła. (спершу замкнула) | Zamknąwszy | Zamykając | Zamknięty | Zamknąc #2
+t: ___ mówiąc, nie wiem. (щиро) | Szczerze | Szczery | Szczerością | Szczere #5
+t: Nie ___ (znać) języka, bał się mówić. | znając | znawszy | znany | zna #4
+t: ___ (iść) do pracy, spotkałem sąsiada. | Idąc | Iściąc | Szedłszy | Idący #1
+t: ___ rzecz biorąc, to dobry pomysł. | Ogólnie | Ogólny | Ogółem w | Ogólną #5
+s: Яке речення правильне? | Wracając do domu, spotkałem Annę | Wracając do domu, padał deszcz | Wracając do domu, zadzwonił telefon #3
+s: Від «usiąść» (спершу сів): | usiadłszy | usiadając | usiądąc | usiadwszy #2
+s: Розмовна заміна «Przeczytawszy list, …»: | Kiedy przeczytał list, … | Czytający list, … | Przeczytany list, … #2
+s: Чому «zrobiąc» неможливе? | Від доконаних немає форми на -ąc | Бракує się | Потрібна велика літера #1
+s: Виправ: «Będąc dzieckiem, moja mama czytała mi bajki» (дитина я). | Kiedy byłem dzieckiem, mama czytała mi bajki | Będący dzieckiem, mama czytała mi bajki | Bywszy dzieckiem, mama czytała mi bajki #3
+s: «Не рахуючи дітей»: | nie licząc dzieci | nie liczące dzieci | nie policzywszy dziećmi | nielicząc dzieci #4
+W: Портрет складної людини, 200 слів. | Почни зі звички, а не з віку. Одна суперечність, одна історія, одна річ-символ. Щонайменше 5 дієприслівників на -ąc і 1 на -wszy або -łszy. Перевір підмет у кожному звороті.
+M: Wracając do domu, padał deszcz: підмети різні.
+M: Niepatrząc разом: із дієприслівником nie окремо.
+C: szczerze mówiąc = щиро кажучи; ogólnie rzecz biorąc = загалом кажучи; krótko mówiąc = коротко кажучи; nie licząc = не рахуючи; odetchnąć z ulgą = полегшено зітхнути; wymagać od = вимагати від; skąpić = скупитися; potrafić = уміти, бути здатним; uważać za = вважати кимось; dach = дах; podwórko = подвір'я; ostrzyć = гострити; przeglądać = переглядати
+V: usposobienie = вдача; cecha = риса; wada charakteru = вада характеру; ambitny = амбітний; zarozumiały = зарозумілий; pewny siebie = упевнений у собі; wrażliwy = чутливий; obojętny = байдужий; opanowany = стриманий, врівноважений; porywczy = запальний; skryty = потайний; wyrozumiały = поблажливий; surowy ojciec = суворий батько; troskliwy = дбайливий; zawzięty = завзятий; bezinteresowny = безкорисливий; dwulicowy = дволикий; przebiegły = хитрий; naiwny = наївний; sprzeczność = суперечність; podświadomość = підсвідомість; osobowość = особистість; samoocena = самооцінка; lęk wysokości = страх висоти; przezwyciężyć = подолати; dostrzegać = помічати; zachowanie = поведінка; pozory = видимість, зовнішнє враження
+@pl41
+G: Читаєш біографії в книжному стилі й розгортаєш дієприкметникові звороти.
+P: Повторення трьох форм | -ący: діє зараз: piszący. -ny, -ty: пасив: napisany. -ąc, -wszy: незмінні. У книжній мові зворот замінює підрядне з który: poeta urodzony w Wilnie = który urodził się w Wilnie.
+P: Кома | Зворот після іменника, що лише додає інформацію: з комами: Lem, urodzony we Lwowie, studiował medycynę. Зворот, що визначає, який саме: без коми або з нею за потребою смислу: Listy pisane ręką matki przechował.
+P: Zwrot przed rzeczownikiem | Książkowe: wydana w 1961 roku powieść; pochodzący z biednej rodziny chłopiec. Українською краще: роман, виданий …. У розмові не вживай.
+P: Мова біографії | pochodzić z: походити з; wychowywać się; kształcić się; debiutować; zasłynąć jako: прославитися як; poświęcić się + давальний: присвятити себе; przyczynić się do: спричинитися до; zostać + орудний: стати; umrzeć na + знахідний: na gruźlicę.
+P: Час у біографії | Минулий доконаний для подій, недоконаний для тла. Теперішній історичний: W 1939 roku ucieka do Paryża: оживляє. Не змішуй в одному абзаці.
+P: Не лише дати | Поворот, рішення, ціна. Najbardziej uderza mnie …. Paradoksalnie …. Dziś pamiętamy go głównie z ….
+E: Książka, przetłumaczona na czterdzieści języków, przyniosła mu sławę. | Книжка, перекладена сорока мовами, принесла йому славу.
+E: Pochodząca z Odessy pianistka zasłynęła jako nauczycielka. | Книжний порядок: зворот перед іменником.
+E: Całe życie poświęciła walce z chorobą. | Poświęcić + давальний: чому.
+X: Janusz Korczak, a właściwie Henryk Goldszmit, urodził się w Warszawie w rodzinie adwokata. Wykształcony jako lekarz, mógł wygodnie żyć z prywatnych wizyt. Wybrał co innego. W 1912 roku został dyrektorem Domu Sierot, zbudowanego według jego własnych pomysłów. Dzieci miały tam swój sąd, w którym mogły oskarżyć także wychowawcę, i gazetę, wydawaną co tydzień. Pięć razy oskarżono samego Korczaka; za jeden z tych wyroków, jak pisał, był wdzięczny do końca życia. Prowadził w radiu gadaninki, słuchane przez dorosłych nie mniej uważnie niż przez dzieci. Zasłynął jako autor książki o małym królu, który chciał zreformować świat. W getcie, mając ponad sześćdziesiąt lat, chodził po domach, prosząc o jedzenie dla dwustu wychowanków. Kilkakrotnie proponowano mu ucieczkę. Odmówił. W sierpniu 1942 roku wyszedł razem z dziećmi, prowadząc najmłodsze za rękę. Dziś najczęściej cytuje się jego zdanie, że nie ma dzieci, są ludzie. | właściwie: насправді; sierota: сирота; wychowawca: вихователь; wyrok: вирок; gadaninka: бесіда (жарт.); odmówić: відмовитися
+q: Kim był Korczak z wykształcenia? | Lekarzem | Adwokatem | Nauczycielem muzyki
+q: Co było niezwykłe w Domu Sierot? | Dzieci miały własny sąd i gazetę | Nie było tam dorosłych | Dzieci nie uczyły się
+q: Jak Korczak przyjął jeden z wyroków? | Był za niego wdzięczny | Obraził się | Odszedł z pracy
+q: Co zrobił, kiedy proponowano mu ucieczkę? | Odmówił | Uciekł za granicę | Wysłał list
+Y: Розкажи про людину, якою захоплюєшся. | Pochodził z … Zasłynął jako … Przyczynił się do …
+Y: Рішення, яке змінило чиєсь життя. | Mógł …, ale wybrał … Paradoksalnie …
+Y: Чому діти мають мати свої права? | Według Korczaka …
+t: Poeta ___ (urodzić) w Wilnie. | urodzony | urodzący | urodziwszy | urodzając #1
+t: Zasłynął ___ autor bajek. | jako | jak | za | przez #4
+t: Poświęcił życie ___ (nauka). | nauce | naukę | nauki | nauką #4
+t: Przyczyniła się ___ odkrycia leku. | do | na | za | o #4
+t: Został ___ (dyrektor). | dyrektorem | dyrektor | dyrektora | dyrektorowi #4
+t: Książka ___ (przetłumaczyć) na wiele języków. | przetłumaczona | tłumacząca | przetłumaczywszy | przetłumaczony #1
+s: Розгорни: «wydana w 1961 roku powieść». | powieść, która została wydana w 1961 roku | powieść, która wydała w 1961 roku | powieść, wydając w 1961 roku #3
+s: Де коми правильні? | Lem, urodzony we Lwowie, studiował medycynę | Lem urodzony, we Lwowie studiował medycynę | Lem urodzony we Lwowie, studiował, medycynę #2
+s: Pochodzić ___ biednej rodziny. | z | od | w | do #4
+s: Історичний теперішній: | W 1939 roku ucieka do Paryża | W 1939 roku uciekł do Paryża | W 1939 roku ucieknie do Paryża #5
+s: Umarł ___ gruźlicę. | na | od | z | przez #4
+s: Oskarżyć ___ (wychowawca). | wychowawcę | wychowawcy | wychowawcą | wychowawcom #4
+s: Для розмови краще: | chłopiec, który pochodził z biednej rodziny | pochodzący z biednej rodziny chłopiec | chłopiec pochodząc z biednej rodziny #3
+W: Біографія відомої людини, 200 слів. | Походження, освіта, поворот, головна справа, ціна, пам'ять. 4 дієприкметникові звороти, zasłynąć jako, przyczynić się do, poświęcić się. Одне речення про те, що тебе вразило.
+M: Poświęcić życie na naukę: правильно poświęcić życie nauce.
+M: Zasłynął jak autor: у ролі когось jako.
+C: pochodzić z = походити з; wykształcony = освічений; zasłynąć jako = прославитися як; poświęcić się = присвятити себе; przyczynić się do = спричинитися до; debiutować = дебютувати; właściwie = власне, насправді; sierota = сирота; wychowawca = вихователь; odmówić = відмовити(ся); wyrok = вирок; niezwykły = незвичайний; oskarżyć = звинуватити
+V: sława = слава; dzieło = твір, діяння; wybitny = видатний; geniusz = геній; wynalazca = винахідник; odkrywca = першовідкривач; działacz społeczny = громадський діяч; kompozytor = композитор; malarstwo = живопис; dorobek = доробок; twórczość = творчість; natchnienie = натхнення; wychowywać się = виховуватися, зростати; dziedzictwo = спадщина; emigracja = еміграція; wygnanie = вигнання; więzienie = в'язниця; gruźlica = туберкульоз; przełom = перелом, прорив; przełomowy = переломний; pokonać = здолати; zrezygnować z kariery = відмовитися від кар'єри; uznanie = визнання; pośmiertnie = посмертно; pamiętnik = щоденник; świadectwo = свідчення, атестат; skromny = скромний; naśladować = наслідувати; wzorzec = взірець
+@pl42
+G: Вживаєш безособовий минулий на -no, -to: zrobiono, otwarto, і описуєш відкриття.
+P: Форма | Від пасивного дієприкметника: zrobiony: zrobiono; napisany: napisano; otwarty: otwarto; przyjęty: przyjęto; znaleziony: znaleziono. Закінчення завжди -o, рід і число не змінюються. Українське зроблено, відкрито працює так само.
+P: Значення | Хтось зробив, хто саме неважливо: Zamknięto drogę. Лише минулий час і лише люди: про дощ чи вітер не вживаємо.
+P: Додаток у знахідному | Zbudowano szkołę (не szkoła). Otwarto nową drogę. Із запереченням родовий: Nie zbudowano szkoły.
+P: Без przez і без być | Odkryto przez Curie: помилка. Потрібен автор: пасив: została odkryta przez Curie. Не додаємо było.
+P: Порівняй три способи | Nową drogę otwarto wczoraj: новина. Droga została otwarta przez ministra: важливий автор. Buduje się drogę: зараз. Pracowano, śpiewano, pito: процес, недоконаний вид теж можливий.
+P: Розповідь про відкриття | Długo sądzono, że …. Dopiero w … udowodniono, że …. Przeprowadzono doświadczenie. Zauważono przypadkiem. Dzięki temu wynaleziono ….
+E: W 1928 roku przypadkiem odkryto penicylinę. | У 1928 році випадково відкрито пеніцилін.
+E: Na weselu tańczono do rana i nikogo nie wypuszczano. | Танцювали до ранку й нікого не випускали.
+E: Nie znaleziono żadnych śladów. | Не знайдено жодних слідів.
+X: Przez wieki żeglarze umierali na szkorbut częściej niż od burz. Sądzono, że winne jest morskie powietrze, lenistwo albo tęsknota za domem. W 1747 roku na pokładzie okrętu «Salisbury» lekarz James Lind wybrał dwunastu chorych i podzielił ich na pary. Każdej parze podawano co innego: cydr, ocet, wodę morską, a jednej dwie pomarańcze i cytrynę dziennie. Po sześciu dniach owoce się skończyły, ale jeden z marynarzy wrócił już do służby. Dziś uważa się to za jedno z pierwszych badań klinicznych w historii. A co zrobiono z odkryciem? Nic. Lind sam nie był pewien, co zobaczył, i ukrył wynik w środku grubej książki. Dopiero po ponad czterdziestu latach na okrętach zaczęto rozdawać sok z cytryny. W tym czasie zmarły tysiące ludzi. Witaminę C wyodrębniono w dwudziestym wieku. Historię Linda opowiada się zwykle jako historię o cytrynach. Może to jednak historia o tym, jak ważne jest jedno wyraźne zdanie. | żeglarz: мореплавець; szkorbut: цинга; ocet: оцет; pokład: палуба; wyodrębnić: виділити; wyraźny: чіткий
+q: Co Lind podał jednej z par? | Pomarańcze i cytrynę | Ocet | Wodę morską
+q: Co stało się po sześciu dniach? | Skończyły się owoce | Wszyscy umarli | Okręt wrócił do portu
+q: Dlaczego odkrycia nie wykorzystano od razu? | Lind nie opisał go wyraźnie | Cytryny były zakazane | Marynarze nie lubili soku
+q: O czym jest ta historia według autora? | O znaczeniu jasnego zdania | O cytrynach | O burzach
+Y: Розкажи про відкриття, зроблене випадково. | Długo sądzono, że … Przypadkiem zauważono …
+Y: Що зробили у твоєму місті за рік? | Otwarto … Zamknięto … Nie zbudowano …
+Y: Які відкриття варто було б зробити? | Gdyby wynaleziono …
+t: Wczoraj ___ (otworzyć) nowy most. | otwarto | otworzono się | otwarty | otwarte #1
+t: Zbudowano ___ (szkoła). | szkołę | szkoła | szkoły | szkole #3
+t: Nie zbudowano ___ (szkoła). | szkoły | szkołę | szkoła | szkołą #3
+t: ___ (przyjąć) dwustu studentów. | Przyjęto | Przyjęte | Przyjmiono | Przyjęli się #1
+t: Długo ___, że Ziemia jest płaska. | sądzono | sądzone | sądził się | osądzono #6
+t: ___ (znaleźć) stary list. | Znaleziono | Znajdziono | Znaleziony | Znalezło #1
+s: Де помилка? | Odkryto przez Curie rad | Rad odkryto w 1898 roku | Rad został odkryty przez Curie #4
+s: Чому не можна сказати «Zalano ulicę» про дощ? | Форма на -no, -to лише про дії людей | Дощ чоловічого роду | Потрібен майбутній час #2
+s: Зараз (процес): «Будують дорогу». | Buduje się drogę | Zbudowano drogę | Droga została zbudowana #5
+s: Перетвори: «Naukowcy przeprowadzili doświadczenie». | Przeprowadzono doświadczenie | Przeprowadzone doświadczenie | Przeprowadzono doświadczeniem #3
+s: Na weselu ___ (tańczyć) do rana. | tańczono | tańczone było | zatańczyło | tańczyto #5
+s: Правильно: | Zamknięto drogę | Było zamknięto drogę | Zostało zamknięto drogę #4
+s: ___, że lek działa. (доведено) | Udowodniono | Udowadniając | Udowodniony | Udowodniło się przez #6
+W: Як було зроблено відкриття, 200 слів. | Що думали раніше, хто й що помітив, дослід, реакція, що змінилося. Щонайменше 7 форм на -no, -to, одна із запереченням (родовий!), одна пасивна з przez.
+M: Zbudowano szkoła: іменник у знахідному, szkołę.
+M: Zostało zrobiono: форма вже повна, без być і zostać.
+C: odkryto = відкрито; udowodniono = доведено; sądzono = вважали; przeprowadzić doświadczenie = провести дослід; przypadkiem = випадково; wynaleźć = винайти; wyodrębnić = виділити; badanie = дослідження; wynik badania = результат дослідження; żeglarz = мореплавець; wyraźny = чіткий; płaski = плоский; ślad = слід
+V: naukowiec = науковець; badacz = дослідник; wynalazek = винахід; odkrycie = відкриття; laboratorium = лабораторія; mikroskop = мікроскоп; hipoteza = гіпотеза; dowód = доказ; teoria = теорія; komórka = клітина; bakteria = бактерія; wirus = вірус; szczepionka = вакцина; fizyka = фізика; chemia = хімія; biologia = біологія; kosmos = космос; planeta = планета; grawitacja = гравітація; prędkość = швидкість; substancja = речовина; pomiar = вимір; próbka = зразок; błąd pomiaru = похибка виміру; przypadek kliniczny = клінічний випадок; ciekawość = цікавість; obserwacja = спостереження; wyciągnąć wniosek = зробити висновок; pokład = палуба
+@pl43
+G: Утворюєш віддієслівні іменники: czytanie, podjęcie, і описуєш посаду.
+P: Утворення | Від дієприкметника: czytany: czytanie; robiony: robienie; zrobiony: zrobienie; otwarty: otwarcie; podjęty: podjęcie; mycie, picie, życie. Середній рід: czytanie, czytania, czytaniu.
+P: Вид зберігається | czytanie: процес; przeczytanie: завершення: Po przeczytaniu listu …. Podejmowanie decyzji: звичне; podjęcie decyzji: одне рішення.
+P: Додаток у родовому | czytać książkę: czytanie książki. Але інші відмінки лишаються: pomagać uczniom: pomaganie uczniom; zarządzać firmą: zarządzanie firmą; opieka nad dziećmi.
+P: Się | uczyć się: uczenie się; spotykać się: spotykanie się. Часто є готовий іменник: nauka, spotkanie, praca, rozmowa, sprzedaż, wybór.
+P: Замість підрядного | Przed wyjściem = zanim wyjdę. Po przyjeździe = kiedy przyjadę. Bez pytania = nie pytając. W celu + родовий: w celu uzyskania zgody. Podczas zwiedzania.
+P: Опис посади | Do zadań należy: prowadzenie dokumentacji, obsługa klientów. Wymagania: znajomość + родовий; umiejętność + родовий; gotowość do + родовий. Oferujemy: możliwość rozwoju.
+E: Przed podpisaniem umowy przeczytaj ją dwa razy. | Перед підписанням, доконаний вид.
+E: Zarządzanie zespołem wymaga cierpliwości. | Zarządzać + орудний, він зберігається.
+E: Palenie szkodzi zdrowiu. | Куріння шкодить здоров'ю.
+X: Zatrudnimy osobę do karmienia kotów. Brzmi to jak żart, ale ogłoszenie było prawdziwe. Pewna fundacja we Wrocławiu szukała kogoś na pół etatu. Do zadań należało: przygotowywanie posiłków dla sześćdziesięciu zwierząt, podawanie leków, prowadzenie dokumentacji oraz, cytuję, «rozmawianie». Wymagania: umiejętność czekania, znajomość podstaw pierwszej pomocy i gotowość do pracy w święta. Oferowano skromne wynagrodzenie, możliwość rozwoju i mruczenie. W ciągu tygodnia zgłosiło się osiemset osób, w tym dwóch dyrektorów banków. Po przeczytaniu wszystkich listów fundacja wybrała pana Mirona, emerytowanego kierowcę. Zapytany podczas rozmowy o doświadczenie w zarządzaniu, odpowiedział, że przez czterdzieści lat woził ludzi, więc wie, że popędzanie nie pomaga. Pracuje tam do dziś. Najtrudniejsze, mówi, nie jest wstawanie o piątej ani sprzątanie, tylko oddawanie: kiedy ktoś zabiera kota do domu, trzeba zamknąć drzwi i wrócić do krojenia mięsa. | fundacja: фонд; posiłek: їжа; mruczenie: муркотіння; zgłosić się: зголоситися; popędzanie: підганяння; oddawanie: віддавання
+q: Do czego szukano pracownika? | Do karmienia kotów | Do prowadzenia autobusu | Do sprzątania banku
+q: Ile osób się zgłosiło? | Osiemset | Sześćdziesiąt | Dwie
+q: Dlaczego pan Miron wie, że popędzanie nie pomaga? | Czterdzieści lat był kierowcą | Miał wiele kotów | Był dyrektorem
+q: Co jest dla niego najtrudniejsze? | Oddawanie kotów | Wstawanie o piątej | Sprzątanie
+Y: Опиши свою роботу або роботу мрії. | Do moich zadań należy … Wymaga to umiejętności …
+Y: Що тобі дається легко, а що важко? | Wstawanie … Uczenie się … sprawia mi …
+Y: Чи варто братися за улюблену справу за малі гроші? | Podjęcie takiej pracy …
+t: Іменник від «czytać»: | czytanie | czytacie | czytnik | czytość #1
+t: Czytanie ___ (książka). | książki | książkę | książką | książka #3
+t: Po ___ (przyjechać) zadzwoń do mnie. | przyjeździe | przyjechaniu się | przyjazdem | przyjazdu #5
+t: Іменник від «otworzyć» (подія): | otwarcie | otworzenie się | otwieracz | otwartość #1
+t: Przed ___ (wyjść) zgaś światło. | wyjściem | wyjścia | wyjściu | wyjście #5
+t: Umiejętność ___ (słuchać). | słuchania | słuchaniem | słuchanie | słuchaniu #6
+s: Zarządzanie ___ (firma). | firmą | firmy | firmę | firmie #3
+s: Одноразове рішення: | podjęcie decyzji | podejmowanie decyzji | decydowanie decyzji #2
+s: W celu ___ (uzyskać) zgody. | uzyskania | uzyskaniem | uzyskanie | uzyskiwać #5
+s: Pomaganie ___ (uczniowie). | uczniom | uczniów | uczniami | uczniach #3
+s: «Без запитання дозволу»: | bez pytania o zgodę | bez pytać o zgodę | bez zapytać zgody | bez pytanie zgody #5
+s: Найприродніше: | nauka języka | uczenie języka się | uczyć się języka robienie #4
+s: Заміни «zanim podpiszesz umowę»: | przed podpisaniem umowy | przed podpisywać umowę | przed podpisem umową | po podpisaniu umowy #5
+W: Опис посади, 180 слів: оголошення про роботу, на яку ти хотів би піти. | Назва, 5 завдань через віддієслівні іменники, 4 вимоги (znajomość, umiejętność, gotowość do), що пропонують. Додай одну несподівану вимогу і поясни її.
+M: Czytanie książkę: після іменника родовий, czytanie książki.
+M: Przed wyjść: після прийменника лише іменник, przed wyjściem.
+C: podjęcie decyzji = ухвалення рішення; zarządzanie = управління; znajomość = знання, знайомство; umiejętność czekania = уміння чекати; gotowość do = готовність до; w celu = з метою; wymagania = вимоги; uzyskać = отримати, здобути; po przyjeździe = після приїзду; obsługa = обслуговування; zgłosić się = зголоситися; posiłek = їжа, трапеза; fundacja = фонд
+V: kariera = кар'єра; awansować = отримати підвищення; etat = штатна посада; przełożony = керівник; podwładny = підлеглий; zakres obowiązków = коло обов'язків; wynagradzać = винагороджувати; premia = премія; zwolnienie = звільнення; bezrobocie = безробіття; rynek pracy = ринок праці; przekwalifikować się = перекваліфікуватися; wypalenie zawodowe = професійне вигорання; praca zdalna = віддалена робота; praca zmianowa = позмінна робота; kwalifikacje = кваліфікація; wydajność = продуктивність; rozwój = розвиток; zlecenie = замовлення, доручення; wolny zawód = вільна професія; działalność gospodarcza = підприємницька діяльність; wspólnik = партнер (у бізнесі); negocjować = вести переговори; dotrzymywać terminów = дотримуватися термінів; delegacja = відрядження; dyspozycyjny = готовий працювати в потрібний час; fach = фах, ремесло; rzemieślnik = ремісник; mruczenie = муркотіння
+@pl44
+G: Точно ставиш відмінок після книжних прийменників: dzięki, wobec, wbrew, mimo, według.
+P: Родовий | według, wskutek, z powodu, zamiast, oprócz, w obrębie, wzdłuż, spośród, wobec: щодо, перед лицем; mimo, podczas, pomimo, na podstawie, za pomocą, w ramach, na rzecz: według planu, wobec trudności, oprócz mnie.
+P: Давальний: їх мало | dzięki, wbrew, przeciw або przeciwko, ku: dzięki pracy, wbrew radom, przeciwko wojnie, ku mojemu zdziwieniu: на мій подив.
+P: Орудний і місцевий | Орудний: zgodnie z planem, w związku z podwyżką, w porównaniu z, ponad miarę (знахідний). Місцевий: po, przy, o: przy okazji: принагідно; po kryjomu: потай.
+P: Причина: відтінки | dzięki: добре. przez + знахідний: винуватець: Przez ciebie się spóźniłem. z powodu: нейтрально. wskutek: наслідок, книжне. ze + родовий: про почуття: ze strachu: зі страху.
+P: Гроші: дієслова і відмінки | wydawać na + знахідний; oszczędzać na + знахідний (мета) або на + місцевий (на чому заощаджую); zalegać z + орудний: z czynszem; dysponować + орудний; stać mnie na + знахідний; brakuje mi + родовий.
+P: Moja recepta | W ramach budżetu …. Zamiast + родовий або zamiast + інфінітив: zamiast kupować. Oprócz tego ….
+E: Wbrew prognozom ceny spadły. | Всупереч прогнозам ціни впали.
+E: Wobec braku pieniędzy projekt zawieszono. | З огляду на брак грошей проєкт призупинено.
+E: Oszczędzam na mieszkanie, ale nie oszczędzam na jedzeniu. | Збираю на квартиру, але не економлю на їжі.
+X: Według badań większość ludzi nie wie, na co wydaje jedną piątą swoich pieniędzy. Ja też nie wiedziałem. Wbrew radom ojca nigdy nie prowadziłem zeszytu z wydatkami. Dopiero kiedy wobec podwyżki czynszu zabrakło mi na buty, zacząłem zapisywać. Ku mojemu zdziwieniu nie zrujnowały mnie rzeczy drogie. Zrujnowały mnie kanapki. Codziennie rano, zamiast zjeść śniadanie w domu, kupowałem jedną na dworcu, a oprócz niej kawę i gazetę, której nie czytałem. W skali roku wychodziło za to dwa tygodnie w Grecji. Na podstawie tych danych ułożyłem plan. Zgodnie z nim każdego pierwszego dnia miesiąca przelewam dziesięć procent na osobne konto, zanim zdążę o nich pomyśleć. Dzięki temu nie muszę walczyć ze sobą codziennie, tylko raz. Przez pierwsze miesiące ze złości liczyłem, czego sobie odmawiam. Teraz liczę, co mam. W maju lecę do Grecji. Kanapki zrobię sam. | czynsz: оренда; zrujnować: розорити; w skali roku: за рік; przelewać: переказувати; odmawiać sobie: відмовляти собі; osobny: окремий
+q: Dlaczego autor zaczął zapisywać wydatki? | Zabrakło mu pieniędzy po podwyżce czynszu | Ojciec mu kazał | Kupił drogie buty
+q: Co najbardziej go kosztowało? | Małe codzienne zakupy | Podróże | Ubrania
+q: Co robi pierwszego dnia miesiąca? | Przelewa dziesięć procent na konto | Płaci za gazetę | Kupuje bilet
+q: Dlaczego plan działa? | Decyzję podejmuje raz w miesiącu | Zarabia więcej | Nie je śniadań
+Y: Як ти розпоряджаєшся грошима? | Większość wydaję na … Staram się oszczędzać na …
+Y: Покупка, про яку шкодуєш. | Wbrew rozsądkowi … Zamiast …
+Y: Що зробити з несподіваною тисячею злотих? | W ramach … Oprócz tego …
+t: Dzięki ___ (praca) mam wolność. | pracy | pracę | pracą | praca #2
+t: Wbrew ___ (rada) lekarza palił. | radom | rad | radami | rady #2
+t: Według ___ (plan) kończymy jutro. | planu | planem | planowi | plan #1
+t: Zgodnie z ___ (umowa) | umową | umowy | umowę | umowie #3
+t: Zamiast ___ (kawa) piję wodę. | kawy | kawę | kawą | kawie #1
+t: Stać mnie ___ nowy rower. | na | o | za | w #5
+s: «На мій подив»: | ku mojemu zdziwieniu | na moje zdziwienie | przez moje zdziwienie | wobec mój podziw #2
+s: Звинувачення: «Через тебе я запізнився». | Przez ciebie się spóźniłem | Dzięki tobie się spóźniłem | Wskutek ciebie się spóźniłem #4
+s: Oszczędzam ___ (економлю на їжі, купую менше). | na jedzeniu | na jedzenie | z jedzenia | jedzeniem #5
+s: Trząsł się ___ strachu. | ze | od | przez | wskutek z #4
+s: Protest przeciwko ___ (podwyżka, мн.). | podwyżkom | podwyżek | podwyżkami | podwyżki #2
+s: Zalegam ___ (винен оренду). | z czynszem | na czynsz | za czynszu | czynsz #5
+s: Виправ: «Wobec trudnościom zrezygnował». | Wobec trudności zrezygnował | Wobec trudnościami zrezygnował | Wobec trudnościach zrezygnował #1
+W: Як я розпоряджаюся грошима, 200 слів. | Факт або число, звичка, помилка, правило, план. Щонайменше 8 прийменників з уроку, 2 з давальним, пара oszczędzać na + знахідний і місцевий.
+M: Dzięki twojej winy: про погане не dzięki, а z powodu або przez.
+M: Wbrew planu: давальний, wbrew planowi.
+C: wbrew = всупереч; wobec = щодо, перед лицем; według = згідно з, за; zamiast = замість; oprócz = крім; na podstawie = на підставі; w ramach = у межах; wskutek = внаслідок; zgodnie z = відповідно до; ku mojemu zdziwieniu = на мій подив; za pomocą = за допомогою; przelewać = переказувати, переливати; wydatek = витрата
+V: budżet domowy = домашній бюджет; dochód = дохід; oszczędności = заощадження; kredyt = кредит; pożyczka = позика; dług = борг; zadłużony = заборгований; odsetki = відсотки (за кредит); rata = частина платежу; lokata = депозит; inwestycja = інвестиція; akcja (na giełdzie) = акція; giełda = біржа; waluta = валюта; kurs walut = курс валют; inflacja = інфляція; drożeć = дорожчати; tanieć = дешевшати; opłacalny = вигідний; zysk = прибуток; bankructwo = банкрутство; rozrzutny = марнотратний; oszczędny = ощадливий; skąpy = скупий; hojność = щедрість; paragon fiskalny = фіскальний чек; faktura = рахунок-фактура; płatność kartą = оплата карткою; z góry zapłacić = заплатити наперед; dysponować = розпоряджатися
+@pl45
+G: Обираєш вид свідомо: повтор, тривалість, результат, спроба, початок.
+P: Повтор без результату | Недоконаний: Dzwoniłem do ciebie trzy razy: дзвонив, намагався. Zadzwoniłem: один раз, подзвонив. Codziennie, zwykle, często, co roku: недоконаний.
+P: Тривалість і досвід | Недоконаний: Czytałem tę książkę dwa tygodnie. Czytałeś to? Чи знайомий із цим. Przeczytałeś? Чи дочитав. Факт досвіду: Byłem w Rzymie; jadłem już sushi.
+P: Скасований результат | Otwierałem okno: відчиняв, а тепер зачинене. Otworzyłem okno: відчинене. Brałeś moją książkę? (і вже повернув). Wziąłeś moją książkę? (вона в тебе).
+P: Спроба | Недоконаний + доконаний: Zdawałem egzamin, ale nie zdałem: складав, та не склав. Rozwiązywałem zadanie godzinę i w końcu rozwiązałem.
+P: Відтінки префіксів | po-: трохи: poczytać, posiedzieć. za-: початок: zapłakać, zaśpiewać. do-: до кінця: doczytać. prze-: весь час: przespać całą noc. na- się: удосталь: najeść się. roz- się: розійтися: rozpadać się.
+P: Кратні | bywać, miewać, jadać, czytywać, pisywać: час від часу: Bywam w teatrze. Miewam bóle głowy. З zwykł + інфінітив: книжне.
+E: Uczyłem się całą noc, ale się nie nauczyłem. | Вчився всю ніч, але не вивчив.
+E: Kto otwierał okno? Tu jest zimno. | Хтось відчиняв, зараз зачинено, але холод лишився.
+E: Posiedzieliśmy chwilę, pogadaliśmy i poszliśmy spać. | Трохи посиділи, поговорили.
+X: Rzucałem palenie jedenaście razy, a rzuciłem raz. Różnica między tymi czasownikami to najdroższa lekcja gramatyki w moim życiu. Za pierwszym razem wytrzymałem do obiadu. Potem próbowałem gum, plastrów, a nawet szydełkowania. Zapisywałem powody, dla których warto przestać, i gubiłem kartki. Kiedy ktoś pytał, czy palę, odpowiadałem, że właśnie rzucam. Rzucałem tak przez siedem lat. Aż pewnego dnia moja córka narysowała rodzinę. Mama miała torebkę, brat piłkę, a ja szarą chmurę zamiast głowy. Nie powiedziałem ani słowa. Wyszedłem na balkon, wyjąłem papierosa, posiedziałem chwilę i schowałem go z powrotem. Nie zapaliłem ani wtedy, ani następnego dnia. Bywały trudne wieczory i jeszcze miewam sny, w których palę. Budzę się wtedy przestraszony. Rysunek wisi w kuchni. Córka dorysowała mi ostatnio twarz. Trochę niepodobną, ale z uszami. | rzucać: кидати; wytrzymać: витримати; plaster: пластир; szydełkowanie: в'язання гачком; schować: сховати; dorysować: домалювати
+q: Ile razy autor naprawdę rzucił palenie? | Raz | Jedenaście razy | Siedem razy
+q: Co narysowała córka zamiast głowy taty? | Szarą chmurę | Piłkę | Papierosa
+q: Co zrobił autor na balkonie? | Schował papierosa z powrotem | Zapalił ostatni raz | Wyrzucił paczkę
+q: O czym czasem śni? | Że pali | Że rysuje | Że zgubił kartki
+Y: Історія твоєї звички. | Próbowałem … razy, aż w końcu … Bywały …
+Y: Що ти довго робив і нарешті зробив? | Uczyłem się …, w końcu się nauczyłem …
+Y: Досвід: що ти вже пробував? | Jadłem … Byłem … Czytałem …
+t: Codziennie ___ gazetę. | czytam | przeczytam | doczytałem | poczytałem #1
+t: Zdawałem egzamin, ale nie ___. | zdałem | zdawałem | zdaję | zdam był #4
+t: ___ do ciebie trzy razy, nie odbierałeś. | Dzwoniłem | Zadzwonię | Dodzwoniłem się | Zadzwonić #1
+t: ___ chwilę i poszliśmy. (трохи посиділи) | Posiedzieliśmy | Siadaliśmy | Przesiedzieliśmy | Dosiedzieliśmy #5
+t: Czasem ___ w teatrze. (буваю) | bywam | będę | byłem | pobywam #6
+t: W końcu ___ (rozwiązać) to zadanie! | rozwiązałem | rozwiązywałem | rozwiązuję | rozwiązywać #4
+s: Вікно зараз відчинене: | Otworzyłem okno | Otwierałem okno | Odmykałem okno #3
+s: «Чи ти дочитав цю книжку?» | Przeczytałeś tę książkę? | Czytałeś tę książkę? | Czytywałeś tę książkę? #2
+s: «Вона заплакала» (почала): | zapłakała | płakała | popłakała | wypłakała #5
+s: Najadłem ___! (удосталь) | się | siebie | sobie | go #5
+s: «Miewam bóle głowy» означає: | час від часу голова болить | голова болить зараз | голова ніколи не болить #6
+s: Brałeś mój rower? Питання означає: | брав і вже повернув | досі тримаєш у себе | збираєшся взяти #3
+s: ___ całą noc jak dziecko. (проспав) | Przespałem | Pospałem | Zaspałem | Dospałem #5
+W: Історія моєї звички, 200 слів. | Скільки разів пробував (недоконаний), момент зміни (доконаний), що буває досі (bywać, miewać). Підкресли всі дієслова і поясни вид п'яти з них.
+M: Codziennie przeczytam: повтор завжди недоконаний.
+M: Nauczyłem się całą noc: тривалість недоконана, uczyłem się.
+C: rzucać palenie = кидати курити; wytrzymać = витримати; próbować = намагатися; w końcu = врешті; bywać = бувати; miewać = мати час від часу; zapłakać = заплакати; najeść się = наїстися; doczytać = дочитати; przespać noc = проспати ніч; schować = сховати; z powrotem = назад; aż = аж, поки не
+V: uzależnienie = залежність; papieros = сигарета; alkohol = алкоголь; hazard = азартні ігри; silna wola = сила волі; pokusa = спокуса; ulec = піддатися; powstrzymać się = стриматися; trening = тренування; maraton = марафон; wytrzymałość = витривалість; kondycja = фізична форма; kontuzja = спортивна травма; rywal = суперник; rekord = рекорд; medal = медаль; lekkoatletyka = легка атлетика; wspinaczka = скелелазіння; żeglarstwo = вітрильний спорт; łyżwy = ковзани; hantle = гантелі; regeneracja = відновлення; wytrwałość = наполегливість; systematyczny = систематичний; odzwyczaić się = відвикнути; przyzwyczajenie = звичка; zaniedbać = занедбати; codzienność = буденність; mieć w zwyczaju = мати звичку
+@pl46
+G: Правильно забороняєш, просиш і попереджаєш: nie otwieraj, otwórz, nie zgub.
+P: Наказовий без nie | Одна дія: доконаний: Otwórz okno! Повтор, процес, запрошення: недоконаний: Myj ręce przed jedzeniem. Proszę, siadaj! Wchodź! (тепле запрошення).
+P: Заборона: недоконаний | Nie otwieraj! Nie dotykaj! Nie rób tego. Те саме з інфінітивом: Nie wolno dotykać. Proszę nie karmić zwierząt.
+P: Застереження: доконаний | Не роби випадково: Nie zgub kluczy! Nie zapomnij! Nie przewróć się! Nie spóźnij się! Дія небажана й ненавмисна.
+P: Заперечення в минулому | Nie zrobiłem: очікували, а результату немає. Nie robiłem: взагалі не робив, не займався. Jeszcze nie zrobiłem; nigdy tego nie robiłem.
+P: Модальні | Nie musisz czekać: недоконаний, непотрібно. Nie możesz zapomnieć: не можна забути. Nie trzeba kupować. Nie warto wracać. Але: Nie mogę otworzyć: не виходить (доконаний).
+P: Форми | niech + третя особа: Niech pan usiądzie. Niech nikt nie wchodzi. -my: Chodźmy! Nie traćmy czasu. Наказові: weź, bądź, miej, daj, zrób, stój, uważaj, pomóż, zdejmij.
+E: Nie dotykaj kuchenki, jest gorąca! | Заборона: недоконаний.
+E: Weź parasol i nie zgub go jak ostatnio. | Прохання доконаним, застереження доконаним.
+E: Nie mogę otworzyć tych drzwi. Nie otwieraj ich, tam jest pies! | Не виходить: доконаний. Заборона: недоконаний.
+X: Instrukcja bezpieczeństwa w górskim schronisku wisi przy drzwiach od 1968 roku i nikt nie chce jej zdjąć. Punkt pierwszy: zapisz w zeszycie, dokąd idziesz. Punkt drugi: nie idź sam. Punkt trzeci: jeśli poszedłeś sam, wróć i przeczytaj punkt drugi. Dalej robi się poważniej. Nie schodź ze szlaku, nawet jeśli skrót wygląda zachęcająco. Nie zbliżaj się do niedźwiedzia, nie karm go i nie rób mu zdjęć z lampą. W czasie burzy nie stój pod drzewem i nie chowaj się pod skałą. Weź więcej wody, niż myślisz, że potrzebujesz. Nie zapomnij o latarce. Nie zgub mapy, telefon nie jest mapą: to zdanie ktoś dopisał później długopisem. Gdy usłyszysz lawinę, nie sprawdzaj, skąd idzie. Ostatni punkt brzmi: wróć. Gospodarz schroniska opowiada, że przez wszystkie te lata tylko jeden turysta nie wpisał się do zeszytu. Szukano go całą noc. Siedział w kuchni i jadł zupę. | schronisko: гірський притулок; szlak: маршрут; skała: скеля; latarka: ліхтарик; lawina: лавина; gospodarz: господар
+q: Co trzeba zrobić przed wyjściem? | Zapisać, dokąd się idzie | Nakarmić niedźwiedzia | Zjeść zupę
+q: Czego nie wolno robić podczas burzy? | Stać pod drzewem | Wracać | Pić wody
+q: Co ktoś dopisał długopisem? | Że telefon nie jest mapą | Że nie wolno iść samemu | Numer telefonu
+q: Gdzie znaleziono zaginionego turystę? | W kuchni | Pod skałą | W lesie
+Y: Правила безпеки вдома для дитини. | Nie dotykaj … Nie otwieraj … Uważaj, żeby …
+Y: Проведи друга в гори: порадь і застережи. | Weź … Nie zapomnij … Nie schodź …
+Y: Що ти ніколи не робив, а що ще не зробив? | Nigdy nie skakałem … Jeszcze nie zrobiłem …
+t: Nie ___ tych drzwi! (заборона) | otwieraj | otwórz | otworzyć | otwarłeś #2
+t: Nie ___ kluczy! (не загуби) | zgub | gub | zgubiaj | zgubić #3
+t: ___ okno, jest gorąco. | Otwórz | Otwieraj się | Otworzysz | Otwarć #1
+t: Proszę nie ___ zwierząt. | karmić | nakarmić | karm | nakarm #2
+t: Nie ___ o latarce! | zapomnij | zapominaj się | zapomni | zapomnieć #3
+t: Niech pan ___! (сядьте) | usiądzie | usiądź | siedzi się | usiąść #6
+s: «Ще не зробив, але мав»: | Jeszcze nie zrobiłem | Nigdy nie robiłem | Nie będę robił #4
+s: «У мене не виходить відчинити»: | Nie mogę otworzyć | Nie mogę otwierać | Nie wolno otworzyć #5
+s: Тепле запрошення гостеві: | Wchodź, siadaj! | Wejdź natychmiast! | Nie wchodź! #1
+s: Nie musisz ___. (чекати) | czekać | poczekać | zaczekać | doczekać #5
+s: Наказовий від «wziąć»: | weź | wziąj | bierz się | wzięć #6
+s: ___ czasu! (не гаймо) | Nie traćmy | Nie stracimy | Niech tracimy | Nie tracić my #6
+s: Чому «Nie przewróć się!» доконане? | Дія випадкова, це застереження | Дія регулярна | Це запитання #3
+W: Пам'ятка з безпеки, 200 слів: гори, велосипед, інтернет або кухня. | 10 пунктів: 4 поради доконаним, 4 заборони недоконаним, 2 застереження доконаним. Кінець із гумором.
+M: Nie otwórz drzwi як заборона: треба Nie otwieraj.
+M: Nie zapominaj kluczy замість одноразового Nie zapomnij kluczy.
+C: uważaj = обережно; nie dotykaj = не торкайся; nie zgub = не загуби; niech = нехай; zbliżać się do = наближатися до; schodzić ze szlaku = сходити з маршруту; latarka = ліхтарик; skała = скеля; lawina = лавина; chować się = ховатися; burza z piorunami = гроза з блискавками; zachęcająco = спокусливо; wrócić = повернутися
+V: bezpieczeństwo = безпека; niebezpieczeństwo = небезпека; ostrzeżenie = попередження; ostrzegać = попереджати; zagrożenie = загроза; pierwsza pomoc = перша допомога; apteczka = аптечка; opatrunek = пов'язка; bandaż = бинт; oparzenie = опік; zatrucie = отруєння; stracić przytomność = знепритомніти; oddech = дихання; krwawić = кровоточити; numer alarmowy = номер екстреної служби; gaśnica = вогнегасник; wyjście ewakuacyjne = аварійний вихід; ewakuacja = евакуація; ryzykowny = ризикований; kask = шолом; kamizelka ratunkowa = рятувальний жилет; hamulec = гальмо; hamować = гальмувати; ślepy zaułek = глухий кут; zderzenie = зіткнення; alarm = сигнал тривоги; ukąszenie = укус; ostrożność = обережність; pilnować = пильнувати
+@pl47
+G: Говориш про те, чого вже не змінити: gdybym był wiedział, zrobiłbym inaczej.
+P: Реальна й нереальна умова | Jeśli będę miał czas, przyjdę: можливо. Gdybym miał czas, przyszedłbym: нереально зараз. Gdybym miał wtedy czas, przyszedłbym: минуле видно з контексту.
+P: Минула нереальна | Книжна форма: gdybym był wiedział, byłbym przyszedł. У щоденній мові: gdybym wiedział, przyszedłbym. Розпізнавай першу, вживай другу.
+P: Закінчення рухоме | Gdybym, gdybyś, gdyby, gdybyśmy, gdybyście, gdyby. У головній: zrobiłbym або Chętnie bym zrobił: частка може відриватися: Ja bym tego nie kupił.
+P: Без gdyby | Na twoim miejscu …: на твоєму місці. Bez ciebie nie dałbym rady. W przeciwnym razie: інакше. Kupiłbym, ale nie mam pieniędzy. Książkowo: Byłbym zapomniał!: мало не забув.
+P: Жаль | Szkoda, że nie przyszedłeś. Żałuję, że …. Szkoda, że + минулий. Gdybym tylko mógł …! Obym zdążył!: аби ж встигнути. Trzeba było zadzwonić: треба було. Mogłeś powiedzieć: міг би сказати.
+P: Mało nie, o mało co | Мало не: O mało nie spadłem. Mało brakowało, a …: ще трохи, і ….
+E: Gdybym nie zgubił biletu, nigdy byśmy się nie poznali. | Якби не загубив квитка, ми б не познайомилися.
+E: Trzeba było mnie zapytać. Na twoim miejscu bym poczekał. | Треба було мене спитати. Я б на твоєму місці зачекав.
+E: Byłbym zapomniał, dzwoniła mama! | Мало не забув, дзвонила мама!
+X: W 1999 roku wujek Rysiek mógł kupić dom nad morzem za cenę samochodu. Kupił samochód. Ta historia wraca na każdych imieninach, zwykle po drugim kawałku ciasta. «Gdybym był wiedział», wzdycha wujek, «dziś siedziałbym na tarasie i liczył statki». Ciocia dodaje, że gdyby jej posłuchał, nie musiałby liczyć niczego. Dom widzieliśmy potem na zdjęciu: teraz jest w nim hotel, a noc kosztuje tyle, co tamten silnik. Zeszłego lata zapytałem wujka, czy naprawdę żałuje. Pomyślał. Tym samochodem, powiedział, zawiózł ciocię do szpitala, kiedy rodziła się Kasia, w śnieżycę, o czwartej rano. Gdyby mieszkali nad morzem, najbliższy szpital byłby czterdzieści kilometrów dalej. Tym samochodem jeździł do umierającego brata co niedzielę. «Szkoda domu», przyznał, «ale gdybym miał wybierać jeszcze raz…» Nie skończył, bo weszła ciocia. Na imieninach opowiedział wszystko po staremu, z westchnieniem i z tarasem. Mało brakowało, a powiedziałbym prawdę. | imieniny: іменини; wzdychać: зітхати; śnieżyca: хуртовина; umierający: той, що помирає; przyznać: визнати; po staremu: по-старому
+q: Co kupił wujek w 1999 roku? | Samochód | Dom nad morzem | Hotel
+q: Co jest teraz w tym domu? | Hotel | Szpital | Muzeum
+q: Dlaczego samochód był ważny? | Zawiózł nim ciocię do szpitala | Był bardzo drogi | Wygrał nim wyścig
+q: Czego autor nie zrobił na imieninach? | Nie powiedział prawdy | Nie zjadł ciasta | Nie przyszedł
+Y: Рішення, яке ти б змінив. | Gdybym wtedy …, dziś … Żałuję, że …
+Y: Щасливий випадок у твоєму житті. | Gdyby nie …, nigdy bym nie …
+Y: Дай пораду тому, хто вагається. | Na twoim miejscu … W przeciwnym razie …
+t: Gdybym ___ czas, przyszedłbym. | miał | mam | miałbym | mieć #1
+t: Na twoim ___ zadzwoniłbym do niej. | miejscu | miejsce | miejscem | miejsca #4
+t: ___, że nie przyszedłeś. (шкода) | Szkoda | Szkodzi | Szkoły | Żal się #5
+t: Gdybyśmy wyszli wcześniej, ___ na pociąg. | zdążylibyśmy | zdążymy | zdążyliśmy | zdążymybyśmy #3
+t: ___ było zadzwonić! (треба було) | Trzeba | Musi | Warto się | Mógł #5
+t: O mało nie ___ ze schodów! | spadłem | spadam | spadnę | spaść #6
+s: Реальна умова: | Jeśli będzie padać, zostanę w domu | Gdyby padało, zostałbym w domu | Gdyby było padało, byłbym został w domu #1
+s: Розмовний варіант «gdybym był wiedział»: | gdybym wiedział | jeśli wiem | gdybym będę wiedział #2
+s: Правильно: | Ja bym tego nie kupił | Ja tego nie kupiłbyłbym | Ja by tego nie kupiłem #3
+s: «Без тебе я б не впорався»: | Bez ciebie nie dałbym rady | Bez ciebie nie dam radę | Bez tobie bym nie dał rady #4
+s: «Аби ж я встиг!» | Obym zdążył! | Niech zdążyłem! | Gdyby zdążę! #5
+s: ___ nie ty, zgubilibyśmy się. | Gdyby | Jeśli by | Jeżeli | Oby #2
+s: «Mogłeś powiedzieć» тут означає: | докір: міг би й сказати | дозвіл: можеш сказати | факт: ти сказав #5
+W: Рішення, яке я б змінив, 200 слів. | Що сталося, що могло б бути, що ти завдяки цьому отримав, чи справді шкодуєш. Щонайменше 6 умовних форм, na moim miejscu, szkoda że, trzeba było, mało brakowało.
+M: Gdybym miałbym: у частині з gdyby немає другого -by.
+M: Jeśli bym wiedział замість gdybym wiedział.
+C: gdybym wiedział = якби я знав; na twoim miejscu bym = я б на твоєму місці; żałować decyzji = шкодувати про рішення; trzeba było = треба було; w przeciwnym razie = інакше; dać radę = упоратися; mało brakowało = ще трохи, і; o mało nie = мало не; oby = аби, хоч би; przyznać rację = визнати правоту; wzdychać = зітхати; śnieżyca = хуртовина; po staremu = по-старому
+V: żal = жаль, образа; wyrzuty sumienia = докори сумління; sumienie = совість; przeprosiny = вибачення; naprawić błąd = виправити помилку; okazja = нагода; zmarnować szansę = змарнувати шанс; los = доля; przeznaczenie = призначення, доля; zbieg okoliczności = збіг обставин; nieodwracalny = незворотний; pochopny = поспішний; pochopnie = необачно; rozważny = розважливий; przemyśleć = обміркувати; cofnąć czas = повернути час назад; konsekwentny = послідовний; niezdecydowany = нерішучий; rozdroże = роздоріжжя; dylemat = дилема; ulga = полегшення; pogodzić się z losem = змиритися з долею; na szczęście = на щастя; z perspektywy czasu = з відстані часу; mądry po szkodzie = мудрий після шкоди; przegapić = проґавити; uniknąć = уникнути; taras = тераса; samotność = самотність
+@pl48
+G: Читаєш новини критично: podobno, rzekomo, jakoby, miał powiedzieć.
+P: Шкала довіри | wiadomo, że: факт. podobno: кажуть. ponoć: кажуть (розм.). rzekomo: нібито, я не вірю. jakoby: нібито, книжне: Twierdzi, jakoby nic nie wiedział. rzekomy sprawca: гаданий винуватець.
+P: Mieć як чутка | Miał powiedzieć, że …: він нібито сказав. Firma ma zwolnić sto osób: за повідомленнями, звільнить. Miało dojść do kłótni. У новинах це захист від неправди.
+P: Джерело | według rzecznika; jak podaje PAP; powołując się na: посилаючись на; anonimowe źródło; z nieoficjalnych informacji wynika, że. Без джерела немає новини.
+P: Дієслова з позицією | poinformował: нейтрально. zapewnił, że: запевнив. przyznał: визнав. zaprzeczył, jakoby: заперечив, що нібито. ujawnił: розкрив. zasugerował; oskarżył o + знахідний.
+P: Ознаки маніпуляції | Емоція в заголовку: Szok! Старе фото, немає дати, число без джерела, «naukowcy udowodnili». Перевірка: хто, коли, звідки, хто ще про це пише, кому вигідно.
+P: Непряма мова без повторів | Minister powiedział … Dodał … Podkreślił …: наголосив. Zaznaczył …: зазначив. Jego zdaniem ….
+E: Podobno jutro ma padać śnieg. | Кажуть, завтра має падати сніг.
+E: Aktor zaprzeczył, jakoby planował ślub. | Актор заперечив, що нібито планує шлюб.
+E: Pożar miał wybuchnąć w nocy. | За попередніми даними, пожежа почалася вночі. Не «мусила».
+X: «Szok! Bocian zatrzymał pociąg na trzy godziny». Pod takim tytułem w piątek pojawiła się wiadomość, którą do wieczora udostępniło czterdzieści tysięcy osób. Ptak miał usiąść na torach koło Białegostoku i nie dać się przegonić. Maszynista miał nawet płakać. Według portalu, powołującego się na «świadka», kolej rzekomo wezwała orła. Zadzwoniłam do rzecznika kolei. Potwierdził, że pociąg stanął, ale na jedenaście minut, z powodu awarii sygnalizacji. Zaprzeczył, jakoby ktokolwiek płakał. Orła, jak podkreślił, na stanie nie mają. A bocian? Zdjęcie okazało się prawdziwe, tyle że zrobiono je sześć lat wcześniej w Hiszpanii. Autor wiadomości przyznał, że usłyszał tę historię w pociągu, właśnie w ciągu tamtych jedenastu minut, od nudzącego się pasażera. Napisałam sprostowanie. Udostępniło je dziewięć osób. Jedna z nich dodała komentarz: «Podobno orzeł jednak był». | bocian: лелека; tory: колії; przegonić: прогнати; orzeł: орел; na stanie: в наявності; sprostowanie: спростування
+q: Ile naprawdę stał pociąg? | Jedenaście minut | Trzy godziny | Całą noc
+q: Dlaczego się zatrzymał? | Z powodu awarii | Z powodu bociana | Z powodu śniegu
+q: Skąd było zdjęcie? | Z Hiszpanii, sprzed sześciu lat | Z Białegostoku | Z filmu
+q: Ile osób udostępniło sprostowanie? | Dziewięć | Czterdzieści tysięcy | Żadna
+Y: Розбери сумнівну новину. | Według … Podobno … Nie podano źródła …
+Y: Чутка про тебе або знайомого. | Miałem rzekomo … Zaprzeczyłem, jakoby …
+Y: Чому люди вірять фейкам? | Moim zdaniem … Wynika to z …
+t: ___ jutro będzie strajk. (кажуть) | Podobno | Podobny | Rzekomy | Według #1
+t: Według ___ (rzecznik) pociąg się spóźni. | rzecznika | rzecznikowi | rzecznikiem | rzecznik #3
+t: Zaprzeczył, ___ znał sprawcę. | jakoby | żebym | podobno że | jako #4
+t: Oskarżono go ___ kradzież. | o | za | w | na #4
+t: Firma ___ zwolnić sto osób. (за чутками) | ma | musi być | chce się | może jest #2
+t: Z nieoficjalnych informacji ___, że minister odejdzie. | wynika | wychodzi się | mówi | ma #3
+s: Якому слову автор не вірить? | rzekomo | wiadomo | potwierdzono #1
+s: «Pożar miał wybuchnąć w nocy» означає: | як повідомляють, почалася вночі | мусила початися вночі | почнеться вночі #2
+s: «Посилаючись на поліцію»: | powołując się na policję | posyłając się na policję | powołując policję | według na policję #3
+s: Нейтральне дієслово: | poinformował | przyznał się | wygadał się | zaprzeczył #4
+s: Найбільше підозри викликає: | «Naukowcy udowodnili», без назви й року | «Badanie z 2022 roku na 400 osobach» | «Jak podaje PAP» #5
+s: rzekomy ekspert це: | той, хто видає себе за експерта | визнаний експерт | колишній експерт #1
+s: «Він наголосив, що …» | Podkreślił, że … | Podniósł, że … | Zakreślił, jakoby … #6
+W: Розбір сумнівної новини, 200 слів. | Що стверджують, хто джерело, які ознаки маніпуляції, що ти перевірив, висновок. Щонайменше 6 засобів дистанції: podobno, rzekomo, jakoby, ma, miał, według.
+M: Według rzecznikowi: лише родовий, według rzecznika.
+M: Miał powiedzieć завжди як «мусив»: у новинах це «нібито сказав».
+C: podobno że = кажуть, що; rzekomo = нібито; jakoby = начебто; powoływać się na = посилатися на; zaprzeczyć = заперечити; ujawnić = розкрити; zapewnić = запевнити; podkreślić, że = наголосити, що; źródło = джерело; sprostowanie = спростування; wynika, że = випливає, що; przegonić = прогнати; potwierdzać = підтверджувати
+V: dezinformacja = дезінформація; fałszywy = фальшивий; plotkarski portal = портал пліток; clickbait = клікбейт; manipulacja = маніпуляція; stronniczy = упереджений; bezstronny = неупереджений; wiarygodny = достовірний; niewiarygodny = неймовірний, недостовірний; cenzura = цензура; wolność słowa = свобода слова; reporter = репортер; redakcja = редакція; redaktor naczelny = головний редактор; nadawać = транслювати, відправляти; transmisja = трансляція; audycja = передача (радіо); słuchacz = слухач; reportaż = репортаж; wywiad = інтерв'ю; felieton = фейлетон; nagłośnić = надати розголосу; przeciek = витік (інформації); afera = гучна справа; skandal = скандал; zweryfikować = перевірити; opinia publiczna = громадська думка; bocian = лелека; orzeł = орел
+@pl49
+G: Керуєш наголосом у реченні порядком слів і виголошуєш промову на 2 хвилини.
+P: Відоме спереду, нове в кінці | Do pokoju wszedł kot: новина: кіт. Kot wszedł do pokoju: новина: куди. У польській кінець речення найсильніший, як в українській.
+P: Короткі слова не стоять у кінці | się, mi, go, by тягнуться до другого місця: Wczoraj się spotkaliśmy. Bardzo mi się to podoba. На кінці лише якщо речення з двох слів: Boję się.
+P: Прикметник | Перед: ознака: ciekawa książka. Після: вид, категорія: język polski, prawo karne, kuchnia włoska. Обидва разом: stary dom towarowy.
+P: Підсилення | to: To Anna zadzwoniła: саме Анна. To właśnie tutaj …. nawet: навіть; tylko, dopiero: лише; aż: аж. Стоять перед підсиленим словом: Tylko ja wiem; Ja tylko wiem.
+P: Прийоми промови | Три частини: było, jest, będzie. Повтор початку: Nie po to …, nie po to …. Запитання: Kto z nas …? Пауза після головного. Звертання: Szanowni Państwo, Drodzy przyjaciele.
+P: Дві хвилини | 220-250 слів. Гачок, одна думка, одна історія, заклик. Речення короткі. Не дякуй за увагу двічі.
+E: Tę książkę napisał mój brat. | Цю книжку написав мій брат: нове: хто.
+E: To nie pieniądze są problemem, tylko czas. | Проблема не в грошах, а в часі.
+E: Dopiero wczoraj się o tym dowiedziałem. | Лише вчора я про це дізнався.
+X: Szanowni Państwo, drodzy sąsiedzi! Obiecałem mówić dwie minuty i żona siedzi w pierwszym rzędzie z zegarkiem. Kto z nas zna imię człowieka, który mieszka nad nim? Proszę podnieść rękę. Tak myślałem. W tym bloku mieszkam od osiemnastu lat. Znam kroki pana z góry, znam jego muzykę, wiem nawet, kiedy smaży cebulę. Jego imienia nie znałem do lutego. W lutym pękła rura. O trzeciej w nocy staliśmy po kostki w wodzie, on z wiadrem, ja z garnkiem do bigosu, i to właśnie wtedy powiedział: «Jestem Wiktor». Osiemnaście lat, proszę Państwa, i jedna rura. Nie po to budujemy domy, żeby się w nich chować. Nie po to mamy drzwi, żeby były tylko zamknięte. Dlatego proponuję rzecz bardzo prostą: stół na podwórku, w pierwszą sobotę maja. Każdy przyniesie coś do jedzenia i swoje imię. Wiktor robi zupę cebulową. Resztę wody wylaliśmy już w lutym. Dziękuję. | kostka: щиколотка; pęknąć: тріснути; wiadro: відро; bigos: бігос; krok: крок; chować się: ховатися
+q: O co mówca pyta na początku? | Kto zna imię sąsiada z góry | Kto lubi zupę | Która jest godzina
+q: Kiedy poznał Wiktora? | Kiedy pękła rura | Osiemnaście lat temu | Na podwórku w maju
+q: Co proponuje? | Wspólny stół na podwórku | Remont rur | Nowe drzwi
+q: Kto pilnuje czasu? | Żona | Wiktor | Sąsiadka
+Y: Промова на 2 хвилини: попроси громаду зробити одну просту річ. | Kto z nas …? To właśnie … Dlatego proponuję …
+Y: Скажи «Мій брат купив машину» з трьома різними акцентами. | To mój brat … / Mój brat kupił … / Samochód …
+Y: Чи потрібно знати сусідів? | Nie po to …
+t: Де się стоїть природно? | Wczoraj się spotkaliśmy | Wczoraj spotkaliśmy na dworcu się | Się wczoraj spotkaliśmy #2
+t: Навчальна мова як категорія: | język polski | polski język | polskiego język #3
+t: «Саме Анна подзвонила»: | To Anna zadzwoniła | Anna to zadzwoniła się | Zadzwoniła to Anna jest #4
+t: ___ wczoraj się dowiedziałem. (лише) | Dopiero | Tylko co | Aż nie | Nawet #4
+t: Bardzo ___ się to podoba. | mi | mnie | ja | moje #2
+t: Нове в реченні «Do pokoju wszedł kot»: | kot | pokój | wszedł #1
+s: Tylko ja wiem означає: | ніхто, крім мене, не знає | я знаю лише це | я щойно дізнався #4
+s: Питання «Хто написав цю книжку?». Найкраща відповідь: | Tę książkę napisał mój brat | Mój brat napisał tę książkę wczoraj | Napisał brat mój książkę #1
+s: Де прикметник означає вид? | niedźwiedź biały | biały śnieg | duży niedźwiedź #3
+s: «Не в грошах річ, а в часі»: | To nie pieniądze są problemem, tylko czas | Nie to pieniądze problem czas | Pieniądze tylko nie są problem, czas #4
+s: Скільки слів у двохвилинній промові? | 220-250 | 50 | 800 #6
+s: Прийом «Nie po to …, nie po to …» це: | повтор початку | метафора | запитання #5
+s: Виправ порядок: «Podoba się bardzo mi ten film». | Bardzo mi się podoba ten film | Mi bardzo podoba się ten film się | Ten film podoba bardzo się mi #2
+W: Промова на 2 хвилини, 230 слів. | Гачок-запитання, історія, одна думка, заклик. Два рази to на початку для наголосу, один повтор початку, одне dopiero або nawet. Прочитай уголос із годинником і познач паузи.
+M: Się наприкінці довгого речення.
+M: Polski język як назва мови: природно język polski.
+C: to właśnie = саме; dopiero wczoraj = лише вчора; nawet = навіть; nie po to = не для того; szanowni sąsiedzi = шановні сусіди; mówca = промовець; podnieść rękę = підняти руку; pęknąć = тріснути; krok = крок; proponować = пропонувати; kostka = щиколотка, кубик; reszta = решта; smażyć cebulę = смажити цибулю
+V: publiczne wystąpienie = публічний виступ; trema = хвилювання перед виступом; mównica = трибуна; mikrofon = мікрофон; przerwa w mówieniu = пауза; gest = жест; mimika = міміка; barwa głosu = тембр голосу; przekonujący = переконливий; przekonać = переконати; zachęcić = заохотити; wzruszyć = зворушити; słuchacze = слухачі; anegdota = анекдот, кумедна історія; puenta = дотепний фінал; streścić = стисло викласти; wątek = нитка, тема; dygresja = відступ; nawiązać do = звернутися до, згадати; zabrać głos = взяти слово; udzielić głosu = надати слово; bić brawo = плескати; milczenie = мовчання; akcentować = наголошувати; wymowny = промовистий; zwięzły = стислий; hasło przewodnie = гасло; społeczność = громада; toast = тост
+@pl50
+G: Зв'язуєш думки точно: ponadto, natomiast, wprawdzie … ale, tym samym.
+P: Додавання | ponadto, poza tym: крім того; co więcej: ба більше; również, także: також; podobnie. Не нагромаджуй: одне на абзац.
+P: Протиставлення | natomiast: натомість; jednak, jednakże; z kolei: своєю чергою; tymczasem: тим часом; przeciwnie: навпаки; w odróżnieniu od + родовий.
+P: Поступка | wprawdzie …, ale …: щоправда …, але; co prawda …, jednak …; owszem, …, ale …; choć …, to jednak …. Чесна думка починається з поступки.
+P: Наслідок | zatem, więc, dlatego też, w rezultacie, w związku z tym, tym samym: тим самим; stąd: звідси: Stąd obawy: звідси побоювання (без дієслова).
+P: Порядок і приклад | po pierwsze, po drugie; przede wszystkim: передусім; na przykład, m.in. (między innymi); innymi słowy: іншими словами; jeśli chodzi o + знахідний: щодо.
+P: Есе «за і проти» | Вступ із проблемою, абзац «за», абзац «проти», висновок із позицією. У кожному абзаці одна думка, доказ, місток до наступної.
+E: Wprawdzie towary są tańsze, ale za cenę decyduje się gdzie indziej. | Щоправда …, але …
+E: Fabryki przeniesiono do Azji. Stąd bezrobocie w regionie. | Stąd + іменник.
+E: Jeśli chodzi o klimat, transport morski nie jest bez winy. | Щодо клімату …
+X: Moja koszulka przejechała więcej świata niż ja. Bawełna wyrosła w Teksasie, przędzę zrobiono w Indiach, szyto ją w Bangladeszu, a kupiłam ją w Łodzi, która sto lat temu ubierała pół Europy. Kosztowała tyle, co dwie kawy. Czy to dobrze? Zwolennicy globalizacji odpowiedzą, że tak. Po pierwsze, ubrania nigdy nie były tak dostępne. Po drugie, praca w fabryce, wprawdzie ciężka, dla wielu kobiet w Dhace oznacza pierwsze własne pieniądze. Co więcej, handel zmniejsza ryzyko wojen, bo trudno strzelać do klientów. Przeciwnicy z kolei pytają, kto płaci resztę ceny. W 2013 roku zawalił się tam budynek z pięcioma fabrykami i zginęło ponad tysiąc osób. Ponadto najtańsze rzeczy nosimy najkrócej, stąd góry ubrań na wysypiskach. Nie wierzę, że da się świat rozmontować z powrotem na osobne kraje. Da się natomiast czytać metki. Moja koszulka ma już cztery lata i jedną dziurę. Zaszyłam ją, tym samym zostając ostatnią szwaczką w Łodzi. | przędza: пряжа; zawalić się: обвалитися; wysypisko: звалище; metka: етикетка; zaszyć: зашити; szwaczka: швачка
+q: Gdzie uszyto koszulkę? | W Bangladeszu | W Łodzi | W Teksasie
+q: Jaki argument podają zwolennicy? | Kobiety zarabiają własne pieniądze | Ubrania są trwalsze | Fabryki są bezpieczne
+q: Co wydarzyło się w 2013 roku? | Zawalił się budynek z fabrykami | Zamknięto fabryki w Łodzi | Wybuchła wojna
+q: Jaki jest wniosek autorki? | Warto czytać metki i naprawiać rzeczy | Trzeba zakazać handlu | Nic nie da się zrobić
+Y: Глобалізація: одна користь і одна шкода з твого життя. | Wprawdzie …, ale … Co więcej …
+Y: Звідки твої речі? | Jeśli chodzi o …, … zrobiono w …
+Y: Чи варто купувати місцеве? | Z jednej strony … Natomiast …
+t: ___ jest drogo, ale dobrze. (щоправда) | Wprawdzie | Ponadto | Stąd | Zatem #3
+t: Lubię góry, ona ___ woli morze. | natomiast | ponadto | zatem | stąd #2
+t: Po ___, to za drogie. (по-перше) | pierwsze | pierwszy | pierwszym | jeden #5
+t: Jeśli chodzi o ___ (klimat), jest gorzej. | klimat | klimatu | klimatem | klimacie #5
+t: ___ tym, nie mam czasu. (крім того) | Poza | Oprócz | Ponad | Przy #1
+t: Fabrykę zamknięto. ___ bezrobocie. (звідси) | Stąd | Skąd | Dlatego że | Więcej #4
+s: «Ба більше»: | co więcej | co prawda | im więcej | z kolei #1
+s: Яка пара разом означає поступку? | co prawda …, jednak … | po pierwsze …, po drugie … | im …, tym … #3
+s: W odróżnieniu ___ brata lubię czytać. | od | z | do | wobec #2
+s: «Іншими словами»: | innymi słowy | inne słowa | w innym słowie | innym słowom #5
+s: «Tym samym» показує: | наслідок | приклад | порядок | протиставлення #4
+s: M.in. читаємо: | między innymi | minimum | mniej więcej | miasto i #5
+s: У доброму абзаці сполучників на початку речень: | один-два за потреби | у кожному реченні | жодного ніколи #1
+W: Есе «за і проти», 200 слів: Глобалізація зробила нас багатшими? | Вступ-історія, «за» (2 докази), «проти» (2 докази), висновок. Обов'язково wprawdzie … ale, z kolei, stąd, jeśli chodzi o, tym samym. Прочитай без сполучників: чи логіка лишилася?
+M: Stąd, że …: stąd зазвичай без że, далі іменник або речення.
+M: Ponadto в кожному реченні замість думки.
+C: ponadto = крім того; co więcej = ба більше; wprawdzie = щоправда; z kolei = своєю чергою; tymczasem on = тим часом він; stąd = звідси; tym samym = тим самим; jeśli chodzi o = щодо; innymi słowy = іншими словами; przede wszystkim = передусім; w rezultacie = у підсумку; zwolennik = прихильник; przeciwnik = противник
+V: globalizacja = глобалізація; handel = торгівля; import = імпорт; eksport = експорт; cło = мито; korporacja = корпорація; tania siła robocza = дешева робоча сила; wyzysk = визиск; nierówność = нерівність; dobrobyt = добробут; ubóstwo = убогість, бідність; kraj rozwijający się = країна, що розвивається; Unia Europejska = Європейський Союз; współpraca = співпраця; umowa handlowa = торговельна угода; łańcuch dostaw = ланцюг постачання; transport morski = морський транспорт; surowiec = сировина; rozwarstwienie = розшарування; migracja = міграція; tożsamość narodowa = національна ідентичність; lokalny = місцевий; ujednolicenie = уніфікація; konkurencja = конкуренція; uzależnić się od = стати залежним від; zysk i strata = прибуток і збиток; wysypisko = звалище; metka = етикетка; dziura = дірка
+@pl51
+G: Будуєш есе-роздум: teza, argument, przykład, wniosek.
+P: Rozprawka чи есе «за і проти» | Rozprawka захищає одну тезу або шукає відповідь на питання. Теза: Uważam, że …. Гіпотеза: Czy …? Spróbuję odpowiedzieć. Тема не теза: «Bieda» тема, «Bieda nie jest wyborem» теза.
+P: Вступ | 2-3 речення: чому питання важливе, теза. Не «Od zarania dziejów»: заяложено. Можна почати з числа, сцени, парадоксу.
+P: Аргумент | Твердження, пояснення, приклад, місток. Świadczy o tym fakt, że …: про це свідчить. Dowodem na to jest …. Warto zauważyć, że ….
+P: Контраргумент | Można by zarzucić, że …: можна було б закинути. Nie sposób jednak pominąć …: не можна оминути. Argument ten nie uwzględnia ….
+P: Висновок | Podsumowując, …; Z powyższego wynika, że …; Reasumując: те саме, книжне. Відповідь на питання зі вступу й погляд далі.
+P: Мова | Уникай «ja myślę» в кожному реченні: moim zdaniem, wydaje się, nie ulega wątpliwości, że: без сумніву. Без звертань до «ти», без сленгу.
+E: Można by zarzucić, że pomoc rozleniwia. Badania tego nie potwierdzają. | Закид і відповідь у двох реченнях.
+E: Świadczy o tym fakt, że większość bezdomnych kiedyś pracowała. | Доказ через факт.
+E: Nie ulega wątpliwości, że samotność szkodzi zdrowiu. | Впевнене твердження без «ja».
+X: Czy starość musi oznaczać samotność? W moim bloku mieszka jedenaście osób po siedemdziesiątce i tylko dwie z nich ktoś odwiedza w niedzielę. Uważam, że samotność starszych nie jest ich prywatną sprawą, lecz zadaniem dla nas wszystkich. Po pierwsze, szkodzi zdrowiu. Lekarze porównują ją z paleniem papierosów, a nikt przecież nie twierdzi, że papierosy to sprawa rodzinna. Po drugie, tracimy wiedzę. Pani Irena spod trójki była położną; odebrała, jak sama mówi, trzy tysiące porodów, a od lat nikt jej o nic nie zapytał. Można by zarzucić, że starsi ludzie sami wybierają spokój. Argument ten nie uwzględnia różnicy między ciszą a pustką. Ciszę można przerwać. Nie potrzeba do tego ustaw ani milionów. W Danii w sklepach są stoliki z tabliczką «Chętnie porozmawiam». Podsumowując: samotność nie jest chorobą wieku, tylko chorobą miejsca. A miejsce można urządzić inaczej. Zacząłem od trójki. Pani Irena miała dużo do powiedzenia, a ja, jak się okazało, dużo pytań. | położna: акушерка; poród: пологи; zarzucić: закинути; pustka: порожнеча; tabliczka: табличка; urządzić: облаштувати
+q: Jaka jest teza? | Samotność starszych to sprawa wszystkich | Starsi wolą być sami | Starość to choroba
+q: Z czym porównuje się samotność? | Z paleniem | Z głodem | Z biedą
+q: Kim była pani Irena? | Położną | Lekarką | Sprzedawczynią
+q: Czym różni się cisza od pustki według autora? | Ciszę można przerwać z własnej woli | Cisza jest głośniejsza | Niczym
+Y: Захисти тезу за 2 хвилини: Telefon oddala ludzi. | Uważam, że … Świadczy o tym … Można by zarzucić …
+Y: Соціальна проблема твого міста. | Nie ulega wątpliwości, że …
+Y: Хто має допомагати: держава чи сусіди? | Moim zdaniem … Nie sposób pominąć …
+t: Що з цього теза? | Bieda nie jest wyborem | Bieda | O biedzie słów kilka #1
+t: Świadczy ___ tym fakt, że … | o | na | za | przy #3
+t: ___ by zarzucić, że to drogie. | Można | Można było | Możliwe | Może #4
+t: Nie ulega ___, że mamy rację. | wątpliwości | wątpliwość | wątpliwością | wątpić #6
+t: ___, uważam, że warto pomagać. (підсумовуючи) | Podsumowując | Podsumowanie | Podsumowany | Podsumowawszy się #5
+t: Який початок заяложений? | Od zarania dziejów człowiek … | Tylko dwie z jedenastu osób … | Czy starość oznacza samotność? #2
+s: «Не можна оминути факту»: | Nie sposób pominąć faktu | Nie sposobu pominąć fakt | Nie da pominąć się faktem #4
+s: Argument nie uwzględnia ___ (różnica). | różnicy | różnicę | różnicą | różnice #4
+s: Правильний порядок аргументу: | твердження, пояснення, приклад, місток | приклад, приклад, приклад | висновок, вступ, теза #3
+s: Замість «Ja myślę» п'ять разів: | moim zdaniem, wydaje się, świadczy o tym | ja sądzę, ja uważam, ja wiem | ty też tak myślisz #6
+s: Z powyższego ___, że trzeba działać. | wynika | wychodzi się | pokazuje | świadczy #5
+s: Dowodem ___ to jest statystyka. | na | o | do | z #3
+s: Що не місце у висновку? | Новий аргумент | Відповідь на питання | Погляд уперед #5
+W: Есе-роздум, 250 слів: Czy młodzi ludzie powinni obowiązkowo pracować społecznie? | Вступ із тезою, 2 аргументи з доказами, контраргумент із відповіддю, висновок. 6 зворотів з уроку, жодного ja myślę. План на 5 рядків здай разом із текстом.
+M: Reasumując і podsumowując разом: досить одного.
+M: Приклад без пояснення, що саме він доводить.
+C: teza = теза; uważam, że = вважаю, що; świadczy o tym = про це свідчить; można by zarzucić = можна було б закинути; nie sposób = неможливо; uwzględniać = враховувати; nie ulega wątpliwości = немає сумніву; podsumowując = підсумовуючи; pominąć = оминути; wniosek z = висновок із; rozprawka = есе-роздум; pustka = порожнеча; tabliczka = табличка
+V: problem społeczny = соціальна проблема; bezdomność = безпритульність; przemoc = насильство; przestępczość = злочинність; narkotyki = наркотики; starość = старість; niepełnosprawny = з інвалідністю; opieka społeczna = соціальна опіка; zasiłek = допомога (грошова); wykluczenie = соціальне вилучення; dyskryminacja = дискримінація; uprzedzenie = упередження; stereotyp = стереотип; równouprawnienie = рівноправність; prawa człowieka = права людини; solidarność = солідарність; dobroczynność = благодійність; zbiórka pieniędzy = збір грошей; darowizna = пожертва; organizacja pozarządowa = громадська організація; świadomość = свідомість; współczucie = співчуття; godność = гідність; obojętność = байдужість; sprzeciw = спротив; integracja = інтеграція; przytułek = притулок; położna = акушерка; dzielić się = ділитися
+@pl52
+G: Розумієш і вживаєш 30 фразеологізмів про тіло й тварин.
+P: Голова й обличчя | stracić głowę: втратити голову; łamać sobie głowę: сушити голову; mieć coś z głowy: позбутися клопоту; zachować twarz: зберегти обличчя; robić dobrą minę do złej gry: робити вигляд, що все гаразд; wodzić za nos.
+P: Руки й ноги | mieć dwie lewe ręce: бути невмілим; iść jak po maśle: іти як по маслу; mieć związane ręce; wstać lewą nogą: встати не з тієї ноги; być jedną nogą w …; na własną rękę: на свій страх і ризик; trzymać kciuki: тримати кулаки.
+P: Серце, очі, вуха | wziąć sobie do serca; mieć serce na dłoni: бути щирим; kamień spadł mi z serca: камінь з душі; na pierwszy rzut oka; puszczać mimo uszu: пускати повз вуха; mieć oczy dookoła głowy.
+P: Тварини | czuć się jak ryba w wodzie; kupić kota w worku: кота в мішку; gapić się jak wół na malowane wrota; głodny jak wilk; pracowity jak mrówka: мурашка; zdrowy jak ryba; uparty jak osioł: осел; mieć muchy w nosie: бути не в гуморі.
+P: Емоції | kipieć ze złości: кипіти від злості; skakać z radości; być w siódmym niebie; mieć duszę na ramieniu: душа в п'ятах; mieć motyle w brzuchu; spalić się ze wstydu.
+P: Як уживати | Форму не змінюємо, крім дієслова й особи. Один-два на текст. Частина збігається з українською, частина ні: dusza na ramieniu проти «душа в п'ятах».
+E: Przed egzaminem miałam duszę na ramieniu, a poszło jak po maśle. | Душа була в п'ятах, а пройшло як по маслу.
+E: Nie kupuj kota w worku, najpierw obejrzyj mieszkanie. | Не купуй кота в мішку.
+E: Dziś ma muchy w nosie, chyba wstał lewą nogą. | Не в гуморі, мабуть, устав не з тієї ноги.
+X: Mój szef ma serce na dłoni i dwie lewe ręce. Kiedy w biurze zepsuł się ekspres do kawy, postanowił naprawić go na własną rękę. Robiłyśmy dobrą minę do złej gry. Po godzinie na stole leżało czterdzieści części, a szef gapił się na nie jak wół na malowane wrota. «Zaraz pójdzie jak po maśle», powtarzał. Księgowa, która od rana miała muchy w nosie, radziła wezwać fachowca. Puścił to mimo uszu. O czternastej ekspres był złożony. Zostały cztery śrubki i sprężyna, które szef dyskretnie schował do kieszeni. Miałyśmy duszę na ramieniu, kiedy nacisnął guzik. Maszyna zasyczała, zatrzęsła się i wypluła filiżankę najlepszej kawy, jaką piłam w życiu. Szef był w siódmym niebie. Od tamtej pory nikt nie ma odwagi zapytać, do czego służyły te śrubki. Trzymamy kciuki i pijemy. | śrubka: гвинтик; sprężyna: пружина; zasyczeć: засичати; wypluć: виплюнути; fachowiec: фахівець; odwaga: відвага
+q: Jaki jest szef? | Dobry, ale nieporadny w naprawach | Zły i leniwy | Zręczny mechanik
+q: Kto radził wezwać fachowca? | Księgowa | Szef | Autorka
+q: Co zostało po złożeniu ekspresu? | Cztery śrubki i sprężyna | Filiżanka | Nic
+q: Jak zachowała się maszyna? | Zrobiła świetną kawę | Wybuchła | Nie działała
+Y: Розкажи смішний випадок із 3 фразеологізмами. | Miałem duszę na ramieniu … Poszło jak po maśle …
+Y: Опиши друга через тварин і тіло. | Jest uparty jak … Ma serce na …
+Y: Коли тобі камінь спав з душі? | Kamień spadł mi z serca, kiedy …
+t: Czuję się tu jak ryba w ___. | wodzie | rzece | morzu | zupie #4
+t: Trzymam ___! (бажаю удачі) | kciuki | palce | ręce | kułaki #2
+t: Jest głodny jak ___. | wilk | ryba | mrówka | osioł #4
+t: Wstał ___ nogą. | lewą | prawą | drugą | krótką #2
+t: Nie kupuj ___ w worku. | kota | psa | wilka | ryby #4
+t: Kamień spadł mi z ___. | serca | głowy | duszy | nogi #3
+s: Mieć dwie lewe ręce означає: | бути невмілим | бути лівшею | мати багато роботи #2
+s: «Пропустив повз вуха»: | puścił mimo uszu | puścił obok ucho | rzucił za uszy | przeszedł koło uszu #3
+s: Mieć muchy w nosie: | бути не в гуморі | мати нежить | бути брехуном #4
+s: Українське «душа в п'ятах»: | dusza na ramieniu | dusza w piętach | serce na dłoni | głowa w chmurach #5
+s: «Na własną rękę»: | самостійно, на свій ризик | своєю рукою написано | за власні гроші #2
+s: Де фразеологізм зіпсовано? | Poszło jak po margarynie | Mam to z głowy | Kipi ze złości #6
+s: Robić dobrą minę do złej gry: | вдавати, що все гаразд | добре грати в карти | кепкувати #1
+W: Розповідь із 6 фразеологізмами, 200 слів. | Одна пригода, дві людини, конфлікт, фінал. Фразеологізми різних груп, жодного поспіль. Під текстом поясни кожен простими словами польською.
+M: Дослівний переклад українських: trzymać kułaki.
+M: Шість фразеологізмів в одному абзаці: текст стає пародією.
+C: trzymać kciuki = тримати кулаки; jak po maśle = як по маслу; mieć dwie lewe ręce = бути невмілим; na własną rękę = на свій ризик; kamień spadł z serca = камінь з душі; mimo uszu = повз вуха; kot w worku = кіт у мішку; mieć muchy w nosie = бути не в гуморі; dusza na ramieniu = душа в п'ятах; głodny jak wilk = голодний як вовк; łamać sobie głowę = сушити собі голову; w siódmym niebie = на сьомому небі; mieć z głowy = позбутися клопоту
+V: mrówka = мураха; osioł = осел; wół = віл; lis = лис; chytry jak lis = хитрий як лис; gęś = гуска; owca = вівця; baran = баран; małpa = мавпа; żółw = черепаха; ślimak = равлик; motyl = метелик; pięta = п'ята; ramię = плече; łokieć = лікоть; szyja = шия; czoło = чоло; policzek = щока; dłoń = долоня; pięść = кулак; wściekły = розлючений; zachwycony = у захваті; przerażony = наляканий; znudzony = знуджений; wzruszenie = зворушення; duma = гордість; pogarda = зневага; tęsknota = туга; rozpacz = розпач; zazdrosny = ревнивий

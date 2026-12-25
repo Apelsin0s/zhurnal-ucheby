@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 13;
+const BUILD = 14;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -432,7 +432,7 @@ const expl = (u, pts) => pts.map(p => `<section><h4>${fx(p.h, u.lang)}</h4><p>${
 const recap = (u, pts, p) => `<div>${pts.map((x, i) => rev(`${u.id}-${p}${i}`, fx(x.h, u.lang), `<p>${fx(x.t, u.lang)}</p>`)).join('')}</div>`;
 const exs = (u, a) => a.map(e => `<p class="exm"><b>${fx(e.a, u.lang)}</b><br>${fx(e.b, u.lang)}</p>`).join('');
 const listen = (u, x) => `<div class="row">${sayBtn(x.text.t, u.lang, 'Слухати')}${sayBtn(x.text.t, u.lang, 'Слухати повільно', .75)}</div>`;
-const text = (u, x) => `<p class="txt" lang="${VOICE[u.lang].slice(0, 2)}">${esc(x.text.t)}</p>${rev(u.id + '-tr', u.lang === 'en' ? 'Слова до тексту' : 'Переклад тексту', `<p>${esc(x.text.tr)}</p>`)}`;
+const text = (u, x) => `<p class="txt" lang="${VOICE[u.lang].slice(0, 2)}">${esc(x.text.t)}</p>${rev(u.id + '-tr', u.lang === 'en' || u.lv > 2 ? 'Слова до тексту' : 'Переклад тексту', `<p>${esc(x.text.tr)}</p>`)}`;
 const linkList = (u, a = materials(u)) => `<ul class="lnk">${a.map(([n, h]) => `<li><a href="${esc(h)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join('')}</ul>`;
 const more = (n, t, u) => ({ n, w: 10, h: `${hint(t)}${linkList(u, materials(u).slice(0, 4))}` });
 const errs = (u, x) => `<div class="mis">${x.mistakes.map(m => `<p>${fx(m, u.lang)}</p>`).join('')}</div>`;
