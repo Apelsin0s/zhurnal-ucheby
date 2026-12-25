@@ -1,0 +1,312 @@
+@pl81.1
+D: Прислівник відповідає на jak? і не змінюється. Від прикметника: на -e або -o. Після -ny зазвичай -nie: ładny: ładnie, spokojny: spokojnie. Після k, g, ch і м'яких -o: szybki: szybko, drogi: drogo, cichy: cicho, tani: tanio.
+D: Нерегулярні: dobry: dobrze, zły: źle, mały: mało, duży: dużo.
+E: Ona ładnie śpiewa. | Гарно.
+E: Mów wolno! | Повільно.
+E: Dobrze gotujesz. | Добре.
+B: Ona śpiewa ładna. | Ona ładnie śpiewa. | Як? прислівник.
+B: Mówisz dobro. | Mówisz dobrze. | Нерегулярне.
+t: spokojny: | spokojnie | spokojno | spokojne
+t: szybki: | szybko | szybkie | szybka
+t: zły: | źle | zło | złe
+t: tani: | tanio | tanie | taniej
+t: Pracuję ___. (regularny) | regularnie | regularny | regularne
+@pl81.2
+D: Jaki? прикметник при іменнику: dobry obiad. Jak? прислівник при дієслові: dobrze gotuje. Відчуття й погода: jest + прислівник: Jest zimno. Jest mi smutno. Про саму людину: Ona jest smutna.
+D: Wyglądać + прислівник: Wyglądasz dobrze! Czuć się + прислівник: Czuję się źle.
+E: Kawa jest zimna. Jest mi zimno. | Кава; я.
+E: Ładnie wyglądasz! | Прислівник.
+E: To łatwe zadanie. Zrobiłem je łatwo. | Яке? Як?
+B: Czuję się zły. | Czuję się źle. | czuć się + прислівник.
+B: Jestem zimno. | Jest mi zimno. | Мені холодно.
+t: Jest mi ___. (сумно) | smutno | smutny | smutna
+t: Wyglądasz ___! | świetnie | świetny | świetna
+t: To ___ pomysł. | dobry | dobrze | dobro
+t: Czuję się ___. | dobrze | dobry | dobra
+t: Dziś jest ___. (ciepły) | ciepło | ciepły | ciepła
+@pl81.3
+D: Вищий ступінь: -ej: ładniej, szybciej, wolniej, częściej, taniej, drożej, później. Найвищий: naj-: najszybciej. Нерегулярні: dobrze: lepiej, najlepiej; źle: gorzej; dużo: więcej; mało: mniej.
+D: Довгі: bardziej, mniej: bardziej interesująco. Порівняння: niż + називний або od + родовий: szybciej niż ja, szybciej ode mnie.
+E: Mów wolniej, proszę. | Повільніше.
+E: Tu jest taniej niż w centrum. | Дешевше.
+E: Najlepiej pracuje mi się rano. | Найкраще.
+B: Mówisz bardziej dobrze. | Mówisz lepiej. | Нерегулярне.
+B: więcej szybko | szybciej | Одне слово.
+t: dobrze: | lepiej | dobrzej | lepszy
+t: źle: | gorzej | źlej | gorszy
+t: często: | częściej | częstszy | częsty
+t: Biegasz szybciej ___ ja. | niż | od | za
+t: tanio, найвищий: | najtaniej | najtanio | najtańszy
+@pl81.4
+D: Дедалі: coraz + вищий ступінь: coraz lepiej. Чим…, тим: im + вищий, tym + вищий: Im więcej ćwiczę, tym lepiej się czuję. Якомога: jak + найвищий: jak najszybciej.
+D: Не змішуй: coraz szybciej: щодня швидше; jak najszybciej: настільки швидко, як можливо.
+E: Mówię coraz lepiej! | Дедалі краще.
+E: Oddzwoń jak najszybciej. | Якнайшвидше.
+E: Im wcześniej, tym lepiej. | Чим раніше, тим краще.
+B: coraz dobrze | coraz lepiej | Вищий ступінь.
+B: Im więcej ćwiczę, tak lepiej się czuję. | Im więcej ćwiczę, tym lepiej się czuję. | im … tym.
+t: Jest ___ zimniej. (дедалі) | coraz | zaraz | teraz
+t: Przyjdź jak ___! | najwcześniej | wcześniej | wcześnie
+t: Im dłużej czekam, ___ bardziej się denerwuję. | tym | to | ten
+t: Rozumiem coraz ___. | więcej | dużo | najwięcej
+t: ___ mniej jem, tym gorzej śpię. | Im | Czym | Jak
+@pl81.5
+D: Мови: mówić po polsku, po angielsku, po ukraińsku, po niemiecku. Znać, rozumieć + іменник: Znam język polski, znam polski. Рівень: płynnie (вільно), dobrze, nieźle (непогано), trochę, słabo.
+D: Uczę się polskiego (родовий), але mówię po polsku.
+E: Mówię trochę po polsku. | Трохи.
+E: Jak to powiedzieć po polsku? | Корисне питання!
+E: Płynnie mówi po hiszpańsku. | Вільно.
+B: Mówię polski. | Mówię po polsku. | po + -u.
+B: Uczę się po polsku. (мову) | Uczę się polskiego. | Родовий.
+t: Mówisz ___ angielsku? | po | w | na
+t: Mówię po ___. (niemiecki) | niemiecku | niemiecki | niemiecka
+t: Uczę się ___. (polski) | polskiego | po polsku | polskim
+t: Znam ___. | angielski | po angielsku | angielsku
+t: Непогано: | nieźle | źle | gorzej
+@pl81.6
+D: Міра: bardzo + почуття, прикметник, прислівник: bardzo lubię, bardzo ładnie. Dużo + дія або кількість: dużo pracuję, dużo ludzi. Za dużo: забагато, za mało: замало, dość: досить, całkiem: цілком непогано, prawie: майже, zupełnie: зовсім.
+D: Українське «дуже» дає два слова: дуже люблю: bardzo; багато працюю: dużo.
+E: Bardzo cię lubię. | Почуття.
+E: Za dużo pracujesz. | Забагато.
+E: Prawie skończyłem. | Майже.
+B: Bardzo pracuję. | Dużo pracuję. | Дія: dużo.
+B: za bardzo ludzi | za dużo ludzi | Кількість.
+t: ___ lubię lato. | Bardzo | Dużo | Wiele
+t: On ___ mówi! | dużo | bardzo | duży
+t: Zupa jest za ___. (słony) | słona | słono | słone
+t: ___ ósma. (майже) | Prawie | Bardzo | Dużo
+t: Jest całkiem ___. (непогано) | nieźle | niezły | źle
+@pl82.1
+D: У множині рід не важливий. Кому? -om: studentom, siostrom, dzieciom. Ким? чим? -ami: studentami, siostrami, oknami. О кому? де? -ach: o studentach, w oknach.
+D: Українська підказує: студентам, студентами, у студентах. Лише в давальному польською -om, а не -am.
+E: Pomagam sąsiadom. | -om.
+E: Rozmawiam z siostrami. | -ami.
+E: Książki leżą na półkach. | -ach.
+B: Pomagam siostram. | Pomagam siostrom. | Завжди -om.
+B: o studentami | o studentach | Місцевий.
+t: Dziękuję ___. (koleżanki) | koleżankom | koleżankam | koleżankach
+t: z ___ (nauczyciele) | nauczycielami | nauczycielom | nauczycielach
+t: w ___ (sklepy) | sklepach | sklepami | sklepom
+t: Interesuję się ___. (samochody) | samochodami | samochodom | samochody
+t: Ufam ___. (lekarze) | lekarzom | lekarzam | lekarzami
+@pl82.2
+D: Кілька слів мають в орудному коротке -mi: ludźmi, dziećmi, braćmi, gośćmi, końmi, liśćmi, pieniędzmi, przyjaciółmi. Українською теж: людьми, дітьми, гістьми, кіньми.
+D: Їх лише кілька, вивчи реченнями: z ludźmi, z dziećmi, z przyjaciółmi, z pieniędzmi.
+E: Spotykam się z przyjaciółmi. | -mi.
+E: Lubię pracować z ludźmi. | -mi.
+E: Co zrobić z tymi pieniędzmi? | -mi.
+B: z dzieciami | z dziećmi | Коротке -mi.
+B: z przyjacielami | z przyjaciółmi | Особливе.
+t: z ___ (ludzie) | ludźmi | ludziami | ludziom
+t: z ___ (goście) | gośćmi | gościami | gościom
+t: z ___ (dzieci) | dziećmi | dzieciami | dzieciom
+t: z ___ (siostry) | siostrami | siostrmi | siostrom
+t: Drzewo z żółtymi ___ (liście) | liśćmi | liści | liściom
+@pl82.3
+D: Прикметники в множині теж однакові для всіх: кому? -ym, -im: dobrym studentom; ким? -ymi, -imi: dobrymi studentami; о кому? -ych, -ich: o dobrych studentach. Після k, g і м'яких -i-: tanimi, drogich.
+D: Рими: dobrym: -om, dobrymi: -ami, dobrych: -ach.
+E: Pomagamy starszym ludziom. | -ym.
+E: Rozmawiam z miłymi sąsiadami. | -ymi.
+E: w drogich restauracjach | -ich після g.
+B: z dobrym studentami | z dobrymi studentami | -ymi.
+B: w tani butach | w tanich butach | -ich.
+t: z ___ kolegami (nowy) | nowymi | nowym | nowych
+t: w ___ miastach (duży) | dużych | dużymi | dużym
+t: ___ dzieciom (mały) | małym | małymi | małych
+t: o ___ filmach (polski) | polskich | polskimi | polskim
+t: z ___ psami (wielki) | wielkimi | wielkim | wielkich
+@pl82.4
+D: Ci, te: кому? tym, ким? tymi, о кому? tych. Moi, moje: moim, moimi, moich. Так само twoi, nasi: naszym, naszymi, naszych. Jego, jej, ich незмінні: z ich dziećmi.
+D: Oni, one: im, nimi, o nich; після прийменника n: dzięki nim.
+E: Mieszkam z moimi rodzicami. | -imi.
+E: Dziękuję tym ludziom. | Кому: tym.
+E: Rozmawiam z ich synem. | ich не змінюється.
+B: z tym ludźmi | z tymi ludźmi | Орудний: tymi.
+B: z ichnimi dziećmi | z ich dziećmi | ich незмінне.
+t: z ___ przyjaciółmi (moi) | moimi | moim | moich
+t: w ___ miastach (te) | tych | tymi | tym
+t: ___ rodzicom (nasi) | naszym | naszymi | naszych
+t: z ___ psem (їхнім) | ich | nimi | im
+t: Rozmawiałem z ___. (oni) | nimi | nich | im
+@pl82.5
+D: Кому (-om): pomagać, dziękować, ufać, przyglądać się. Ким (-ami): z, interesować się, zajmować się, być. Де, про (-ach): w, na, o, po, przy.
+D: Прийменник або дієслово вирішує, закінчення просте. Тож учи дієслово з питанням: pomagać komu?
+E: Przyglądam się ludziom w tramwaju. | Придивляюся: давальний.
+E: Oni są studentami. | Бути + орудний.
+E: Po zajęciach idę do domu. | po + місцевий.
+B: Interesuję się językach. | Interesuję się językami. | Орудний.
+B: Pomagam rodziców. | Pomagam rodzicom. | Давальний.
+t: Zajmuję się ___. (dzieci) | dziećmi | dzieciom | dzieciach
+t: Mówimy o ___. (wakacje) | wakacjach | wakacjami | wakacjom
+t: Przygląda się ___. (ptaki) | ptakom | ptaków | ptakami
+t: Jesteśmy ___. (sąsiedzi) | sąsiadami | sąsiadom | sąsiadach
+t: Po ___ odpoczywam. (lekcje) | lekcjach | lekcjami | lekcjom
+@pl82.6
+D: Слова лише в множині: drzwi, spodnie, okulary, wakacje, urodziny, studia, zajęcia. Відмінюються як інші: na studiach, na wakacjach, w okularach, przed zajęciami, po urodzinach.
+D: Родовий треба знати окремо: drzwi, spodni, okularów, wakacji, urodzin, studiów, zajęć.
+E: Jestem na studiach. | На навчанні.
+E: Mężczyzna w okularach | В окулярах.
+E: Zbliżają się moje urodziny. | Множина.
+B: na studii | na studiach | Лише множина.
+B: Moje urodziny jest w maju. | Moje urodziny są w maju. | są.
+t: Byliśmy na ___. | wakacjach | wakacjami | wakacji
+t: Pani w ___ (okulary) | okularach | okularami | okularze
+t: przed ___ (zajęcia) | zajęciami | zajęciach | zajęcia
+t: Zapraszam na ___! | urodziny | urodzinach | urodzin
+t: Nie mam czarnych ___. (spodnie) | spodni | spodnie | spodniach
+@pl83.1
+D: Brać: biorę, bierzesz, bierze, bierzemy, bierzecie, biorą. У ja та oni: твердий r і o; решта: rz і e. Так само prać: piorę, pierzesz, piorą; nieść: niosę, niesiesz, niosą; wieźć: wiozę, wieziesz, wiozą.
+D: Підказка: форми ja й oni завжди схожі: biorę, biorą. Знаєш одну, знаєш другу.
+E: Biorę parasol. | ja.
+E: Bierzesz cukier? | ty.
+E: Oni niosą walizki. | oni.
+B: ja bierzę | ja biorę | Твердий.
+B: oni bierzą | oni biorą | Як biorę.
+t: Ja ___ prysznic. (brać) | biorę | bierzę | brać
+t: Ty ___ ciężką torbę. (nieść) | niesiesz | niosiesz | nieszesz
+t: Oni ___ dzieci do szkoły. (wieźć) | wiozą | wiezą | wiezią
+t: On ___ koszule. (prać) | pierze | piore | pra
+t: My ___ taksówkę. (brać) | bierzemy | bioremy | bramy
+@pl83.2
+D: Рухи: idę, idziesz, idzie, idziemy, idziecie, idą; jadę, jedziesz, jedzie, jedziemy, jadą. Їсти: jem, jesz, je, jemy, jecie, jedzą. Знати: wiem, wiesz, wie, wiemy, wiecie, wiedzą. Уміти: umiem, umiesz, umieją. Rozumiem, rozumieją.
+D: Не сплутай: jedzą: їдять, jadą: їдуть; oni wiedzą, але umieją.
+E: Oni jadą do Krakowa i jedzą kanapki. | Їдуть і їдять.
+E: Nie wiem, a oni wiedzą. | Знати.
+E: Dzieci umieją pływać. | Уміти.
+B: Oni wiemą. | Oni wiedzą. | -dzą.
+B: Ty idzesz | Ty idziesz | dzi.
+t: Oni ___ obiad. (jeść) | jedzą | jadą | jemą
+t: My ___ tramwajem. (jechać) | jedziemy | jademy | jedzemy
+t: Oni nie ___, gdzie jestem. (wiedzieć) | wiedzą | wiemą | wiedzieją
+t: Oni nie ___ pytania. (rozumieć) | rozumieją | rozumią | rozumiemy
+t: On ___ jabłko. (jeść) | je | jest | jedzie
+@pl83.3
+D: На -nąć: ciągnąć: ciągnę, ciągniesz, ciągną; rosnąć: rosnę, rośniesz, rosną; zacząć: zacznę, zaczniesz, zaczną. Доконані: kliknąć: kliknę, zamknąć: zamknę.
+D: Минуле: ą у чоловіка, ę в решти: ciągnął, ciągnęła, ciągnęli; zaczął, zaczęła, zaczęli. Окремо rosnąć: rósł, rosła, rośli.
+E: Zamknę okno. | Майбутнє.
+E: Zaczął padać deszcz. Zaczęła się burza. | ą, ę.
+E: Dzieci tak szybko rosną! | oni.
+B: ona zacząła | ona zaczęła | ę.
+B: on rosnął | on rósł | Без -ną-.
+t: Ona ___ drzwi. (zamknąć, минуле) | zamknęła | zamknąła | zamkła
+t: On ___ mówić. (zacząć) | zaczął | zaczęł | zacznął
+t: Kwiaty ___ w ogrodzie. (rosnąć, тепер) | rosną | rośną | rosnę
+t: Jutro ___ kurs. (ja, zacząć) | zacznę | zaczynę | zaczę
+t: Mój syn ___ o 10 cm. (urosnąć) | urósł | urosnął | urosł
+@pl83.4
+D: Доконані з новою основою; їхні форми означають майбутнє. znaleźć: znajdę, znajdziesz; wziąć: wezmę, weźmiesz; usiąść: usiądę; zdjąć: zdejmę; przyjąć: przyjmę; powiedzieć: powiem, powiedzą. Móc: mogę, możesz, mogą: теперішній.
+D: Вчи парою із минулим: wezmę, wziąłem; znajdę, znalazłem.
+E: Zaraz znajdę klucze. | Знайду.
+E: Weź parasol! Wezmę. | Візьму.
+E: Powiem ci jutro. | Скажу.
+B: ja wziąć jutro | ja wezmę | Нова основа.
+B: ja znalezę | ja znajdę | Нова основа.
+t: ___ taksówkę. (ja, wziąć) | Wezmę | Wzięła | Weźmie
+t: Na pewno ją ___! (ty, znaleźć) | znajdziesz | znaleziesz | znajdzisz
+t: ___ buty przy drzwiach. (ja, zdjąć: зніму) | Zdejmę | Zdjąłem | Zdejmie
+t: Oni ci ___ prawdę. (powiedzieć) | powiedzą | powiemą | powiedzieją
+t: Nie ___ przyjść. (ja, móc) | mogę | możesz | móc
+@pl83.5
+D: Минуле: nieść: niósł, niosła, nieśli; wieźć: wiózł, wiozła, wieźli; znaleźć: znalazł, znalazła, znaleźli; wziąć: wziął, wzięła, wzięli; móc: mógł, mogła, mogli; usiąść: usiadł, usiadła, usiedli.
+D: Малюнок: чоловік ó або ą, жінка o або ę, група чоловіків e й м'який приголосний. Jeść: jadł, jadła, jedli.
+E: Mógł, ale nie chciał. | ó.
+E: Znaleźliśmy klucze. | ź.
+E: Usiedli przy oknie. | e.
+B: on mogł | on mógł | ó.
+B: oni znalazli | oni znaleźli | ź.
+t: Ona ___ telefon. (wziąć) | wzięła | wziąła | wzieła
+t: On ciężko ___. (nieść walizkę) | niósł | niosł | nieśł
+t: Oni nie ___ przyjść. (móc) | mogli | mógli | mogły
+t: Oni już ___. (jeść) | jedli | jadli | jadł
+t: Oni ___ na ławce. (usiąść) | usiedli | usiadli | usieli
+@pl83.6
+D: Нести в руках зараз: nieść: Niosę kawę. Звично або про одяг: nosić: Noszę okulary. Транспортом зараз: wieźć: Wiozę dzieci. Регулярно: wozić: Co rano wożę dzieci. Вести авто: prowadzić samochód.
+D: Та сама логіка, що iść / chodzić, jechać / jeździć.
+E: Noszę okulary od dziecka. | Одяг, звичка.
+E: Taksówka wiezie nas na lotnisko. | Зараз.
+E: Umiesz prowadzić? | Чи водиш авто?
+B: Niosę okulary. (у значенні «ношу») | Noszę okulary. | Звичка.
+B: Niosę dzieci autem. | Wiozę dzieci autem. | Транспорт.
+t: Ona zawsze ___ czapkę. | nosi | niesie | wozi
+t: Uwaga, ___ gorącą zupę! | niosę | noszę | wożę
+t: Codziennie ___ syna do przedszkola. (авто) | wożę | wiozę | noszę
+t: Mój brat ___ ciężarówkę. | prowadzi | nosi | wiezie
+t: Pociąg ___ węgiel do portu. (зараз) | wiezie | niesie | nosi
+@pl84.1
+D: Від … до: od + родовий, do + родовий: od poniedziałku do piątku, od dziewiątej do piątej. Відтоді й дотепер: теперішній час: Uczę się polskiego od roku: вчуся вже рік. Від дитинства: od dziecka.
+D: Без минулого часу! Mieszkam tu od 2020 roku: живу і досі.
+E: Czekam od godziny. | Уже годину, і досі.
+E: Sklep jest otwarty od ósmej do dwudziestej. | Години.
+E: Znamy się od lat. | Багато років.
+B: Mieszkałem tu od roku. (живу й досі) | Mieszkam tu od roku. | Теперішній.
+B: z poniedziałku do piątku | od poniedziałku do piątku | od.
+t: Pracuję tu ___ maja. | od | z | przez
+t: od ___ do środy (poniedziałek) | poniedziałku | poniedziałek | poniedziałkiem
+t: ___ polskiego od dwóch lat. (і досі) | Uczę się | Uczyłem się | Nauczę się
+t: od ___ do dziesiątej (ósma) | ósmej | ósma | ósmą
+t: od ___ (rok) | roku | rok | rokiem
+@pl84.2
+D: Перед: przed + орудний: przed obiadem. Після: po + місцевий: po obiedzie. Тому: temu наприкінці: dwa dni temu. Через (у майбутньому): za + знахідний: za dwa dni, za tydzień. Через (в оповіді про минуле): po dwóch dniach.
+D: Різниця: Wrócę za godzinę. Wrócił po godzinie.
+E: Rok temu nie znałem polskiego. | Рік тому.
+E: Za chwilę zaczynamy. | Через мить.
+E: Po tygodniu zadzwonił. | Через тиждень (минуле).
+B: przez dwa dni wrócę | za dwa dni wrócę | Через: za.
+B: temu dwa lata | dwa lata temu | temu наприкінці.
+t: Wrócę ___ godzinę. | za | przez | po
+t: Umyj ręce przed ___. (obiad) | obiadem | obiedzie | obiadu
+t: po ___ (praca) | pracy | pracą | pracę
+t: Byłem tam trzy lata ___. | temu | przedtem | za
+t: Wyszedł, ale wrócił ___ godzinie. | po | za | przez
+@pl84.3
+D: Як довго: przez + знахідний: Czekałem przez godzinę або просто Czekałem godzinę. На який термін: na + знахідний: Jadę na tydzień. За який час зроблено: w + знахідний, w ciągu + родовий: Napisałem to w godzinę.
+D: Недоконаний вид: przez: czytałem przez dwa dni. Доконаний: w: przeczytałem w dwa dni.
+E: Jadę do Krakowa na trzy dni. | Термін.
+E: Czytałem ją przez tydzień. | Процес.
+E: Przeczytałem ją w tydzień. | Результат.
+B: Jadę przez tydzień do Krakowa. | Jadę na tydzień do Krakowa. | na.
+B: Napisałem esej przez godzinę. | Napisałem esej w godzinę. | Результат: w.
+t: Wyjeżdżam ___ miesiąc. | na | przez | w
+t: Spałem ___ całą noc. | przez | na | w
+t: Zrobiła to w ___ minut. | dziesięć | dziesięciu | dziesiąty
+t: w ciągu ___ (tydzień) | tygodnia | tydzień | tygodniem
+t: Czekaliśmy ___. | godzinę | godziną | godzina
+@pl84.4
+D: Коли саме? Година: o ósmej. День: w poniedziałek. Місяць: w maju. Рік: w zeszłym roku. Тиждень: w tym tygodniu. Початок, кінець: na początku miesiąca, pod koniec roku. Під час: podczas, w czasie + родовий. Близько: około szóstej.
+D: Частини доби: rano, po południu, wieczorem, w nocy, nad ranem (під ранок).
+E: Spotkajmy się o siódmej. | o + місцевий.
+E: Podczas urlopu nie czytam poczty. | podczas + родовий.
+E: Pod koniec maja mamy egzamin. | Наприкінці.
+B: w ósmej | o ósmej | Година: o.
+B: podczas wojną | podczas wojny | Родовий.
+t: ___ piątej | o | w | na
+t: podczas ___ (lekcja) | lekcji | lekcją | lekcję
+t: ___ początku roku | na | w | pod
+t: około ___ (dziesiąta) | dziesiątej | dziesiąta | dziesiątą
+t: w ___ tygodniu (минулому) | zeszłym | zeszły | zeszłego
+@pl84.5
+D: Як часто: co + знахідний: co tydzień, co godzinę, co drugi dzień (через день). Разів: raz w tygodniu, dwa razy dziennie, trzy razy w miesiącu, pięć razy w roku. Codziennie, co chwilę (щохвилини), od czasu do czasu (час від часу).
+D: Raz: один раз, 2-4 і далі: razy.
+E: Autobus jeździ co dwadzieścia minut. | Що 20 хвилин.
+E: Biegam co drugi dzień. | Через день.
+E: Dwa razy dziennie myję zęby. | На день.
+B: każdy tydzień ćwiczę | co tydzień ćwiczę | co.
+B: pięć raz | pięć razy | razy.
+t: ___ tydzień chodzę na basen. | Co | Na | W
+t: trzy ___ w miesiącu | razy | raz | razem
+t: co drugi ___ | dzień | dnia | dni
+t: raz ___ tygodniu | w | na | co
+t: Час від часу: | od czasu do czasu | z czasu na czas | po czasie
+@pl84.6
+D: Сполучники часу: kiedy, gdy: коли; zanim: перш ніж; dopóki nie: доки не; odkąd: відколи; jak tylko: щойно; podczas gdy: тоді як. Після них часто доконаний майбутній: Jak tylko wrócę, zadzwonię.
+D: Dopóki без nie: поки триває: Dopóki pada, siedzimy w domu. Dopóki nie: до моменту: Czekaj, dopóki nie wrócę.
+E: Zanim wyjdziesz, zgaś światło. | Перш ніж.
+E: Odkąd tu mieszkam, śpię lepiej. | Відколи.
+E: Jak tylko się dowiem, napiszę. | Щойно.
+B: Czekaj, dopóki wrócę. | Czekaj, dopóki nie wrócę. | Потрібне nie.
+B: Przed wyjdziesz, zjedz. | Zanim wyjdziesz, zjedz. | Перед дієсловом zanim.
+t: ___ wyjdziesz, zamknij okno. | Zanim | Przed | Dopóki
+t: Nie jedz, dopóki ___ ostygnie. | nie | już | się
+t: ___ tylko przyjadę, zadzwonię. | Jak | Co | Gdy
+t: ___ mam psa, dużo chodzę. (відколи) | Odkąd | Dopóki nie | Zanim
+t: On gotuje, podczas ___ ja sprzątam. | gdy | że | co

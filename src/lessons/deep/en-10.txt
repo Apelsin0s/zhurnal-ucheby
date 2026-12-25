@@ -1,0 +1,859 @@
+@en65.1
+D: Between yes and no there is a scale. She is bound to win: almost certain. She is likely to win: more than half. She may well win: quite possible. She might just win: a small chance. She can hardly win: almost no.
+D: Bound and likely take to: is bound to, is likely to. After may well, might just, can hardly comes the base verb.
+E: You're bound to meet her: she comes every day. | Almost certain.
+E: She may well be right. | Цілком можливо.
+E: It can hardly be a coincidence. | I don't believe in chance here.
+B: He is bound come. | He is bound to come. | bound to.
+B: It is likely that to rain. | It is likely to rain. | Or: It is likely that it will rain.
+t: Prices are ___ to rise: everybody expects it. | bound | may | hardly | might
+t: You ___ well be right. | may | are | bound | likely
+t: The strongest prediction: | He is bound to be late. | He may be late. | He might just be late.
+t: It can ___ be an accident: the door was locked twice. | hardly | hard | likely | well
+t: Rain is ___ in the afternoon. | likely | bound | may | hardly
+@en65.2
+D: Guesses about the past: modal + have + third form. must have been: I'm almost sure. may, might, could have been: perhaps. can't, couldn't have been: impossible.
+D: A process: must have been waiting. Passive: may have been stolen. The opposite of must have is can't have, not mustn't have.
+E: The lights are off. They must have gone to bed. | A logical guess.
+E: She can't have seen us: she was abroad. | Impossible.
+E: The bag may have been stolen. | Passive.
+B: He must forgot. | He must have forgotten. | have + third form.
+B: She mustn't have known. (impossible) | She can't have known. | The negative guess is can't.
+t: The street is wet. It ___ rained. | must have | must | should | can have
+t: You ___ met him: he died in 1950. | can't have | mustn't | shouldn't have | may have
+t: She's out of breath. She must have been ___. | running | run | ran | to run
+t: I'm not sure. They might have ___ the train. | missed | miss | missing | misses
+t: The letter may have ___ lost. | been | be | being | was
+@en65.3
+D: I needn't have cooked: I cooked, and it was unnecessary: a waste. I didn't need to cook: it was not necessary, and probably I did not: a relief.
+D: Ask one question: did it happen? Needn't have: yes. Didn't need to: usually no.
+E: You needn't have brought wine, but thank you! | The wine is here.
+E: It was Sunday, so I didn't need to get up early. | I slept.
+E: I needn't have worried: she was fine. | I worried.
+B: I needn't have to cook. | I needn't have cooked. | have + third form.
+B: I didn't need have cooked. | I didn't need to cook. | need to.
+t: The bus came early. You ___ (you ran). | needn't have run | didn't need to run | needn't run | mustn't have run
+t: It was a holiday, so I ___ to work, and I stayed in bed. | didn't need to go | needn't have gone | needn't have to go
+t: «You needn't have bought milk.» Is there milk now? | Yes, too much | No | Nobody knows
+t: I needn't have ___. Everything was fine. | worried | worry | to worry | worrying
+t: Which one tells about a waste? | needn't have paid | didn't need to pay | couldn't pay
+@en65.4
+D: should have told: it was right, and you did not. shouldn't have told: it was wrong, and you did. You might have called! and You could at least have said sorry: a reproach, with stress on might and could.
+D: About yourself it is regret: I should have listened. The same form without a reproach: Oh, you shouldn't have! when you get a present.
+E: You should have told me! | Слід було сказати.
+E: You might have warned me! | Міг би й попередити.
+E: Flowers? Oh, you shouldn't have! | Thanks for a present.
+B: You should told me. | You should have told me. | have.
+B: You must have told me! (reproach) | You should have told me! | must have is a guess.
+t: I ___ listened to you. I was wrong. | should have | must have | can't have | need have
+t: You could at ___ have called! | least | last | less | all
+t: «You might have asked!» The speaker is | annoyed | grateful | unsure
+t: I shouldn't have ___ so much. | eaten | ate | eat | to eat
+t: A friend gives you a present. You say: | Oh, you shouldn't have! | You must have! | You needn't be!
+@en65.5
+D: is to + verb: an official plan or an order: The president is to visit Poland in May. You are to stay here. was to: a plan in the past or fate: He was to become president. They were never to meet again.
+D: was to have + third form: planned, but it did not happen: She was to have married a prince.
+E: The bridge is to open in June. | News language.
+E: You are not to touch this. | An order.
+E: He was to die in poverty. | We know the end of the story.
+B: The queen is visit Poland. | The queen is to visit Poland. | is to.
+B: He was to became president. | He was to become president. | to + base form.
+t: The minister ___ to speak at noon. | is | has been | does | will
+t: They were never ___ again. | to meet | meet | met | meeting
+t: You are ___ to leave this room! (a ban) | not | don't | no | never not
+t: The concert was to ___ taken place in May, but it was cancelled. | have | had | be | has
+t: «is to visit» is typical of | news | a chat with friends | songs
+@en65.6
+D: would for a past habit: She would sit for hours at the window. Only for actions, not for states: He used to live here, not would live. will for annoying habits: He will keep interrupting!
+D: might as well: чом би й ні, there is nothing better to do: The bus has gone, we might as well walk. Dare: How dare you! I daren't ask or I don't dare to ask.
+E: On Sundays Grandpa would tell us stories. | A habit.
+E: She will leave the door open! | It irritates me.
+E: We might as well start. | Nobody else is coming.
+B: I would live in Kyiv as a child. | I used to live in Kyiv as a child. | A state: used to.
+B: We might as well to walk. | We might as well walk. | No to.
+t: Every summer we ___ swim in the lake. | would | will have | would to | are used
+t: The film is sold out. We might ___ go home. | as well | so well | as good | well as
+t: How ___ you speak to me like that! | dare | do dare | dares | daring
+t: There ___ be a shop here. | used to | would | would to | use to
+t: He ___ keep humming! It drives me mad. | will | is | does to | may have
+@en66.1
+D: Gradable adjectives have degrees: cold, tired, good, big, angry: use very, extremely, rather, a bit. Extreme adjectives already mean very: freezing, exhausted, perfect, huge, furious: use absolutely, completely, utterly.
+D: So not very freezing and not absolutely cold. If you doubt, try very in Ukrainian: «дуже крижаний» also sounds strange.
+E: very tired, absolutely exhausted | Pairs.
+E: a bit cold, absolutely freezing | Pairs.
+E: The view was absolutely stunning. | Extreme.
+B: very huge | absolutely huge | Extreme.
+B: absolutely tired | very tired | Gradable.
+t: I'm ___ exhausted. | absolutely | very | a bit | rather
+t: It's ___ cold today. | very | absolutely | utterly | completely
+t: The extreme partner of «angry»: | furious | annoyed | nervous
+t: The film was ___ brilliant. | absolutely | very | extremely | a bit
+t: Which goes with «very»? | hungry | starving | delicious
+@en66.2
+D: Really works with both kinds: really cold, really freezing. Pretty and fairly mean досить: pretty good. Rather often brings surprise or criticism: rather expensive.
+D: Quite has two faces: quite good: досить добрий; quite perfect, quite impossible: цілковито. A British boss who says quite good may not be happy.
+E: The soup is quite good. | Досить добрий.
+E: You're quite right. | Цілком маєш рацію.
+E: It's rather small. | A light criticism.
+B: a quite nice day (word order) | quite a nice day | quite a.
+B: The test was pretty impossible. (neutral) | The test was quite impossible. | Extreme: quite = fully.
+t: It's ___ a long way. | quite | very | fairly | pretty
+t: «Quite impossible» means | completely impossible | a little hard | possible
+t: Which word works with every adjective? | really | very | absolutely
+t: «It's rather loud here.» The speaker | is not pleased | loves it | can't hear
+t: The food was ___ good, better than I expected. | pretty | absolutely | utterly | completely
+@en66.3
+D: Strong pairs sound natural because they always go together: highly likely, highly recommended; deeply moved, deeply disappointed; bitterly cold; fully aware; perfectly clear; widely known; strongly believe; ridiculously cheap; painfully slow; utterly useless.
+D: Learn them in a phrase: I'm fully aware of the risk. It is bitterly cold. Do not build your own: strongly cold does not exist.
+E: She was deeply moved by the letter. | Feelings: deeply.
+E: The book is highly recommended. | highly.
+E: The lift is painfully slow. | A lively review.
+B: strongly recommended to be success | highly successful | Collocation.
+B: I'm highly disappointed. | I'm deeply disappointed. | Feelings: deeply.
+t: It's ___ likely that he'll win. | highly | deeply | bitterly | strongly
+t: It was ___ cold. | bitterly | highly | strongly | widely
+t: I ___ believe that we are right. | strongly | highly | widely | bitterly
+t: She is ___ aware of the problem. | fully | bitterly | strongly | painfully
+t: It is ___ known that sugar is bad for teeth. | widely | wide | deeply | heavily
+@en66.4
+D: Frequency and certainty stand before the main verb, but after be: I always forget. She is probably right. With two verbs between them: He has never been here. Manner and place go to the end: He spoke quietly at the meeting yesterday: manner, place, time.
+D: Never put an adverb between the verb and its object: not I like very much coffee.
+E: I often read in bed. | Before the verb.
+E: They are usually late. | After be.
+E: She sang beautifully in Lviv last night. | Manner, place, time.
+B: I like very much this song. | I like this song very much. | Verb and object together.
+B: He goes always home early. | He always goes home early. | Before the verb.
+t: She ___ late. | is always | always is being | be always | does always
+t: I ___ his name. | can never remember | never can to remember | can remember never
+t: Which is right? | I speak English well. | I speak well English. | I well speak English.
+t: He worked ___. | hard at school last year | last year hard at school | at school last year hard
+t: They ___ know the answer. | probably | are probably | probable | probably are
+@en66.5
+D: The place changes the meaning. Only I saw her: nobody else. I saw only her: no other person. Honestly, he spoke: I tell you honestly. He spoke honestly: that is how he spoke.
+D: Pairs that look alike: hard: старанно, hardly: ледве; late: пізно, lately: останнім часом; near: близько, nearly: майже.
+E: He works hard. He hardly works. | The opposite!
+E: I came late. I've been tired lately. | Different words.
+E: Even Tom understood. | Tom usually does not.
+B: He works hardly. (a lot) | He works hard. | hard.
+B: I went to bed lately. | I went to bed late. | late.
+t: I can ___ hear you. Speak up! | hardly | hard | near | lately
+t: Have you seen any good films ___? | lately | late | hardly | later
+t: ___ Anna knows the code, nobody else. | Only | Even | Hardly | Nearly
+t: She trained ___ for the race. | hard | hardly | hardily | lately
+t: It's ___ midnight. (almost) | nearly | near | nearby | hardly
+@en66.6
+D: A review with five times very nice says nothing. One exact word works better: a peaceful courtyard, a painfully slow lift, a crowded beach, a tasteless soup. Exact words show, very only shouts.
+D: Balance: one strong plus, one honest minus, who will like it. Readers trust a review with a minus.
+E: a peaceful courtyard with one old tree | You can see it.
+E: The breakfast is generous, but the walls are paper-thin. | Plus and minus.
+E: Perfect for walkers, less so for families with small children. | Who.
+B: The hotel is very very nice. | The hotel is quiet and spotless. | Exact.
+B: Everything was awful! | The room was clean, but the service was slow. | Balance.
+t: Which is the most useful for a reader? | The walls are paper-thin. | The hotel is nice. | I don't know.
+t: A good review names | a plus and a minus | only pluses | the price of your ticket home
+t: The exact word for «very clean»: | spotless | clear | tidy enough
+t: The exact word for «very small»: | tiny | short | low
+t: The last sentence of a review says | who will like it | what the weather was | how to write a review
+@en67.1
+D: Four patterns. 1. although, though, even though + clause: Although it was late, we stayed. 2. despite, in spite of + noun or -ing: Despite the rain, we stayed. 3. however, nevertheless: a new sentence. 4. but, yet: inside one sentence.
+D: Never two at once: not Although it was late, but we stayed. Despite never takes of.
+E: Even though I paid, they closed the door. | The strongest.
+E: Despite feeling ill, she worked. | -ing.
+E: It was late. Nevertheless, we stayed. | A new sentence.
+B: Although he was ill, but he came. | Although he was ill, he came. | One linker.
+B: Despite of the noise | Despite the noise | No of.
+B: Despite he was ill | Despite being ill | -ing or noun.
+t: ___ the rain, we went out. | Despite | Although | Even though | However
+t: ___ it was raining, we went out. | Although | Despite | In spite | However
+t: In spite ___ the cost, they bought it. | of | (nothing) | to | from
+t: It was expensive. ___, we bought it. | However | Although | Despite | Even though
+t: Despite ___ early, I was late. | leaving | I left | leave | to leave
+@en67.2
+D: However + adjective or adverb: However hard you try, he won't listen: хоч як старайся. However expensive it is, we need it. However much it costs, I'll buy it. Less formal: No matter how hard you try.
+D: Whatever, whoever, wherever in the same way: Whatever happens, call me. Wherever you go, take water. Order: however + adjective + subject + verb.
+E: However tired she is, she reads to them. | adjective first.
+E: No matter what he says, don't sign. | No matter what.
+E: Whoever calls, I'm not here. | Any person.
+B: However you try hard | However hard you try | hard stands next to however.
+B: No matter how is it difficult | No matter how difficult it is | Normal order.
+t: ___ hard I try, I can't sleep. | However | Whatever | Although | Whoever
+t: ___ happens, stay calm. | Whatever | However | Wherever | No matter
+t: No ___ how much it costs, buy it. | matter | mind | case | thing
+t: However ___, I'll finish it. | long it takes | it takes long | does it take long | long takes it
+t: ___ you go, I'll find you. | Wherever | Whatever | However much | Whoever
+@en67.3
+D: Three elegant tools. albeit + adjective or phrase: a useful, albeit expensive, test. Much as + clause: Much as I admire him, I can't agree: хоч як я ним захоплююся. While at the beginning: While I understand your fear, I think we should go.
+D: Whereas puts two facts side by side: Tom loves crowds, whereas his wife prefers silence. No surprise here, just contrast.
+E: It was a small, albeit important, step. | A short remark.
+E: Much as I'd like to stay, I must go. | Polite.
+E: While the idea is good, the price is too high. | Concession.
+B: albeit it is expensive | albeit expensive | Usually no full clause.
+B: As much I like him, … | Much as I like him, … | Much as.
+t: an interesting, ___ slow, film | albeit | although it | despite | whereas
+t: Much ___ I love Lviv, I couldn't live there. | as | though | that | than
+t: ___ I see your point, I disagree. | While | Despite | Albeit | However
+t: The north is wet, ___ the south is dry. | whereas | despite | albeit | because
+t: «Much as I'd like to help» is followed by | a polite no | a clear yes | a question about time
+@en67.4
+D: Adjective + as + subject + verb: Tired as she was, she went on: хоч яка втомлена вона була. Strange as it may seem, I enjoyed it. Try as he might, he couldn't open it: хоч як старався.
+D: For all + noun: For all its faults, the system works: попри всі вади. These forms are for writing and for good stories.
+E: Young as he is, he is very wise. | Although he is young.
+E: Try as I might, I can't remember. | A fixed phrase.
+E: For all his money, he is lonely. | Despite his money.
+B: Tired although she was, she went on. | Tired as she was, she went on. | as.
+B: As strange it may seem | Strange as it may seem | Adjective first.
+t: Rich ___ he is, he never pays. | as | that | than | how
+t: Try as he ___, he couldn't sleep. | might | must | should | has
+t: For ___ her fears, she jumped. | all | every | much | any
+t: Strange as it may ___, it's true. | seem | seems | seemed | be seem
+t: «Small as it is, the flat costs a lot.» The flat is | small and dear | big and cheap | small and cheap
+@en67.5
+D: A concession in two sentences: first you agree, then you turn. Granted, the sample is small. Still, the effect is clear. It is true that…, but…. Admittedly, …. Then: That said, …. Even so, …. All the same, ….
+D: Agree with something real. A false concession (Granted, I am always right) makes the reader laugh.
+E: Admittedly, I'm not an expert. That said, the numbers look odd. | Turn.
+E: It is true that trains are slow, but they are safe. | One sentence.
+E: The flat is tiny. Even so, I love it. | Попри це.
+B: Granted the sample is small, but still however… | Granted, the sample is small. Still, … | One turn is enough.
+B: It's truth that… | It's true that… | true.
+t: ___, it was my fault. Still, you could have helped. | Granted | Given | Unless | Despite
+t: The job is hard. ___ so, I like it. | Even | Ever | If | Though
+t: That ___, the plan has one weak point. | said | says | saying | told
+t: After «It is true that…» the reader waits for | but | because | the end
+t: ___, the film is long. But you won't look at your watch. | Admittedly | Although | In spite | Whereas
+@en67.6
+D: The reader remembers the end. Put the concession first and your own point last: Although the drug is dear, it works: buy it. Turn it round: Although the drug works, it is dear: do not buy it. The same facts, the opposite conclusion.
+D: Use it in a whole paragraph too: other view first, your view last. And notice when a newspaper does it to you.
+E: He is slow, but he is careful. | Praise.
+E: He is careful, but he is slow. | Criticism.
+E: While costs are high, the benefits last for decades. | For the project.
+B: (you support the plan) Although the plan is good, it is expensive. | Although the plan is expensive, it is good. | Your point last.
+B: Two concessions, no opinion | One concession, one clear opinion | The reader needs an end.
+t: You want to praise Ola. | She's late, but she's brilliant. | She's brilliant, but she's late. | She's late, and that's all.
+t: «The hotel is cheap, but noisy.» The writer | doesn't recommend it much | loves it | owns it
+t: Where does your own point go? | at the end | in brackets | at the beginning only
+t: «Although it works, it's dear.» The reader remembers | it's dear | it works | nothing
+t: Which sentence supports the bridge? | Although it costs a lot, the bridge will save lives. | Although it will save lives, the bridge costs a lot. | The bridge costs a lot.
+@en68.1
+D: Three-part verbs are never split: come up against a problem, live up to expectations, get round to calling, make up for lost time, put up with noise, look down on people, cut down on sugar, run out of milk, stand up for a friend.
+D: The object goes only at the end. After to and other prepositions use -ing: I never got round to reading it.
+E: The film didn't live up to my hopes. | Не виправдав.
+E: I finally got round to painting the door. | Нарешті взявся.
+E: She stood up for her brother. | Заступилася.
+B: I put up it with. | I put up with it. | Object at the end.
+B: get round to call | get round to calling | -ing.
+t: We've run out ___ coffee. | of | from | with | off
+t: I must cut down ___ sugar. | on | from | with | in
+t: The hotel didn't live up ___ its name. | to | with | for | on
+t: I can't put up ___ this noise. | with | to | on | for
+t: He never got round to ___ me back. | calling | call | called | calls
+@en68.2
+D: Work and success: take off (злетіти), pull off (зуміти неможливе), carry through (довести до кінця), fall behind (відстати), step up (посилити), wind down (згортати), burn out (вигоріти), wear off (минути про ефект), pay off (окупитися).
+D: Who can be the subject? A business takes off, a person pulls something off, effort pays off, pain or a pill wears off.
+E: Her blog took off in a month. | Success.
+E: Nobody believed in us, but we pulled it off! | We managed it.
+E: Three years of work finally paid off. | It was worth it.
+B: I paid off after years of work. | My work paid off. | Effort is the subject.
+B: The painkiller took off. | The painkiller wore off. | The effect ended.
+t: The pill has ___ off, it hurts again. | worn | taken | paid | pulled
+t: If you work every weekend, you'll ___ out. | burn | fire | wear | pay
+t: I was ill and ___ behind with my work. | fell | dropped | took | stood
+t: All that practice ___ off: I passed! | paid | wore | took | burnt
+t: It was risky, but she ___ it off. | pulled | wore | fell | burnt
+@en68.3
+D: Many nouns come from phrasal verbs, with the particle at the end: a breakthrough (прорив), a breakdown (зрив), a takeover, a layoff (звільнення), a follow-up, a drawback (вада), a turnout (явка), a setback (крок назад), a workout.
+D: The stress moves to the first part: to break DOWN, but a BREAKdown. Written as one word or with a hyphen, never as two.
+E: The turnout was low: 38%. | How many people came.
+E: The main drawback is the price. | A weak point.
+E: After several setbacks they made a breakthrough. | Невдачі, прорив.
+B: a big break through | a big breakthrough | One word.
+B: The plan has a setback: it is expensive. | The plan has a drawback: it is expensive. | A weak point, not an event.
+t: The only ___ of the flat is the noise. | drawback | setback | layoff | turnout
+t: Scientists made a ___ in cancer research. | breakthrough | breakdown | drawback | workout
+t: ___ at the election was 70%. | Turnout | Takeover | Layoff | Workout
+t: The factory announced 200 ___. | layoffs | turnouts | drawbacks | workouts
+t: Stress in «a breakdown»: | on BREAK | on DOWN | on both equally
+@en68.4
+D: In another group the particle stands in front: outcome (результат), outbreak (спалах), outlook (прогноз, погляд), income (дохід), input (внесок), onset (початок чогось неприємного), downfall (крах), upbringing (виховання), upturn (пожвавлення).
+D: The meaning often moves away from the verb: upbringing is from bring up, but income is not simply come in. Learn them as separate words.
+E: The outcome of the talks is unknown. | Result.
+E: an outbreak of flu | Diseases and wars break out.
+E: She had a strict upbringing. | How her parents raised her.
+B: the outcome of flu in January (it started) | the outbreak of flu in January | A start of a disease.
+B: My month income | My monthly income | monthly.
+t: Pride was his ___. | downfall | outbreak | income | onset
+t: The ___ for next year is good: experts expect growth. | outlook | outbreak | onset | downfall
+t: Thank you all for your ___: great ideas. | input | income | outcome | onset
+t: the ___ of winter | onset | outbreak | upbringing | income
+t: He's polite: he had a good ___. | upbringing | outlook | upturn | input
+@en68.5
+D: Particles have ideas. up: completely, more: use up, speed up. off: away, finished: call off, wear off. out: to the end, visible: work out, turn out. down: less, on paper: cut down, write down. through: from beginning to end: go through, see through.
+D: The idea helps you guess a new verb, but it is a hint, not a law: check it.
+E: Eat up! Drink up! | Completely.
+E: slow down, turn down, calm down | Less.
+E: read through the contract | From beginning to end.
+B: Speed down! | Slow down! | Down = less, but the verb is slow.
+B: I wrote up his number on my hand. | I wrote down his number on my hand. | On paper: down.
+t: We've used ___ all the paper. | up | down | through | off
+t: The match was called ___ because of snow. | off | up | through | down
+t: Read ___ the text before you sign. | through | off | down | out
+t: «calm down»: here «down» means | less | completely | away
+t: It turned ___ that he was right. | out | off | down | through
+@en68.6
+D: Success is height: take off, climb, reach the top, a rising star. Failure is falling: fall behind, downfall, setback, collapse. One consistent metaphor gives an article colour. Five different ones make a circus.
+D: Do not mix: The ship of our company has taken off and grown roots. Choose one picture and stay in it.
+E: Sales climbed, reached a peak and then slid. | One mountain.
+E: The project never got off the ground. | Не злетів.
+E: Her career took off, his went downhill. | Up and down.
+B: The rocket of sales has put down roots. | Sales have taken off. | One picture.
+B: Our star is a snowball in the ocean of business. | She is a rising star. | One picture.
+t: Which one means success? | reach the top | go downhill | hit the bottom
+t: Which one keeps one metaphor? | Prices climbed to a peak. | Prices climbed and sank their roots. | Prices took off and hit the ceiling of the sea.
+t: «It never got off the ground» means the project | never started properly | was a success | was about planes
+t: How many metaphors in a short article? | one, consistent | as many as possible | five
+t: «His business went downhill» means it became | worse | better | bigger
+@en69.1
+D: Compound adjectives save a whole clause: an energy-saving lamp = a lamp that saves energy; an open-minded boss; a badly-paid job; a two-year plan; carbon-neutral, tax-free.
+D: Patterns: noun + -ing (time-consuming); adjective + noun + -ed (long-legged, short-sighted); adverb + participle (well-known); number + singular noun (two-year); noun + adjective (sugar-free).
+E: a time-consuming task | It takes a lot of time.
+E: a blue-eyed boy | He has blue eyes.
+E: a three-hour flight | hour, no -s.
+B: a two-years plan | a two-year plan | Singular.
+B: a blue-eyes girl | a blue-eyed girl | -ed.
+t: a task that takes much time: a time-___ task | consuming | consumed | consume | consumer
+t: a woman with long hair: a long-___ woman | haired | hair | hairs | hairing
+t: a baby of six months: a six-___ baby | month-old | months-old | month-olds | monthly
+t: drinks without sugar: sugar-___ drinks | free | off | without | zero
+t: someone who accepts new ideas is open-___ | minded | mind | minding | minds
+@en69.2
+D: Hyphen before a noun: a well-known scientist. After the noun usually none: She is well known. After -ly never: a badly designed house, a highly educated woman. Numbers are singular: a ten-storey building, a five-year-old child.
+D: The hyphen can save the meaning: a man-eating shark (акула-людожер) and a man eating shark (людина, що їсть акулу).
+E: a part-time job; I work part time. | Before and after.
+E: a newly built school | -ly: no hyphen.
+E: twenty-one, two-thirds | Numbers have it too.
+B: a highly-paid job | a highly paid job | After -ly no hyphen.
+B: a five-years-old girl | a five-year-old girl | Singular.
+t: Which is right? | a well-known actor | a well known-actor | a wellknown actor
+t: Which is right? | a beautifully written book | a beautifully-written book | a beautiful-written book
+t: The building has ten floors: a ___ building | ten-storey | ten-storeys | tenth-storey
+t: She is ___. | well known | good known | well knowing
+t: The boy is ___. | five years old | five-year-old | five year old
+@en69.3
+D: Prefixes carry meaning: over- too much (overcrowded), under- too little (underfunded), mis- wrongly (misinterpret), re- again (rebuild), out- better or more (outnumber, outlive), pre-, post-, anti-, pro-, inter- between, trans- across, semi- half, counter- against (counterproductive).
+D: They let you understand words you have never seen: undercooked, misspell, outrun.
+E: The hospital is understaffed. | Too few people.
+E: Women outnumber men here. | There are more women.
+E: You misheard me. | You heard wrongly.
+B: The bus was undercrowded: no place to stand. | The bus was overcrowded. | Too many.
+B: I disunderstood. | I misunderstood. | Wrongly: mis-.
+t: too expensive for its value: ___priced | over | under | mis | out
+t: to spell wrongly: ___spell | mis | dis | un | over
+t: She lived longer than her husband: she ___ him. | outlived | overlived | relived | mislived
+t: A plan that brings the opposite result is | counterproductive | semi-productive | overproductive
+t: a flight between countries: ___national | inter | anti | under | semi
+@en69.4
+D: Opposites: un- (unsustainable), in- (inefficient), im- before p, m (impractical, immature), il- before l (illegal), ir- before r (irreversible), dis- (dishonest, disadvantage), non- (non-smoker). You cannot swap them.
+D: Learn the pair at once: honest, dishonest; able, unable; ability, inability. The noun and the adjective may differ: unable, but inability; unequal, but inequality.
+E: possible, impossible; legal, illegal | im-, il-.
+E: She is unable to come. Her inability to come… | un-, in-.
+E: He disagrees. | Verbs often dis-.
+B: unpossible | impossible | im- before p.
+B: inhonest | dishonest | dis-.
+t: ___responsible | ir | un | in | dis
+t: ___patient | im | un | in | dis
+t: ___loyal | dis | il | un | in
+t: The noun from «unequal»: | inequality | unequality | disequal | inequal
+t: ___efficient | in | un | dis | im
+@en69.5
+D: In word formation think in chains: sustain, sustainable, unsustainable, sustainability; rely, reliable, unreliable, reliability; economy, economic, economical, economist; decide, decisive, indecisive, decision.
+D: Three questions before you write: Which part of speech? Positive or negative? One or many? Many points are lost for a missing -s or un-.
+E: The train is never on time: it's UNRELIABLE. | Negative from the sense.
+E: He made three important DECISIONS. | Plural: three.
+E: I doubt the SUSTAINABILITY of the plan. | Noun.
+B: The service was RELIABLE, so we complained. | The service was UNRELIABLE, so we complained. | Read the meaning.
+B: Two DECISION were made. | Two DECISIONS were made. | Plural.
+t: Nobody trusts him: he is ___. (RELY) | unreliable | reliable | reliability | relying
+t: We talked about the ___ of the project. (SUSTAIN) | sustainability | sustainable | sustain | sustainably
+t: She can never choose: she's so ___. (DECIDE) | indecisive | decisive | decision | undecided on
+t: Several ___ predicted the crisis. (ECONOMY) | economists | economist | economical | economics
+t: He ___ changed the plan. (DECIDE: рішуче) | decisively | decisive | decision | decided
+@en69.6
+D: A proposal persuades: title, introduction with the purpose, current situation, suggestions with reasons, benefits, conclusion. Headings and short points are welcome.
+D: Language: I would like to propose…, I suggest introducing…, This would enable staff to…, The cost could be covered by…. Speak about benefits for the reader, not for you.
+E: The aim of this proposal is to improve the library. | Purpose.
+E: This would enable students to study until midnight. | enable + person + to.
+E: The cost could be covered by the city fund. | Money: always answer it.
+B: I want new chairs. | New chairs would reduce back pain among staff. | Benefit.
+B: This would enable to save money. | This would enable us to save money. | enable somebody to.
+t: I suggest ___ the opening hours. | extending | to extend | extended | that extending
+t: This would ___ us to save energy. | enable | make | let | can
+t: A proposal looks | forward | back | nowhere
+t: What does the reader ask first about any idea? | How much does it cost? | Who are your friends? | Is it a poem?
+t: Which part comes before the suggestions? | the current situation | the conclusion | the thanks
+@en70.1
+D: Frozen pairs never change places: sooner or later, more or less, by and large (загалом), safe and sound (цілий і здоровий), sick and tired of (набридло до смерті), peace and quiet, pros and cons, ups and downs, first and foremost.
+D: Many of them rhyme or begin with the same letter: that is why they have survived. Back to square one: назад на початок.
+E: They came home safe and sound. | Цілі й здорові.
+E: By and large, it was a good year. | Загалом.
+E: I'm sick and tired of these excuses! | of + noun or -ing.
+B: later or sooner | sooner or later | Fixed order.
+B: cons and pros | pros and cons | Fixed order.
+t: I need some peace and ___. | quiet | silence | calm | war
+t: safe and ___ | sound | healthy | well | voice
+t: The plan failed. Back to ___ one! | square | circle | step | room
+t: I'm sick and tired ___ waiting. | of | from | with | to
+t: Every marriage has its ups and ___. | downs | unders | lows | falls
+@en70.2
+D: Character: down to earth (простий, без пихи), a heart of gold, thick-skinned (критика не ранить), a man of few words, as stubborn as a mule, has a sharp tongue (гострий на язик), keeps himself to himself (тримається осторонь), the life and soul of the party, a pain in the neck.
+D: Mind the attitude: a sharp tongue is a warning, thick-skinned may be praise in politics and criticism at home.
+E: She's famous but very down to earth. | Praise.
+E: Our neighbour keeps himself to himself. | We hardly know him.
+E: My little brother is a pain in the neck. | Annoying.
+B: He has a gold heart. | He has a heart of gold. | Fixed.
+B: She's the soul and life of the party. | She's the life and soul of the party. | Fixed order.
+t: a heart of ___ | gold | silver | golden | sugar
+t: as stubborn as a ___ | mule | bull | fox | stone
+t: Critics don't hurt her: she's thick-___. | skinned | skin | nosed | legged
+t: He says little: he's a man of few ___. | words | tongues | talks | letters
+t: Famous but simple and friendly: | down to earth | under the ground | on the floor
+@en70.3
+D: Adverbial phrases: time and again (раз у раз), once in a while (зрідка), out of the blue (як грім з неба), on the spur of the moment (під впливом миті), to say the least (м'яко кажучи), for good (назавжди), from scratch (з нуля).
+D: They answer how or how often, so they stand where an adverb stands: usually at the end.
+E: He called out of the blue after ten years. | Unexpected.
+E: We bought tickets on the spur of the moment. | Without a plan.
+E: She left Kyiv for good. | Forever.
+B: He left for the good. | He left for good. | No article.
+B: It was bad to say at least. | It was bad, to say the least. | the least.
+t: I still smoke once in a ___. | while | time | whole | moment
+t: The news came out of the ___. | blue | sky | red | dark
+t: He's moved to Spain for ___. He won't return. | good | well | always | better
+t: The dinner was disappointing, to say the ___. | least | last | less | little
+t: We decided on the ___ of the moment. | spur | speed | hurry | step
+@en70.4
+D: One idiom in 80-100 words is spice; five are a joke. Do not change the words: a heart from gold does not exist. Change only the verb and the person: He keeps himself to himself. They keep themselves to themselves.
+D: Ask whether the phrase is fresh. At the end of the day, think outside the box, last but not least are worn out. A plain exact word is better than a tired idiom.
+E: One line in a portrait: He was a man of few words and many tools. | An idiom with a small surprise.
+E: I keep myself to myself. | Person changes.
+E: At the end of the day: in the end. | Plain is better.
+B: a heart from gold | a heart of gold | Fixed.
+B: It rained cats, dogs and birds. | It poured. | Do not build your own.
+t: How many idioms in a text of 100 words? | one | ten | five
+t: What can you change? | verb form and person | the main noun | the preposition
+t: A worn-out phrase: | at the end of the day | a peaceful courtyard | a crooked smile
+t: She keeps ___ to ___. | herself, herself | her, her | herself, itself | she, she
+t: A tired idiom or an exact plain word? | the plain word | the idiom | both together
+@en70.5
+D: A weak portrait lists: kind, honest, funny. A strong one shows: a habit, an object, a sentence the person repeats, a contradiction. She was generous becomes: She cut the cake and took the smallest piece.
+D: Exercise: write an adjective, then a scene that proves it, and cross out the adjective.
+E: He was shy. He read the menu twice so as not to talk to the waiter. | The scene is enough.
+E: «We'll see,» she said, and it meant no. | A repeated sentence.
+E: He shouted at the football and cried at cartoons. | A contradiction.
+B: He was very, very kind and nice. | He left soup at our door and never mentioned it. | Show.
+B: She was tall, old, Polish, a teacher. | Her pockets were always full of chalk. | An object.
+t: Which shows, not tells? | He counted the coins twice. | He was stingy. | He was a bad person.
+t: Which shows generosity? | She took the smallest piece. | She was generous. | She was nice.
+t: After writing the scene you cross out | the adjective | the scene | the name
+t: A contradiction makes a person | alive | boring | fictional
+t: Which detail works best? | the button he never sewed on | he had eyes | he was a human
+@en70.6
+D: The structure: first a moment in which we see the person, then who it is, two sides that do not match, a story, and what stayed with you. No birth date in the first line.
+D: Use would and used to for habits: He would whistle in the kitchen. He used to have a red bicycle. Past simple for the story: One night he did not come.
+E: The first thing I heard every morning was his whistle. | A moment.
+E: This was my grandfather, a railwayman and a terrible cook. | Who.
+E: I still whistle when I make tea. | What stayed.
+B: My grandfather was born in 1938 in… | Every morning began with his whistle. | A moment first.
+B: He would have a red bicycle. | He used to have a red bicycle. | A state: used to.
+t: A portrait begins with | a moment | a date of birth | a conclusion
+t: Which form tells one event? | he fell | he would fall | he used to fall
+t: Every evening she ___ close all the windows. | would | will | used | was
+t: The last paragraph says | what stayed with you | where to buy the book | his phone number
+t: «two sides that do not match» are needed, because people | are complex | are lazy | have two hands
+@en71.1
+D: Affect is the verb: The news affected me. Effect is the noun: The news had an effect on me. Test: can you put an or the before it? Then it is effect.
+D: Neighbours: have an effect on, side effects, take effect, come into effect; deeply affected, badly affected. To effect a change is rare and formal: здійснити.
+E: Noise affects sleep. | Verb.
+E: The effects of noise on sleep | Noun.
+E: The new law comes into effect in May. | Набирає чинності.
+B: Stress can effect your health. | Stress can affect your health. | Verb.
+B: It had a big affect on me. | It had a big effect on me. | Noun.
+t: How did it ___ you? | affect | effect | effected | affects
+t: side ___ | effects | affects | affections | effective
+t: The law takes ___ on Monday. | effect | affect | effective | affection
+t: She was deeply ___ by his death. | affected | effected | effect | affect
+t: Sugar has an ___ on teeth. | effect | affect | affection | effective
+@en71.2
+D: economic: about the economy: economic crisis. economical: saving money or fuel: an economical car. historic: important for history: a historic victory. historical: about the past: a historical novel. classic: typical, excellent: a classic mistake. classical: classical music.
+D: electric: works with electricity: electric car, electric guitar; electrical: about electricity in general: electrical engineer, electrical fault.
+E: a historic day for Ukraine | Доленосний.
+E: historical documents | From the past.
+E: It is more economical to cook at home. | Saves money.
+B: economical growth | economic growth | About the economy.
+B: classic music (Mozart) | classical music | A style.
+t: an ___ car: it uses little petrol | economical | economic | economy | economics
+t: the ___ crisis of 2008 | economic | economical | economically | economist
+t: a ___ novel about the 1600s | historical | historic | history | historically
+t: She plays ___ music: Bach, Chopin. | classical | classic | class | classics
+t: the ___ moment when the Wall fell | historic | historical | historian | history
+@en71.3
+D: lie, lay, lain: лежати: I lay on the sofa yesterday. lay, laid, laid: класти: She laid the table. lie, lied: брехати. rise, rose, risen: підніматися самому; raise, raised: піднімати щось.
+D: Direction: bring here, take there; borrow from, lend to. remember: пам'ятати, remind: нагадати комусь. rob a bank, steal money. ensure: забезпечити, insure: страхувати, assure: запевняти.
+E: Prices rose. The shop raised prices. | By itself; somebody did it.
+E: Remind me to call Ola. | You remind a person.
+E: They robbed a shop and stole 200 euros. | A place; a thing.
+B: I laid in bed all day. | I lay in bed all day. | lie, lay, lain.
+B: Can you borrow me ten euros? | Can you lend me ten euros? | You give: lend.
+t: The sun ___ at six. | rises | raises | raise | risen
+t: Please ___ me to lock the door. | remind | remember | memorise | recall
+t: Somebody ___ my bike! | stole | robbed | borrowed | lent
+t: Yesterday I ___ on the beach for hours. | lay | laid | lied | lain
+t: I ___ you that everything is safe. | assure | ensure | insure | secure
+@en71.4
+D: principal: головний or a school director; principle: принцип: My pal is the principal. complement: доповнювати (complete); compliment: комплімент (I like it). stationary: нерухомий; stationery: канцтовари (e as in envelope).
+D: adapt: пристосувати; adopt: перейняти, усиновити (o as in own child). lose: губити; loose: вільний, просторий: The loose button: I'll lose it.
+E: The wine complements the fish. | Completes.
+E: They adopted a dog and a new plan. | Took as their own.
+E: These trousers are loose. | Not tight.
+B: Don't loose your keys! | Don't lose your keys! | Verb: lose.
+B: in principal | in principle | A rule, an idea.
+t: It's against my ___. | principles | principals | principal | princes
+t: Children ___ quickly to a new school. | adapt | adopt | adept | addict
+t: My tooth is ___. | loose | lose | lost | losing
+t: He paid her a ___. | compliment | complement | completion | complain
+t: Pens and paper are ___. | stationery | stationary | station | stations
+@en71.5
+D: less + uncountable, fewer + countable: less money, fewer coins. beside: поруч, besides: крім того. The speaker implies (натякає), the listener infers (робить висновок).
+D: disinterested: неупереджений: a disinterested judge; uninterested: байдужий. sensible: розсудливий: sensible shoes; sensitive: чутливий: sensitive skin.
+E: Besides, it's too late. | Крім того.
+E: Are you implying that I lied? | A hint.
+E: Be sensible: take a coat. Don't be so sensitive: it was a joke. | Розсудливий; чутливий.
+B: less people | fewer people | Countable.
+B: She is very sensible, she cries at films. | She is very sensitive. | Чутлива.
+t: ___ cars, cleaner air | Fewer | Less | Little | Much
+t: Come and sit ___ me. | beside | besides | aside | side
+t: What are you ___? Say it openly! | implying | inferring | applying | employing
+t: A good judge is ___. | disinterested | uninterested | interesting | bored
+t: ___ shoes for the mountains | sensible | sensitive | sensual | senseless
+@en71.6
+D: Words learned side by side get mixed more easily: this is what memory research calls interference. So learn each word on a different day, in its own phrase: side effects; deeply affected; economic crisis; an economical car.
+D: Then the phrase decides, not the rule: you hear side… and effects comes by itself. Compare the pair only when both are firm.
+E: Monday: raise your hand. Friday: prices rise. | Different days.
+E: Card: The dog ___ under the table yesterday. (lay) | A whole sentence.
+E: My mistake: lose, loose. New phrase: lose weight. | From mistake to phrase.
+B: A list: affect, effect, affect, effect | Two separate phrases | The list mixes them.
+B: I know the rule, so I won't make the mistake. | I have a phrase in my ear. | Speech is faster than rules.
+t: The best way to learn «rise» and «raise»: | separately, in phrases | together in a list | by translation only
+t: Which card is better? | prices rise | rise/raise | a verb
+t: When do you compare the two? | when both are firm | on the first day | never look again
+t: Mixing two similar words in memory is called | interference | intonation | inversion
+t: «side ___»: the phrase tells you | effects | affects | affected
+@en72.1
+D: Use of English at C1 has four tasks: 1. multiple-choice cloze: 8 gaps. 2. open cloze: 8 gaps, one word each. 3. word formation: 8. 4. key word transformations: 6, three to six words, up to two points each. About 30 minutes together.
+D: Each task tests another thing: 1 collocations, 2 small grammar words, 3 word building, 4 the same idea in another form. Check the current format on the Cambridge website.
+E: Task 2: no options, one word: «in ___ to win»: order. | Open cloze.
+E: Task 3: RELY: unreliable. | Word formation.
+E: Task 4 gives up to 12 points. | Do not leave it for the last minute.
+B: Two words in a gap of task 2 | Exactly one word | The rule of the task.
+B: 25 minutes on task 1 | About 7 minutes per task | Balance.
+t: Which task gives four options? | task 1 | task 2 | task 4
+t: How many words in one gap of the open cloze? | one | two | up to six
+t: In task 3 you | change a given word | choose from four | write an essay
+t: Up to two points per question are in | transformations | multiple choice | open cloze
+t: The time for all four tasks is about | 30 minutes | 10 minutes | 90 minutes
+@en72.2
+D: In multiple choice all four words mean almost the same. The neighbours decide: bear in mind, reach a conclusion, a wide variety, highly unlikely, take into account, meet a deadline.
+D: Look at both sides of the gap: a preposition after it often excludes three options: consist of, depend on, result in. Then read the sentence with your choice aloud in your head.
+E: reach, arrive, get, come: … a conclusion | reach (arrive needs at, come needs to).
+E: deny, refuse, reject, decline: … to answer | refuse to; deny + -ing.
+E: big, large, wide, high: a … range | wide.
+B: I choose by translation. | I choose by neighbours. | The translations are the same.
+B: arrive a conclusion | arrive at a conclusion, reach a conclusion | The preposition decides.
+t: ___ in mind that shops are closed. | Bear | Carry | Hold | Take
+t: We finally ___ a decision. | reached | arrived | came | got
+t: He ___ to help us. | refused | denied | rejected | avoided
+t: a ___ variety of cheeses | wide | tall | heavy | long
+t: This may ___ in serious problems. | result | cause | lead | bring
+@en72.3
+D: The open cloze takes out grammar words: articles, prepositions, auxiliaries, pronouns, linkers: which, despite, unless, such, as, what, whose, no, however, order. Always one word, never two and no contractions like don't.
+D: Ask: which part of speech is missing? Read the whole sentence, because the partner may be far away: not only … but, so … that, as … as, neither … nor.
+E: ___ only did he come late, he forgot the key. | Not.
+E: It was ___ cold that the lake froze. | so.
+E: the man ___ car was stolen | whose.
+B: in spite the rain: in spite | despite the rain: despite | One word.
+B: He's as tall than me: than | as tall as me: as | The partner is as.
+t: It was ___ a good film that I saw it twice. | such | so | very | as
+t: He left without ___ a word. (saying nothing) | saying | say | said | to say
+t: She's the woman ___ son lives next door. | whose | who | which | her
+t: ___ spite of the noise, I slept. | In | Despite | On | By
+t: Neither my brother ___ my sister smokes. | nor | also | and | but
+@en72.4
+D: Word formation is a chain of questions: Which part of speech? One or many? Positive or negative? The trap is the negative: The answer was completely UNEXPECTED: read the whole sentence, not only the gap.
+D: Before the gap: an article or adjective means noun; very means adjective; a verb without object means adverb. Spelling counts: a correct word with a wrong letter gets nothing.
+E: He drove ___ and caused an accident. (CARE): carelessly | Adverb and negative.
+E: There are many ___ between us. (SIMILAR): similarities | Plural.
+E: To our ___, he agreed. (SURPRISE): surprise | Sometimes the word does not change much: check.
+B: The film was so BORED that I left. | The film was so BORING that I left. | The film: -ing.
+B: He showed great BRAVE. | He showed great BRAVERY. | Noun.
+t: Her ___ surprised us all. (HONEST) | honesty | honest | honestly | dishonestly
+t: The seats were so hard and ___. (COMFORT) | uncomfortable | comfortable | comfort | comfortably
+t: He spoke ___ about his plans. (ENTHUSIASM) | enthusiastically | enthusiastic | enthusiasm | enthusiast
+t: The ___ of the river surprised me. (DEEP) | depth | deepen | deeply | deep
+t: There were hundreds of ___. (APPLY: people) | applicants | applications | applicant | appliances
+@en72.5
+D: Transformations: keep the meaning, use the given word unchanged, count the words: three to six, don't = two words. Typical topics: passive, reported speech, conditionals, wish, comparatives, inversion, phrasal verbs, fixed phrases.
+D: Method: what grammar does the given word call for? WISH: past form. POINT: there is no point in + -ing. Then check that nothing from the first sentence is lost.
+E: I'm sorry I didn't call. WISH: I wish I had called. | Past: had + third form.
+E: It's useless to argue. POINT: There is no point in arguing. | A fixed phrase.
+E: They say he is rich. SAID: He is said to be rich. | Passive.
+B: WISH: I wished I called. | I wish I had called. | The given word stays unchanged.
+B: She is taller than me. AS: I'm not as tall. | I'm not as tall as her. | Nothing lost.
+t: «Smoking is forbidden.» ALLOWED: You ___ to smoke. | are not allowed | not allowed | don't allowed | aren't allow
+t: «I regret telling him.» WISH: I wish I ___ him. | hadn't told | didn't told | haven't told | don't tell
+t: «He's too young to vote.» ENOUGH: He isn't ___ vote. | old enough to | enough old to | old enough for | enough to old
+t: «It's useless to wait.» POINT: There's no point ___. | in waiting | wait | for waiting | of wait
+t: How many words is «doesn't»? | two | one | three
+@en72.6
+D: Begin with what you do best: easy points first, calm head later. Never leave a gap empty: a wrong answer costs nothing. Put a small mark next to the doubtful ones and return.
+D: After practice sort your mistakes: collocation, grammar, word building, attention. Collocations: phrases in cards. Grammar: the rule. Word building: chains. Attention: two minutes of checking.
+E: 8 mistakes: 5 collocations. | Ten phrases a day for a week.
+E: I didn't see «not» in the sentence. | Attention, not grammar.
+E: Marked gaps: 3, 11. I returned with five minutes left. | A system.
+B: I left two gaps empty: I didn't know. | I guessed both. | No minus points.
+B: I do one more test and don't look at the mistakes. | I sort the mistakes first. | Practice without analysis repeats them.
+t: A gap you don't know: | guess | leave it empty | write a question mark
+t: Many mistakes in collocations. The cure: | cards with phrases | a list of tenses | more speed
+t: Many mistakes in attention. The cure: | two minutes of checking | new grammar | more vocabulary
+t: You begin with | your strongest task | the hardest task | the last page always
+t: After a practice test you first | sort the mistakes | do another test | throw it away
+@en73.1
+D: Four equal scales. Content: every point of the task. Communicative achievement: the right style and effect on the reader. Organisation: paragraphs and links. Language: range and accuracy. Perfect grammar with half of the points missing loses a lot.
+D: Before you write, underline each thing that the task asks for. Before you hand in, tick them one by one.
+E: Three questions in the task, two answers in the letter | Content falls.
+E: Hi there! in a report | Style falls.
+E: One long paragraph | Organisation falls.
+B: Good English is enough. | Good English that answers the task. | Four scales.
+B: I use only safe simple sentences. | I show a few complex ones, correctly. | Range counts.
+t: How many scales are there? | four | one | twelve
+t: You forgot one point of the task. Which scale falls first? | content | language | handwriting
+t: A joke in a formal report lowers | communicative achievement | content | spelling
+t: Paragraphs and linking words belong to | organisation | content | language only
+t: Before you hand in, you | tick the points of the task | count the commas | change the topic
+@en73.2
+D: Part one is always an essay: a question, three points, some opinions. You choose two of the three points, discuss them and say which is more important and why. 220-260 words.
+D: You may use the opinions, but in your own words. Shape: introduction, point one, point two, conclusion with a choice and a reason.
+E: Both matter, but education is more effective, because it lasts. | A choice and a reason.
+E: The opinion «Fines don't work» becomes: Some doubt that penalties change behaviour. | Own words.
+E: 245 words | Within the limit.
+B: I discuss all three points quickly. | I discuss two in depth. | The task says two.
+B: Both are important. The end. | X is more important, because… | You must choose.
+t: How many of the three points do you discuss? | two | three | one
+t: The length: | 220-260 words | 100 words | 500 words
+t: The given opinions are used | in your own words | copied | not allowed at all
+t: The conclusion says | which is more important and why | that both are nice | what the third point was
+t: Can you skip part one? | No | Yes | Only at night
+@en73.3
+D: A report looks back: what we found, then recommendations. A proposal looks forward: what we should do, and persuades. Both have a title, headings, a neutral style.
+D: Useful: The aim of this report is to…; It was found that…; In the light of these findings, I would recommend + -ing. A recommendation is a request to one real reader: the manager, the council.
+E: Report: Visitors complained about long queues. | What we found.
+E: Proposal: A second ticket desk would halve the waiting time. | What it brings.
+E: I would recommend opening a second desk. | recommend + -ing.
+B: The aim of this report is describe… | The aim of this report is to describe… | is to.
+B: I would recommend to open a desk. | I would recommend opening a desk. | -ing.
+t: Which looks forward? | a proposal | a report | a review
+t: In the ___ of these findings, I recommend… | light | view | sun | look
+t: It was ___ that most visitors come by car. | found | founded | find | finding
+t: Both a report and a proposal need | headings | jokes | a love story
+t: The aim of this proposal ___ to improve safety. | is | are | be | does
+@en73.4
+D: The reader of a review asks one question: is it worth it? So: a title, an opinion from the first paragraph, description, evaluation, recommendation for whom. No spoilers.
+D: Lively words: gripping (захопливий), overlong (затягнутий), a must for…, a letdown (розчарування), superbly acted, falls flat (не спрацьовує).
+E: A gripping start, a sleepy end | A title that already judges.
+E: The jokes fall flat, but the music saves the evening. | Minus, plus.
+E: A must for anyone who has ever moved house. | For whom.
+B: The film was made in 2023. It is 120 minutes long. It is… | From the first scene I was hooked. | Opinion first.
+B: In the end the brother is the killer. | I won't spoil the end. | No spoilers.
+t: The main question of a reader: | Is it worth it? | Who are you? | What time is it?
+t: «gripping» means | very exciting | boring | sticky
+t: «overlong» is | criticism | praise | neutral
+t: Where does the opinion first appear? | in the first paragraph | only at the end | nowhere
+t: A film that disappointed you is a | letdown | must | hit
+@en73.5
+D: First ask: who will read it? A friend: contractions, questions, jokes. An editor or a manager: full forms, reasons, polite requests. The task tells you the tone: read the names and the situation.
+D: A letter to a newspaper: which article you react to, what you think, an argument, a suggestion: I am writing in response to your article about….
+E: I'm writing in response to «Too many tourists» (5 May). | Reaction.
+E: Hi Ben, great to hear from you! | A friend.
+E: I would be grateful if you could consider this suggestion. | Formal.
+B: Dear Editor, what's up? | Dear Editor, I am writing in response to… | Tone.
+B: Dear Ben, I am writing with regard to your birthday. | Hi Ben, happy birthday! | Tone.
+t: The first question before a letter: | Who reads it? | How long is my pen? | What day is it?
+t: I am writing in ___ to your article. | response | answer | meaning | reason
+t: A letter to a manager has | full forms | many smileys | slang
+t: A letter to a newspaper ends with | a suggestion | a phone bill | love and kisses
+t: Which fits a friend? | Can't wait to see you! | I look forward to our meeting. | Yours faithfully
+@en73.6
+D: 45 minutes per text: 7 plan, 30 write, 8 check. In the plan underline the points, choose six strong expressions and decide where they go.
+D: Show range naturally: one inversion (Not only…), one cleft (What matters most is…), one participle clause (Having lived there…), one exact collocation in each paragraph. If a structure does not fit the meaning, leave it out.
+E: Plan: point 1 + example; point 2 + example; choice. | Two lines are enough.
+E: What worries people most is the cost. | A cleft that works.
+E: Last 8 minutes: points, articles, -s, tenses. | A fixed order.
+B: I write at once, there is no time to plan. | Seven minutes of plan save fifteen. | You do not rewrite.
+B: Five inversions in one essay | One, in the right place | Natural range.
+t: How long is the plan? | about 7 minutes | 30 minutes | zero
+t: The last eight minutes are for | checking | a new paragraph | rest
+t: How many inversions in one text? | about one | in every sentence | ten
+t: ___ matters most is trust. | What | That | Which | It
+t: A structure doesn't fit the meaning. You | leave it out | use it anyway | explain it in brackets
+@en74.1
+D: C1 speaking: about 15 minutes, two candidates, two examiners. Part 1: questions about you. Part 2: one minute alone, comparing two of three pictures. Part 3: a mind map: 2 minutes with a partner, then one minute to decide. Part 4: a discussion.
+D: One examiner talks, the other listens and writes. Do not perform for them. In parts 3 and 4 look at your partner.
+E: Part 1: Where do you see yourself in five years? | Short and natural, two or three sentences.
+E: Part 2: your partner speaks, then you get one short question. | Listen to them.
+E: Part 3: ask your partner first. | A conversation.
+B: Part 1: Yes. | Yes, mainly because… | Two or three sentences.
+B: I prepared a speech about my city. | I answer the question. | Learnt speeches are heard at once.
+t: In which part do you speak alone? | part 2 | part 3 | part 4
+t: The mind map is in | part 3 | part 1 | part 2
+t: How many pictures do you compare? | two of three | all ten | one
+t: In part 3 you look at | your partner | the ceiling | the second examiner
+t: The whole test takes about | 15 minutes | 5 minutes | an hour
+@en74.2
+D: The task is comparing, not describing. One sentence on what is common, two on differences, and most of the minute on the question printed above the pictures: How might these people be feeling?
+D: Start: Both pictures show people waiting, but whereas in the first one they are relaxed, the woman here looks as though she has had enough.
+E: Both pictures show…, but whereas… | One start for all pictures.
+E: The main difference is that… | Difference.
+E: As for how they feel, … | You come to the question.
+B: In this picture I see a man, a tree, a dog… | Both show people outdoors, but… | Compare.
+B: I forgot the question. | I read it above the pictures. | It is printed there.
+t: The best beginning: | Both pictures show… | I see a man. | There are three pictures.
+t: Most of the minute goes to | the question | the colours | the third picture
+t: ___ in the first picture they're calm, here they're nervous. | Whereas | Despite | Because | During
+t: She looks as ___ she has had enough. | though | like | if though | that
+t: Where can you find the question again? | above the pictures | on the wall | in your partner's hand
+@en74.3
+D: Pictures do not give answers, so guess in different ways: They may well have been waiting for hours. I'd imagine that…. She can't be enjoying it. It looks as if…. Judging by his face, …. There's a good chance that….
+D: Speculation is the heart of part two. Without maybe, maybe, maybe: three different forms in one minute are enough.
+E: Judging by the coats, it's winter. | From a detail to a guess.
+E: He might be about to leave. | About to: ось-ось.
+E: They must have just arrived: the bags are still closed. | Guess + reason.
+B: She is maybe sad. Maybe she is tired. | She might be sad, or she may simply be tired. | Variety.
+B: He looks like sad. | He looks sad. | look + adjective.
+t: ___ by their clothes, they work outdoors. | Judging | Judged | Judge | To judging
+t: They may ___ have missed the bus. | well | good | much | be
+t: He ___ be enjoying it: look at his face! | can't | mustn't | shouldn't | needn't
+t: There's a good ___ that they're related. | chance | luck | may | way
+t: He looks ___ he hasn't slept. | as if | like that | if | as
+@en74.4
+D: Ask, react, develop: Shall we start with cost? That hadn't occurred to me. So would you say that…? Then your own point. If your partner is silent, invite them; if they talk a lot, step in politely: Can I just add…?
+D: In the last minute really decide: If we had to choose one, I'd go for…. What about you? You do not have to agree, but you have to try.
+E: That's a good point, and it links to this one here. | A bridge.
+E: We haven't mentioned money yet. | Moving on.
+E: Can I just come in here? | A polite step in.
+B: I talk for two minutes. | We take turns. | Interaction is a scale.
+B: Yes. I agree. (silence) | I agree, and I'd add that… | Develop.
+t: To invite a silent partner: | What do you make of this one? | Why are you silent? | My turn again.
+t: That hadn't ___ to me. | occurred | happened | come | thought
+t: If we had to choose one, I'd go ___ health. | for | on | off | by
+t: The task in the last minute: | decide together | describe the picture | say goodbye
+t: Your partner talks too much. You say: | Can I just add something? | Stop! | nothing until the end
+@en74.5
+D: Discussion: opinion, reason, example, other side. To win time: It's a tricky question, because…. I've never thought of it in those terms, but…. Then return the ball: Don't you think that…?
+D: The examiner asks deeper questions here: about society, not about you. Move from I to people: Most people of my age….
+E: I'd say yes, mainly because…. Take my city: … Then again, … | Four steps.
+E: I see it slightly differently. | A polite no.
+E: It depends on what you mean by success. | A clever start.
+B: I don't know. | I've never thought about it, but I suppose… | Always go on.
+B: You're wrong. | I'm not sure I agree, because… | Polite.
+t: A phrase to win time: | It's a tricky question, because… | Next! | No comment.
+t: I've never thought of it in those ___. | terms | sides | ways | things
+t: After an opinion comes | a reason | the next question | silence
+t: Part 4 is mainly about | society | your phone number | the pictures again
+t: To return the ball: | Don't you think that…? | I have finished. | That's all.
+@en74.6
+D: Points come for range and accuracy, long connected turns, pronunciation and interaction. A slip that you correct costs nothing: He go… he goes. Silence costs a lot.
+D: Pronunciation means clear stress and rhythm, not a British accent. If a word is missing, go round it: the thing you use to open bottles.
+E: What's the word… the thing for opening bottles. | A detour is a skill.
+E: She don't… sorry, she doesn't. | Corrected: fine.
+E: One breath, then: The point I'm trying to make is… | A calm pause.
+B: I stop because I forgot a word. | I explain it with other words. | Silence costs more.
+B: I try to sound like the King. | I try to be clear. | Clarity counts.
+t: A corrected slip | costs nothing | costs a lot | ends the test
+t: You forgot the word «corkscrew». You say | the thing for opening bottles | nothing | the word in Ukrainian
+t: Pronunciation points are for | clear stress and rhythm | a London accent | loudness
+t: What costs the most? | silence | a small mistake | an accent
+t: Long connected turns need | linking words | long words | shouting
+@en75.1
+D: At C1 details are the easy part. Questions ask about attitude (what does the writer feel?), purpose (why did they mention it?), implication (what is between the lines?), reference (what does this in line 20 mean?).
+D: The answer must be in the text, even between the lines. If you need your own knowledge or fantasy, the option is wrong.
+E: The writer mentions his aunt in order to… | Purpose: look one sentence before.
+E: «this» in line 12 | Read the sentence before it.
+E: suggests, implies in the question | Between the lines.
+B: B is true in life, so I choose B. | The text doesn't say B. | Only the text.
+B: The option repeats three words from the text: it's right. | I check the meaning. | Repeated words are often a trap.
+t: «What does this refer to?» You look | at the sentence before | at the title | in the dictionary
+t: «The writer implies that…» means the idea is | not said directly | written in capitals | false
+t: An option is true in real life but not in the text. It is | wrong | right | half right
+t: «Why does the writer mention the dog?» asks about | purpose | grammar | length
+t: The same words in the option and in the text are | often a trap | always right | always wrong
+@en75.2
+D: Tone words: ironic, sceptical (doubts), enthusiastic, resigned (примирений), dismissive (зневажливий), nostalgic, impartial (неупереджений), indignant (обурений), amused.
+D: Irony is praise that does not fit the facts: a masterpiece of 600 pages, of which I managed 40. Look for the clash between the words and the facts.
+E: What a wonderful idea: a concert in a library. | Ironic.
+E: I suppose we shall have to live with it. | Resigned.
+E: Those were the days. | Nostalgic.
+B: He writes «brilliant», so he likes it. | I check the facts around it. | Perhaps irony.
+B: sceptical = angry | sceptical = doubtful | Doubt, not anger.
+t: «I doubt it will ever work.» | sceptical | nostalgic | enthusiastic
+t: «So what? It's only a comic.» | dismissive | impartial | resigned
+t: «How sweet the summers were then!» | nostalgic | ironic | indignant
+t: «Nothing can be done, and I've accepted it.» | resigned | amused | enthusiastic
+t: «Great service: only two hours for a coffee!» | ironic | grateful | impartial
+@en75.3
+D: Paragraphs are missing. Look for hooks: this, such, these problems, however, he, the same year, a name for the first time. A full name comes before a surname alone; a problem before this problem.
+D: Read the paragraph before and after the gap: a hook must hold on both sides. At the end read the whole text once: does it flow?
+E: «Such a journey» needs a journey before it. | A hook back.
+E: «Dr Anna Lis, a biologist» comes before «Lis says». | First mention.
+E: Gap 3 is followed by «But that was not all.» | Before it: a list or a problem.
+B: I choose by the topic: both are about birds. | I check the hooks. | Many options share the topic.
+B: I fill gap 1 first, whatever it costs. | I begin with the easiest gap. | Each sure answer reduces the rest.
+t: «These results» at the beginning needs before it | results | a name | a question
+t: Which comes first? | Professor Mark Hill | Hill | he
+t: «However» at the start of a paragraph needs before it | the opposite idea | the same idea | a date
+t: You start with | the easiest gap | gap 1 always | the longest option
+t: After filling all gaps you | read the whole text | close the paper | count the words
+@en75.4
+D: Four short texts by four people, questions about agreement: Which critic disagrees with A about the ending? For each point (acting, ending, price) write in the margin + or - next to each text.
+D: Then the questions are easy: compare the signs. Opinions are often said without I think: The ending came as a relief: minus.
+E: Ending: A +, B -, C +, D 0. | B disagrees with A.
+E: «One leaves wanting more.» | Plus.
+E: «The last hour could have been cut.» | Minus.
+B: I read all four texts again for each question. | I make a small table once. | Time.
+B: No mention = disagrees | No mention = 0 | Silence is not an opinion.
+t: Text A: +, B: +, C: -, D: +. Who has a different opinion? | C | A | B | D
+t: «The jokes are a welcome relief.» The sign is | + | - | 0
+t: «I kept looking at my watch.» The sign is | - | + | 0
+t: The critic says nothing about music. You write | 0 | - | +
+t: The table saves you | rereading | thinking | points
+@en75.5
+D: Listening: four parts, you hear everything twice. Part 1: short extracts. Part 2: complete sentences: write exactly the words you hear. Part 3: a long interview. Part 4: five monologues, two tasks at once.
+D: Part 4: on the first play do task one, on the second task two. Attitude is heard in intonation and in small words: only, still, at least, actually.
+E: You hear «nineteen seventies». You write: 1970s. | Exactly, and check spelling.
+E: «It was fine… I suppose.» | The voice says: not really.
+E: Before part 2: which part of speech is missing? | Predict.
+B: I write a synonym in part 2. | I write the words I hear. | The rule of the task.
+B: I missed one, so I think about it. | I go to the next one. | The second play will help.
+t: How many times do you hear each part? | twice | once | five times
+t: In part 2 you write | the words you hear | a summary | your opinion
+t: In part 4 on the first play you do | task one | both tasks | nothing
+t: You missed a gap. You | move on | stop writing | shout
+t: «It was… interesting.» with a long pause probably means | not very good | wonderful | very cheap
+@en75.6
+D: 90 minutes for reading and Use of English together: about 55 for reading, 30 for the language tasks, 5 for checking. Read the question first, then find the place: in multiple choice the questions follow the order of the text.
+D: Two options remain? Look for one word that makes one of them false: all, only, never, first. Still unsure: choose, mark it, go on.
+E: Minute 55: I leave reading and go to part 1. | A clock rule.
+E: «Only young people» in option C, «mostly» in the text. | C is false.
+E: Question 7 took four minutes. Too long. | Mark and go.
+B: I read the text three times before the questions. | Questions first, then the text once with a purpose. | Time.
+B: Ten minutes on one question | Two minutes, choose, mark | One question is one or two points.
+t: About how long is reading? | 55 minutes | 10 minutes | 90 minutes
+t: Which word often makes an option false? | only | some | often
+t: The questions in multiple choice follow | the order of the text | the alphabet | no order
+t: Two options remain and time is short. You | choose one and mark it | leave it empty | start again
+t: The text says «most», the option says «all». The option is | wrong | right | a synonym

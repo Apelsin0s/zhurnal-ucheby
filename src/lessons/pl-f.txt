@@ -336,7 +336,7 @@ G: Упізнаєш будову слова: -ość, -stwo, -arz, -nik, -anin, �
 P: Властивість: -ość | wolny: wolność; możliwy: możliwość; sprawiedliwy: sprawiedliwość; cały: całość. Жіночий рід, родовий -ości. Відповідник українського -ість.
 P: Збірність, стан: -stwo, -ctwo | państwo, społeczeństwo, obywatelstwo, bezpieczeństwo, zwycięstwo, przywództwo; zdrowie, ubóstwo. Середній рід.
 P: Люди | -arz: piłkarz, dziennikarz; -nik: urzędnik, wyborca (-ca), kierowca; -ista, -ysta: ekonomista; -ec: naukowiec; -anin: Rosjanin, mieszczanin: мн. Rosjanie. Жінки: -ka: dziennikarka; -czyni: sprzedawczyni; naukowczyni (сучасне).
-P: Місця й знаряддя | -nia: księgarnia, piekarnia; -isko: lotnisko; -alnia: czytalnia. -acz, -arka: odkurzacz, zmywarka; -nik: czajnik.
+P: Місця й знаряддя | -nia: księgarnia, piekarnia; -isko: lotnisko; -alnia, -elnia: pralnia, czytelnia. -acz, -arka: odkurzacz, zmywarka; -nik: czajnik.
 P: Префікси | nie-, bez-: bezrobocie; współ-: współpraca; przeciw-: przeciwnik; nad-: nadmiar; pod-: podziemie; anty-, pro-; samo-: samorząd: самоврядування; ponad-.
 P: Коментар до новини | Факт одним реченням; моя оцінка; причина; наслідок; запитання. Uważam za słuszne, że …; Niepokoi mnie to, że …; Warto zapytać, kto ….
 E: Samorządność to nie tylko prawo, lecz i odpowiedzialność obywateli. | Самоврядність, відповідальність: -ość.
