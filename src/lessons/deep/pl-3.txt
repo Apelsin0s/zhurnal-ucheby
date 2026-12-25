@@ -1,0 +1,744 @@
+@pl13.1
+D: Просте майбутнє виглядає як теперішній час, але дієслово доконане: robię «роблю», zrobię «зроблю». Нових закінчень учити не треба: бери знайому групу. Пиши, ніби це теперішній: napisać: napiszę, napiszesz, napisze.
+D: Часті форми, які варто знати напам'ять: zrobię, powiem, wezmę, dam, kupię, zadzwonię, pójdę, pojadę, przyjdę, zobaczę, zacznę, znajdę. «Він»: da, zje, powie, weźmie.
+E: Zaraz przyjdę. | Одна дія, результат.
+E: Co mi powiesz? | powiedzieć: powiem, powiesz.
+E: Oni kupią nowy samochód. | «Вони»: -ą.
+B: Jutro piszę do ciebie list i go kończę. (результат) | Jutro napiszę do ciebie list. | Завершена дія: доконаний.
+B: Ja dawę ci książkę jutro. | Dam ci jutro książkę. | dać: dam, dasz, da.
+B: On wezmie parasol. | On weźmie parasol. | wezmę, але weźmiesz, weźmie.
+t: Jutro ___ do ciebie. (zadzwonić, я) | zadzwonię | dzwoniłem | będę zadzwonić
+t: Kiedy (ty) ___ obiad? (zrobić) | zrobisz | robiłeś | zrobiesz
+t: Oni ___ nowy dom. (kupić) | kupią | kupię | kupiją
+t: (я) ___ ci prawdę. (powiedzieć) | Powiem | Powiedzę | Mówiłem
+t: Ona ___ taksówkę. (wziąć) | weźmie | wezmie | wziąść
+t: My ___ jutro do kina. (pójść) | pójdziemy | idziliśmy | pójdemy
+@pl13.2
+D: Складене майбутнє: будь-яка форма będę + недоконане дієслово. Є два рівні варіанти: з інфінітивом (będę pracować) і з формою на -ł (będę pracował, będę pracowała). Другий показує стать і рід, у множині: będą pracowali або pracowały.
+D: Обидва варіанти правильні, вибирай будь-який. Не змішуй: або інфінітив, або -ł. Саме być у майбутньому не потребує другого слова: Jutro będę w domu.
+E: Latem będę pracować w hotelu. | Процес, тривалий час.
+E: Anna będzie studiowała w Krakowie. | Форма на -ła: жінка.
+E: Jutro będzie zimno. | Сам być.
+B: Będę pracuję jutro. | Będę pracować jutro. | Після będę не теперішній час.
+B: Ona będzie czytał. | Ona będzie czytała. | Рід має збігатися.
+B: Jutro będę być w domu. | Jutro będę w domu. | być тут зайве.
+t: Jutro (ja) ___ się uczyć. | będę | będzie | jestem
+t: Oni ___ grać w piłkę. | będą | będę | są
+t: Marek będzie ___. | gotował | gotowała | gotuje
+t: Dziewczyny będą ___. | tańczyły | tańczyli | tańczą
+t: Co (ty) ___ robić w weekend? | będziesz | będzie | będę
+t: W sobotę ___ w domu. (ми) | będziemy | będziemy być | jesteśmy być
+@pl13.3
+D: Перевір себе питанням «що робити?» чи «що зробити?». Після będę може бути лише «що робити»: będę czytać. «Що зробити» саме вже означає майбутнє: przeczytam. Українська має те саме: «буду читати», «прочитаю», і ніколи «буду прочитати».
+D: Вибір змінює зміст: Będę czytać tę książkę: проводитиму час за читанням. Przeczytam tę książkę: дійду до кінця.
+E: Wieczorem będę oglądać film. | Заняття на вечір.
+E: Obejrzę ten film i ci opowiem. | До кінця, потім друга дія.
+E: Będę dzwonić codziennie. Zadzwonię jutro. | Повторення і один раз.
+B: Będę kupić chleb. | Kupię chleb. | Доконаний без będę.
+B: Będę napisał list. | Napiszę list. | Доконаний без będę.
+B: Codziennie przeczytam gazetę. | Codziennie będę czytać gazetę. | Повторення: недоконаний.
+t: Jutro ___ zakupy (один раз, результат). | zrobię | będę zrobić | robiłem
+t: Cały wieczór ___ | będę sprzątać. | będę posprzątać. | posprzątać będę.
+t: Яке речення неможливе? | Będę powiedzieć. | Będę mówić. | Powiem.
+t: «Прочитаю» польською: | przeczytam | będę przeczytać | czytam
+t: Codziennie ___ polskiego. | będę się uczyć | nauczę się | będę się nauczyć
+t: Za chwilę ___ (я). | wrócę | będę wrócić | wracałem
+@pl13.4
+D: Три модальні дієслова у майбутньому люблять форму на -ł: będę mógł (чоловік), będę mogła (жінка); «ви»: będziecie musieli. Після них ще один інфінітив: Będę musiał wstać o piątej.
+D: Рід і число дивись за підметом: ona będzie mogła, oni będą mogli. Безособові: będzie można, trzeba będzie.
+E: Jutro nie będę mogła przyjść. | Говорить жінка.
+E: Oni będą musieli poczekać. | Група з чоловіком: -eli.
+E: Trzeba będzie kupić bilet. | Безособово.
+B: Będę móc przyjść. | Będę mógł przyjść. | Потрібна форма на -ł.
+B: Będę muszę pracować. | Będę musiał pracować. | Не теперішній після będę.
+B: Ona będzie mógł pomóc. | Ona będzie mogła pomóc. | Жінка: mogła.
+t: (чоловік) Jutro będę ___ pracować. | musiał | musieć | muszę
+t: (жінка) Nie będę ___ przyjść. | mogła | móc | mógł
+t: Oni będą ___ odpocząć. | chcieli | chcieć będą | chcą
+t: Trzeba ___ zadzwonić do lekarza. (майбутнє) | będzie | będę | będą
+t: Kobiety będą ___ czekać. | musiały | musieli | musieć są
+t: W niedzielę będzie ___ wejść za darmo. | można | móc | mogła
+@pl13.5
+D: Тут українська твій союзник: «коли повернусь, подзвоню»: Kiedy wrócę, zadzwonię. Обидві частини майбутні. Обережно лише з англійською: там після when теперішній, не переноси звичку.
+D: Jeśli та jeżeli: якщо (jeżeli трохи офіційніше). Kiedy і gdy: коли. Jak у розмові теж «коли, якщо». Перед цими словами в середині речення завжди кома: Zadzwonię, kiedy wrócę.
+E: Jeśli będzie padać, zostaniemy w domu. | Обидві частини в майбутньому.
+E: Gdy skończę pracę, pójdę na siłownię. | Gdy = kiedy.
+E: Powiem ci, jak się dowiem. | Розмовне jak.
+B: Kiedy wracam jutro, zadzwonię. | Kiedy wrócę jutro, zadzwonię. | Майбутнє в обох частинах.
+B: Zadzwonię kiedy wrócę. | Zadzwonię, kiedy wrócę. | Кома обов'язкова.
+B: Jeśli mam jutro czas, przyjdę. | Jeśli będę miał jutro czas, przyjdę. | Краще майбутнє.
+t: Kiedy ___, zadzwonię. (wrócić, я) | wrócę | wracałem | wrócić
+t: Jeśli ___ ładna pogoda, pójdziemy na spacer. | będzie | była | być
+t: ___ skończysz, daj mi znać. | Kiedy | Czy | Niż
+t: Де правильна кома? | Przyjdę, jeśli będę mógł. | Przyjdę jeśli, będę mógł. | Przyjdę jeśli będę, mógł.
+t: Jeśli (ty) ___ głodny, zrobię kanapki. | będziesz | byłeś | być
+t: «Gdy» означає | коли | де | чому
+@pl14.1
+D: Celownik це «кому?»: той, хто отримує або для кого щось відбувається. В українській дієслова майже ті самі: допомагати, дякувати, вірити, заважати, дати, показати. Будуй так: дієслово + кому + що: Daję mamie kwiaty.
+D: Дрібна різниця: телефонувати кому, але по-польськи dzwonić do kogo: Dzwonię do mamy. І питати кого: pytam mamę (знахідний). Після dzięki, przeciwko, wbrew теж celownik.
+E: Pomagam bratu w lekcjach. | pomagać komu.
+E: Dziękuję pani za pomoc. | dziękować komu za co.
+E: Dzięki tobie zdałem egzamin. | dzięki komu.
+B: Pomagam brata. | Pomagam bratu. | pomagać + кому.
+B: Dzwonię mamie. | Dzwonię do mamy. | dzwonić do + родовий.
+B: Dziękuję za pomoc ciebie. | Dziękuję ci za pomoc. | Кому: ci.
+t: Kupuję prezent ___. (siostra) | siostrze | siostrę | siostry
+t: Pomagam ___. (mama) | mamie | mamę | mama
+t: Dzwonię ___. | do Marka | Markowi | Marka
+t: Яке дієслово бере celownik? | wierzyć | widzieć | czekać
+t: Pokazuję ___ zdjęcia. (kolega) | koledze | kolegę | kolegi
+t: Dzięki ___ (ty) mam pracę. | tobie | ciebie | tobą
+@pl14.2
+D: Чоловічий рід зазвичай -owi: Markowi, lekarzowi, synowi. Коротка група з -u, яку варто завчити: bratu, ojcu, panu, chłopcu, psu, kotu, Bogu, światu. Українське «братові» збиває: brat має лише bratu.
+D: Жіночий збігається з місцевим: mamie, siostrze, matce, koleżance, babci, pani. Чоловіки на -a так само: koledze, tacie, kierowcy. Середній: dziecku. Множина для всіх: -om: rodzicom, dzieciom, przyjaciołom.
+E: Dałem psu wodę. | Виняток на -u.
+E: Kupiłam babci kwiaty. | babcia: babci.
+E: Opowiadam dzieciom bajkę. | Множина: -om.
+B: bratowi | bratu | Такої форми немає.
+B: Pomagam rodzicam. | Pomagam rodzicom. | Множина: -om.
+B: Daję matkę kwiaty. | Daję matce kwiaty. | matka: matce.
+t: Daję wodę ___. (kot) | kotu | kotowi | kota
+t: Pomagam ___. (syn) | synowi | synu | syna
+t: Dziękuję ___. (pani) | pani | panią | panu
+t: Kupuję zabawkę ___. (dziecko) | dziecku | dzieckowi | dziecka
+t: Wierzę ___. (przyjaciele) | przyjaciołom | przyjaciół | przyjaciołami
+t: Pokazuję mieszkanie ___. (tata) | tacie | tatowi | tatę
+@pl14.3
+D: Короткі форми mi, ci, mu, ненаголошені, стоять після першого слова або дієслова: Daj mi to. Podoba mi się. Довгі mnie, tobie, jemu потрібні на початку речення, для протиставлення і після прийменника: Mnie to dziwi, a tobie?
+D: Жіночий має лише jej, множина nam, wam, im. Після прийменників з'являється n: dzięki niemu, dzięki niej, przeciwko nim. Ввічливо: panu, pani, państwu.
+E: Powiedz mi, co się stało. | Коротка форма.
+E: Tobie dam, a jemu nie. | Протиставлення: довгі форми.
+E: Czy mogę panu pomóc? | Ввічливо до чоловіка.
+B: Mi to nie przeszkadza. | Mnie to nie przeszkadza. | На початку довга форма.
+B: Daj mnie wodę. | Daj mi wodę. | Без наголосу: mi.
+B: dzięki mu | dzięki niemu | Після прийменника n-.
+t: Daj ___ książkę. (мені) | mi | mnie | ja
+t: ___ się to podoba, a tobie? (мені) | Mnie | Mi | Ja
+t: Powiedziałem ___ prawdę. (їй) | jej | ją | niej
+t: Pomogę ___. (вам, друзі) | wam | was | wy
+t: Dzięki ___ zdałam. (йому) | niemu | mu | jemu
+t: Czy mogę ___ w czymś pomóc? (до жінки) | pani | panią | jej pani
+@pl14.4
+D: Конструкція як українське «мені подобається»: предмет є підметом і керує дієсловом: Podoba mi się ten dom (один), Podobają mi się te domy (кілька). Людина стоїть у celownik.
+D: Lubię бере знахідний і означає сталу любов: Lubię kawę. Podoba mi się: враження від вигляду, музики, фільму, міста. Про їжу кажуть smakuje mi: Ta zupa mi smakuje. Минулий час за родом предмета: Podobał mi się film. Podobała mi się książka.
+E: Podoba ci się Warszawa? | Враження від міста.
+E: Podobają mi się twoje buty. | Множина: podobają.
+E: Smakuje mi ta zupa. | Їжа: smakować.
+B: Ja podobam się ten film. | Podoba mi się ten film. | Людина: mi.
+B: Podoba mi się te buty. | Podobają mi się te buty. | Предметів кілька.
+B: Podobał mi się ta książka. | Podobała mi się ta książka. | Рід книжки.
+t: Bardzo ___ mi się ten obraz. | podoba | podobają | lubię
+t: ___ mi się te spodnie. | Podobają | Podoba | Podobam
+t: Czy ___ się podoba? (пані) | pani | panią | pan
+t: ___ kawę. (люблю взагалі) | Lubię | Podoba mi się | Podobam
+t: Ten sernik bardzo mi ___. | smakuje | podoba jeść | lubi
+t: Wczoraj ___ mi się koncert. | podobał | podobała | podobało
+@pl14.5
+D: Стан людини польська показує як українська: кому + слово: Zimno mi. Jest mi gorąco. Smutno mi. Минулий: Było mi zimno, майбутній: Będzie ci miło. Підмета немає, тому завжди середній рід: było.
+D: Chce mi się + інфінітив або іменник: Chce mi się pić (хочеться пити), Nie chce mi się iść (не хочеться, ліньки). Jest mi przykro: мені прикро, співчуття. Але: jestem głodny, jestem zmęczony.
+E: Czy jest ci zimno? | Питання про стан.
+E: Nie chce mi się gotować. | Немає бажання.
+E: Było nam bardzo miło. | Минулий: było.
+B: Ja jestem zimno. | Jest mi zimno. | Стан: кому.
+B: Jestem zimny. (мені холодно) | Zimno mi. | Zimny: холодний на дотик.
+B: Chcę mi się spać. | Chce mi się spać. | Дієслово безособове.
+t: ___ mi zimno. | Jest | Jestem | Mam
+t: Chce ___ się spać. (мені) | mi | mnie | ja
+t: Wczoraj ___ mi smutno. | było | był | byłam
+t: Jest ___ przykro. (нам) | nam | nas | my
+t: Nudzi ___ się. (їм) | im | ich | oni
+t: Мені хочеться пити: | Chce mi się pić. | Chcę mi się pić. | Jestem pić.
+@pl15.1
+D: Дві осі. Перша: ноги чи колеса. Друга: зараз чи взагалі. Iść, chodzić: ноги. Jechać, jeździć: колеса. Якщо скажеш Idę do Krakowa, поляк уявить, що ти йдеш триста кілометрів пішки.
+D: Виняток: коли йдеться про сам факт (школа, кіно, концерт), кажуть iść і chodzić, навіть якщо їдеш: Idę do kina, Chodzę na basen. Літак: lecieć, latać. Корабель: płynąć, pływać.
+E: Idę do sklepu, to blisko. | Пішки.
+E: Jadę do babci pociągiem. | Транспорт.
+E: W piątek lecimy do Rzymu. | Літак: lecieć.
+B: Idę do Warszawy autobusem. | Jadę do Warszawy autobusem. | Транспорт: jechać.
+B: Jadę do kina pieszo. | Idę do kina pieszo. | Пішки: iść.
+B: Jadę samolotem do Londynu. | Lecę samolotem do Londynu. | Літак: lecieć.
+t: ___ do Gdańska pociągiem. (я, зараз) | Jadę | Idę | Chodzę
+t: Teraz ___ pieszo do pracy. | idę | jadę | jeżdżę
+t: Jutro ___ samolotem do Paryża. (ми) | lecimy | idziemy | jedziemy pieszo
+t: Dzieci codziennie ___ do szkoły pieszo. | chodzą | jeżdżą | jadą
+t: Дієслово для корабля: | płynąć | jechać | iść
+@pl15.2
+D: Один напрямок, зараз або з планом: iść, jechać. Звичка, туди й назад, без напрямку: chodzić, jeździć. Українські «іду, ходжу, їду, їжджу» працюють так само, довірся їм.
+D: Дивись на слова часу: teraz, dziś, jutro, w tej chwili: iść, jechać. Zwykle, często, codziennie, co tydzień, rzadko: chodzić, jeździć. Уміння: Dziecko już chodzi (вже ходить), Umiem jeździć na rowerze.
+E: Dokąd idziesz? Na pocztę. | Зараз.
+E: Co niedzielę jeździmy nad jezioro. | Щонеділі.
+E: Nie umiem jeździć na nartach. | Уміння.
+B: Codziennie idę na siłownię. | Codziennie chodzę na siłownię. | Регулярно: chodzić.
+B: Teraz chodzę do sklepu. | Teraz idę do sklepu. | У цю мить: iść.
+B: Często jadę do Lwowa. | Często jeżdżę do Lwowa. | Регулярно: jeździć.
+t: Zwykle ___ do pracy autobusem. | jeżdżę | jadę | idę
+t: Cześć! Dokąd ___? | idziesz | chodzisz | jeździsz
+t: Co roku ___ w góry. (ми) | jeździmy | jedziemy | idziemy
+t: Dziś wieczorem ___ do teatru. (я) | idę | chodzę | jeżdżę
+t: Umiesz ___ na rowerze? | jeździć | jechać | iść
+t: Moja córka ___ do przedszkola. (звичка) | chodzi | idzie | jedzie
+@pl15.3
+D: Пастки у формах. Iść: idę, idziesz, а минулий szedłem, szłam. Chodzić: chodzę, chodzisz, правильне. Jechać: jadę, jedziesz, але jadą: a в «я» та «вони», e в решті. Jeździć: jeżdżę, jeździsz, jeżdżą.
+D: Минулий: jechałem, jechałam; jeździłem, jeździłam. З префіксом po- один раз: pójdę, pojadę, poszedłem, pojechałem. Наказ: idź, chodź (ходи сюди!), jedź.
+E: Jadę, jedziesz, jadą. | a, e, a.
+E: Często jeżdżę metrem, a ty jeździsz autobusem. | Дві форми поруч.
+E: Chodź tutaj! | Саме chodź, а не idź.
+B: Ja jedę do domu. | Ja jadę do domu. | «Я»: jadę.
+B: Oni jedą. | Oni jadą. | «Вони»: jadą.
+B: Ja jeździę rowerem. | Ja jeżdżę rowerem. | «Я»: jeżdżę.
+t: Ty ___ do domu? (jechać) | jedziesz | jadziesz | jeżdżisz
+t: Oni często ___ na wieś. (jeździć) | jeżdżą | jeździą | jedą
+t: (жінка) Wczoraj ___ tramwajem. (jechać) | jechałam | jadłam | jechałem
+t: ___ do mnie! (ходи сюди) | Chodź | Idź | Jedź
+t: My ___ do parku. (iść) | idziemy | idemy | szliśmy idą
+t: Ja nie ___ samochodem. (jeździć) | jeżdżę | jeździę | jadżę
+@pl15.4
+D: Транспорт у narzędnik без прийменника: autobusem, metrem, taksówką. Можна й w autobusie, але це вже місце: Czytam w autobusie. Для велосипеда: jadę rowerem або na rowerze, лижі: na nartach.
+D: Напрямок: більшість місць do + родовий: do pracy, do centrum, do Polski. З na + знахідний: na dworzec, na lotnisko, na pocztę, na uniwersytet, na koncert, na zajęcia, na wieś. До людини: do lekarza, do Anny.
+E: Jadę taksówką na lotnisko. | Чим і куди.
+E: Jeździmy na wieś do dziadków. | na wieś: у село.
+E: Siedzę w tramwaju i czytam. | Місце, а не засіб.
+B: Jadę na autobusie. | Jadę autobusem. | Без прийменника.
+B: Jadę w Polskę. (в країну) | Jadę do Polski. | Країна: do.
+B: Idę w dworzec. | Idę na dworzec. | Dworzec: na.
+t: Jadę ___. (metro) | metrem | na metrze | w metro
+t: Jedziemy ___ Niemiec. | do | na | w
+t: Jadę ___ lotnisko. | na | do | w
+t: Idę ___ dentysty. | do | na | u
+t: Jeżdżę ___ do pracy. (rower) | rowerem | rowerą | rowera
+t: Jedziemy ___ wieś. | na | do | nad
+@pl15.5
+D: На касі: Poproszę dwa bilety do Krakowa na jutro, na siódmą rano. Normalny czy ulgowy? W jedną stronę czy w obie strony? Уточни: Czy to jest pociąg bezpośredni, czy z przesiadką? (прямий, з пересадкою).
+D: Оголошення: Pociąg do Gdyni odjedzie z peronu trzeciego, z toru szóstego. Opóźniony o dziesięć minut. Дієслова: wsiadać (сідати), wysiadać (виходити), przesiadać się (пересідати), odjeżdżać (відправлятися), przyjeżdżać (прибувати).
+E: Poproszę bilet ulgowy do Lublina. | Пільговий.
+E: Muszę się przesiąść w Poznaniu. | Пересадка.
+E: O której przyjeżdża pociąg z Wrocławia? | Прибуття.
+B: Chcę bilet na Gdańsk. | Poproszę bilet do Gdańska. | Місто: do, ввічливо: poproszę.
+B: Pociąg opóźnia na 20 minut. | Pociąg jest opóźniony o 20 minut. | Запізнення: o.
+t: Poproszę bilet w obie ___. | strony | stronę | kierunki
+t: Pociąg ma opóźnienie. Jest ___ o godzinę. | opóźniony | spóźnił | późno
+t: Z którego ___ odjeżdża pociąg? | peronu | peron | peronie
+t: Пересадка: | przesiadka | przystanek | podróż
+t: Muszę ___ na następnej stacji. (вийти) | wysiąść | wsiąść | odjechać
+t: Bilet ___ dla studenta | ulgowy | normalny drogi | opóźniony
+@pl16.1
+D: Якщо в групі немає чоловіків, називний і знахідний множини однакові: To są książki, Czytam książki. Це полегшує життя: одна форма для «хто, що» і «кого, що». Навіть тварини: Lubię koty, Mam dwa psy.
+D: У чоловічій групі інакше: To są studenci, але Znam studentów. Це окрема тема. Поки що вчи форму для речей, жінок, дітей і тварин: вона потрібна найчастіше.
+E: Te kwiaty są piękne. Kupiłem te kwiaty. | Форма та сама.
+E: Mam dwie córki. | Жінки: знахідний = називний.
+E: Widzę psy i koty. | Тварини так само.
+B: Kupiłem nowych butów. | Kupiłem nowe buty. | Для речей знахідний = називний.
+B: Lubię kotów. | Lubię koty. | Тварини не належать до чоловічої групи.
+t: Mam nowe ___. | buty | butów | butami
+t: Lubię ___. (pies, мн.) | psy | psów | psi
+t: Znam te ___. (kobieta) | kobiety | kobiet | kobietami
+t: To są moje ___. | dzieci | dziecka | dziećmi
+t: У якому реченні форма чоловічої групи? | Znam studentów. | Znam studentki. | Znam te miasta.
+@pl16.2
+D: Дивись на останній звук. Твердий: -y: stoły, kwiaty, kobiety, szkoły. Після k, g: -i: znaki, parki, książki, nogi. М'який або cz, sz, rz, ż, c, l: -e: konie, klucze, lekarze (чоловіки), ulice, hotele, noce.
+D: Іноді випадає e: sweter: swetry, pies: psy, palec: palce. Ó переходить в o: stół: stoły, samochód: samochody, pokój: pokoje. Українська підказує: стіл, столи.
+E: jeden samochód, dwa samochody | ó, o.
+E: jedna książka, dwie książki | k + i.
+E: jeden klucz, trzy klucze | cz: -e.
+B: dwa stóły | dwa stoły | ó переходить в o.
+B: książky | książki | Після k: -i.
+B: dwa hotely | dwa hotele | l: -e.
+t: jeden dom, dwa ___ | domy | domi | dome
+t: jedna ulica, dwie ___ | ulice | ulicy | ulici
+t: jeden bank, trzy ___ | banki | banky | banke
+t: jeden pokój, dwa ___ | pokoje | pokóje | pokoi
+t: jedna sukienka, dwie ___ | sukienki | sukienky | sukienke
+t: jeden palec, dwa ___ | palce | palece | palcy
+@pl16.3
+D: Середній рід: -o, -e, -ie міняємо на -a: okno: okna, morze: morza, mieszkanie: mieszkania. Слова на -um: muzeum: muzea, centrum: centra. На -ę: imię: imiona, zwierzę: zwierzęta.
+D: Особливі форми для парних частин тіла: oko: oczy, ucho: uszy, ręka: ręce. І dziecko: dzieci. Вони не підкоряються правилу, але дуже часті.
+E: Te mieszkania są drogie. | -nie: -nia.
+E: Mam zielone oczy. | oko: oczy.
+E: W Krakowie są ciekawe muzea. | muzeum: muzea.
+B: dziecka się bawią | dzieci się bawią | Виняток.
+B: moje oka | moje oczy | Очі людини: oczy.
+B: muzeumy | muzea | -um: -a.
+t: jedno jajko, dwa ___ | jajka | jajki | jajko
+t: jedno muzeum, dwa ___ | muzea | muzeumy | muzeum
+t: Moje ___ są zmęczone. (oko) | oczy | oka | oki
+t: jedno imię, dwa ___ | imiona | imięta | imia
+t: Myję ___. (ręka) | ręce | ręki | rękę obie
+t: jedno zwierzę, dwa ___ | zwierzęta | zwierzy | zwierzęcia
+@pl16.4
+D: Для всієї нечоловічої групи прикметник має -e, байдуже, який був рід: nowe domy, nowe szkoły, nowe okna. Після k, g: -ie: wysokie, drogie, polskie. Вказівні: te, tamte. Присвійні: moje, twoje, nasze, wasze. Питання: jakie?
+D: Числа 2, 3, 4 стоять з тією самою формою: dwa nowe domy, dwie nowe szkoły, trzy nowe okna.
+E: Te niebieskie buty są twoje? | Усе на -e.
+E: Jakie filmy lubisz? | Питання: jakie.
+E: Mam dwie młodsze siostry. | Після 2 прикметник теж на -e.
+B: nowy buty | nowe buty | Множина: -e.
+B: ta spodnie | te spodnie | Множина: te.
+B: wysoke domy | wysokie domy | Після k: -ie.
+t: ___ książki są moje. | Te | Ta | Ci
+t: Lubię ___ koszule. (biały) | białe | biała | biali
+t: ___ masz oczy? | Jakie | Jaki | Jacy
+t: dwie ___ kawy (duży) | duże | duża | dużych
+t: ___ góry (wysoki) | wysokie | wysoke | wysocy
+t: To są ___ dokumenty. (мої) | moje | moi | mój
+@pl16.5
+D: Слова лише в множині: spodnie, dżinsy, okulary, nożyczki, drzwi, urodziny, wakacje. З ними все в множині: Te spodnie są, moje urodziny były. Рахуй парами: jedna para spodni.
+D: Діалог: Szukam niebieskiej koszuli. Czy mogę przymierzyć? Przymierzalnia jest po lewej. Za duża (завелика), za mała. Czy jest większy rozmiar? Biorę. Gdzie jest kasa? Pasować: пасувати: Ta kurtka panu pasuje.
+E: Drzwi są otwarte. | Лише множина: są.
+E: Te spodnie są za długie. | za + прикметник: занадто.
+E: Poproszę rozmiar M. | Розмір.
+B: Ten spodeń jest drogi. | Te spodnie są drogie. | Немає однини.
+B: Drzwi jest zamknięte. | Drzwi są zamknięte. | Дієслово в множині.
+B: To jest bardzo mały dla mnie. (замалий) | To jest za małe. | Занадто: za.
+t: Moje okulary ___ na stole. | są | jest | ma
+t: Te buty są ___ małe. (занадто) | za | bardziej | dużo
+t: Czy mogę ___ tę sukienkę? | przymierzyć | mierzyć się | kupować teraz
+t: ___ urodziny są w maju. | Moje | Mój | Moja
+t: Gdzie jest ___? (де міряють) | przymierzalnia | przystanek | kuchnia
+t: Drzwi ___ zamknięte. | były | było | była
+@pl17.1
+D: Родовий множини відповідає на «скількох? чого багато?». Приводи: числа від 5 (крім 22-24, 32-34 і так далі), слова кількості dużo, mało, kilka, ile, відсутність nie ma, заперечення, прийменники do, z, od, bez, dla.
+D: 2, 3, 4 беруть називний, як в українській: trzy książki, але pięć książek. Після 12, 13, 14 родовий: dwanaście książek. Дивись на останнє слово числа: dwadzieścia dwie książki.
+E: Ile masz książek? Dużo. | Після ile.
+E: Mam cztery koty i pięć psów. | 4: називний, 5: родовий.
+E: Nie jem warzyw. | Заперечення.
+B: pięć książki | pięć książek | Від 5: родовий.
+B: dużo ludzie | dużo ludzi | Після dużo родовий.
+B: trzy książek | trzy książki | 3: називний.
+t: pięć ___ (kobieta) | kobiet | kobiety | kobietów
+t: cztery ___ (kobieta) | kobiety | kobiet | kobietom
+t: Nie ma ___. (bilet) | biletów | bilety | bilet
+t: kilka ___ (dzień) | dni | dzień | dniach
+t: dwadzieścia trzy ___ (dom) | domy | domów | dom
+t: trzynaście ___ (dom) | domów | domy | domu
+@pl17.2
+D: Жіночий на -a і середній на -o: просто відкинь голосну: kobieta: kobiet, szkoła: szkół, miasto: miast, drzewo: drzew. Якщо лишаються дві приголосні, вставляється e: książka: książek, okno: okien, jabłko: jabłek, matka: matek.
+D: Часто o переходить в ó, ę в ą: noga: nóg, szkoła: szkół, godzina: godzin, ręka: rąk, święto: świąt. М'які жіночі: -i: noc: nocy, kość: kości, stacja: stacji. На -nie: mieszkanie: mieszkań.
+E: sześć godzin | godzina: godzin.
+E: kilo jabłek | Вставне e.
+E: dużo mieszkań | -anie: -ań.
+B: dziesięć kobietów | dziesięć kobiet | Жіночий без закінчення.
+B: pięć jajków | pięć jajek | Середній: без закінчення.
+B: dużo oknów | dużo okien | Вставне e.
+t: siedem ___ (godzina) | godzin | godziny | godzinów
+t: dużo ___ (miasto) | miast | miastów | miasta
+t: kilka ___ (szkoła) | szkół | szkoł | szkoły
+t: osiem ___ (szklanka) | szklanek | szklank | szklanków
+t: Nie mam ___. (siostra) | sióstr | siostrów | siostry dwie
+t: dziesięć ___ (jajko) | jajek | jajków | jajka
+@pl17.3
+D: Чоловічий твердий: -ów: domów, kotów, studentów, banków. М'який і після cz, sz, rz, ż: -y або -i: kluczy, lekarzy, talerzy, gości, koni, hoteli, nauczycieli. Після c зазвичай -ów: chłopców, але miesięcy.
+D: Є слова на -ów, хоч основа м'яка: krajów, pokoi або pokojów, uczniów, mężów. Якщо забув, скажи -ów: тебе зрозуміють, але для klucz і hotel вивчи правильно.
+E: Mam pięciu kolegów i sześć kluczy. | -ów і -y.
+E: W mieście jest dużo hoteli. | l: -i.
+E: Nie ma wolnych stolików. | k: -ów.
+B: pięć studenty | pięciu studentów | Чоловіки: pięciu + -ów.
+B: dużo kluczów | dużo kluczy | cz: -y.
+B: sześć miesiąców | sześć miesięcy | miesiąc: miesięcy.
+t: pięć ___ (dom) | domów | domy | dom
+t: kilka ___ (hotel) | hoteli | hotelów | hotele
+t: siedem ___ (miesiąc) | miesięcy | miesiąców | miesiące
+t: dużo ___ (klucz) | kluczy | kluczów | klucze
+t: kilo ___ (pomidor) | pomidorów | pomidory | pomidorach
+t: Nie znam tych ___. (nauczyciel) | nauczycieli | nauczycielów | nauczyciele
+@pl17.4
+D: Найчастіші особливі форми завчи цілими фразами: dużo ludzi, pięcioro dzieci, mało pieniędzy, dziesięć lat, sześć tygodni, kilka dni, para rąk. Rok має дві основи: jeden rok, dwa lata, pięć lat.
+D: Прикметники, займенники: -ych, -ich: nowych, wysokich, moich, tych, jakich: Nie mam tych nowych książek. Одна форма для всіх родів.
+E: Mam dwadzieścia osiem lat. | rok: lat.
+E: Nie lubię głośnych ludzi. | -ych + ludzi.
+E: Za kilka tygodni jadę do domu. | tydzień: tygodni.
+B: pięć roków | pięć lat | Інша основа.
+B: dużo pieniądze | dużo pieniędzy | Родовий.
+B: pięć nowe książek | pięć nowych książek | Прикметник: -ych.
+t: Mam trzydzieści ___. | lat | lata | roków
+t: W parku jest dużo ___. | dzieci | dziecków | dziecka
+t: Nie mam ___. (pieniądze) | pieniędzy | pieniądzów | pieniądze
+t: kilka ___ mieszkań | dużych | duże | dużymi
+t: pięć ___ temu (tydzień) | tygodni | tydzieni | tygodnie
+t: Nie znam ___ ludzi. (ці) | tych | te | tymi
+@pl17.5
+D: Після 5 і більше дієслово поводиться, як із «воно»: Pięć osób czeka. Pięć osób czekało. Після 2, 3, 4 множина: Trzy osoby czekają, czekały. Так само dużo, mało, kilka: Dużo ludzi mieszka tutaj. Kilka osób przyszło.
+D: Рецепт читають у наказовому або в інфінітиві: Pokrój cebulę. Dodaj dwie łyżki oleju. Smaż pięć minut. Zagotuj wodę. Міри беруть родовий: litr mleka, kilo mąki, szczypta soli.
+E: W pokoju było sześć osób. | Середній рід: było.
+E: Dodaj łyżkę masła. | Міра + родовий.
+E: Dwie osoby przyszły, pięć osób nie przyszło. | Порівняй.
+B: Pięć osób czekają. | Pięć osób czeka. | Від 5: однина.
+B: Dużo ludzi przyszli. | Dużo ludzi przyszło. | Минулий: -ło.
+B: szklanka mąka | szklanka mąki | Чого: родовий.
+t: Siedem osób ___ w firmie. | pracuje | pracują | pracujemy
+t: Trzy kobiety ___ na autobus. | czekają | czeka | czekało
+t: Kilka osób ___ wczoraj. | przyszło | przyszli | przyszły
+t: łyżeczka ___ (sól) | soli | sól | solą
+t: ___ cebulę w kostkę. | Pokrój | Kroisz | Pokroił
+t: Dużo ludzi ___ na koncercie. | było | byli | były
+@pl18.1
+D: Вищий ступінь: -szy, якщо основа закінчується на одну приголосну: nowy: nowszy, stary: starszy, młody: młodszy. -ejszy, якщо на кілька: ładny: ładniejszy, łatwy: łatwiejszy, ciepły: cieplejszy. Суфікси -ki, -oki, -eki випадають: krótki: krótszy, szeroki: szerszy, daleki: dalszy.
+D: Змінюється приголосна: drogi: droższy, wysoki: wyższy, niski: niższy, bliski: bliższy. Українська схожа: дорожчий, вищий, нижчий. Рід і число як завжди: tańszy, tańsza, tańsze.
+E: Mój brat jest starszy, a siostra młodsza. | Рід: -szy, -sza.
+E: Ten egzamin był łatwiejszy. | Дві приголосні: -ejszy.
+E: Szukam tańszego mieszkania. | Відмінюється.
+B: bardziej tani | tańszy | Коротке слово: -szy.
+B: drogszy | droższy | g: ż.
+B: wysokszy | wyższy | -oki випадає.
+t: stary: | starszy | stariejszy | staroszy
+t: ładny: | ładniejszy | ładnszy | bardziej ładniejszy
+t: wysoki: | wyższy | wysszy | wysokszy
+t: krótki: | krótszy | krótkszy | krótkiejszy
+t: Ta kawa jest ___. (drogi) | droższa | droższy | drogsza
+t: Szukam ___ pokoju. (tani) | tańszego | tańszy | tańszej
+@pl18.2
+D: Додай naj- до вищого ступеня, і все: nowszy: najnowszy, ładniejszy: najładniejszy. Пишемо разом. Порівняння в групі: z + родовий множини: najlepszy z nas, najtańszy ze wszystkich. Місце: w: najwyższy budynek w Polsce.
+D: Щоб підсилити: zdecydowanie najlepszy. Один із: jeden z najlepszych filmów (родовий множини).
+E: To najstarsza ulica w mieście. | naj- + starsza.
+E: Ona jest najmłodsza z nas. | z + родовий.
+E: To jeden z najpiękniejszych parków. | jeden z + родовий множини.
+B: najdobry | najlepszy | Naj- лише до вищого ступеня.
+B: naj lepszy | najlepszy | Разом.
+B: najwyższy od wszystkich | najwyższy ze wszystkich | Група: z.
+t: Найвищий: | najwyższy | najwysoki | naj wyższy
+t: To jest ___ film roku. (dobry) | najlepszy | najdobrzejszy | lepszy z
+t: najstarszy ___ nas | z | od | niż
+t: To jeden z ___ hoteli. | najtańszych | najtańszy | najtańsze
+t: najdłuższa rzeka ___ Polsce | w | z | od
+t: To ___ dzień w roku. (krótki) | najkrótszy | najkrótki | naj krótszy
+@pl18.3
+D: Чотири пари, без яких не обійтися: dobry: lepszy, zły: gorszy, duży: większy, mały: mniejszy. Українська майже підказує: ліпший, гірший, більший, менший. Далі додавай naj-.
+D: Не плутай: starszy може означати і «старший», і «старіший»; większy: про розмір; więcej: про кількість: większe mieszkanie, але więcej czasu.
+E: Dzisiaj pogoda jest gorsza niż wczoraj. | zły: gorszy.
+E: Potrzebujemy większego stołu. | Розмір: większy.
+E: To moja najlepsza przyjaciółka. | dobry: najlepszy.
+B: dobrszy | lepszy | Інша основа.
+B: Mam większy czas. | Mam więcej czasu. | Кількість: więcej + родовий.
+B: bardziej mały | mniejszy | Є окрема форма.
+t: dobry: | lepszy | dobrzejszy | dobrszy
+t: Ten pokój jest ___. (mały) | mniejszy | malszy | małszy
+t: Potrzebuję ___ czasu. | więcej | większy | większego
+t: To był ___ dzień w moim życiu. (zły) | najgorszy | najzły | gorszy
+t: Czy jest ___ rozmiar? (duży) | większy | więcej | dużejszy
+t: lekki: | lżejszy | lekkszy | lekciejszy
+@pl18.4
+D: Bardziej беруть довгі прикметники, дієприкметники й запозичення: interesujący, zmęczony, znany, elegancki, popularny (також popularniejszy). Менше: mniej. Ніколи не поєднуй bardziej з -szy.
+D: Прислівники (як?): dobrze: lepiej, źle: gorzej, dużo: więcej, mało: mniej, bardzo: bardziej, szybko: szybciej, wolno: wolniej, łatwo: łatwiej, tanio: taniej. Найвищий: naj-: najlepiej, najszybciej.
+E: Czuję się dzisiaj lepiej. | Як? Прислівник.
+E: Ten film jest bardziej interesujący. | Довгий прикметник.
+E: Proszę mówić wolniej. | Прохання для кожного дня.
+B: bardziej lepszy | lepszy | Лише один засіб.
+B: On mówi lepszy niż ja. | On mówi lepiej niż ja. | Дія: прислівник.
+B: więcej interesujący | bardziej interesujący | З прикметником bardziej.
+t: Mówisz po polsku coraz ___. | lepiej | lepszy | dobrzej
+t: Jestem ___ zmęczony niż wczoraj. | bardziej | więcej | bardzo
+t: Pociągiem jest ___. (szybko) | szybciej | szybszy | bardziej szybko
+t: źle: | gorzej | gorszy | źlej
+t: Ten fotel jest ___ wygodny. (менш) | mniej | mniejszy | mało
+t: Tu jest ___. (tanio) | taniej | tańszy | bardziej tani
+@pl18.5
+D: Два способи сказати «ніж»: niż + називний (Anna jest wyższa niż Marek) або od + родовий (Anna jest wyższa od Marka). Перед niż з іменником коми немає. Якщо після niż ціле речення, кома є: Jest lepiej, niż myślałem.
+D: Сила різниці: dużo, o wiele, znacznie (набагато), trochę (трохи): o wiele droższe. Рівність: tak samo … jak: tak samo wysoki jak ja. Залежність: im …, tym …: Im więcej czytam, tym więcej rozumiem.
+E: Kraków jest mniejszy od Warszawy. | od + родовий.
+E: Ona jest tak samo wysoka jak ty. | Рівність: jak.
+E: Im wcześniej, tym lepiej. | Чим раніше, тим краще.
+B: wyższy jak ja | wyższy niż ja | Різниця: niż; jak лише для рівності.
+B: wyższy od Marek | wyższy od Marka | od + родовий.
+B: bardzo droższy | dużo droższy | З вищим ступенем dużo.
+t: Jestem starszy ___ brat. | niż | od | jak
+t: Jestem starszy ___ brata. | od | niż | jak
+t: To jest ___ droższe. | o wiele | bardzo | tak
+t: Jest tak samo dobry ___ tamten. | jak | niż | od
+t: ___ więcej ćwiczysz, tym lepiej mówisz. | Im | Tym | Niż
+t: Застава за квартиру: | kaucja | czynsz | media
+@pl19.1
+D: Наказовий для «ти»: основа без закінчення. Візьми «він»: pisze: pisz, robi: rób, mówi: mów, kupi: kup. Якщо «він» закінчується на -a, бери «вони»: czytają: czytaj, zamykają: zamykaj, dają: daj.
+D: Після кількох приголосних додається -ij, -yj: zamknie: zamknij, śpi: śpij, weźmie виняток: weź. Кінцева приголосна може м'якшати: idzie: idź, siedzi: siedź. Винятки: bądź, miej, jedz, wiedz, powiedz, weź.
+E: Czytaj głośno i nie bój się błędów. | -aj і bój się.
+E: Zamknij drzwi, proszę. | -ij після групи приголосних.
+E: Bądź cicho! | być: bądź.
+B: Pisaj do mnie! | Pisz do mnie! | pisze без -e.
+B: Czyta głośniej! | Czytaj głośniej! | -aj.
+B: Powiedzi mi. | Powiedz mi. | Особлива форма.
+t: (robić) ___ to teraz! | Rób | Robij | Robi
+t: (słuchać) ___ mnie! | Słuchaj | Słucha | Słuchij
+t: (być) ___ ostrożny! | Bądź | Jest | Będzie
+t: (wziąć) ___ parasol! | Weź | Weźmij | Bierze
+t: (iść) ___ do domu! | Idź | Idzi | Iść
+t: (kupić) ___ mleko! | Kup | Kupij | Kupi
+@pl19.2
+D: До форми «ти» додай -my (ходімо, зробімо) або -cie (до кількох): rób: róbmy, róbcie; czytaj: czytajmy, czytajcie; bądź: bądźmy, bądźcie.
+D: Пропозиція разом: Chodźmy do kina! Zróbmy przerwę. М'якше: Może pójdziemy…? До групи незнайомих людей -cie звучить грубувато, краще proszę або niech państwo.
+E: Chodźmy na kawę! | Запрошення.
+E: Dzieci, umyjcie ręce! | До кількох на «ти».
+E: Nie spóźnijcie się. | Прохання до друзів.
+B: Idziemymy do parku! | Chodźmy do parku! | Ходімо: chodźmy.
+B: Czytacie głośniej! (наказ) | Czytajcie głośniej! | Наказова форма.
+B: Zróbmi to razem. | Zróbmy to razem. | -my.
+t: ___ do kina! (ходімо) | Chodźmy | Idziemy być | Chodźcie my
+t: Dzieci, ___ cicho! | bądźcie | jesteście | bądź
+t: ___ przerwę! (зробімо) | Zróbmy | Zrobimyż | Zróbcie my
+t: Koledzy, ___ na mnie! (czekać) | czekajcie | czekacie | czekaj my
+t: ___ jeszcze raz! (спробуймо) | Spróbujmy | Spróbujcie | Spróbowajmy
+t: Ania i Olek, ___ tutaj! | chodźcie | chodź | chodzicie
+@pl19.3
+D: До пана чи пані не можна сказати Siadaj! Є дві ввічливі форми. Перша: niech + pan або pani + теперішня форма «він»: Niech pan wejdzie. Друга, найпростіша: proszę + інфінітив: Proszę wejść.
+D: У лікаря й в установах почуєш саме proszę: Proszę poczekać, Proszę się położyć, Proszę podpisać tutaj. М'якше прохання: Czy mógłby pan…? Заборона: Proszę nie palić.
+E: Proszę usiąść i chwilę poczekać. | proszę + інфінітив.
+E: Niech pani spróbuje jutro. | niech + «вона» форма.
+E: Niech państwo wejdą. | Кілька людей: 3 особа множини.
+B: Pan, siadaj! | Proszę usiąść. | До пана не наказуємо на «ти».
+B: Proszę usiądź. (до лікарки) | Proszę usiąść. | Після proszę інфінітив.
+B: Niech pan wejść. | Niech pan wejdzie. | Після niech особова форма.
+t: Proszę ___. (зачекати) | poczekać | poczekaj | poczeka
+t: Niech pan ___ tutaj. | podpisze | podpisać | podpisz
+t: Niech państwo ___. | usiądą | usiąść | usiądź
+t: Proszę ___ palić. | nie | nie wolno | bez
+t: До незнайомої людини: | Proszę powtórzyć. | Powtórz! | Powtarzaj!
+t: ___ pani weźmie numerek. | Niech | Niż | Czy
+@pl19.4
+D: Прохання зробити щось один раз: доконаний: Otwórz okno. Kup chleb. Заборона: недоконаний: Nie otwieraj okna. Nie kupuj chleba. Ти вже робиш це українською: «відчини», «не відчиняй».
+D: Доконаний із nie звучить як застереження від випадковості: Nie zgub! Nie spadnij! Nie zapomnij! Недоконаний без nie: запрошення або звичка: Siadajcie! Pij dużo wody.
+E: Zrób to dzisiaj, nie rób tego jutro. | Два види поруч.
+E: Nie zapomnij paszportu! | Застереження.
+E: Jedz więcej owoców. | Порада на щодень.
+B: Nie kup tego! | Nie kupuj tego! | Заборона: недоконаний.
+B: Otwieraj okno na chwilę. | Otwórz okno na chwilę. | Один раз: доконаний.
+B: Nie zapominaj kluczy! (зараз, перед виходом) | Nie zapomnij kluczy! | Застереження: доконаний.
+t: ___ drzwi, zimno mi! | Zamknij | Zamknęła | Zamknąć ty
+t: Nie ___ tego! To niezdrowe. | jedz | zjedz | jeść ty
+t: Nie ___ telefonu! (загубити) | zgub | gub | zgubić
+t: ___ mi książkę, proszę. (дай) | Daj | Daje | Dać
+t: Nie ___! Jestem tutaj. (кричати) | krzycz | krzyknij | krzyczeć ty
+t: ___ dużo wody każdego dnia. | Pij | Wypij | Wypić
+@pl19.5
+D: Біль: Boli mnie + одне, Bolą mnie + кілька. Людина в знахідному: mnie, cię, go, ją, nas: Boli go ząb. Не mi boli. Симптоми з mieć: Mam gorączkę, katar, kaszel, grypę.
+D: Тривалість: Od kiedy? Od wczoraj, od trzech dni, od tygodnia (+ родовий, теперішній час дієслова). Дозування: trzy razy dziennie, przed jedzeniem, po jedzeniu, jedna tabletka.
+E: Boli mnie gardło od dwóch dni. | Одне: boli; od + родовий.
+E: Bolą ją plecy. | plecy лише множина.
+E: Muszę wykupić receptę w aptece. | Рецепт.
+B: Mi boli głowa. | Boli mnie głowa. | Знахідний: mnie.
+B: Boli mnie zęby. | Bolą mnie zęby. | Кілька: bolą.
+B: Jestem gorączka. | Mam gorączkę. | Симптом: mieć.
+t: ___ mnie brzuch. | Boli | Bolą | Boję
+t: ___ mnie nogi. | Bolą | Boli | Bolę
+t: Mam ___. (kaszel) | kaszel | kaszlem | kaszlu
+t: Od ___ dni boli mnie ząb. (3) | trzech | trzy | trzema
+t: Boli ___ głowa. (його) | go | mu | on
+t: Proszę brać lek dwa razy ___. | dziennie | dzień | dniem
+@pl20.1
+D: Польське się пишеться окремо й рухається. Правило для початківця: поклади його одразу після першого слова або після дієслова, якщо речення з нього починається: Jak się czujesz? Czuję się dobrze. Wczoraj się spóźniłem.
+D: Якщо в реченні два дієслова з się, досить одного: Boję się spóźnić. Займенник і się: спершу mi, ci, потім się: Podoba mi się. Nudzi ci się?
+E: Dlaczego się śmiejesz? | Після питального слова.
+E: Spotykamy się o szóstej. | Дієслово перше, się після нього.
+E: Bardzo się cieszę. | Після першого слова.
+B: Się cieszę bardzo. | Bardzo się cieszę. | Не на початку.
+B: Podoba się mi. | Podoba mi się. | Спершу mi, потім się.
+B: Boję się spóźnić się. | Boję się spóźnić. | Одного się досить.
+t: Jak ___ czujesz? | się | siebie | sobie
+t: Де правильно? | Wczoraj się spóźniłem. | Się wczoraj spóźniłem. | Wczoraj spóźniłem sięm.
+t: Podoba ___ film. | mi się | się mi | mnie się
+t: Nazywam ___ Piotr. | się | siebie | sobą
+t: O której ___? (ми зустрічаємось) | się spotykamy | spotykamysię | się spotykać my
+t: Boję się ___ w wodzie. (kąpać się) | kąpać | kąpać się się | kąpię
+@pl20.2
+D: Вчи дієслово разом із відмінком: uczyć się + родовий (polskiego), bać się + родовий (psa), opiekować się + орудний (dzieckiem), interesować się + орудний, cieszyć się z + родовий (z prezentu), śmiać się z, martwić się o + знахідний, spóźnić się na + знахідний, zakochać się w + місцевий.
+D: Де в польській немає się, а в нас є «-ся»: wracać (повертатися), dotykać (торкатися), zostać (залишитися), próbować (намагатися), wyglądać (мати вигляд), kończyć: але kończyć się: закінчуватися.
+E: Wracam do domu. | Повертаюся: без się.
+E: Opiekuję się babcią. | Орудний.
+E: Spóźniłam się na pociąg. | na + знахідний.
+B: Wracam się do domu. | Wracam do domu. | Без się.
+B: Boję się psem. | Boję się psa. | bać się + родовий.
+B: Uczę się polski. | Uczę się polskiego. | uczyć się + родовий.
+t: Uczę się ___. (matematyka) | matematyki | matematykę | matematyką
+t: Opiekuję się ___. (brat) | bratem | brata | bratu
+t: Ona boi się ___. (burza) | burzy | burzę | burzą
+t: Martwię się ___ ciebie. | o | na | z
+t: «Повертаюся додому»: | Wracam do domu. | Wracam się do domu. | Wracam sobie się do domu.
+t: Spóźniliśmy się ___ film. | na | do | w
+@pl20.3
+D: Siebie, sobie, sobą це «себе, собі, собою», форма не залежить від особи: Kupiłem sobie, kupiłaś sobie, kupili sobie. Відмінки: родовий і знахідний siebie, давальний і місцевий sobie, орудний sobą.
+D: Готові вислови: radzić sobie (давати раду), przypomnieć sobie (згадати), wyobrazić sobie (уявити), mieć przy sobie (мати при собі), być z siebie dumnym, iść do siebie. Взаємно: Pomagamy sobie.
+E: Nie mogę sobie przypomnieć jego imienia. | przypomnieć sobie.
+E: Weź ze sobą kurtkę. | Орудний: sobą, ze.
+E: Oni pomagają sobie nawzajem. | Одне одному.
+B: Przypomniałem się jego imię. | Przypomniałem sobie jego imię. | Згадати: sobie.
+B: Kupiłem się buty. | Kupiłem sobie buty. | Собі: sobie.
+B: Weź z sobie parasol. | Weź ze sobą parasol. | Орудний: sobą.
+t: Kup ___ coś dobrego. | sobie | siebie | się
+t: Dbaj o ___. | siebie | sobie | się
+t: Weź ze ___ dokumenty. | sobą | sobie | siebie
+t: Jak ___ radzisz? | sobie | się | siebie
+t: Myśli tylko o ___. | sobie | siebie | sobą
+t: Wyobraź ___, że wygrałeś. | sobie | się | siebie
+@pl20.4
+D: Swój: коли власник і є тим, хто діє, як українське «свій»: Kocham swoją rodzinę. З третьою особою це важливо: Marek wziął swój klucz (власний), Marek wziął jego klucz (чужий). З «я» і «ти» можна й mój, twój, але swój звучить природніше.
+D: У підметі swój не буває: Jego brat pracuje, а не swój brat. З тілом і одягом зазвичай нічого не кажуть: Umyj ręce, Zdejmij kurtkę.
+E: Ona sprzedała swój samochód. | Власний.
+E: Jego żona jest lekarką. | Підмет: jego.
+E: Mieszkam w swoim mieszkaniu. | Відмінюється, як mój.
+B: Swoja siostra mieszka w Łodzi. | Jego siostra mieszka w Łodzi. | У підметі swój не можна.
+B: Anna kocha jej męża. (свого) | Anna kocha swojego męża. | Свого: swojego.
+B: Myję swoje ręce. | Myję ręce. | З тілом зайве.
+t: Marek zadzwonił do ___ mamy. (своєї) | swojej | jego swojej | swoja
+t: ___ brat jest wysoki. (її) | Jej | Swój | Swoja
+t: Opowiedz o ___ pracy. | swojej | swoją | swoja
+t: Umyj ___! | zęby | swoje twoje zęby | zębami
+t: Rozmawiam ze ___ szefem. | swoim | swój | swojego
+t: Ewa ma psa. Ola lubi ___ psa. (пса Еви) | jej | swojego | swój
+@pl20.5
+D: Три моделі почуттів. Jestem + прикметник: Jestem smutna. Jest mi + прислівник: Jest mi smutno. Дієслово із się: Cieszę się, martwię się, boję się, denerwuję się, wstydzę się, złoszczę się.
+D: Прийменники: dumny z córki (z + родовий), zadowolony z pracy, zazdrosny o brata (o + знахідний), zły na kolegę (na + знахідний), zakochany w Oli (w + місцевий). Вчи з прийменником.
+E: Jestem dumna z ciebie. | z + родовий.
+E: Jest mi wstyd. | Мені соромно.
+E: On jest zły na szefa. | na + знахідний.
+B: Jestem smutno. | Jest mi smutno. | Або Jestem smutny, або Jest mi smutno.
+B: Jestem dumny tobą. | Jestem dumny z ciebie. | dumny z.
+B: Złoszczę się o brata. (сердюся на нього) | Złoszczę się na brata. | na + знахідний.
+t: Jestem ___ (щаслива, жінка) | szczęśliwa | szczęśliwy | szczęśliwo
+t: Jest mi ___. | smutno | smutny | smutna
+t: Jestem zadowolony ___ pracy. | z | o | na
+t: Ona jest zła ___ mnie. | na | o | z
+t: ___ się egzaminem. (хвилююся) | Denerwuję | Denerwuje | Denerwować
+t: On jest zazdrosny ___ żonę. | o | na | z
+@pl21.1
+D: Три питання, три набори. Gdzie? (де): w, na + місцевий. Dokąd? (куди): do + родовий або na + знахідний. Skąd? (звідки): z + родовий. Якщо місце має w, то туди do; якщо na, то туди na. Звідти завжди z.
+D: Приклад ланцюжка: w szkole, do szkoły, ze szkoły; na poczcie, na pocztę, z poczty; w Polsce, do Polski, z Polski. Перед групою приголосних z стає ze: ze szkoły, ze Lwowa.
+E: Wracam z pracy, byłam w pracy od ósmej. | Звідки і де.
+E: Idę na koncert. Jestem na koncercie. Wracam z koncertu. | Три форми.
+E: Pochodzę ze Lwowa. | ze перед групою приголосних.
+B: Wracam od szkoły. | Wracam ze szkoły. | Звідки (місце): z.
+B: Gdzie idziesz? Na sklep. | Dokąd idziesz? Do sklepu. | w sklepie, отже do.
+B: Jestem na szkole. | Jestem w szkole. | Усередині: w.
+t: Byłem w kinie. Wracam ___. | z kina | od kina | do kina
+t: Idę ___. (poczta) | na pocztę | do poczty | w pocztę
+t: Skąd jesteś? ___ Polski. | Z | Od | Do
+t: Studiuje ___ uniwersytecie. | na | w | do
+t: Wracamy ___ uniwersytetu. | z | od | na
+t: Питання «куди?»: | dokąd | skąd | kiedy
+@pl21.2
+D: Людина це не будівля, тому в неї свої прийменники: do lekarza (куди), u lekarza (де), od lekarza (звідки). Усі три з родовим, тож відмінок один. Українська: до лікаря, у лікаря, від лікаря.
+D: Так само з родиною, друзями, фахівцями: Jestem u rodziców, Idę do fryzjera, Wracam od cioci. З займенниками: u mnie, do ciebie, od niego, od niej.
+E: Dziś śpię u brata. | Де: u.
+E: Jadę do dziadków. | Куди: do.
+E: Mam prezent od niej. | Від неї: n- після прийменника.
+B: Byłem w lekarzu. | Byłem u lekarza. | Людина: u.
+B: Wracam z lekarza. | Wracam od lekarza. | Від людини: od.
+B: Idę na fryzjera. | Idę do fryzjera. | До людини: do.
+t: Jestem ___ dentysty. | u | w | na
+t: Idę ___ babci. | do | na | u
+t: Wracam ___ przyjaciela. | od | z | do
+t: Mieszkam ___ rodziców. | u | w | przy z
+t: List ___ Anny (від) | od | z | u
+t: Przyjdź do ___! (мене) | mnie | mną | mi
+@pl21.3
+D: Nad, pod, przed, za, między: якщо «де?», то орудний; якщо «куди?», то знахідний. Kot leży pod stołem. Kot wszedł pod stół. Українська робить так само: під столом, під стіл.
+D: Окремо: za domem (за будинком), за годину: za godzinę (знахідний, час), za pięć euro (ціна, знахідний). Przed: przed domem, przed godziną (годину тому, орудний).
+E: Stoję przed bankiem. | Де: орудний.
+E: Połóż buty pod łóżko. | Куди: знахідний.
+E: Za godzinę wychodzę. | Час: за годину.
+B: Lampa wisi nad stół. | Lampa wisi nad stołem. | Де: орудний.
+B: Jedziemy nad morzem. (куди) | Jedziemy nad morze. | Куди: знахідний.
+B: między sklep i szkoła | między sklepem a szkołą | Обидва слова в орудному, a замість i.
+t: Pies siedzi pod ___. | drzewem | drzewo | drzewa
+t: Pies pobiegł pod ___. | drzewo | drzewem | drzewu
+t: Spotkajmy się przed ___. (kino) | kinem | kino | kina
+t: Wracam ___ godzinę. (за годину) | za | przed | po
+t: Dom stoi nad ___. (rzeka) | rzeką | rzekę | rzeki
+t: Bank jest między ___ a pocztą. | szkołą | szkoła | szkołę
+@pl21.4
+D: Найбільша група бере родовий: obok, koło, naprzeciwko, blisko, niedaleko, bez, dla, u, od, do, z (звідки), wokół, podczas, według. Сумніваєшся у прийменнику? Родовий найімовірніший.
+D: Лише знахідний: przez (через, протягом: przez park, przez godzinę). Лише місцевий: po, przy, o (про). Лише давальний: dzięki, przeciwko. Лише орудний: z (разом).
+E: Mieszkam niedaleko dworca. | Родовий.
+E: Idziemy przez most. | przez + знахідний.
+E: Usiądź przy oknie. | przy + місцевий.
+B: obok szkołą | obok szkoły | obok + родовий.
+B: przez parku | przez park | przez + знахідний.
+B: prezent dla mama | prezent dla mamy | dla + родовий.
+t: Sklep jest obok ___. | banku | bankiem | bank
+t: Czekałem przez ___. (godzina) | godzinę | godziny | godziną
+t: Spacerujemy po ___. (miasto) | mieście | miasta | miastem
+t: herbata bez ___ | cukru | cukrem | cukier
+t: blisko ___ (morze) | morza | morzem | morze
+t: Siedzimy przy ___. (stół) | stole | stołem | stołu
+@pl21.5
+D: В установі потрібні кроки: pobrać numerek, wypełnić wniosek, podpisać, złożyć w okienku, odebrać dokument. Złożyć: подати, odebrać: забрати готове. Запитай: Gdzie mogę złożyć wniosek o kartę pobytu?
+D: Wniosek o + знахідний: wniosek o paszport. Potrzebuję + родовий: potrzebuję zaświadczenia. Банк: założyć або otworzyć konto, wpłacić na konto, wypłacić z konta, zrobić przelew. Пошта: wysłać list polecony, odebrać paczkę.
+E: Chciałbym złożyć wniosek o PESEL. | o + знахідний.
+E: Proszę podpisać w tym miejscu. | Прохання в установі.
+E: Czy mogę odebrać paczkę? | Забрати посилку.
+B: Chcę dać papier na paszport. | Chciałbym złożyć wniosek o paszport. | Сталий вислів.
+B: Potrzebuję zaświadczenie. | Potrzebuję zaświadczenia. | potrzebować + родовий.
+t: Muszę ___ formularz. | wypełnić | napełnić | pełnić
+t: Wniosek ___ kartę pobytu | o | na | dla
+t: Proszę ___ numerek i czekać. | pobrać | zabrać się | brać udział
+t: Chcę ___ pieniądze z konta. (зняти) | wypłacić | wpłacić | zapłacić
+t: Рекомендований лист: | list polecony | list miłosny | list szybki
+t: Dowód ___ | osobisty | osoby | osobą
+@pl22.1
+D: Відмінок обирають дієслово або прийменник, а не ти. Тож алгоритм: 1) знайди дієслово чи прийменник; 2) згадай, що вони вимагають; 3) візьми рід і число; 4) додай закінчення. Szukam (кого? чого?) pracy.
+D: Кличний відмінок у польській живий, як і в українській: Aniu! Marku! Mamo! Panie doktorze! Pani Olu! У розмові молодь часто каже просто Marek!, але в листі потрібен кличний: Szanowna Pani, Droga Olu.
+E: Rozmawiam z kim? Z Marią. | Орудний.
+E: Myślę o czym? O wakacjach. | Місцевий.
+E: Panie Tomaszu, dzień dobry! | Кличний.
+B: Dzień dobry, pan Marek! | Dzień dobry, panie Marku! | Звертання: кличний.
+B: Droga Ola, piszę do ciebie… | Droga Olu, piszę do ciebie… | Кличний: -u.
+t: Питання «kogo? czego?» це | dopełniacz | celownik | narzędnik
+t: Pomagam ___? | komu | kogo | kim
+t: Interesuję się ___? | czym | czego | czemu
+t: (Ania) ___, chodź tutaj! | Aniu | Ania | Anię
+t: (pan doktor) Dzień dobry, ___! | panie doktorze | pan doktor | pana doktora
+t: Питання «o kim? o czym?» це | miejscownik | biernik | mianownik
+@pl22.2
+D: Чоловічий і середній мають багато спільного: орудний -em, давальний -owi або -u, місцевий -e або -u. Для чоловічого окремо вирішуй два моменти: живий чи ні (знахідний -a чи без змін) і родовий -a чи -u.
+D: Середній простіший: називний = знахідний, родовий завжди -a, давальний -u. Повтори цілим реченням: To jest brat. Nie ma brata. Daję bratu. Widzę brata. Idę z bratem. Mówię o bracie.
+E: Nie widzę okna. | Родовий: -a.
+E: Rozmawiamy o bracie. | Місцевий: t: ci.
+E: Jestem za domem. | Орудний: -em.
+B: Mówię o bratu. | Mówię o bracie. | Місцевий: -e.
+B: Idę z bratom. | Idę z bratem. | Орудний: -em.
+B: Widzę dom i brat. | Widzę dom i brata. | Живий: -a.
+t: Nie ma ___. (dom) | domu | doma | domem
+t: Stoję przy ___. (okno) | oknie | okna | oknu
+t: Daję kawę ___. (brat) | bratu | brata | bratowi
+t: Mieszkam w ___. (dom) | domu | domie | domem
+t: Rozmawiam z ___. (brat) | bratem | bracie | brata
+t: Widzę ___. (okno) | okno | okna | oknem
+@pl22.3
+D: Жіночий на -a: називний -a, родовий -y або -i, давальний = місцевий -e, знахідний -ę, орудний -ą. Жіночий на приголосну: майже скрізь -y або -i, знахідний = називний, орудний -ą.
+D: Перевірка запереченням: якщо у ствердженні знахідний, після nie став родовий: Lubię zimę: Nie lubię zimy. Якщо інший відмінок, нічого не змінюй: Pomagam mamie: Nie pomagam mamie.
+E: Mówię mamie o szkole. | Давальний і місцевий на -e.
+E: Nie mam ochoty. | Заперечення: родовий.
+E: Pracuję nocą. | Орудний: -ą.
+B: Nie lubię zimę. | Nie lubię zimy. | Після заперечення родовий.
+B: Nie pomagam siostry. | Nie pomagam siostrze. | Давальний не змінюється.
+B: Myślę o kobietę. | Myślę o kobiecie. | Місцевий: t: ci.
+t: Nie znam tej ___. (kobieta) | kobiety | kobietę | kobiecie
+t: Dałem kwiaty ___. (siostra) | siostrze | siostrę | siostrą
+t: Widzę ___. (kobieta) | kobietę | kobietą | kobiety
+t: Rozmawiam z ___. (kobieta) | kobietą | kobietę | kobiety
+t: Nie śpię w ___. (noc) | nocy | nocą | noce
+t: Nie interesuję się ___. (moda) | modą | mody | modę
+@pl22.4
+D: Прикметники мають менше форм, ніж іменники. Чоловічий і середній: -ego (родовий), -emu (давальний), -ym (орудний і місцевий). Жіночий: -ej (родовий, давальний, місцевий) і -ą (знахідний, орудний). Усього кілька закінчень на всі випадки.
+D: Так само змінюються ten, mój, który, jaki: tego, temu, tym; tej, tą. Єдина хитрість: ta в знахідному tę: tę książkę, у розмові часто tą. Вчи парою «прикметник + іменник».
+E: Szukam nowego mieszkania w dobrej okolicy. | -ego і -ej.
+E: Rozmawiam z moim starym znajomym. | Орудний: -ym, -im.
+E: Dam to twojej młodszej siostrze. | Давальний: -ej.
+B: w nowym szkole | w nowej szkole | Жіночий: -ej.
+B: z dobrą kolegą | z dobrym kolegą | kolega чоловічого роду.
+B: Szukam dobrej lekarza. | Szukam dobrego lekarza. | Чоловічий: -ego.
+t: Mieszkam w ___ domu. | starym | starego | starej
+t: Nie mam ___ telefonu. | nowego | nowym | nowej
+t: Idę z ___ siostrą. | młodszą | młodszej | młodszym
+t: Daję prezent ___ koledze. | dobremu | dobrym | dobrego
+t: Myślę o ___ pracy. | nowej | nową | nowym
+t: Czytam ___ książkę. (та) | tę | tej | ta
+@pl22.5
+D: Про погоду: jest + прислівник: Jest zimno, ciepło, słonecznie. Опади: pada: Pada deszcz, Pada śnieg, просто Pada. Минулий: Było ciepło, Padał deszcz. Майбутній: Będzie gorąco, Będzie padać.
+D: Градуси: jeden stopień, dwa stopnie, pięć stopni. Пори року: wiosną, latem, jesienią, zimą або na wiosnę, w lecie, na jesieni, w zimie. Прогноз: prognoza pogody, zachmurzenie, opady, temperatura spadnie do zera.
+E: Jutro będzie padać śnieg. | Майбутнє.
+E: Jest minus pięć stopni. | 5: stopni.
+E: Jesienią często jest mgła. | Орудний часу.
+B: Jest zimny. (про погоду) | Jest zimno. | Прислівник.
+B: Idzie deszcz. | Pada deszcz. | Дощ «падає».
+B: dwa stopni | dwa stopnie | 2, 3, 4: stopnie.
+t: Dzisiaj jest ___. | ciepło | ciepły | ciepła
+t: ___ deszcz. | Pada | Idzie | Robi
+t: Jest dwadzieścia ___. | stopni | stopnie | stopień
+t: ___ jeździmy na nartach. (взимку) | Zimą | Zima | Zimę
+t: Wczoraj ___ słońce. | świeciło | świeciła | padało
+t: Jutro ___ gorąco. | będzie | będę | jest był
