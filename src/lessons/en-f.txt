@@ -1,0 +1,585 @@
+@en48
+G: You write four types of university email: request, apology, reminder, complaint, each under 120 words.
+P: The subject line | Course, group, matter: ECON101, group 3: question about the essay deadline. A lecturer has 300 students: the subject decides when you are read.
+P: Greeting and ending | Dear Dr Nowak, Dear Professor Lis, Dear Sir or Madam (when you know no name). Not Hello teacher, not Dear Anna to a professor. End: Kind regards or Yours sincerely, full name, student number.
+P: First sentence: why you write | I am a first-year student in your Microeconomics course, and I am writing to ask whether …. Then the facts in 2-3 sentences, then one clear request with a date.
+P: Degrees of politeness | Could you please …? I would be grateful if you could …. Would it be possible to …? I was wondering whether …. The bigger the favour, the longer the formula. Avoid I want, you must, as soon as possible, urgent!!!
+P: Difficult emails | Apology: name the mistake, no long excuses, say what you will do. Reminder: I am writing to follow up on my email of 3 May. Complaint: facts, effect, expectation. Anger goes into a draft that you delete.
+P: The dean's office | Case number, document, date. Attach files with clear names: Koval_transcript.pdf. Please find attached …. Ask one thing per email: two questions usually get one answer.
+E: I would be grateful if you could confirm by Friday whether the form has been received. | Одне прохання, термін, ввічлива форма.
+E: I apologise for missing Monday's seminar. I have read the notes and will submit the task by Thursday. | Вибачення, що зроблено, що буде.
+E: I am writing to follow up on my email of 3 May concerning my transcript. | Нагадування без докору.
+X: Subject: ECON101, group 3: request to move my presentation. Dear Dr Nowak, I am a first-year student in your Wednesday group, and I am writing to ask whether it would be possible to move my presentation from 14 to 21 May. I have been called to the consulate on the 14th at ten o'clock, and the appointment cannot be changed. I have attached the confirmation. The presentation itself is ready, and I would be happy to send you the slides in advance. Should the 21st be inconvenient, I could also present online on the 13th, or exchange places with Marta Lis, who has kindly agreed to this. I would be grateful if you could let me know by Friday which option suits you best. I apologise for any inconvenience. Kind regards, Ihor Bondar, student number 20417. PS I realise that this is my second email this week. The first one, about the missing umbrella, has been resolved. It was in my bag. | consulate: консульство; appointment: призначена зустріч; confirmation: підтвердження; inconvenience: незручність; to suit: підходити
+q: What does Ihor ask for? | Another date for his presentation | A better mark | Help with the slides
+q: Why can't he come on the 14th? | He has an appointment at the consulate | He is ill | The slides are not ready
+q: How many alternatives does he offer besides the 21st? | Two | None | Four
+q: What was the first email about? | An umbrella | The consulate | Marta
+Y: Leave a voice message for the dean's office about a lost document. | My name is … I am calling to … I would be grateful …
+Y: Politely refuse a lecturer who asks you to help on Saturday. | I would be glad to, but unfortunately … Would it be possible …?
+Y: What annoys you in other people's emails? | I find it irritating when … What I appreciate is …
+t: Which subject line is best? | ECON101: question about the deadline | Hello!!! | Urgent | From Ihor #1
+t: You don't know the reader's name. | Dear Sir or Madam, | Hi there, | Dear Friend, #2
+t: I would be grateful if you ___ reply by Friday. | could | can to | will | are #4
+t: Please ___ attached my transcript. | find | search | look | see at #6
+t: Which sentence opens the email? | I am writing to ask whether … | I hope you remember my face | Answer me quickly #3
+t: Two questions in one email usually get … | one answer | two answers | a phone call #6
+s: Too direct: «I want a copy of my diploma». Better: | I would like to request a copy of my diploma | Give me a copy of my diploma, please | I need my copy now #4
+s: The best reminder: | I am writing to follow up on my email of 3 May | Why don't you answer? | I wrote to you ten days ago! #5
+s: An apology should contain: | the mistake and what you will do | a long story about traffic | blame for somebody else #5
+s: ___ the 21st be inconvenient, I could present online. | Should | Would | Had | Might #4
+s: The biggest favour needs: | I was wondering whether it would be possible to … | Can you …? | Do … #4
+s: What is wrong with a file named «scan1.pdf»? | It says nothing about you or the document | It is too long | It is not polite #6
+W: Four emails, up to 120 words each: ask for a consultation; apologise for a late essay; remind the dean's office about a document; complain about a timetable clash. | Each: subject line, greeting, reason, facts, one request with a date, ending. Read as the reader: is it clear in ten seconds what you want?
+M: Dear teacher, Hello professor: титул + прізвище.
+M: I look forward to hear: після to форма на -ing, hearing from you.
+C: I would be grateful if = я був би вдячний, якби; to follow up on = нагадати, повернутися до; please find attached = у додатку; kind regards = з повагою; to confirm = підтвердити; an appointment = призначена зустріч; to suit = підходити; inconvenience = незручність; concerning = стосовно; a transcript = виписка з оцінками; in advance = заздалегідь; the dean's office = деканат; to let somebody know = повідомити
+V: a faculty = факультет; an enrolment = зарахування; a module = навчальний модуль; credits = кредити (бали); a timetable clash = накладка в розкладі; an extension = продовження терміну; a resit = перескладання; a grade = оцінка; to withdraw from a course = відмовитися від курсу; tuition = навчання, плата за навчання; a student union = студентська спілка; a dormitory = гуртожиток; an orientation week = вступний тиждень; a campus = кампус; office hours = години консультацій; to be on leave = бути у відпустці; a signature = підпис; a certified copy = завірена копія; a deadline extension = перенесення терміну; to process an application = опрацювати заяву; a reference number = номер справи; to forward = переслати; to cc somebody = поставити в копію; an automatic reply = автоматична відповідь; to overlook an email = не помітити листа; mandatory = обов'язковий; an academic year = навчальний рік; a freshman = першокурсник
+@en49
+G: You give a clear seven-minute presentation with a strong opening and smooth transitions.
+P: One message | Finish the sentence: After my talk people will know, believe or do …. If you need two sentences, you have two presentations. Seven minutes is about 850 words and 5-6 slides.
+P: Opening | Not My name is … and today I will tell you about …. A question, a number, an object, a short scene. Then the promise: In the next seven minutes I'll show you …. Then the map: First … then … finally ….
+P: Transitions | So that's the problem. Let's turn to the solution. This brings me to …. Having looked at costs, let's now consider …. As I mentioned earlier …. I'll come back to this. They are signposts for people who cannot turn back the page.
+P: Slides | One idea, few words, a big picture or one graph. Do not read them aloud. Describe the graph: This chart shows …. As you can see, …. What's striking is ….
+P: Body and voice | Look at one person per sentence. A pause before the key idea and after it. Slower than you want. Hands open, both feet on the floor. Rehearse aloud three times, once in front of somebody.
+P: Closing and questions | Return to the opening, one sentence of the message, a request. Questions: thank, repeat in your own words, answer in 30 seconds. That's a good question, I don't have the figure here, but I'll send it to you.
+E: How much is the food in your bin worth? In this city, four million a year. | Початок із запитання і числа.
+E: So that's what it costs. Now let's turn to what we can do about it. | Підсумок частини і перехід.
+E: If I've understood you correctly, you're asking about the risk. | Повторення запитання дає час подумати.
+X: This is a carrot. It is a little crooked, and that is why nobody wanted to buy it. Last year farmers around our city threw away one carrot in five for this reason alone. In the next few minutes I'd like to show you how these vegetables could feed students and earn money at the same time. First, I'll look at the problem, then at our idea, and finally at the numbers. So, the problem. Shops demand straight carrots. Students, on the other hand, demand cheap lunches. Nobody has introduced them to each other. This brings me to our idea: the Crooked Box. For three euros a week you get two kilos of ugly vegetables and one recipe. Let's turn to the numbers. As you can see, a box costs us one euro ninety. With four hundred customers we cover all our costs. What's striking is this small line here: in our test, eighty-one of ninety students ordered again. Of course, there are risks, and I'll be happy to talk about winter. To sum up: we don't need better carrots. We need better eyes. Who would like the first box? | crooked: кривий; to feed: годувати; recipe: рецепт; to cover costs: покрити витрати; striking: разючий
+q: Why was the carrot not sold? | It is crooked | It is old | It is expensive
+q: What is the Crooked Box? | Cheap ugly vegetables with a recipe | A lunch in a cafe | A machine for farmers
+q: How many customers are needed to cover the costs? | Four hundred | Eighty-one | Ninety
+q: What is the main message? | We need better eyes, not better carrots | Winter is dangerous | Students eat too much
+Y: Give the opening of a presentation about your city in 40 seconds. | A question or an object … In the next … minutes …
+Y: Present a business idea in 2 minutes. | So that's the problem … This brings me to … To sum up …
+Y: Answer a hostile question calmly. | If I've understood you correctly … I see your concern …
+t: The weakest opening: | Today I will tell you about … | This is a carrot | How much did you throw away today? #2
+t: This ___ me to my second point. | brings | gets | goes | leads up #3
+t: How many ideas belong on one slide? | One | Three to five | As many as fit #4
+t: Let's ___ to the numbers. | turn | make | look | pass by #3
+t: What do you do before the key idea? | Pause | Speak faster | Cough #5
+t: You don't know the answer to a question. | I'll check and send it to you | I pretend that I know | I ignore it #6
+s: ___ looked at the costs, let's consider the risks. | Having | Have | Being | After we #3
+s: What is a «map» at the beginning? | First …, then …, finally … | a slide with a city | a list of sources #2
+s: Seven minutes of speech is about … | 850 words | 200 words | 3000 words #1
+s: «What's ___ is this small line here». | striking | strike | struck by | strikes #4
+s: Why repeat a question before answering? | To check it and win time | To make a joke | To show it is stupid #6
+s: Which closing is strongest? | A return to the opening and a request | That's all, thank you for attention | Sorry for my English #6
+W: A 7-minute presentation of a business idea: script of the opening and closing word for word, the middle as key words, 5 slides. | One message, map, 5 transitions, one graph, a request. Rehearse aloud three times with a timer. Record the last one and note three places to improve.
+M: Thank you for attention: звучить як переклад. Скажи Thank you for listening.
+M: Reading slides aloud: люди читають швидше, ніж ти говориш.
+C: a slide = слайд; to turn to = перейти до; this brings me to = це підводить мене до; as I mentioned earlier = як я вже згадував; a signpost phrase = фраза-орієнтир; to rehearse = репетирувати; to cover costs = покрити витрати; striking = разючий; to sum up = підсумовуючи; an audience = слухачі; crooked = кривий; a concern = занепокоєння; hostile = ворожий
+V: an entrepreneur = підприємець; to pitch an idea = презентувати ідею; an investor = інвестор; seed funding = початкове фінансування; a business plan = бізнес-план; a target market = цільовий ринок; a prototype = прототип; a unique selling point = унікальна перевага; to scale up = масштабувати; cash flow = грошовий потік; to break into a market = вийти на ринок; a niche = ніша; market research = дослідження ринку; a franchise = франшиза; a sole trader = фізична особа-підприємець; a limited company = товариство з обмеженою відповідальністю; overheads = накладні витрати; a profit margin = маржа прибутку; to go public = вийти на біржу; stage fright = страх сцени; a handout = роздатковий матеріал; a podium = трибуна; to captivate = захопити; to adjust = пристосувати, підправити; a bullet point = пункт списку; to speak off the cuff = говорити без підготовки; a visual aid = наочний матеріал; to project one's voice = говорити так, щоб чули всі
+@en50
+G: You take part in a seminar: join in, disagree politely, clarify and sum up.
+P: Joining in | Could I come in here? Can I just add something? Going back to what Marta said, …. I'd like to pick up on that point. Start with a link to the previous speaker: it shows that you listened.
+P: Agreeing and adding | Exactly, and there's also …. I'd go along with that. That's a fair point, and it also explains …. Agreement without an addition is silence.
+P: Disagreeing | I see it slightly differently. I'm not entirely convinced that …. Isn't it also possible that …? I take your point, but the data …. Formula: respect, turn, reason. Attack the claim, not the person.
+P: Clarifying | Sorry, could you expand on that? What exactly do you mean by «efficient»? So, if I understand you correctly, …. Are you saying that …? One precise question is worth three opinions.
+P: Being interrupted | If I could just finish. I'll come to that in a second. To invite a quiet person: Ihor, you worked in a shop, what's your view? To bring people back: I think we're drifting away from the question.
+P: Using sources and summing up | According to the text we read, …. The author would probably say …. So we seem to agree on …, but we still disagree about ….
+E: I take your point about prices, but isn't it also possible that people simply had less money? | Повага, поворот, альтернативне пояснення.
+E: What exactly do you mean by «fair»? | Уточнення терміна часто рятує дискусію.
+E: So we agree that taxes matter; what we disagree about is who pays them. | Підсумок із межею згоди.
+X: Tutor: Should everyone receive a basic income? Who'd like to start? Marta: I would. I think it gives people freedom. Nobody has to accept a terrible job. Denys: Can I come in here? I see it slightly differently. If everybody gets a thousand a month, won't rents simply go up by a thousand? Marta: That's a fair point, but why by all of it? Wouldn't that depend on how many flats there are? Denys: Yes, I suppose it would. Tutor: Olha, you've been very quiet. Olha: I was wondering what exactly we mean by «everyone». Children too? Millionaires too? Marta: Good question. In the text we read, it was adults only. In the Finnish experiment, on the other hand, it was only people without a job. Denys: And what happened? Olha: As far as I remember, they worked a little more than the others, not less, and they felt better. But the difference in work was small. Tutor: So what do we agree on? Olha: That the answer depends on who gets it and who pays. Denys: And on flats. Marta: He'll never give up the flats. | basic income: базовий дохід; to depend on: залежати від; rent: оренда; experiment: експеримент; to give up: відмовитися
+q: What is Denys worried about? | Rents will go up | People will stop working | Millionaires will lose money
+q: What does Olha ask about? | Who «everyone» is | How much it costs | When it starts
+q: Who received money in the Finnish experiment? | People without a job | All adults | Students
+q: What was the result, according to Olha? | They felt better and worked slightly more | They stopped looking for jobs | They moved abroad
+Y: Should everyone receive a basic income? Speak for both sides. | I take your point … Isn't it also possible …?
+Y: Interrupt politely and return to the topic. | Could I come in here? … I think we're drifting away …
+Y: Explain one economic term so that a child understands. | What I mean by … is …
+t: Could I ___ in here? | come | go | get up | put #1
+t: I'm not entirely ___ that it works. | convinced | convincing | convince | conviction #3
+t: What exactly do you mean ___ «fair»? | by | with | for | under #4
+t: I'd go ___ with that. | along | away | up | through #2
+t: If I could just ___ . (вас перебили) | finish | to finish | finishing | finished it #5
+t: I think we're ___ away from the question. | drifting | swimming | driving | falling #5
+s: The best way to disagree: | I take your point, but the data show something else | That's nonsense | You always say this #3
+s: Agreement that moves the discussion on: | Exactly, and it also explains why prices fell | Yes | I agree with everything #2
+s: To help a quiet student: | You worked in a shop, what's your view? | Why are you silent? | Say something at last #5
+s: Could you ___ on that? (розгорнути думку) | expand | widen | explain | enlarge up #4
+s: The first words when you join in should … | link to the previous speaker | introduce yourself | change the topic #1
+s: «So we seem to agree on X, but still disagree about Y» is … | a summary | an interruption | an example #6
+W: 15 phrases on one page: 3 for joining, 3 for agreeing, 3 for disagreeing, 3 for clarifying, 3 for summing up. Then a recorded discussion with a friend or with yourself in two roles, 5 minutes. | Topic: Should universities be free? Afterwards count how many phrases you used and which questions moved the talk forward.
+M: I am not agree: правильно I don't agree.
+M: Preparing your next sentence while the other person is speaking: чути лише себе.
+C: to come in = долучитися до розмови; to pick up on a point = розвинути думку; to go along with = погоджуватися з; I take your point = я розумію вашу думку; to expand on = розгорнути (думку); to drift away from = відхилятися від; a fair point = слушна думка; to be convinced = бути переконаним; to clarify = уточнити; basic income = базовий дохід; to interrupt = перебивати; slightly = трохи; to disagree about = не погоджуватися щодо
+V: a seminar = семінар; a panel discussion = панельна дискусія; a chairperson = головуючий; a debate motion = тема дебатів; to raise a point = порушити питання; to digress = відхилятися від теми; a tangent = відхилення від теми; to reach consensus = дійти консенсусу; to agree to disagree = лишитися кожен при своєму; to play devil's advocate = грати роль адвоката диявола; common ground = спільні позиції; a valid argument = обґрунтований аргумент; to beg the question = доводити тим, що треба довести; anecdotal evidence = поодинокі приклади замість доказів; to generalise = узагальнювати; to put on the spot = заскочити зненацька; to hold the floor = мати слово; to chip in = вставити слово; a contributor = учасник, автор; wage inequality = нерівність зарплат; a trade union = профспілка; the gig economy = економіка підробітків; to subsidise = субсидіювати; a pension system = пенсійна система; retirement age = пенсійний вік; an incentive to work = стимул працювати; feasible = здійсненний; to pose a question = поставити запитання
+@en51
+G: You hear and produce English rhythm: stressed words long, small words short, words linked.
+P: Rhythm carries the meaning | English beats fall on content words: nouns, main verbs, adjectives. Grammar words between them are squeezed: can → /kən/, for → /fə/, and → /ən/. CATS chase MICE and The CATS have been CHAsing the MICE take almost the same time.
+P: Linking | Consonant + vowel: turn it off → tur-ni-toff. Two vowels: go away → gowaway; I agree → I yagree. t and d disappear between consonants: next week → neks week; last night. Do not stop between words.
+P: Word stress that changes the word | REcord, a noun; reCORD, a verb. EXport, exPORT; PREsent, preSENT; INcrease, inCREASE. Suffixes: -tion, -ic, -ity: stress before them: ecoNOmic, abiLIty.
+P: Sentence stress | The last content word is normally the strongest. Move it and you change the meaning: I didn't say HE stole it (someone else did). I didn't say he STOLE it (maybe he borrowed it).
+P: Intonation | Falling: facts, wh-questions, certainty. Rising: yes or no questions, lists before the last item. Fall-rise: but …, polite doubt: It's GOOD … Ukrainian intonation often sounds flat and stern in English: start higher.
+P: Typical sounds for Ukrainians | ship and sheep; bed and bad; w is not v: vest, west; th: tongue between the teeth; final voiced consonants: dog is not dock: make the vowel longer.
+E: We need to inCREASE our EXports. | Дієслово має наголос на другому складі, іменник на першому.
+E: What are you going to do? → Whadaya gonna do? | Так звучить у швидкій мові. Розумій, але не пиши.
+E: I'd LOVE to … but I'm working. | Спад і підйом: ввічлива відмова ще до слова but.
+X: When I was twenty-two, I had to say one sentence to a microphone in front of three hundred people: «The results speak for themselves». I had practised it for days. I said every word perfectly, and I said every word equally, like a man putting eggs into a box. Nobody reacted. Afterwards an old radio presenter came up to me. «Your English is very clean», she said, «but there is no music in it». She asked me to read the sentence without the words, just humming. I felt ridiculous. Then she hummed it, and I understood the difference at once. Hers had a hill in the middle. She gave me an exercise that I still do every morning. Choose a sentence. Find its most important word. Say the word alone, loud and long. Then add the others, but do not let them become heavier than guests at somebody else's wedding. It takes four minutes. My accent has not disappeared, and I don't want it to. But people have stopped saying «Sorry?» | microphone: мікрофон; equally: однаково; to hum: мугикати; ridiculous: сміховинний; guest: гість
+q: What was wrong with the sentence? | All words had the same weight | The grammar was wrong | It was too quiet
+q: What did the presenter ask him to do? | Hum the sentence | Speak faster | Learn new words
+q: What does he do every morning? | Finds the main word and builds the sentence around it | Reads the news aloud | Records a podcast
+q: What happened to his accent? | It is still there, but people understand him | It disappeared | It became stronger
+Y: Read the last three sentences of the text aloud five times: whisper, slow, fast, angry, calm. | Mark the stressed words first.
+Y: Say «I didn't say he stole the money» in five ways and explain each meaning. | If I stress HE, it means …
+Y: Talk for a minute about your voice. Do you like it? | When I hear a recording, I …
+t: In a sentence we usually stress … | nouns, main verbs, adjectives | articles and prepositions | every word equally #1
+t: REcord (first syllable) is … | a noun | a verb | an adverb #3
+t: «Turn it off» sounds like: | tur-ni-toff | turn. it. off. | tor-in-tof #2
+t: Where is the stress in «economic»? | eco-NO-mic | E-conomic | econo-MIC #3
+t: Wh-questions usually end with … | a falling voice | a rising voice | a shout #5
+t: What do you do with the vowel in «dog» so that it isn't «dock»? | Make it longer | Make it shorter | Drop it #6
+s: «I didn't say HE stole it» suggests that … | somebody else did | he borrowed it | I wrote it #4
+s: In fast speech «next week» loses … | the t in next | the w | the k at the end #2
+s: Which pair differs only in one sound that Ukrainians often mix? | vest, west | cat, dog | sun, moon #6
+s: «We must exPORT more». The stress shows that export is … | a verb | a noun | an adjective #3
+s: A fall-rise on «It's GOOD …» means: | but there is a problem | I'm delighted | the sentence is finished #5
+s: How does «can» sound in «I can swim»? | kən, short and weak | KAN, long and strong | it is not pronounced #1
+W: A 3-minute recording on any topic and its analysis. | Before: mark stressed words and links in the script. After: listen three times: 1) stress, 2) linking, 3) intonation. Write down 5 places to correct, record again and compare. Keep both files.
+M: Every word with the same force: звучить різко й незрозуміло.
+M: Learning a word without its stress: став наголос одразу в картку.
+C: word stress = наголос у слові; to link words = зв'язувати слова; intonation = інтонація; a rising tone = висхідний тон; a falling tone = спадний тон; to hum = мугикати; a syllable = склад; weak form = слабка форма; equally = однаково; ridiculous = сміховинний; a presenter = ведучий; rhythm = ритм; to imitate = наслідувати
+V: articulate = той, що чітко висловлюється; to mumble words = бурмотіти; a tongue twister = скоромовка; pitch = висота голосу; volume of voice = гучність голосу; a vowel = голосний звук; a consonant = приголосний звук; voiced = дзвінкий; voiceless = глухий (звук); to slur = говорити нерозбірливо; a monotone = монотонний голос; to enunciate = чітко вимовляти; to clear one's throat = прокашлятися; husky = хрипкуватий; a lisp = шепелявість; to stutter = заїкатися; a speech therapist = логопед; a toast speech = промова-тост; an oration = урочиста промова; to address an audience = звертатися до аудиторії; to pause = робити паузу; to emphasise = наголошувати; to breathe deeply = глибоко дихати; vocal cords = голосові зв'язки; an echo = відлуння; to tremble = тремтіти; a standing ovation = оплески стоячи; intelligible = зрозумілий, розбірливий
+@en52
+G: You understand financial metaphors and idioms in The Economist and do not translate them literally.
+P: The economy is a body | healthy growth, an ailing industry: хвора галузь; to inject money; a recovery; a chronic deficit; to bleed cash; contagion: зараження ринків. Headline: Banks catch a cold.
+P: The economy is water and weather | liquid assets; to dry up; to keep afloat: триматися на плаву; a flood of imports; headwinds: зустрічний вітер, перешкоди; to weather the storm; a rising tide lifts all boats.
+P: The economy is a machine and a vehicle | to overheat; to put the brakes on spending; a soft landing: спад без кризи; to jump-start; fuel inflation; the engine of growth.
+P: Animals of finance | a bull market: ринок росте; a bear market: падає; a cash cow: дійна корова; a white elephant: дорогий непотріб; a black swan: рідкісна подія; a paper tiger; hawks: за високі ставки, doves: за низькі.
+P: Money idioms | cost an arm and a leg; make ends meet; tighten one's belt; be in the red, in the black; cook the books: підробляти звітність; a golden parachute; throw good money after bad.
+P: Reading headlines | Articles and be disappear: Bank to cut jobs = is going to cut. Short verbs: axe: скоротити; slash: урізати; woo: залицятися, приваблювати; probe: розслідування. First understand the picture, then the fact behind it.
+E: Hawks at the central bank want to put the brakes on. | Прихильники жорсткої політики хочуть підняти ставки.
+E: The stadium has become a white elephant. | Дорогий стадіон, з якого немає користі.
+E: Airline in the red to axe 400 jobs. | Збиткова авіакомпанія скоротить 400 місць.
+X: Soft landing, hard chairs. For two years the country's central bankers have been trying to land a plane in fog. The economy had overheated; prices were rising by nine per cent. The hawks slammed on the brakes, and interest rates soared. Many feared a crash. Instead, the plane seems to be coming down gently. Inflation has cooled to three per cent, and unemployment has hardly moved. Not everyone is applauding. Small firms, which cannot borrow as cheaply as giants, are struggling to keep their heads above water. The furniture industry is ailing: last month a maker of kitchen chairs, in the black for sixty years, went under. Its owner says he had been throwing good money after bad since the spring. And the government's new stadium, which cost an arm and a leg, stands empty, a white elephant with excellent parking. The doves say that it is time to ease off. The hawks reply that a pilot should not take off his seat belt before the wheels have touched the ground. | fog: туман; to slam on: різко натиснути; to ease off: послабити; an industry: галузь; a wheel: колесо
+q: What does the «soft landing» describe? | Inflation falls without a crisis | A plane arrives late | Prices rise again
+q: Who is struggling? | Small firms | Giant companies | Central bankers
+q: What happened to the chair maker? | It went bankrupt | It bought the stadium | It borrowed cheaply
+q: What do the doves want? | Lower interest rates | Higher interest rates | A new stadium
+Y: Describe your own finances with three metaphors. | I'm trying to keep afloat … I had to tighten my belt …
+Y: Explain «a rising tide lifts all boats» and disagree with it. | The idea is that … However, some boats …
+Y: What is the biggest white elephant in your city? | It cost … Nobody uses …
+t: A market that is rising is a ___ market. | bull | bear | cow | swan #4
+t: The firm is losing money: it is in the ___. | red | black | blue | white #5
+t: It cost an arm and a ___. | leg | hand | head | foot #5
+t: We had to ___ our belts. | tighten | close | cut | pull off #5
+t: They want lower interest rates: they are ___. | doves | hawks | bears | bulls #4
+t: «To keep afloat» means: | survive financially | go on holiday | become rich #2
+s: Headline: «Bank to axe 300 jobs». It means: | The bank is going to cut 300 jobs | The bank has bought axes | The bank offers 300 jobs #6
+s: «A cash cow» is … | a product that brings steady profit | an unlucky investment | a rare event #4
+s: «To cook the books» means: | falsify accounts | write recipes | sell old books #5
+s: An unexpected event with a huge effect: | a black swan | a white elephant | a paper tiger | a bear #4
+s: ___ winds of high costs slowed the company down. | Head | Tail | Back | Up #2
+s: «Throw good money after bad» means: | keep spending on a failed project | give money to charity | invest wisely #5
+s: Which metaphor belongs to the «body» family? | an ailing industry | a soft landing | a flood of imports #1
+W: A summary of an article from The Economist, 180 words. | First sentence: source and main claim. Then the facts behind the metaphors in neutral language: not the hawks slammed on the brakes but the bank raised rates quickly. List five metaphors with their plain meaning below.
+M: Translating idioms word for word: спершу знайди факт за картинкою.
+M: Mixing metaphors: The engine of growth dried up звучить кумедно.
+C: ailing = хворий, у занепаді; to keep afloat = триматися на плаву; to put the brakes on = пригальмувати; a soft landing = м'яка посадка економіки; a white elephant = дорогий непотріб; a cash cow = дійна корова; to tighten one's belt = затягнути пасок; in the red = у збитках; in the black = у прибутку; to make ends meet = зводити кінці з кінцями; to slash = різко урізати; to axe = скоротити, скасувати; headwinds = перешкоди, зустрічний вітер
+V: a hedge fund = хедж-фонд; a broker = брокер; an insider = інсайдер; a stock market crash = обвал фондового ринку; to speculate = спекулювати, припускати; a portfolio = портфель; a commodity market = сировинний ринок; venture capital = венчурний капітал; insurance = страхування; a pension fund = пенсійний фонд; a quarter of the year = квартал; annual report = річний звіт; an auditor = аудитор; to launder money = відмивати гроші; a tax haven = податкова гавань; a pay rise = підвищення зарплати; to bet on = робити ставку на; a windfall = несподіваний прибуток; to pay through the nose = переплатити втридорога; to be a drop in the ocean = бути краплею в морі; a rainy day fund = запас на чорний день; to foot the bill = оплатити рахунок; dirt cheap = дешевий, як бруд; a nest egg = заощадження на майбутнє; the lion's share = левова частка; to strike gold = натрапити на золоту жилу; a level playing field = рівні умови; to wipe out = знищити повністю
+@en53
+G: You read contracts and laws: with regard to, on behalf of, shall, hereby, subject to.
+P: Complex prepositions | with regard to, in respect of: щодо; on behalf of: від імені; in accordance with: відповідно до; by means of: за допомогою; in the event of: у разі; in lieu of: замість; prior to: до; as a result of; in addition to; for the purpose of. After them a noun or -ing.
+P: Shall, may, must | In a contract shall = обов'язок: The tenant shall pay. May = право: The tenant may keep a pet. May not, shall not = заборона. Not future and not possibility.
+P: Old words with there- and here- | hereby: цим; herein: у цьому документі; thereof: цього; thereafter: після цього; the parties hereto: сторони цього договору. Replace here with this document, there with that, and the sentence opens.
+P: Verb patterns of law | comply with; be liable for: відповідати за; be entitled to; be obliged to do; prohibit somebody from doing; be bound by; prevent from; terminate, amend, waive a right: відмовитися від права.
+P: Conditions | subject to: за умови; provided that; unless otherwise agreed: якщо не домовлено інакше; notwithstanding: незважаючи на; without prejudice to: без шкоди для; failing which: інакше.
+P: How to read a clause | Who? must, may or must not? do what? when? unless what? Write it as one plain sentence. If you cannot, ask before you sign.
+E: The deposit shall be returned within 14 days, subject to the condition of the flat. | Заставу мають повернути за 14 днів за умови, що квартира в належному стані.
+E: The tenant is prohibited from subletting the property. | Prohibit from + -ing.
+E: Plain version: If you leave early, you pay two months' rent. | Та сама умова простою мовою.
+X: My first contract in English had eleven pages, and I was proud to have understood ten of them. The eleventh said: «The Employee shall not, during the term of this Agreement and for twelve months thereafter, provide services to any competitor of the Company, failing which the Employee shall be liable for damages». I signed. It was a job in an ice cream shop. In September the season ended, and I started work in a bakery across the street. A letter came. In accordance with clause 14, it said, the bakery sold ice cream on Sundays and was thereby a competitor. I was entitled to reply within ten days. A student of law, who bought the same bun from me every morning, read the page. «Who must do what, when, and unless what?» she asked. We rewrote the clause in plain English, and it fitted on a napkin: You may not work for our rivals for a year. «And do they pay you for that year?» They did not. In her opinion, a judge would find such a clause unfair. We wrote a polite letter with regard to clause 14. Nobody ever answered. | competitor: конкурент; liable: відповідальний; damages: відшкодування збитків; a clause: пункт; rival: суперник; napkin: серветка
+q: What did clause 14 forbid? | Working for competitors for a year | Eating ice cream | Leaving in September
+q: Why was the bakery a competitor? | It sold ice cream on Sundays | It was across the street | It paid more
+q: What did the law student do first? | Rewrote the clause in plain English | Called a judge | Tore up the contract
+q: How did the story end? | The company never replied | The author paid damages | The bakery closed
+Y: Explain a rule from a contract to a friend in plain English. | You have to … You're allowed to … unless …
+Y: Should contracts be written in simple language? | For the purpose of … On the other hand …
+Y: Tell about something you signed without reading. | In accordance with … I was obliged to …
+t: I am writing ___ behalf of the residents. | on | in | by | at #1
+t: In a contract «The tenant shall pay» means the tenant … | must pay | will perhaps pay | can pay if they wish #2
+t: He is liable ___ the damage. | for | of | to pay on | with #4
+t: ___ accordance with clause 5 | In | On | By | At #1
+t: Dogs are prohibited ___ entering. | from | to | for | of #4
+t: «Thereafter» means: | after that | before that | in that place | because of that #3
+s: «Unless otherwise agreed» means: | якщо не домовлено інакше | хоч би як домовилися | лише за згодою обох #5
+s: In the ___ of fire, use the stairs. | event | accident | happening | occasion #1
+s: Plain English: «The deposit is non-refundable, notwithstanding clause 3». | You won't get the deposit back, even if clause 3 suggests otherwise | You get the deposit back under clause 3 | Clause 3 is cancelled #5
+s: To «waive a right» means: | give it up | use it | receive it | defend it #4
+s: The offer is subject ___ approval. | to | of | for | with #5
+s: By means of ___ the door, they saved the paintings. | breaking down | break down | to break | broken #1
+s: First question when you read a clause: | Who must, may or must not do what? | How long is it? | Who wrote it? #6
+W: Analyse a contract clause: choose one from a rental agreement or a mobile contract. | Copy it, underline who, must or may, what, when, unless what. Write a plain version (up to 40 words). Then 120 words: what is unclear, what risk there is, what you would ask to change.
+M: Shall як майбутній час у договорі: тут це обов'язок.
+M: Comply to, accordance to: правильно comply with, in accordance with.
+C: on behalf of = від імені; in accordance with = відповідно до; with regard to = щодо; in the event of = у разі; subject to = за умови; to be liable for = нести відповідальність за; to be entitled to = мати право на; to prohibit from = забороняти; thereafter = після цього; hereby = цим; a party to a contract = сторона договору; to terminate = розірвати, припинити; damages = відшкодування збитків
+V: a breach of contract = порушення договору; null and void = недійсний; to waive = відмовитися від (права); to sue = подати до суду; a lawsuit = позов; a plaintiff = позивач; a defendant = відповідач; a solicitor = адвокат, юрист; a court = суд; to settle out of court = домовитися без суду; an appeal = апеляція; a verdict = вирок; a jury = присяжні; legislation = законодавство; a loophole in the law = лазівка в законі; intellectual property = інтелектуальна власність; a patent holder = власник патенту; confidentiality = конфіденційність; a witness = свідок; to testify = давати свідчення; a notary = нотаріус; a penalty = штраф, санкція; a lease = договір оренди; to sublet = здавати в суборенду; a severance package = вихідна допомога; notice period = термін повідомлення; notwithstanding = незважаючи на; to forfeit = втратити (право)
+@en54
+G: You choose between close synonyms by strength, attitude and style: slim, thin, skinny.
+P: Three questions | How strong: warm, hot, boiling. What attitude: slim (схвально), thin (нейтрально), skinny (несхвально). What style: kids, children, offspring. True synonyms almost do not exist.
+P: Three layers of English | Anglo-Saxon: ask, end, buy, help. French: demand, finish. Latin: request, terminate, purchase, assistance. Short words: warm and direct; long ones: official and cool. A company chooses: Get help or Request assistance.
+P: Positive and negative names | economical, stingy; confident, arrogant; curious, nosy; determined, stubborn; childlike, childish; unique, peculiar; a crowd, a mob. The fact is the same, the judgement is different.
+P: Collocation decides | big mistake, great success, large amount, high price, strong coffee, heavy rain, powerful engine. Strong coffee, but a powerful computer. If you doubt, check with neighbours, not with a translation.
+P: Marketing language | affordable instead of cheap; pre-owned instead of second-hand; a challenge instead of a problem; to let go instead of to fire; from only 9.99. Recognise it as a reader, use it honestly as a writer.
+P: Change of register | Formal: passive, nouns, no contractions, Latin verbs. Informal: phrasal verbs, contractions, questions, you. Within one text the register should not jump: We regret to inform you that you've messed up.
+E: He is thrifty. She calls him stingy. | Ощадливий чи скупий: один факт, два ставлення.
+E: Purchase of tickets is available online. = Buy your tickets online. | Той самий зміст у двох стилях.
+E: We offer pre-loved clothes. | Рекламна назва вживаного одягу.
+X: The flat was described as «compact», which meant that you could open the fridge without leaving the bed. It had «character», that is, a crack across the ceiling in the shape of Italy. The area was «vibrant»: there was a nightclub below. The kitchen was «original», unchanged since 1974, and the view was «partial», for a wall hid the rest. I admired the author of this text. Not a single word was false. A month later, when I was looking for a flatmate, I sat down to write an advertisement of my own, and a strange thing happened. Honesty sounded rude. «Small room, noisy, cheap» brought nobody. So I took a deep breath and wrote: «Cosy room for a sociable person who enjoys music. Affordable». Eleven people replied in a day. Ten of them left after three minutes. The eleventh, a drummer called Vera, looked round, listened to the bass coming through the floor and smiled. «You wrote sociable and music», she said. «I read between the lines». She has lived here for six years. She says that I'm not messy. I'm «relaxed about objects». | crack: тріщина; vibrant: жвавий; partial: частковий; flatmate: сусід по квартирі; messy: неохайний
+q: What did «compact» mean in the advert? | Very small | Modern | Well organised
+q: Why did the first advertisement fail? | It was too direct | It was false | It was too long
+q: Why did Vera stay? | She is a drummer and doesn't mind the noise | The room was large | She misunderstood the text
+q: What does «relaxed about objects» mean? | Messy | Calm | Rich
+Y: Advertise your own room honestly, then like an agent. | small → cosy; old → with character …
+Y: Describe the same person twice: a friend and an enemy speaking. | determined … stubborn …
+Y: Is advertising language a lie? | Strictly speaking … However, …
+t: A positive word for «thin»: | slim | skinny | bony | underweight #1
+t: ___ coffee | strong | powerful | heavy | hard #4
+t: Formal for «buy»: | purchase | get | grab | shop up #2
+t: A negative word for «curious»: | nosy | interested | keen | inquiring #3
+t: ___ rain | heavy | strong of | big | powerful #4
+t: In an advert «affordable» replaces: | cheap | expensive | free | old #5
+s: Where does the register jump? | We regret to inform you that you've messed up | We regret to inform you that the application was unsuccessful | Sorry, it's a no this time #6
+s: «She's determined» becomes, in the mouth of an enemy: | stubborn | brave | successful | decisive #3
+s: Informal version: «Assistance is available on request». | Need help? Just ask | Help shall be requested | Assistance may be given #2
+s: «To let somebody go» in business means: | dismiss them | give them a holiday | promote them | forget them #5
+s: Strongest word: | boiling | hot | warm | mild #1
+s: «Childish» or «childlike»? His ___ joy moved everybody. | childlike | childish | kid | childhood #3
+s: A crowd that the writer fears is a ___. | mob | group | team | public #3
+W: One text in two styles, 120 words each: a letter from a gym about a price rise, formal and friendly. | Same facts, same order. Change verbs (increase, go up), the person (customers, you), length of sentences, one euphemism in each. Underline five pairs of near-synonyms.
+M: Choosing the longest word from a dictionary of synonyms: перевір сусідів і ставлення.
+M: Powerful coffee, big rain: сполучуваність стала, strong coffee, heavy rain.
+C: a near-synonym = близький синонім; affordable = доступний за ціною; stingy = скупий; thrifty = ощадливий; nosy = надто цікавий, пхає носа; childish = інфантильний; childlike = по-дитячому щирий; to purchase = придбати; assistance = допомога; to read between the lines = читати між рядками; vibrant = жвавий; compact = компактний; second-hand = уживаний
+V: a brand name = торгова марка; a slogan = гасло; to advertise = рекламувати; an advertising campaign = рекламна кампанія; a billboard = рекламний щит; to target = спрямовувати на; brand awareness = впізнаваність марки; word of mouth = з уст в уста; to endorse = схвалювати, рекламувати (про зірок); a sponsor = спонсор; catchy = помітний, що запам'ятовується; a jingle = рекламна мелодія; a free sample = безкоштовний зразок; a loyalty card = картка постійного клієнта; impulse buying = імпульсивні покупки; to appeal to = приваблювати; peculiar = дивний, своєрідний; a connotation = відтінок значення; derogatory = зневажливий; an understatement = применшення; an overstatement = перебільшення; a cliche = заяложений вислів; to flatter = лестити; misleading advertising = оманлива реклама; a gimmick = рекламний трюк; to rebrand = змінити бренд; upmarket = дорогий, для заможних; a consumer trend = споживча тенденція
+@en55
+G: You write a 300-word data report with trends, shares and comparisons and do not drown in numbers.
+P: Choose before you write | From a table with thirty numbers take six: the largest, the smallest, the fastest change, an exception, the total, a surprise. A report tells what the numbers mean together.
+P: Shares | Tourism accounts for 12% of jobs. One in five; a fifth; roughly a third; the vast majority; a tiny fraction; two thirds of respondents. account for, make up, consist of, be divided into.
+P: Comparisons | twice as many … as; three times higher than; slightly more than; nowhere near as … as; the second largest; in contrast to; compared with; whereas; by far the most ….
+P: Accurate or rounded | 48.7% can be just under half; 1,012: about a thousand. In the text round, in the table be exact. nearly, just over, approximately, well above, in the region of.
+P: Average and distribution | mean, median: middle person; range; outlier. Average income of ten people rises when a millionaire enters the room; the median hardly moves. Say which average you use.
+P: Structure | Introduction: source, year, sample. Main finding in one sentence. Two or three paragraphs, each about one idea. Limits. Conclusion without new numbers. One sentence: no more than two numbers.
+E: Just under half of respondents (48%) work from home at least once a week. | Слова для читача, число в дужках для точності.
+E: The median rent is 600 euros, whereas the mean is 740, because a few flats are extremely expensive. | Різниця пояснена.
+E: Twice as many women as men chose the evening course. | Порядок: twice as many + іменник + as.
+X: How students spend their money. This report presents the results of a survey carried out in March among 240 students of three universities. The main finding is simple: food and rent leave little for anything else. Rent accounts for the largest share, just under half of monthly spending. Food comes second with roughly a quarter. Transport, by contrast, makes up only four per cent, which is probably due to free tickets. The remaining fifth is divided between clothes, entertainment and, surprisingly, gifts. On average, students spend 31 euros a month on presents for others, almost twice as much as on books. The average hides large differences, however. The median student spends 620 euros a month, whereas the mean is 710, because a small group of eleven people spends over two thousand. Those who live with their parents spend less than half as much as the others, but, interestingly, they do not save more. The survey has two limits. It was conducted before the summer, and the answers were not checked. One respondent claims to spend four hundred euros a month on tea. | to carry out: провести; to account for: становити; remaining: решта; entertainment: розваги; to conduct: проводити
+q: What takes the largest share? | Rent | Food | Entertainment
+q: What is surprising in the results? | More is spent on gifts than on books | Transport is expensive | Nobody buys clothes
+q: Why is the mean higher than the median? | A small group spends a lot | Most students are rich | The survey was in March
+q: What is one of the limits? | The answers were not checked | There were too many students | Only one university took part
+Y: Describe how you spend a day in shares. | Sleep accounts for … Roughly a fifth …
+Y: Compare two cities with numbers you know. | twice as many … as; nowhere near as …
+Y: Explain the difference between mean and median to a friend. | Imagine ten people in a cafe …
+t: Rent accounts ___ half of the costs. | for | of | to | on #2
+t: Twice ___ students came. | as many | more many | so much | as much #3
+t: 49% is … | just under half | just over half | a vast majority | a tenth #4
+t: 1 of 5 people = | a fifth | a five | fifth part's | one five #2
+t: How many numbers fit into one sentence? | No more than two | At least five | None #6
+t: The middle value in a list is the … | median | mean | range | total #5
+s: A billionaire moves into a village. What jumps? | The mean income | The median income | Both equally #5
+s: «Nowhere near as expensive as» means: | much cheaper than | almost as expensive as | far away and expensive #3
+s: Which is suitable for the text of a report? | about a thousand (1,012) | 1,012.37 people | many, many people #4
+s: Rent ___ up half of the budget. | makes | does | takes | gives #2
+s: The first task with a big table: | choose the 5-6 numbers that matter | describe all of them in order | copy the table into words #1
+s: Three times ___ than in 2010. | higher | high | as high | highest #3
+s: A good conclusion of a data report … | has no new numbers | presents one more table | apologises for the data #6
+W: A data report, 300 words. Collect your own data: how 10 people use their phones, or how you spent a week. | Source and sample, main finding, 3 paragraphs with one idea each, a comparison, a share, mean or median, limits, conclusion. One simple graph with a title.
+M: The half of students, the most of people: правильно half of the students, most people.
+M: Listing every number from the table.
+C: to account for = становити (частку); to make up = складати (частку); the vast majority = переважна більшість; roughly = приблизно; just under = трохи менше ніж; the median = медіана; the mean = середнє арифметичне; twice as many = удвічі більше; a share = частка; to carry out a survey = провести опитування; remaining = решта; a respondent = опитаний; compared with = порівняно з
+V: a pie chart = кругова діаграма; a bar chart = стовпчикова діаграма; a line graph = лінійний графік; a spreadsheet = електронна таблиця; a column = стовпець; a row = рядок; statistics = статистика; a census = перепис населення; probability = імовірність; a distribution = розподіл; a decimal = десятковий дріб; a fraction = дріб, частка; a ratio = співвідношення; an estimate = оцінка; standard deviation = стандартне відхилення; to round = округлити; a tenfold increase = зростання вдесятеро; an upward trend = висхідна тенденція; a benchmark figure = орієнтовне число; to plot = нанести на графік; a random error = випадкова похибка; misleading graph = оманливий графік; raw data = необроблені дані; to compile = укладати, збирати; per capita = на душу населення; an average earner = людина із середнім заробітком; to correspond to = відповідати (чомусь); respectively = відповідно
+@en56
+G: You punctuate correctly and edit your own text in four short rounds.
+P: Comma: yes | After an introduction: In 2020, …; However, …. Between clauses with but, so, and: She called, but nobody answered. Around extra information: My brother, who lives in Rome, …. In lists.
+P: Comma: no | Before that: I know that …; before who and which when they define: People who read …. Between subject and verb. Between two complete sentences: that is a comma splice. Ukrainian habit puts a comma before that, if, because: remove it.
+P: Semicolon, colon, dash | Semicolon joins two sentences close in meaning: It was late; nobody left. Colon opens: a list, an explanation, a quotation. After a colon in English usually a small letter. Dashes are for a sudden turn: use them rarely.
+P: Apostrophe | it's = it is; its = його. students' = of many; student's = of one. 1990s without an apostrophe. Who's = who is; whose = чий.
+P: Four rounds | 1. Meaning: does each paragraph say one thing? 2. Sentences: cut every word that does nothing: in order to → to; due to the fact that → because. 3. Grammar: your personal list. 4. Spelling, names, numbers.
+P: Tricks | Read aloud: where you stop for breath, something is wrong. Read from the last sentence to the first for spelling. Print in another font. Sleep one night.
+E: I think, that he is right. → I think that he is right. | Коми перед that в англійській немає.
+E: It was raining, we stayed in. → It was raining, so we stayed in. | Дві окремі думки не можна з'єднати самою комою.
+E: Due to the fact that he was ill → Because he was ill. | Чотири слова зникли, зміст лишився.
+X: Editors have a joke about a man who removed one comma and lost a million. It is not quite a joke. In 2017 a court in the American state of Maine had to decide whether drivers of milk lorries should be paid extra for overtime. The law listed activities for which no overtime was due: «canning, processing, preserving, freezing, drying, marketing, storing, packing for shipment or distribution» of food. Did «packing for shipment or distribution» describe one activity or two? With a comma before «or», distribution would have been a separate item, and the drivers, who distribute milk but do not pack it, would have received nothing. There was no comma. The sentence could be read in two ways, and where a law of this kind is unclear, the workers win. The company agreed to pay five million dollars. The state then rewrote the law, this time with semicolons. My students like the story, but they draw the wrong conclusion from it. They sprinkle commas over their essays like salt. I tell them that the lesson is different: read your sentence as your enemy would. | lorry: вантажівка; overtime: понаднормова робота; shipment: відвантаження; separate: окремий; to sprinkle: посипати
+q: What did the court have to decide? | Whether the drivers should get overtime pay | Who had stolen the milk | How to write a menu
+q: Why was the sentence unclear? | There was no comma before «or» | There were too many commas | It was in another language
+q: Who won? | The drivers | The company | The state
+q: What is the author's lesson? | Read your text as an enemy would | Use as many commas as possible | Never write laws
+Y: Tell the story of the comma in one minute. | A court had to decide … Since there was no …
+Y: Which mistakes do you find in your texts again and again? | I keep … To avoid it, …
+Y: Does punctuation still matter in messages? | In a text message, a full stop …
+t: Correct: | I know that he is right | I know, that he is right | I know that, he is right #2
+t: The dog lost ___ ball. | its | it's | its' | it is #4
+t: ___ coat is this? | Whose | Who's | Whos | Who is #4
+t: However ___ nobody came. | , | (nothing) | ; | : #1
+t: Shorter: «due to the fact that» | because | because of that | in fact | for the reason why #5
+t: The rooms of many students: the ___ rooms. | students' | student's | students's | students #4
+s: What is wrong: «It was late, we went home»? | A comma splice: add so or a semicolon | Nothing | The comma must go after home #2
+s: Extra or defining? «My mother, who is a doctor, …» needs commas because … | I have only one mother | she is a doctor | the sentence is long #1
+s: «Three things are missing___ time, money and sleep». | : | ; | , | . #3
+s: Reading from the last sentence to the first helps to find … | spelling mistakes | weak arguments | missing paragraphs #6
+s: Which round comes first? | Meaning | Spelling | Commas #5
+s: In the ___, people wrote letters. | 1990s | 1990's | 1990s' | 1990-s #4
+s: «People, who read a lot, write better». What is wrong? | The commas: the clause defines which people | The verb read | The word better #2
+W: Correct three of your own texts from this course. | Four rounds for each. Count: words before and after (cut 10%), commas added and removed, mistakes from your personal list. Write 5 rules «for me» on a card and keep it on the desk.
+M: Кома перед that, if, because за українською звичкою.
+M: Correcting spelling first: за годину викреслиш цей абзац.
+C: a comma splice = з'єднання речень самою комою; a semicolon = крапка з комою; a colon = двокрапка; an apostrophe = апостроф; to edit = редагувати; overtime = понаднормова робота; separate = окремий; to sprinkle = посипати; a clause of a sentence = частина речення; to cut = скоротити, вирізати; unclear = незрозумілий; its = його (про предмет); whose = чий
+V: punctuation = пунктуація; a hyphen = дефіс; a dash = тире; an exclamation mark = знак оклику; a question mark = знак питання; inverted commas = лапки; italics = курсив; bold type = жирний шрифт; an indent = абзацний відступ; a heading = заголовок розділу; lower case = малі літери; upper case = великі літери; a rough copy = чернетка; to polish = відшліфувати; concise = стислий; wordy = багатослівний; a run-on sentence = нескінченне речення; to delete = видалити; to insert = вставити; a layout = розташування на сторінці; readable = читабельний; a synonym = синонім; to clarify the meaning = уточнити зміст; a slip = описка; pedantic = педантичний; clarity = ясність; a blank page = порожня сторінка; writer's block = творчий ступор
+@en57
+G: You follow speakers from different countries and train one accent at a time.
+P: Not worse, just different | Most English conversations in the world take place between non-native speakers. An accent is a system: once you know its 4-5 rules, the ear adapts in 10-15 minutes.
+P: British and American | bath: long a in London, short in New York; r after a vowel: silent in London (car), strong in America; t between vowels: city sounds like «ciddy» in America. Words: lift, elevator; flat, apartment.
+P: Scotland, Ireland, Australia | Scotland: rolled r, wee: маленький. Ireland: th may sound like t: tree for three; I'm after eating: щойно поїв. Australia: day sounds close to «die», sentences go up at the end.
+P: India, Nigeria, Singapore | India: v and w close, t and d made further back, even rhythm: every syllable has weight. Nigeria: full vowels, few weak forms. Singapore: final consonants short, can as a full answer: Can!
+P: A method for one accent | Five minutes a day for a week, one speaker. 1. Listen for the topic. 2. With subtitles, mark three sounds. 3. Repeat after them. 4. Again without subtitles.
+P: Notes and repair | Write numbers, names and verbs first. If you miss a word, guess from the next sentence. Ask: Sorry, did you say fifteen or fifty? A concrete question is better than What?
+E: American: I'm gonna wait for the elevator. British: I'll wait for the lift. | Різні слова й скорочення, один зміст.
+E: Did you say thirteen or thirty? | THIRty має наголос на першому складі, thirTEEN на другому.
+E: A Scottish speaker: It's a wee bit cold. | Wee bit: трішечки.
+X: At the port of Rotterdam I once spent a night listening to the radio on which ships talk to the shore. A captain from Manila, a pilot from Glasgow, an officer from Lagos and a tired woman in the tower who had been born in Gdansk: all of them spoke English, and none of them spoke it like the others. For the first ten minutes I understood only the numbers. Then something clicked. The Scottish pilot rolled his r's like small stones. The officer from Lagos gave every syllable its full weight, which made him the easiest of all to follow. The captain left the ends off his words. Nobody ever said «What?» They asked: «Confirm, one five or five zero?» They repeated every number back. A container ship is four hundred metres long and cannot stop quickly, and at that size politeness is precision. Towards morning I asked the woman in the tower whose English was the best. She thought about it. «The one who checks», she said. World trade, more than eighty per cent of which travels by sea, floats on that sentence. | shore: берег; to click: раптом стати зрозумілим; precision: точність; towards morning: під ранок; to float: триматися на воді
+q: Who was easiest to understand? | The officer from Lagos | The pilot from Glasgow | The captain from Manila
+q: Why did they say «one five»? | So as not to confuse fifteen and fifty | It is shorter | They didn't know the word
+q: Whose English is best, according to the woman? | The one who checks | The Scottish pilot's | Her own
+q: What travels mostly by sea? | World trade | Tourists | Radio signals
+Y: Which accent do you find hardest and why? | What throws me is … Once I got used to …
+Y: Should learners try to lose their accent? | As long as people understand … On the other hand …
+Y: Dictate five phone numbers and check them. | Did you say …? Let me read that back.
+t: In American English «city» sounds like: | ciddy | sit-tee with strong t | sigh-tee #2
+t: British «lift» = American ___. | elevator | escalator | apartment | stairs #2
+t: The best question when you miss a number: | Did you say fifteen or fifty? | What? | Again! #6
+t: «A wee bit» is typical of … | Scotland | India | Texas #3
+t: How long does the ear need to get used to an accent? | About 10-15 minutes | Five years | It never does #1
+t: Where is the stress in «thirty»? | On the first syllable | On the second | On both #6
+s: Which accent has a strong r in «car»? | American | London | Australian #2
+s: «I'm after eating» (Ireland) means: | I have just eaten | I want to eat | I will eat later #3
+s: You train a new accent. The best plan: | one speaker, five minutes a day for a week | twenty accents in one evening | only grammar books #5
+s: Why can speakers with full vowels be easier for learners? | They use few weak forms | They speak more quietly | They use fewer words #4
+s: What do you write down first in notes? | Numbers, names, verbs | Articles | Whole sentences #6
+s: «Let me read that back» means: | I will repeat it to check | I will read a book | I will call later #6
+W: Notes on three talks: speakers from three different countries, 5-7 minutes each, on the world economy or trade. | For each: country, topic, main claim, three facts, three sounds you noticed. Then 100 words: what was hardest and how you coped.
+M: Listening only to one teacher or one podcast: вухо звикає до одного голосу.
+M: Pretending to understand: уточни число або назву одразу.
+C: a shore = берег; precision = точність; to roll one's r = розкотисто вимовляти р; to confirm = підтвердити; to read back = повторити для перевірки; non-native = не носій мови; to get used to = звикнути до; towards morning = під ранок; a syllable weight = вага складу; to float = триматися на воді; to click = раптом стати зрозумілим; an elevator = ліфт (амер.); a lift = ліфт (брит.)
+V: globalisation = глобалізація; a supply chain = ланцюг постачання; freight = вантаж, вантажоперевезення; a container ship = контейнеровоз; customs = митниця; a customs officer = митник; a trade agreement = торговельна угода; a trade war = торговельна війна; sanctions = санкції; an embargo = ембарго; a multinational company = міжнародна компанія; cheap labour = дешева робоча сила; a sweatshop = фабрика з поганими умовами; fair trade = справедлива торгівля; to relocate production = перенести виробництво; free movement = вільне пересування; a developed country = розвинена країна; the World Bank = Світовий банк; a single currency = єдина валюта; protectionism = протекціонізм; a border check = прикордонний контроль; to smuggle = провозити контрабандою; a warehouse = склад; a dock = причал; interdependence = взаємозалежність; a time zone = часовий пояс; lingua franca = мова міжнародного спілкування; cross-cultural = міжкультурний
+@en58
+G: You compare several sources on one question and write a mini-report of 500 words.
+P: A question you can answer | Not Unemployment in Europe but How did the 2020 lockdown affect students' part-time jobs in Lublin? Who, where, when, what exactly. If the title fits ten books, narrow it down.
+P: Finding and choosing sources | Abstract, conclusion, then the rest. Ask: who wrote it, when, on what data, who paid? Three to five good sources are enough. Follow the references of a good article: that is how you find the next.
+P: A matrix | Rows: sources. Columns: question, data, result, limits. Reading across you see one article, reading down you see the debate. The review is written from the columns.
+P: A review is grouped by ideas | Not Nowak says …. Lis says …. but Several studies find … (Lis, 2020; Nowak, 2021), whereas …. A likely reason for the difference is …. The gap: However, little is known about ….
+P: The parts of a report | Introduction: question and why it matters. Review. Method. Results: only what you found. Discussion: what it means, limits. Conclusion. References. Write the method and results first, the introduction last.
+P: Time plan for a week | Day 1 question, day 2 sources, day 3 matrix, day 4 data, day 5 first draft, day 6 rest and editing, day 7 references and title.
+E: Most studies report a fall in student jobs (Lis, 2020; Nowak, 2021). Kern (2022), however, finds no change in small towns. | Групування за результатом, потім виняток.
+E: However, little is known about how students replaced this income. | Прогалина: звідси твоє запитання.
+E: This difference may be due to the size of the sample. | Пояснення розбіжності замість переліку.
+X: For my first research project I had a title that would have filled a library: «Happiness and Money». My supervisor crossed out both words. What remained was a question about the people I could actually reach. Do students in my dormitory who work part-time feel poorer than those who don't? I read four articles. Two found that work makes students more satisfied with money, one found the opposite, and the fourth, my favourite, had asked how many hours. That was the key. Up to twelve hours a week, work seemed to help; beyond that, it hurt. I made a table with four rows and suddenly saw that the authors did not contradict each other. They had simply asked different people. My own survey was tiny, forty-six answers, and nineteen of them came with drawings. The result was similar, though much weaker. In the discussion I wrote that my sample was small and that one floor of a dormitory is not the world. My supervisor underlined the sentence twice. I expected a complaint. In the margin she had written: «Now you are a researcher». | supervisor: науковий керівник; to reach: дістатися; beyond: понад; to contradict: суперечити; to underline: підкреслити
+q: What was wrong with the first title? | It was far too broad | It was too short | It was not about money
+q: What explained the difference between the articles? | The number of working hours | The authors' age | The language
+q: How big was the survey? | Forty-six answers | Four articles | Twelve hours
+q: Why was the supervisor pleased? | The author admitted the limits | The sample was huge | The drawings were good
+Y: Present a research question and why it matters. | I'd like to find out … Little is known about …
+Y: Compare two sources that disagree. | Whereas X finds …, Y … This may be due to …
+Y: What would you study if you had a year and money? | My question would be … The data would come from …
+t: Which question is narrow enough? | Do students of my group sleep less before exams? | Sleep | Is sleep good? #1
+t: What do you read first in an article? | The abstract | The references | The middle #2
+t: A review groups sources by … | ideas and results | the first letter | the length #4
+t: Little is ___ about small towns. | known | knowing | knew | know #4
+t: What goes into the results section? | Only what you found | Your opinion | Advice to the government #5
+t: Which part do you write last? | The introduction | The method | The results #5
+s: Two studies disagree. The best sentence: | This difference may be due to the age of the participants | One of them is wrong | Nobody knows #4
+s: In a matrix, reading down a column shows … | the debate on one point | one article | the date #3
+s: ___ studies find a fall, ___ Kern finds no change. | Most, whereas | The most, however | Most of, but not #4
+s: Where can you find more sources quickly? | In the references of a good article | On the last page of a novel | In an advert #2
+s: «Beyond twelve hours a week» means: | more than twelve hours | exactly twelve | up to twelve #1
+s: An honest limit increases … | trust in your work | your word count only | the sample #5
+W: A mini-report, 500 words, on a question you can answer in a week. | Title as a narrow question, introduction, review of 3 sources grouped by results, method, results with one table, discussion with two limits, conclusion, references in APA. Follow the seven-day plan.
+M: A review as a list: Nowak says, Lis says, Kern says.
+M: Mixing results and discussion: спершу що знайшов, потім що це означає.
+C: a literature review = огляд джерел; a research question = дослідницьке запитання; to narrow down = звузити; a supervisor = науковий керівник; little is known about = мало відомо про; a gap in research = прогалина в дослідженнях; to contradict each other = суперечити одне одному; beyond = понад, за межами; a draft = чернетка; discussion section = розділ обговорення; tiny = крихітний; due to = через, завдяки; to underline = підкреслити
+V: a case study = дослідження випадку; fieldwork = польові дослідження; an interview = інтерв'ю; a focus group = фокус-група; longitudinal = тривалий у часі (про дослідження); an appendix = додаток; an outline of a paper = план роботи; a grant = грант; ethics = етика; a scholar = учений; a pioneer = піонер, першопроходець; prevailing = панівний; a consensus = згода, консенсус; to build upon = розвивати, спиратися на; state of the art = сучасний стан; to synthesise = узагальнити, синтезувати; comprehensive = всебічний; preliminary = попередній; an implication = наслідок, висновок; to warrant = заслуговувати на; further research = подальші дослідження; interdisciplinary = міждисциплінарний; a discrepancy = розбіжність; to scrutinise = ретельно вивчати; subsequent = подальший; a milestone in science = віха в науці; to pave the way for = прокласти шлях до; in-depth = поглиблений
+@en72
+G: You do the four Use of English tasks of C1 Advanced with a method and in good time.
+P: The four tasks | 1. Multiple-choice cloze: 8 gaps, four similar words. 2. Open cloze: 8 gaps, one grammar word. 3. Word formation: 8. 4. Key word transformations: 6, up to six words, two points each. Together about 30 minutes.
+P: Multiple choice | The meanings are close, the company is different: bear in mind, reach a conclusion, a wide variety, highly unlikely. Read before and after the gap: a preposition often decides.
+P: Open cloze | Missing: articles, prepositions, auxiliaries, pronouns, linkers: which, despite, no sooner, in order, as well as, such, however, what. Ask: which part of speech? Never two words.
+P: Word formation | Part of speech, plural, negative? The trap is the negative meaning: The answer was completely UNEXPECTED. Read the whole sentence, not only the gap.
+P: Transformations | Keep the meaning, use the given word unchanged, count the words (don't = two). Typical: passive, reported speech, conditionals, wish, comparatives, inversion, phrasal verbs, fixed phrases.
+P: Strategy | Start with what you do best. No gap is left empty. After practice sort mistakes: collocation, grammar, word building, attention. Each type has its own cure.
+E: I regret not calling her. WISH → I wish I had called her. | Теперішній жаль про минуле: wish + Past Perfect.
+E: «You broke it», he told me. ACCUSED → He accused me of breaking it. | Дієслово тягне прийменник of і форму -ing.
+E: She had hardly sat down when the phone rang. SOONER → No sooner had she sat down than the phone rang. | Інверсія і than.
+X: Can a machine pass for a human? In 1950 Alan Turing suggested a game. A judge exchanges written messages with a person and a computer and has to say which is which. For decades the machines gave themselves away within minutes. They answered too fast, never made spelling mistakes and could not tell a joke. Today it is often the other way round. In some recent tests, judges have taken programs for people, partly because the programs had learned to hesitate, to misspell and to complain about Mondays. What does this prove? Some say it proves intelligence. Others point out that a parrot does not become a philosopher by saying «I think». My neighbour, who teaches in a primary school, played the game with her pupils. She pretended to be a machine and answered every question politely and correctly. All of them guessed at once that it was her. «How did you know?» she asked. A girl of seven shrugged. «You waited», she said, «until Tim had finished typing. Machines don't care whether you've finished». | to pass for: зійти за; to give oneself away: видати себе; the other way round: навпаки; parrot: папуга; to pretend: вдавати
+q: What does the judge have to decide in Turing's game? | Which partner is human | Who types faster | Which joke is better
+q: Why do programs now pass for people? | They have learned to hesitate and make mistakes | They answer faster | They know more jokes
+q: What does the parrot example mean? | Repeating words is not thinking | Parrots are clever | Machines can fly
+q: How did the girl recognise the teacher? | She waited politely | She made mistakes | She told a joke
+Y: Will AI replace teachers? | It's highly unlikely that … Having said that … What machines can't …
+Y: Describe how you use AI and where you don't trust it. | I rely on it for … but when it comes to …
+Y: Persuade a sceptic. | I see your point … No sooner … than …
+t: You must ___ in mind that it is late. | bear | carry | hold | take #2
+t: Despite ___ tired, she went on. | being | be | was | been to #3
+t: It was so good ___ I read it twice. | that | as | than | what #3
+t: Use EXPECT: The result was completely ___. Nobody had foreseen it. | unexpected | expected | expectation | unexpecting #4
+t: ___ unlikely | highly | strongly | deeply | heavily #2
+t: How many words may a transformation contain? | Up to six | One | At least ten #5
+s: «I'm sorry I didn't call». WISH → I wish I ___. | had called | called | would call | have called #5
+s: «He is too young to drive». OLD → He ___ to drive. | is not old enough | is old not enough | isn't enough old | is too old #5
+s: «They say he is rich». SAID → He ___ rich. | is said to be | is said being | says to be | said is #5
+s: She had ___ choice but to leave. | no | not | none | any #3
+s: Use ABLE: Because of her ___ to swim, she stayed on the beach. | inability | ability | disabled | unable #4
+s: No sooner had I left ___ it began to rain. | than | when | that | then #3
+s: Your mistakes are mostly in task 1. What do you train? | Collocations | Irregular verbs | Spelling #6
+W: An essay on AI, 260 words: Two of three: work, education, privacy. Which will AI change more? | Exam format: introduction, one paragraph per point, choice with reasons, conclusion. At least 5 C1 structures: inversion, cleft, mixed conditional, participle clause, concession. 45 minutes.
+M: Two words in an open cloze gap: завжди лише одне.
+M: Changing the key word: його форма незмінна.
+C: to bear in mind = мати на увазі; to pass for = зійти за; to give oneself away = видати себе; the other way round = навпаки; to have no choice but = не мати вибору, окрім як; inability = нездатність; unexpected = несподіваний; to accuse of = звинувачувати в; highly unlikely = украй малоймовірно; to pretend = вдавати; a gap = пропуск; when it comes to = коли йдеться про; to take for = прийняти за
+V: machine learning = машинне навчання; an algorithm = алгоритм; to generate = створювати; a neural network = нейронна мережа; facial recognition = розпізнавання облич; data protection = захист даних; to hack = зламати (систему); a data breach = витік даних; encryption = шифрування; a chatbot = чат-бот; to outsmart = перехитрити; self-driving = безпілотний; obsolescence = застарівання; to render useless = зробити непотрібним; a cutting-edge lab = передова лабораторія; a tech giant = технологічний гігант; screen time = час перед екраном; a digital divide = цифрова нерівність; to go offline = вийти з мережі; an interface = інтерфейс; a glitch = збій; to troubleshoot = шукати й усувати збої; user-friendly = зручний для користувача; to track users = стежити за користувачами; a deepfake = діпфейк, підроблене відео; superhuman = надлюдський; sentient = той, що відчуває; a moral dilemma = моральна дилема
+@en73
+G: You write a C1 report, proposal and review in the correct format within 45 minutes each.
+P: What examiners look for | Content: every point of the task. Communicative achievement: the right style and effect on the reader. Organisation. Language: range and accuracy. Four equal scales: perfect grammar without content loses half.
+P: Part one is an essay | Two of three given points, which is more important and why. The opinions in the task may be used, but in your own words. 220-260 words.
+P: Report and proposal | Report: looks back, findings, then recommendations. Proposal: looks forward, persuades. Both: title, headings, neutral style. Useful: The aim of this report is to …; It was found that …; In the light of these findings, I would recommend ….
+P: Review | The reader wants to know: is it worth it? Description, evaluation, recommendation for whom. Lively language: gripping, overlong, a must for …. A title and an opinion from the first paragraph.
+P: Letter or email | Check who reads: a friend, an editor, a manager. A letter to a newspaper: reaction to an article, argument, suggestion. The task tells you the tone.
+P: Plan of 45 minutes | 7 plan (underline points, choose 6 strong expressions), 30 write, 8 check. Show range naturally: one inversion, one cleft, one participle clause, a precise collocation in each paragraph.
+E: In the light of these findings, it is recommended that lighting be improved. | Після recommended that базова форма be: офіційно і точно.
+E: Overlong but gripping, the series is a must for fans of courtroom drama. | Рецензія: оцінка в першому ж рядку.
+E: The aim of this report is to outline the causes of petty crime and suggest three measures. | Вступ звіту в одному реченні.
+X: Report on bicycle theft at the university. Introduction. The aim of this report is to describe the scale of bicycle theft on campus, identify its causes and make recommendations. It is based on police records and on a survey of 310 students. Findings. In the last academic year 94 bicycles were reported stolen, nearly twice as many as in the year before. Two thirds disappeared from a single place, the rack behind the library, which is neither lit nor visible from the building. Contrary to expectations, most thefts took place not at night but between noon and three in the afternoon. When asked why, a police officer explained that nobody pays attention to a person carrying a bicycle in daylight. Only a fifth of the victims had used a solid lock. Recommendations. In the light of these findings, I would recommend that the rack be moved to the main entrance, that locks be sold at cost price in the library, and that a photograph of each bicycle be registered online. Conclusion. None of these measures is expensive. The first of them costs nothing but an argument with the head gardener. | theft: крадіжка; a rack: стійка; visible: видимий; contrary to: всупереч; victim: потерпілий; at cost price: за собівартістю
+q: How did the number of thefts change? | It almost doubled | It fell by half | It stayed the same
+q: Where were most bicycles stolen? | Behind the library | At the main entrance | In the dormitory
+q: When did most thefts happen? | In the early afternoon | At night | At weekends
+q: Which step is free but difficult? | Moving the rack | Selling locks | Online registration
+Y: Report a small crime you saw or heard of. | It took place … Contrary to expectations … The victim …
+Y: Should petty theft lead to prison? | In my view, … Far from … , it …
+Y: Recommend measures to make your street safer. | I would recommend that … be …
+t: How many of the three points do you discuss in the essay? | Two | One | All three plus one more #2
+t: ___ the light of these findings, … | In | By | On | With #3
+t: A report has a title and ___. | headings | rhymes | a greeting | a slogan #3
+t: Which text tries to persuade and looks forward? | A proposal | A report | A review #3
+t: How many minutes for checking? | About 8 | None | 25 #6
+t: A review answers the question: | Is it worth it and for whom? | Who is guilty? | What is the law? #4
+s: I would recommend that the rack ___ moved. | be | is | was | being #3
+s: ___ to expectations, thefts happened at noon. | Contrary | Opposite | Despite | Against #3
+s: Too informal for a report: | Loads of bikes got nicked | Many bicycles were stolen | Ninety-four thefts were reported #3
+s: The task has three points; you covered two very well. The mark for content: | goes down | is the highest | does not change #1
+s: The best opening of a review: | Overlong but gripping, the film rewards patience | I am writing to tell you about a film | The aim of this review is to describe a film #4
+s: How do you show range? | One strong structure per paragraph, naturally | Five idioms per sentence | Only simple sentences #6
+s: «It was found that …» belongs to … | a report | a letter to a friend | an advert #3
+W: A report, 250 words, for the city council: Crime and safety in my district. | Aim, sources, findings with 3 facts, recommendations with that … be, conclusion. Then mark yourself 0-5 on four scales: content, effect, organisation, language. Rewrite the weakest paragraph.
+M: A letter greeting in a report: Dear Sir не потрібне.
+M: Copying phrases from the task: переказуй своїми словами.
+C: in the light of = з огляду на; contrary to = всупереч; to outline = окреслити; findings = висновки дослідження; theft = крадіжка; a victim = потерпілий; a measure = захід; visible = видимий; overlong = затягнутий; a must for = обов'язкове для; petty crime = дрібна злочинність; to rewrite = переписати; range of language = багатство мови
+V: a burglary = крадіжка зі зломом; a robbery = пограбування; shoplifting = крадіжка в магазині; vandalism = вандалізм; a fraud = шахрайство; a pickpocket = кишеньковий злодій; to blackmail = шантажувати; bribery = хабарництво; to commit a crime = скоїти злочин; an offender = правопорушник; a suspect = підозрюваний; to arrest = заарештувати; custody = утримання під вартою; bail = застава; a sentence of two years = вирок на два роки; imprisonment = ув'язнення; a life sentence = довічне ув'язнення; community service = громадські роботи; a deterrent = стримувальний чинник; to reoffend = знову порушити закон; rehabilitation = реабілітація; a prosecutor = прокурор; innocent until proven guilty = невинний, доки не доведено; a loiterer = той, хто вештається; to patrol = патрулювати; a crackdown on = жорсткі заходи проти; forensic = криміналістичний; a fine = штраф
+@en74
+G: You pass all four parts of the C1 speaking test: interview, long turn, collaboration, discussion.
+P: The format | About 15 minutes, two candidates. 1: questions about you. 2: one minute alone: compare two of three pictures. 3: a mind map, 2 minutes with a partner, then one minute to decide. 4: discussion.
+P: Comparing pictures | Not a description! Similarity, difference, then the question: Both pictures show people waiting, but whereas …. In the first one they might be …, whereas the woman here looks as though she ….
+P: Speculating | They may well have been …; I'd imagine that …; She can't be enjoying it; It looks as if …; Judging by his face, …; There's a good chance that …. Speculation is the heart of part two.
+P: Working together | Ask, react, develop: Shall we start with …? That hadn't occurred to me. So would you say that …? In the last minute really decide: If we had to choose one, I'd go for …. What about you?
+P: Discussion | Opinion, reason, example, other side. It's a tricky question, because …. I've never thought of it in those terms, but …. Return the ball: Don't you think that …?
+P: What brings points | Range and accuracy, discourse management: long connected turns, pronunciation, interaction. A corrected slip costs nothing. Silence costs a lot.
+E: Both pictures show people under pressure, but the first group can share it, whereas the climber is on his own. | Подібність, відмінність, інтерпретація.
+E: Judging by the empty cups, they may well have been there for hours. | Припущення з доказом із картинки.
+E: That hadn't occurred to me. So would you say that fear can be useful? | Реакція плюс запитання партнерові.
+X: Examiner: In this part you compare two pictures and say why the people might be making a decision and how they might feel about it later. Anna: Both pictures show people at a turning point, but the situations could hardly be more different. In the first one, a young man is standing in front of two doors at what looks like a university. Judging by the papers in his hand, he may well be choosing a course. He looks nervous, as though somebody had told him that it was for life. In the second one, an elderly couple are looking at a tiny caravan. I'd imagine they are thinking of selling their house. She's already laughing, whereas he seems to be calculating something. As for how they might feel later, the young man will probably change his mind twice, and no harm done. The couple, on the other hand, can't have made this decision quickly, so I doubt they'll regret it. If anything, they might wish they had done it sooner. Examiner: Thank you. Mark, which decision is harder? Mark: The young man's, I'd say. He doesn't yet know who he'll be when he lives with it. | caravan: будинок на колесах; elderly: літній; to calculate: рахувати; no harm done: нічого страшного; to regret: шкодувати
+q: What do the pictures have in common? | People at a turning point | Two universities | Happy families
+q: How does Anna know that he is choosing a course? | From the papers in his hand | He told her | From the title
+q: What is the couple thinking of? | Buying a caravan | Going to university | Moving to a bigger house
+q: Why does Mark think the young man's decision is harder? | He doesn't know who he will become | He has no money | He is alone
+Y: Compare two photos from your phone for one minute. | Both pictures show … whereas … Judging by …
+Y: Which has most influence on character: family, school, friends, work, luck? Choose with a partner. | Shall we start with …? If we had to choose …
+Y: Can people really change? | I've never thought of it in those terms, but …
+t: Both pictures show people waiting, ___ in the first one they are happy. | but | despite | because of | so that #2
+t: ___ by his face, he is tired. | Judging | Judge | Judged | To judge him #3
+t: They may well ___ there for hours. | have been | been | has been | be been #3
+t: What is part two about? | Comparing and speculating | Describing every detail | Reading aloud #2
+t: That hadn't ___ to me. | occurred | happened | thought | come up #4
+t: You made a slip and noticed it. What now? | Correct it and go on | Stop | Apologise three times #6
+s: She looks ___ she had seen a ghost. | as though | as | like if it | that #3
+s: The last minute of part three. You should … | really choose something | begin a new topic | stay silent #4
+s: Which reply develops the talk? | So would you say that fear can be useful? | Yes, I agree | OK #4
+s: She ___ be enjoying it: she's crying. | can't | mustn't | may not to | shouldn't #3
+s: «No harm done» means: | нічого страшного | шкоди завдано | не чіпай #5
+s: A difficult question. The best start: | It's a tricky question, because … | I don't know | Next question, please #5
+s: What costs more points? | Long silence | A corrected slip | An accent #6
+W: Key words for a 2-minute talk on each of 5 topics: fear, memory, habits, luck, growing up. Record each. | For each talk: 5 words, one comparison, one speculation (may well have), one personal story, one question to a partner. Listen and count pauses longer than 2 seconds.
+M: Describing the picture: there is a man, there is a table. Порівнюй і припускай.
+M: Speaking only yourself in part three: бали дають за взаємодію.
+C: judging by = судячи з; to occur to = спасти на думку; it looks as though = схоже, що; a tricky question = складне запитання; to speculate about = робити припущення про; no harm done = нічого страшного; if anything = радше навпаки; whereas = тоді як; to calculate = рахувати; elderly = літній; a turning point in life = переломний момент життя; in those terms = з такого погляду; on his own = сам
+V: a mindset = спосіб мислення; self-esteem = самооцінка; a phobia = фобія; the subconscious = підсвідомість; an instinct = інстинкт; willingness = готовність; a trait = риса; an introvert = інтроверт; an extrovert = екстраверт; to suppress = придушувати; a coping mechanism = спосіб впоратися; trauma = травма (психічна); peer pressure = тиск однолітків; nature versus nurture = природа чи виховання; gut feeling = внутрішнє чуття; to overthink = забагато думати; euphoria = ейфорія; to be in denial = не визнавати очевидного; cognitive = пізнавальний; to motivate = мотивувати; delayed gratification = відкладене задоволення; a state of mind = стан душі; an outlook on life = погляд на життя; vulnerable = вразливий; to come to terms with = змиритися з; self-awareness = самоусвідомлення; impulsiveness = імпульсивність; a grudge = образа, злість
+@en75
+G: You read long texts and listen at C1: tone, attitude and hidden meaning.
+P: Reading: what is asked | Details, but above all: attitude, purpose, implication, reference (what does «this» refer to?), structure. The answer must be in the text, even if between the lines.
+P: Tone words | ironic, sceptical, enthusiastic, resigned: примирений; dismissive: зневажливий; nostalgic, impartial. How do you hear irony? Praise that does not fit the facts: a masterpiece of 600 pages, of which I managed 40.
+P: Gapped text | Paragraphs are missing. Look for hooks: this, such, however, names, time, the first mention of a person. Before the gap and after it. Read the finished text once: does it flow?
+P: Multiple matching | Four short texts, questions about agreement: Which critic disagrees with A about the ending? Make notes in the margin: + or - for each point.
+P: Listening | Four parts, two plays. Part 2: complete sentences: words exactly as heard. Part 4: five short monologues, two tasks at once: on the first play task one, on the second task two. Attitude is heard in intonation.
+P: Speed | 90 minutes for reading and Use of English: about 55 for reading. First the questions in the order of the text. Two options remain: look for a word that makes one of them false.
+E: «The author, we are told, wrote it in nine days. One is tempted to ask what he did on the other eight». | Іронія: рецензент вважає книжку поверховою.
+E: I suppose it had to happen sooner or later. | Resigned: примирення, не радість.
+E: This, not the war itself, is her real subject. | This: посилається на попередній абзац.
+X: «The Lighthouse Keeper's Accounts» by Ida Moen arrives with praise on the cover from eleven writers, nine of whom, I notice, share her publisher. One expects the worst. For the first hundred pages one gets it: fog, silence, a gull, more fog. The keeper counts his matches. I counted the pages. And then, on page 104, a woman comes to repair the lamp, and the book opens its eyes. Nothing dramatic follows. They argue about oil. They play cards for matches. But Moen has been saving up, exactly like her keeper, and every small thing that bored us earlier now comes back with interest: the gull, the fog, even the arithmetic. By the time the lamp goes out, I was reading as slowly as I could. It is not a flawless novel. The dream in chapter nine should have been left on the island, and the last sentence explains what we had already understood. Would I recommend it? To anyone who has ever closed a book too early. I nearly did. I had already written this review in my head, and it was much wittier than this one. | praise: похвала; publisher: видавець; gull: чайка; with interest: з відсотками; flawless: бездоганний; wittier: дотепніший
+q: Why does the reviewer mention the publisher? | The praise may not be independent | The publisher is famous | The cover is ugly
+q: When does the book become good? | When a woman comes to repair the lamp | In the dream | On the first page
+q: What does «comes back with interest» suggest? | Small details gain value later | The book is about banks | The reviewer was paid
+q: What was the review in the reviewer's head like? | Negative and wittier | Longer and kinder | Exactly the same
+Y: Review a book or a film: begin badly, end well. | One expects … And then … It is not flawless …
+Y: Is it right to give up a book you don't like? | Sooner or later … On the other hand …
+Y: Read the review aloud with irony, then without. | Which words change?
+t: A tone that says one thing and means another: | ironic | impartial | enthusiastic | nostalgic #2
+t: «Resigned» means: | accepting without joy | very angry | excited #2
+t: In a gapped text you look for … | links such as this, however, names | the longest word | dates only #3
+t: How many times do you hear the recording? | Twice | Once | Four times #5
+t: «Nine of whom share her publisher». The reviewer is … | sceptical | delighted | bored #2
+t: How much of the 90 minutes is for reading? | About 55 | All 90 | About 15 #6
+s: «A masterpiece of 600 pages, of which I managed 40». The writer thinks the book is … | boring | brilliant | short #2
+s: Two options remain. What do you do? | Look for a word that makes one false | Choose the longer one | Leave it empty #6
+s: Part 2 of listening: what do you write? | The exact words you hear | A synonym | A full sentence #5
+s: «This, not the war, is her real subject». Where do you look for «this»? | In the previous sentence or paragraph | In the title of the next chapter | In the footnote #1
+s: «The last sentence explains what we had already understood». It is … | a criticism | praise | a summary #2
+s: Impartial means: | not taking sides | not complete | not patient #2
+s: Matching opinions of four critics is easier with … | plus and minus notes in the margin | a dictionary | reading only the first #4
+W: A book review, 260 words. | A title, an opinion in the first paragraph, two strengths with evidence, one honest weakness, whom you recommend it to. One ironic sentence, one of praise, no retelling of the ending. Let a friend say which tone they hear.
+M: Choosing an answer that is true in life but not in the text.
+M: Taking irony literally: перевір, чи похвала збігається з фактами.
+C: ironic = іронічний; impartial = неупереджений; dismissive = зневажливий; resigned to = примирений з; praise = похвала; flawless = бездоганний; between the lines = між рядками; to refer to = посилатися на, стосуватися; with interest = з відсотками, із зацікавленням; a publisher of books = видавець; witty = дотепний; an implication = прихований зміст; tempted = схильний, спокушений
+V: a novelist = романіст; a protagonist = головний герой; a narrator = оповідач; a plot twist = сюжетний поворот; a page-turner = книжка, від якої не відірватися; a short story = оповідання; poetry = поезія; a stanza = строфа; a playwright = драматург; fiction = художня література; non-fiction = нехудожня література; an autobiography = автобіографія; a bestseller = бестселер; a sequel to = продовження (чогось); an art gallery = художня галерея; a canvas = полотно; a still life = натюрморт; a self-portrait = автопортрет; an abstract painting = абстрактна картина; to depict = зображати; a curator = куратор; avant-garde = авангардний; to be acclaimed = бути визнаним; a literary prize = літературна премія; shallow = поверховий; profound = глибокий (зміст); far from perfect = далекий від досконалості; a paperback = книжка в м'якій обкладинці
+@en59
+G: You complete the course: a full C1 mock exam, an honest analysis and a plan that keeps your English alive.
+P: The mock exam | One morning: reading and Use of English 90 minutes, writing 90, listening 40. Speaking 15 minutes with a partner or recorded. Same rules as in the exam: no dictionary, no phone.
+P: Reading the result | Around 60% corresponds to a pass at C1, 80% to the top grade. Look at each part, not at the average: 85 and 40 is a different person from 62 and 63. One weak part can be trained in a month.
+P: Know your type | Fast and careless: check for eight minutes. Accurate and poor: more collocations and structures. Good reader, silent speaker: ten minutes aloud every day.
+P: What keeps a language alive | A little every day beats a lot on Sundays. The minimum: 10 minutes of cards, 20 minutes of real listening or reading, one conversation a week, one text a month that somebody corrects.
+P: Use it, don't study it | From now on English is a tool: lectures, books on economics, work. Choose things you would read in Ukrainian anyway. A notebook: three good phrases a week, each used the same day.
+P: Back to the first text | Find what you wrote for topic 1. Correct it as a teacher. The difference is your real result, and no certificate shows it as well.
+E: Listening 78, reading 71, Use of English 52, writing 66 | Один місяць: щодня 15 хвилин трансформацій і сполучень.
+E: What I lack is not grammar but range. | Діагноз одним реченням: з нього виходить план.
+E: By the time you read this, I will have finished a book in English. | Future Perfect як обіцянка собі.
+X: Dear me of last year, I'm writing from the end of the course. You are sitting in the kitchen, I know, and you think that everybody else learns faster. Let me save you some trouble. You will miss eleven days in February. It won't matter. What will matter is that you come back on the twelfth. You will hate the articles until one morning you find you have stopped thinking about them. Not until May will you laugh at a joke in English without translating it first, and it will be a bad joke. You'll be prouder of it than of any test. Had anyone told you that you would argue about taxes with a stranger on a train, you'd have changed carriages. You will stay, and you'll be wrong about the taxes. As for the exam, I'm not going to tell you the result. Whatever it was, on the following day I got up, made coffee and opened the same book, because I wanted to know how it ended. That, I think, is what we were actually learning. Yours, and I mean it, me. PS Buy more notebooks. | trouble: клопіт; to matter: мати значення; a carriage: вагон; whatever it was: хай що там було; actually: насправді
+q: Who is the letter written to? | The writer's past self | A friend | A teacher
+q: What mattered after the missed days? | Coming back | The number of days | The weather
+q: What happened in May? | The writer laughed at a joke without translating | The exam | A quarrel on a train
+q: What did the writer do the day after the result? | Opened the same book | Celebrated | Stopped learning
+Y: Describe your year with English: three moments. | Not until … did I … What surprised me was …
+Y: Give advice to somebody who is starting today. | Had I known …, I would have … Whatever happens, …
+Y: What will your English look like in five years? | By then I'll have … I may well …
+t: A little every day ___ a lot on Sundays. | beats | wins | hits | is better #4
+t: Not until May ___ at a joke. | did I laugh | I laughed | laughed I | I did laugh #6
+t: ___ anyone told me, I wouldn't have believed it. | Had | If | Have | Would #6
+t: By June I ___ the whole programme. | will have finished | will finish it been | have finished | finish #6
+t: What I lack is ___ grammar but range. | not | no | none | isn't #3
+t: What do you do with results of 85 and 40? | Work on the weak part | Take the average | Repeat everything #2
+s: Your type: fast and careless. The cure: | eight minutes of checking | more grammar books | speaking faster #3
+s: ___ it was, I got up and opened the book. | Whatever | However | Although | What #6
+s: The best sign of C1: | I choose the best way to say something | I never make mistakes | I know rare words #5
+s: A maintenance plan contains … | cards, real reading, a conversation, a corrected text | one test a year | only films with subtitles #4
+s: He may well ___ the exam already. | have passed | passed | has passed | to pass #6
+s: Which sentence uses a cleft? | What matters is coming back | I came back | Coming back is hard #3
+W: Analysis of mistakes and a maintenance plan, 300 words. | Results by part, your type, three causes, a one-month plan for the weakest part, then a weekly minimum for a year. End with a letter of five sentences to yourself in twelve months.
+M: Stopping after the exam: за пів року без практики активний словник помітно меншає.
+M: Learning ever rarer words instead of using the ones you know.
+C: maintenance = підтримка, догляд; to lack = бракувати; to matter = мати значення; whatever it was = хай що там було; range = діапазон, багатство; to keep alive = підтримувати живим; a carriage = вагон; careless about = недбалий щодо; to correspond to = відповідати; an honest analysis = чесний аналіз; to save somebody trouble = позбавити клопоту; a tool = інструмент; yours truly = щиро твій
+V: mastery = майстерність; to consolidate = закріпити; a refresher course = курс для освіження знань; to go rusty = призабутися, заіржавіти; to immerse oneself in = зануритися в; an immersion = занурення; a book club = книжковий клуб; a pen friend = друг із листування; a long-term goal = довгострокова мета; accumulated = накопичений; to take stock = підбити підсумки, оцінити стан; second nature = друга натура; to come a long way = пройти довгий шлях; hard-earned = важко зароблений; to reap the rewards = пожинати плоди; a sense of achievement = відчуття досягнення; to rest on one's laurels = спочивати на лаврах; to keep at it = не кидати справу; ongoing = постійний, що триває; an endeavour = починання, зусилля; an aspiration = прагнення; to broaden one's horizons = розширити кругозір; the icing on the cake = вишенька на торті; to put into practice = застосувати на практиці; a daily dose = щоденна порція; tireless = невтомний; to come full circle = повернутися до початку; onwards = далі, вперед

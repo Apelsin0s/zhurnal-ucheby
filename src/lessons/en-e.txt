@@ -1,0 +1,476 @@
+@en40
+G: You recognise the first 40 academic words, build their families and use them in a summary.
+P: Why this list | The Academic Word List has 570 word families that appear in textbooks of every subject. Together they cover about one word in ten of an academic text. Knowing them pays off more than knowing rare terms.
+P: Learn families, not words | analyse, analysis, analytical, analyst; assume, assumption; define, definition; vary, variable, variation, various; derive, derivation. One root gives four or five words almost for free.
+P: Stress moves | ANalyse, aNALysis, anaLYTical; ECOnomy, ecoNOMic; deFINE, defiNItion; PROcess. Say the whole family aloud: ears remember the stress better than eyes.
+P: Words that travel in company | conduct research, play a role, have an impact on, a wide range of, a key factor, consistent with, in this context, to a certain extent, issue a warning, establish a link.
+P: A summary of an article | One sentence with author, title and main claim. Then 3-4 main points in your own words, in the original order. No opinion, no examples, no quotations. Length: a third or a quarter of the text.
+P: Reporting verbs | The author argues, claims, points out, suggests, concludes, questions. Say is empty. Each verb shows how strongly the author stands behind the idea.
+E: The authors assume that students read regularly. This assumption is questionable. | Дієслово і його іменник пов'язують два речення.
+E: The results are consistent with earlier findings. | Consistent with: узгоджується з. Стале сполучення.
+E: In «The Cost of Free Time», Lind argues that long breaks improve grades. | Перше речення конспекту: назва, автор, головна теза.
+X: Do long lectures work? In a widely cited analysis published in 2014, researchers examined 225 studies that compared two methods of teaching science. In the traditional method students listened. In the alternative one they solved problems, discussed and answered questions during the class. The authors found that students in traditional lectures were one and a half times more likely to fail. The effect was consistent across subjects and did not depend on the size of the group, although it was largest in small classes. Why, then, do lectures survive? One factor is cost: a single professor can speak to four hundred people. Another is habit. It is also possible that a clear lecture creates an illusion of learning, since listening to a good speaker feels easy. The researchers do not suggest that lectures should be abolished. They propose a different structure: ten minutes of explanation, then a task, then ten minutes more. Significantly, the students in such classes often assume that they have learned less. | cited: цитований; to examine: вивчати; to fail: не скласти; illusion: ілюзія; to abolish: скасувати
+q: What did the researchers compare? | Listening and active classes | Small and large universities | Online and paper books
+q: Who failed more often? | Students in traditional lectures | Students in active classes | Both groups equally
+q: Why may a good lecture be misleading? | It creates an illusion of learning | It is too short | It contains errors
+q: What do the researchers propose? | Short explanations mixed with tasks | No lectures at all | Longer lectures
+Y: Summarise the text above in one minute without notes. | The author examines … It is argued that … The main factor …
+Y: How do you learn best? Use five academic words. | A key factor … This approach … consistent …
+Y: Should universities record all lectures? | The benefits are significant … However, …
+t: Noun from «analyse»: | analysis | analysement | analytic | analyser #2
+t: Noun from «assume»: | assumption | assumement | assuming of | assumity #2
+t: The results are consistent ___ our theory. | with | to | for | on #4
+t: What does a summary NOT contain? | Your opinion | The main claim | The author's name #5
+t: The best verb for a careful idea: The author ___ that … | suggests | shouts | says a lot | talks #6
+t: Researchers ___ a study of 200 students. | conducted | made up | did up | led out #4
+s: Where is the stress in «analysis»? | a-NAL-ysis | AN-alysis | analy-SIS #3
+s: «A wide ___ of topics»: | range | rank | area | row #4
+s: Adjective from «vary», meaning «різноманітні»: | various | varying of | variant | variety #2
+s: What part of the original length is a good summary? | A third or a quarter | Nine tenths | One sentence only #5
+s: Replace «is a big reason for»: Cost ___ the decision. | is a key factor in | is a key factory in | factors to | is big factor of #4
+s: Which verb shows the author has doubts? | questions | claims | points out | concludes #6
+W: A summary of an article, 200 words. Choose an article of 700-900 words on education. | First sentence: author, title, claim. Then 3-4 points in the order of the article, with different reporting verbs. At least 8 words from the Academic Word List. Check that no sentence is copied.
+M: The author says … says … says: вибирай дієслово за змістом.
+M: Learning a list alphabetically without collocations: слово без сусідів не працює.
+C: analysis = аналіз; an assumption = припущення; to define = визначати; to vary = різнитися; consistent with = узгоджений з; a factor = чинник; a range of = низка, діапазон; to establish a link = встановити зв'язок; to conclude = дійти висновку; an approach = підхід; to examine = вивчати, досліджувати; significant = значний; to derive from = походити від
+V: to identify = визначити, виявити; to indicate = вказувати; to interpret = тлумачити; to occur = відбуватися; a proportion = частка; to require = вимагати; to respond = реагувати; a sector = сектор; similar = подібний; specific = конкретний; a structure = структура; a context = контекст; to distribute = розподіляти; an element = складник; to evaluate = оцінювати; a feature = риса; final = остаточний; to focus on = зосереджуватися на; to maintain = підтримувати, стверджувати; obvious = очевидний; to participate = брати участь; potential = потенційний, можливий; primary = первинний, головний; relevant = доречний; a strategy = стратегія; to survey = опитувати; traditional = традиційний; undergraduate = студент бакалаврату
+@en41
+G: You use 40 more academic words and describe a research method so that others can repeat it.
+P: The aim of a method section | Another person must be able to repeat your work. So: who, how many, what, in what order, how measured. No results and no opinions.
+P: Passive and past | Participants were recruited, divided, asked. Data were collected over six weeks. Active with we is also accepted: We interviewed 40 students. Keep one style.
+P: Words of sequence | initially, subsequently, prior to, following, simultaneously, finally. Prior to the test, … = before. Subsequently = after that.
+P: The vocabulary of design | a sample, a random sample, a control group, a variable, a hypothesis, a procedure, to assess, to monitor, to ensure, criteria (one criterion), data (often plural), phenomena (one phenomenon).
+P: Give reasons | Interviews were chosen because … In order to ensure …, … To minimise bias, the names were removed. A reason in every paragraph makes the method convincing.
+P: Ethics and limits | Participation was voluntary. All data were anonymous. The sample was small, which limits the conclusions. Honest limits increase trust.
+E: Forty students were randomly assigned to two groups. | Сорок студентів випадково розподілили на дві групи.
+E: Prior to the experiment, all participants gave their consent. | До початку експерименту всі дали згоду.
+E: The only criterion was age; other criteria were ignored. | Criterion однина, criteria множина.
+X: This study examined whether handwriting helps students to remember lectures. Sixty first-year students of economics participated. They were recruited by email, and participation was voluntary. The participants were randomly divided into two groups of thirty. Initially, all of them took a short vocabulary test in order to ensure that the groups were comparable. Both groups subsequently watched the same twenty-minute lecture on inflation. The first group took notes by hand, the second on laptops with the internet switched off. No one was told that a test would follow, since this information might have affected their behaviour. After a week, all participants answered twelve questions: six about facts and six about ideas. The answers were assessed independently by two teachers who did not know which group a student belonged to. Where their marks differed by more than two points, a third teacher was consulted. Two students did not return for the test, and their data were excluded. The main limitation is obvious: one lecture on one topic cannot represent a whole course. | to recruit: набирати; comparable: порівнюваний; to affect: впливати; to exclude: вилучити; limitation: обмеження
+q: How were the two groups formed? | Randomly | By marks | By their own choice
+q: Why was there a vocabulary test at the start? | To make sure the groups were comparable | To choose the best students | To teach new words
+q: Why did the teachers not know the groups? | To make the marks independent | They forgot to ask | The students refused
+q: What is the main limitation? | Only one lecture on one topic | Too many teachers | The test was too long
+Y: Describe how you would test whether coffee helps learning. | Participants would be … Initially … Subsequently …
+Y: Explain a recipe as a scientific method. | The ingredients were … Prior to …
+Y: Is it ethical to hide the aim of a study? | In order to … However, consent …
+t: ___ to the test, students slept for eight hours. (до) | Prior | Before of | Previous | Initial #3
+t: Singular of «criteria»: | criterion | criteria | criterium's | critery #4
+t: The students were ___ assigned to two groups. | randomly | random | by randomly | randomness #4
+t: Data ___ collected over six weeks. | were | was being been | has | have #2
+t: What does a method section NOT contain? | Results | The number of participants | The procedure #1
+t: «Subsequently» means: | after that | at the same time | before | rarely #3
+s: Singular of «phenomena»: | phenomenon | phenomena | phenomenum | phenomen #4
+s: ___ order to reduce bias, names were removed. | In | For | By | With #5
+s: Why use a control group? | To see what happens without the change | To control behaviour | To save money #4
+s: Formal: «We picked people by chance». | Participants were selected at random | People were taken by an accident | We randomed the people #2
+s: «Simultaneously» means: | at the same time | one after another | later | again #3
+s: Participation was ___, and all data were anonymous. | voluntary | volunteer | volunteered of | will #6
+s: The honest way to write about a small sample: | The sample was small, which limits the conclusions | The sample was small, but it doesn't matter | Do not mention it #6
+W: A description of a method, 200 words: how would you find out whether music helps people work? | Participants, groups, procedure in order, how you measure, how you reduce bias, one limitation. Passive and past tense, 4 words of sequence, 8 academic words. Ask a friend: could you repeat it?
+M: A criteria, a phenomena: це множина. Однина criterion, phenomenon.
+M: Results in the method section: вони мають окремий розділ.
+C: prior to = до, перед; subsequently = згодом; initially = спочатку; simultaneously = одночасно; a criterion = критерій; a phenomenon = явище; at random = навмання; to assess = оцінювати; to ensure = забезпечити; voluntary = добровільний; to affect = впливати на; to exclude = вилучити; a hypothesis = гіпотеза
+V: to monitor = відстежувати; a procedure = процедура; to modify = змінити частково; a parameter = параметр; an objective = мета; qualitative = якісний (про метод); quantitative = кількісний; to undertake = здійснити, взятися; to verify = перевірити; a framework = рамка, підхід; to demonstrate = показати; a component = складова; to conduct = проводити; consent = згода; anonymous = анонімний; to coordinate = узгоджувати; empirical = заснований на досвіді; explicit = чітко висловлений; implicit = прихований, неявний; to incorporate = включити; to justify the choice = обґрунтувати вибір; a layer = шар; precise measurement = точний вимір; to select = відбирати; valid results = достовірні результати; validity = обґрунтованість; a trial = випробування; whereby = завдяки якому, за яким
+@en42
+G: You describe graphs and markets with precise verbs, adverbs and prepositions.
+P: Up | rise, increase, go up, climb: neutral. soar, surge, rocket, shoot up: fast. recover, rebound: after a fall. peak at, reach a peak of: the highest point. Raise needs an object: The bank raised rates. Rates rose.
+P: Down | fall, drop, decline, decrease: neutral. plunge, plummet, collapse: fast. dip: a small short fall. bottom out: reach the lowest point. Cut, lower, reduce need an object: They cut taxes.
+P: No change and movement | remain stable, level off, flatten out, stagnate; fluctuate between 5 and 8; be volatile.
+P: Adverbs and adjectives | sharply, dramatically, steeply; steadily, gradually; slightly, marginally. Verb + adverb: Prices rose sharply. Adjective + noun: a sharp rise in prices.
+P: Prepositions decide the numbers | rose from 5 to 8; rose by 3; an increase of 3%; a rise in prices; stood at 8; peaked at 9. By: різниця. To: кінцева точка. Percent and percentage points: from 5% to 8% is 3 percentage points, or 60 percent.
+P: Structure of a description | What the graph shows (paraphrased), the general trend, then details with numbers grouped by similarity, then comparison. No explanation of causes unless you are asked.
+E: Unemployment fell by two percentage points, from 9% to 7%. | By показує різницю, from і to початок і кінець.
+E: After a sharp rise in March, prices levelled off at around $80. | Іменник із прикметником, потім стабілізація.
+E: The central bank raised interest rates; as a result, mortgage payments rose. | Raise із додатком, rise без.
+X: The first graph shows the price of a tonne of wheat between January and December. At the beginning of the year it stood at 210 euros. It rose gradually until April and then, following news of a drought, soared to 340 in just six weeks. The price peaked at 352 euros in early June. In July it fell sharply, by almost a hundred euros, and after a brief dip in September it levelled off at around 240. The second graph shows the price of bread over the same period. The pattern is strikingly different. Bread went up by only four per cent in summer, but in autumn, when wheat was cheap again, it did not come down. In December a loaf cost six per cent more than in January. Overall, wheat was far more volatile, whereas bread moved slowly and in one direction only. Economists have a name for this: prices rise like rockets and fall like feathers. | drought: посуха; brief: короткий; strikingly: разюче; a loaf: буханка; a feather: пір'їна
+q: When did the price of wheat reach its peak? | In early June | In April | In September
+q: What caused the rapid growth? | News of a drought | Expensive bread | A new tax
+q: What happened to bread when wheat became cheaper? | Its price stayed up | It fell sharply | It returned to January's level
+q: What does «fall like feathers» mean here? | Prices go down slowly | Prices are light | Prices never change
+Y: Describe how your spending changed this year. | It rose steadily until … It peaked in … by … %
+Y: Prices rise like rockets and fall like feathers. Why? | One reason might be … tend to …
+Y: Describe a graph to a person who cannot see it. | The horizontal line shows … At the beginning … it stood at …
+t: The bank ___ interest rates yesterday. | raised | rose | risen | arose #1
+t: Prices ___ by 5% last year. | rose | raised | were raise | rised #1
+t: Sales fell from 100 to 80, that is, ___ 20. | by | to | at | of #5
+t: There was a sharp ___ in demand. | rise | rose | raise up | risen #4
+t: Inflation peaked ___ 11%. | at | by | in | of #5
+t: «Plummet» means: | fall very fast | grow slowly | stay the same | change direction #2
+s: From 5% to 8% is an increase of … | 3 percentage points | 3 percent | 8 percent | 13 points #5
+s: An increase ___ 4% ___ the price of bread. | of, in | in, of | by, at | to, of #5
+s: «Level off» means: | stop changing after a rise or fall | reach the bottom | become equal with others #3
+s: Turn into noun form: «Prices rose slightly». | There was a slight rise in prices | There was a slightly rise of prices | Prices had slight rose #4
+s: Oil was ___: 60 dollars on Monday, 75 on Tuesday, 62 on Friday. | volatile | stable | flat | gradual #3
+s: The first sentence of a description should: | say in your own words what the graph shows | give your opinion | explain the causes #6
+s: They ___ taxes, so prices ___. | cut, fell | fell, cut | cut, felt | dropped down, fallen #2
+W: A description of two graphs, 180 words. Data: coffee: 3.0 (Jan), 3.2 (Apr), 4.8 (Jul), 4.1 (Dec); tea: 2.0, 2.1, 2.1, 2.2 euros. | What is shown, general trend, coffee with numbers, tea, comparison. At least 3 verb + adverb, 2 adjective + noun, prepositions from, to, by, at. No causes.
+M: Prices raised: без додатка лише rose.
+M: Grew on 5%: правильно grew by 5%.
+C: to soar = злетіти, стрімко зрости; to plunge = стрімко впасти; to plummet = обвалитися; to level off = стабілізуватися; to peak at = сягнути піку на рівні; to fluctuate = коливатися; a dip = невелике падіння; steadily = рівномірно; sharply = різко; slightly = трохи; volatile = мінливий; a percentage point = відсотковий пункт; overall = загалом
+V: supply = пропозиція; demand = попит; a commodity = товар (сировинний); shares = акції; a stock exchange = біржа; a trader = трейдер; an asset = актив; bonds = облігації; a dividend = дивіденд; a shortage = нестача; a surplus = надлишок; equilibrium = рівновага; a monopoly = монополія; a price tag = цінник; to surge = різко зрости; to rocket = злетіти вгору; to bottom out = сягнути дна; marginally = ледь-ледь; a steep decline = крутий спад; to outperform = перевершити; a forecast = прогноз; wheat = пшениця; raw materials = сировина; crude oil = сира нафта; output = випуск продукції; a harvest = урожай; to skyrocket = злетіти до небес; purchasing power = купівельна спроможність
+@en43
+G: You take notes on a lecture by the Cornell method and turn them into a summary the same day.
+P: The page | A narrow column on the left (cues: питання й ключові слова), a wide one on the right (notes), five lines at the bottom (summary). During the lecture write only on the right. Afterwards fill in the rest.
+P: What to write down | Main claims, definitions, numbers with units, examples in one word, links between ideas. Not full sentences. If the lecturer repeats something, slows down or writes it on the board, it matters.
+P: Signposts to listen for | Today I'd like to look at …; The key point here is …; Let me give you an example; Having said that …; To put it another way …; So what does this mean?; To recap …
+P: Abbreviations | → leads to; ↑ ↓; = is; ≠ is not; e.g.; i.e. (тобто); vs; w/ with; w/o without; b/c because; Q quantity; P price; D demand; S supply. Invent your own, but keep them constant.
+P: The first 24 hours | The same day: write cue questions, cover the right column, answer aloud, write a summary of 3-5 sentences. Notes that are never reread are only exercise for the hand.
+P: When you lose the thread | Leave a gap and a question mark, go on listening. Ask afterwards or compare with a classmate. Do not try to restore the sentence while the next one is being said.
+E: Lecturer: When coffee gets more expensive, some people switch to tea. | Нотатка: P coffee ↑ → D tea ↑ (substitutes)
+E: Cue: What are substitutes? | Ліва колонка: запитання, на яке права колонка дає відповідь.
+E: Lecturer: Having said that, not all goods behave this way. | Сигнал: зараз буде виняток. Залиш місце.
+X: Good morning, everyone. Today I'd like to look at a simple question: why do shops sell so many things for 9.99? The key point here is that we read from left to right. The first digit makes the strongest impression, so 9.99 feels closer to nine than to ten. This is known as the left-digit effect. Let me give you an example. In one experiment the same dress was offered in a catalogue at three prices: 34, 39 and 44 dollars. Which one sold best? Not the cheapest one. It was the dress for 39. Why? Customers may read a nine as a sign of a discount. Having said that, the trick does not work everywhere. Expensive restaurants use round numbers, because there a nine looks cheap, and cheap is the last thing they want to be. To put it another way, a price is not only a number, it is a message. So what does this mean for you? As a buyer, round up. As a seller, know who you are talking to. To recap: the first digit, the signal of a sale, and the exception of luxury goods. | digit: цифра; impression: враження; discount: знижка; trick: прийом; luxury goods: товари розкоші
+q: What is the left-digit effect? | The first digit impresses us most | We prefer even numbers | We read prices twice
+q: Which price sold best in the experiment? | 39 dollars | 34 dollars | 44 dollars
+q: Why do expensive restaurants use round numbers? | A nine looks cheap | It is easier to count | The law requires it
+q: What should a buyer do? | Round the price up | Always buy at 9.99 | Avoid catalogues
+Y: Give a three-minute mini-lecture on a topic you know. | Today I'd like to look at … The key point … To recap …
+Y: Explain the difference between substitutes and complements. | When the price of … rises, … To put it another way …
+Y: How do you take notes now and what will you change? | I tend to write … From now on …
+t: Which column do you fill in during the lecture? | The right one | The left one | The bottom one #1
+t: «To recap» signals: | a summary | an example | a new topic | a joke #3
+t: What does «i.e.» mean? | that is | for example | and so on | in the end #4
+t: «Having said that» tells you to expect: | an exception or contrast | a definition | the end #3
+t: You missed a sentence. What do you do? | Leave a gap and listen on | Stop writing | Ask loudly at once #6
+t: When do you write the summary? | The same day | Before the exam | During the lecture #5
+s: Best note for «Higher prices usually reduce demand»: | P ↑ → D ↓ | Higher prices usually reduce demand | prices are bad #4
+s: What goes into the cue column? | Questions and key words | The full text | Drawings only #1
+s: What is the test of good notes? | You can answer the cues with the right side covered | They are beautiful | They contain every word #5
+s: Which signpost introduces a definition in other words? | To put it another way | To recap | Good morning | Let me finish #3
+s: «E.g.» or «i.e.»? Some goods, ___ tea and coffee, are substitutes. | e.g. | i.e. | w/o | vs #4
+s: The lecturer writes a term on the board and slows down. What does it mean? | It is important: write it down | It is a pause | You may leave #2
+W: Notes and a summary of a lecture: choose a 15-minute introductory talk on microeconomics. | One Cornell page: notes on the right, at least 6 cue questions on the left, a summary of 80-100 words. Next day cover the right side and answer. Mark what you could not remember.
+M: Writing every word: поки пишеш, не чуєш.
+M: Leaving the left column empty: без запитань немає повторення.
+C: a cue = підказка, ключ; to recap = підсумувати; a signpost = орієнтир у мовленні; to put it another way = іншими словами; that is = тобто; a substitute = товар-замінник; a complement = товар-доповнення; a digit = цифра; a trick = прийом, хитрість; to round up = округлити вгору; an exception = виняток; to lose the thread = втратити нитку; luxury goods = товари розкоші
+V: microeconomics = мікроекономіка; opportunity cost = альтернативна вартість; scarcity = обмеженість ресурсів; marginal cost = граничні витрати; utility = корисність; a rational choice = раціональний вибір; price elasticity = цінова еластичність; a consumer = споживач; a producer = виробник; a household budget = сімейний бюджет; fixed costs = постійні витрати; variable costs = змінні витрати; economies of scale = економія від масштабу; a market failure = провал ринку; an externality = зовнішній ефект; a public good = суспільне благо; a subsidy = субсидія; to allocate resources = розподіляти ресурси; a curve = крива; an axis = вісь; to slope downwards = спадати (про криву); a diagram = діаграма; to assume = припускати; ceteris paribus = за інших рівних умов; a free rider = безбілетник, халявник; a price ceiling = гранична ціна; to maximise = максимізувати; a trade barrier = торговельний бар'єр
+@en44
+G: You find the thesis, the reasons and the evidence in a textbook chapter and test the argument.
+P: Before reading: five minutes | Title, headings, first and last paragraph, diagrams, questions at the end. Then say in one sentence what the chapter will be about and write two questions you want answered.
+P: Finding the thesis | Usually at the end of the introduction: This chapter argues that …; We shall see that …. A topic is not a thesis: «Inflation» is a topic, «Moderate inflation helps wages to adjust» is a thesis.
+P: Reasons and evidence | A reason answers why. Evidence shows how we know: data, a case, an experiment, an authority. Mark them in the margin: T, R1, E1, R2, E2, C for a counterargument.
+P: The author's signals | Claim: clearly, it follows that. Support: for instance, the data show. Contrast: critics argue, it might be objected that. Reply: this overlooks. Attitude: unfortunately, surprisingly.
+P: Test the argument | What is assumed but not said? Is a link presented as a cause? Is the sample typical? Who benefits? What would prove the author wrong?
+P: Summary of a chapter | Thesis, then each reason with its best evidence in one sentence, the counterargument, the conclusion. Neutral: the author maintains, not the truth is.
+E: Topic: minimum wage. Thesis: A moderate minimum wage does not destroy jobs. | Теза: речення, з яким можна не погодитися.
+E: Critics argue that costs rise. This overlooks the fall in staff turnover. | C і відповідь автора в двох реченнях.
+E: Hidden assumption: that firms can raise prices. | Те, на чому все тримається, але не сказано.
+X: This chapter argues that moderate inflation, of around two per cent, is healthier for an economy than perfectly stable prices. The first reason concerns wages. Employers rarely cut pay, because workers regard a cut as an insult. When prices rise slightly, a firm in trouble can keep pay the same and thereby reduce its real cost without a conflict. Studies of pay in many countries show a striking number of increases of exactly zero, and very few cuts. The second reason concerns central banks. When a crisis comes, they lower interest rates. If rates are already close to zero, they have little room. A small positive inflation rate leaves some space. Critics object that even two per cent a year hurts those who keep cash: in thirty-five years half its value is gone. This is true, but it overlooks the fact that few people hold cash for so long, and that a deep recession hurts the poor far more. It follows that zero is not an ideal target. Whether two is better than three, however, the evidence does not tell us. | moderate: помірний; insult: образа; thereby: тим самим; to object: заперечувати; target: ціль
+q: What is the thesis? | About two per cent inflation is better than none | Inflation should be zero | Wages must fall
+q: Why do firms avoid cutting pay? | Workers see it as an insult | It is illegal | It costs too much
+q: What is the critics' point? | Cash loses its value | Wages grow too fast | Banks have too much power
+q: What remains unknown? | Whether two is better than three | Whether crises happen | Whether prices rise
+Y: Present the argument of the text in a minute, then attack it. | The author maintains that … It might be objected that …
+Y: Do prices always rise? What do people feel about it? | On the one hand … This overlooks …
+Y: Explain the difference between a topic and a thesis. | A topic is … whereas a thesis …
+t: Which is a thesis? | Free trade helps small countries most | Free trade | The history of trade | What is trade? #2
+t: Where is the thesis usually found? | At the end of the introduction | In the footnotes | In the last heading #2
+t: «For instance» signals: | evidence | a thesis | a contrast | a conclusion #4
+t: «Critics argue that …» introduces: | a counterargument | the author's thesis | a definition #4
+t: Employers rarely ___ pay. | cut | fall | drop off | decline #6
+t: What do you read first? | Headings, first and last paragraphs | Page one, word by word | The footnotes #1
+s: «This overlooks the fact that …» means the author: | answers the critics | agrees fully | changes the topic #4
+s: People who own horses live longer. A careful reader asks: | Are horse owners simply richer? | Where can I buy a horse? | How old is the horse? #5
+s: A hidden assumption is something … | the argument needs but does not say | the author repeats | written in small print #5
+s: Neutral verb for a summary: The author ___ that zero is not ideal. | maintains | proves for ever | lies | shouts #6
+s: «It follows that» introduces: | a conclusion | an example | a source | a doubt #4
+s: Evidence or reason? «In 14 of 20 countries pay cuts were rare». | Evidence | Reason | Thesis | Counterargument #3
+W: A summary of a chapter, 250 words: a chapter from an introductory macroeconomics textbook. | Thesis in one sentence, 2-3 reasons with evidence, a counterargument and the reply, the conclusion. Then two sentences of your own: a hidden assumption and what you would check.
+M: Retelling examples instead of the argument.
+M: Underlining half of the page: виділяй лише тезу, причини, докази.
+C: a thesis = теза; a margin = поле сторінки; it follows that = звідси випливає, що; to object = заперечувати; to overlook = не помічати, випускати з уваги; an objection = заперечення; a counterargument = контраргумент; thereby = тим самим; to maintain that = стверджувати, що; moderate = помірний; a target = ціль; an insult = образа; attitude = ставлення
+V: macroeconomics = макроекономіка; inflation = інфляція; deflation = дефляція; monetary policy = монетарна політика; fiscal policy = фіскальна політика; public debt = державний борг; a budget deficit = дефіцит бюджету; government spending = державні витрати; aggregate demand = сукупний попит; exchange rate = обмінний курс; currency = валюта; to devalue = девальвувати; an economic cycle = економічний цикл; a boom = піднесення; to stimulate = стимулювати; to curb inflation = стримати інфляцію; the central bank = центральний банк; money supply = грошова маса; a tariff = мито; imports = імпорт; exports = експорт; balance of trade = торговельний баланс; labour market = ринок праці; minimum wage = мінімальна зарплата; real income = реальний дохід; nominal = номінальний; to adjust for inflation = скоригувати на інфляцію; welfare state = держава загального добробуту
+@en45
+G: You retell other people's ideas in your own words and cite them in APA style.
+P: What plagiarism is | Using somebody's words or ideas without saying whose they are. Copying three words and changing the fourth is still plagiarism. So is a perfect paraphrase without a source.
+P: How to paraphrase | Read twice, close the text, say the idea aloud, write it, compare. Change the structure, not only the words: start from another part of the sentence, turn a verb into a noun, split a long sentence. Terms stay: inflation is inflation.
+P: APA in the text | (Kowalska, 2021); Kowalska (2021) argues that …; two authors: (Kowalska & Nowak, 2021); three and more: (Kowalska et al., 2021). For a quotation add the page: (Kowalska, 2021, p. 14).
+P: The reference list | Surname, initials, year in brackets, title, source: Kowalska, A. (2021). The price of silence. Meadow Press. Alphabetical order. Everything cited in the text is in the list, and the other way round.
+P: Quote or paraphrase | Quote when the exact words matter: a definition, a law, a brilliant phrase. In other cases paraphrase. Quotations: no more than a tenth of the text. Every quotation needs your comment.
+P: Your own voice | Source, then you: Kowalska (2021) found X. This suggests that …, but it does not explain …. If all sentences begin with names, the essay has no author.
+E: Original: Tourism raises rents in old towns. Paraphrase: In historic centres, housing becomes more expensive as visitors arrive (Lis, 2020). | Нова структура, термін залишився зрозумілим, джерело є.
+E: According to Lis (2020), «rents follow suitcases» (p. 7). | Точні слова в лапках, сторінка.
+E: Lis et al. (2022) reached the opposite conclusion. | Et al.: троє й більше авторів.
+X: In my first year I nearly failed a course because of one paragraph. The essay was about tourism, and I had worked on it for three weeks. I had found a wonderful sentence in an article: «Rents follow suitcases». I wrote it down in my notebook without quotation marks, intending to add the source later. Later never came. The software found it in two seconds. My tutor invited me for a talk. I explained that it had been an accident, and she believed me, but she also said something I had not expected. The problem is not the sentence, she said. The problem is that your reader now doubts all the others, including the good ones, which were yours. She gave me a week to repair the essay. Since then I have had one rule. Whatever I copy goes into my notes in red, with the page number, at the same moment. The essay got a C. The method, she wrote at the bottom, deserves an A. | tutor: викладач-куратор; to intend: мати намір; quotation marks: лапки; to doubt: сумніватися; to deserve: заслуговувати
+q: What was the mistake? | A sentence copied without marks or source | A wrong date | An essay that was too short
+q: How was it found? | By software | By another student | By the author of the article
+q: Why is plagiarism dangerous for the rest of the essay? | The reader doubts everything else | The marks are counted twice | The software deletes it
+q: What rule does the student follow now? | Copies in red with the page number at once | Never uses sources | Writes only at night
+Y: Explain to a first-year student what plagiarism is. | It is not only … but also … Even if …
+Y: Retell a news story in your own words and name the source. | According to … The article claims …
+Y: Is it plagiarism to use AI for an essay? | It depends on … One could argue …
+t: Two authors in brackets: | (Lis & Nowak, 2020) | (Lis, Nowak: 2020 y.) | (Lis plus Nowak) #3
+t: What does «et al.» mean? | and others | and also | for example | in the end #3
+t: A quotation needs marks, a source and … | a page number | a photo | the price #3
+t: Kowalska (2021) ___ that prices will fall. | argues | argue | is argue | arguing #6
+t: How is the reference list ordered? | Alphabetically | By length | By importance #4
+t: A perfect paraphrase without a source is … | plagiarism | fine | a quotation #1
+s: First step of a good paraphrase: | understand, close the text, say it aloud | replace every second word | translate it twice #2
+s: Which word can stay unchanged in a paraphrase? | A term such as inflation | A whole nice sentence | The first five words #2
+s: When is a quotation better than a paraphrase? | When the exact words matter | When you are tired | When the essay is short #5
+s: Paraphrase «Many firms failed because credit was expensive». | High borrowing costs drove numerous firms out of business | Many firms failed since credit was expensive | Lots of firms failed because the credit was expensive #2
+s: What is missing: «Rents rose by 5% (Lis)»? | The year | The title | The first name | The price #3
+s: All your sentences begin with «Smith says». What is missing? | Your own voice | More quotations | A longer list #6
+W: Three paragraphs with APA sources, 250 words: Does tourism help old towns? Use 2-3 real sources that you have read. | Each paragraph: your claim, a paraphrase with a source, your comment. One short quotation with a page. A reference list. Compare each paraphrase with the original: no more than three words in a row the same.
+M: Writing the source «later»: записуй джерело одразу.
+M: Listing a book in the references that is never cited in the text.
+C: plagiarism = плагіат; to paraphrase = переказати своїми словами; to cite = посилатися на джерело; a quotation = цитата; quotation marks = лапки; et al. = та інші (автори); a reference list = список джерел; academic integrity = академічна доброчесність; to intend = мати намір; to doubt = сумніватися; to deserve = заслуговувати; a tutor = викладач-куратор; brackets = дужки
+V: originality = оригінальність; copyright = авторське право; to acknowledge a source = вказати джерело; a reviewer = рецензент; to submit = подати (роботу); a dissertation = дипломна робота; a journal article = стаття в науковому журналі; a publisher = видавець; a volume = том; an edition = видання; a database = база даних; to retrieve = отримати, видобути; secondary sources = вторинні джерела; a chapter = розділ; a bibliography = бібліографія; to consult = звернутися до (джерела); credible = такий, що викликає довіру; an abstract = анотація; to fabricate = вигадати, підробити; misconduct = порушення, негідна поведінка; to expel = відрахувати; a warning letter = письмове попередження; ghostwriting = написання робіт за інших; to give credit = віддати належне; a footnote reference = посилання у виносці; to summarise = стисло викласти; a direct quote = пряма цитата; word choice = добір слів
+@en46
+G: You write an essay with a clear thesis, developed arguments and an honest counterargument.
+P: From question to thesis | Question: Should the state control rents? Weak: There are pros and cons. Strong: Rent control protects today's tenants at the expense of tomorrow's. It takes a side, gives a reason and can be disputed.
+P: A paragraph as a unit | Claim, explanation, evidence, link back to the thesis. One idea, 80-120 words. If you cannot say in five words what the paragraph is about, split it.
+P: Counterargument | Give the strongest version, not a caricature. Then concede (частково погодься) and limit: This is true in the short run; however, …. It stands before the conclusion or inside each argument.
+P: Coherence | Known information first, new last. The next sentence picks it up: … build fewer flats. This shortage …. Use this + noun instead of a bare this. Linking words show logic, they do not create it.
+P: Introduction and conclusion | Introduction: context in 2 sentences, the problem, the thesis. No dictionary definitions. Conclusion: what has been shown, why it matters, a limit or a wider question. No new evidence.
+P: Edit in three rounds | 1. Argument: does each paragraph support the thesis? 2. Paragraphs: order, links. 3. Language: verbs, articles, repeated words. Cut ten per cent: the text will improve.
+E: Admittedly, rent control helps families who already have a flat. It does so, however, by discouraging new construction. | Поступка, потім обмеження.
+E: Landlords repair less. This neglect affects tenants themselves. | This + іменник пов'язує речення.
+E: What has been shown is not that markets are perfect, but that ceilings carry hidden costs. | Висновок уточнює тезу, а не повторює її.
+X: Should cities control rents? The case for doing so is easy to understand. A nurse who has lived in the same street for twenty years should not have to leave because the area has become fashionable. Rent control offers her security, and security has a value that no market price shows. This essay argues, however, that a general ceiling protects today's tenants at the expense of tomorrow's. When rents are held below the market level, owners have less reason to build and to repair. A well-known study of San Francisco found that, after rent control was extended, affected landlords reduced the supply of rental housing by fifteen per cent, often by selling flats. This shortage pushed up rents in the rest of the city. Defenders reply that owners would sell anyway. The comparison with similar buildings outside the law suggests otherwise. Admittedly, those who stayed in their homes gained a great deal. The question, then, is not whether to protect the nurse but who should pay for it. Direct support for tenants spreads the cost among all taxpayers, instead of placing it on people who are still looking for a door. | at the expense of: за рахунок; fashionable: модний; ceiling: стеля, межа; to extend: поширити; taxpayer: платник податків
+q: What is the thesis of the essay? | Rent control helps present tenants but harms future ones | Rent control has no effect | Nurses should earn more
+q: What happened in San Francisco? | The supply of rental housing fell | Rents fell everywhere | Nobody moved
+q: What does the author concede? | Those who stayed gained a lot | Owners would sell anyway | The market is perfect
+q: What solution is suggested? | Direct support for tenants | Lower taxes for owners | Building fashionable areas
+Y: State a thesis on taxes, housing or education and defend it for 2 minutes. | I would argue that … Admittedly … The question, then, …
+Y: Present the strongest argument against your own opinion. | The best case against this is …
+Y: Should education be free for everybody? | At the expense of … In the short run …
+t: Which thesis is strong? | A sugar tax reduces illness but hits the poor hardest | There are different opinions about sugar | Sugar is a product #1
+t: How many ideas does one paragraph hold? | One | Three | As many as possible #2
+t: Which word introduces a concession? | Admittedly | Therefore | Moreover | Firstly #3
+t: «Landlords repair less. ___ affects tenants.» | This neglect | It which | Such that | Those neglect #4
+t: What must not appear in the conclusion? | New evidence | The main point | A wider question #5
+t: The first round of editing checks: | the argument | commas | the font #6
+s: How do you present the other side? | In its strongest version | As a joke | As briefly as possible, with no reason #3
+s: «At the expense of» means: | за рахунок | попри | завдяки | на користь #1
+s: The paragraph is about taxes, schools and weather. What do you do? | Split it and cut | Add a linking word | Make it longer #2
+s: Which opening is weakest? | The dictionary defines tax as … | Every year two million families move | Who should pay for clean air? #5
+s: Known first, new last. Continue «Builders stopped working». | This pause created a shortage of flats | A shortage of flats was created by a pause | Flats, there was a shortage #4
+s: Concede and limit: «This may be true in the short run; ___, …» | however | therefore | for instance | in addition #3
+W: An essay, 350 words: Should the state set a maximum price for medicines? | Thesis with a reason, two arguments with evidence, the strongest counterargument with a reply, a conclusion with a limit. At least 2 sources. Leave it for a day, then edit in three rounds and cut 10%.
+M: There are pros and cons as a thesis: читач досі не знає твоєї думки.
+M: Moreover, furthermore, in addition у кожному реченні: зв'язок має бути в думці.
+C: at the expense of = за рахунок; to concede = визнати, поступитися; a counterargument = контраргумент; coherence = зв'язність; in the short run = у короткостроковій перспективі; a ceiling = стеля, верхня межа; a shortage = нестача; a tenant = орендар; to discourage = відбивати охоту; to defend = захищати; a taxpayer = платник податків; otherwise = інакше; to dispute = заперечувати, оскаржувати
+V: state intervention = державне втручання; a free market = вільний ринок; regulation of prices = регулювання цін; privatisation = приватизація; nationalisation = націоналізація; to deregulate = скасувати регулювання; a watchdog = наглядовий орган; unintended consequences = непередбачені наслідки; a black market = чорний ринок; a tax burden = податковий тягар; progressive taxation = прогресивне оподаткування; to evade taxes = ухилятися від податків; redistribution = перерозподіл; equity = справедливість; efficiency = ефективність; an advocate = прихильник, захисник; to advocate = обстоювати; a premise = засновок; a fallacy = логічна помилка; a straw man = викривлена чужа думка; to substantiate = підкріпити доказами; a line of reasoning = хід міркувань; one-sided = однобічний; nuanced = з урахуванням відтінків; to reconcile = узгодити, примирити; to undermine an argument = підважити аргумент; a rebuttal = спростування; persuasion = переконування
+@en47
+G: You follow a business negotiation and use its phrasal verbs without sounding too informal.
+P: Preparing | draw up a contract: скласти; set up a meeting: призначити; look into the details: вивчити; go over the figures: переглянути; find out what they need; line up an alternative: мати запасний варіант.
+P: At the table | bring up an issue: порушити; put forward a proposal: висунути; rule out: виключити; point out; hold out for a better price: триматися заради; back down: відступити; give in: поступитися; meet halfway: зустрітися посередині.
+P: Reaching a decision | weigh up the options; turn down an offer; agree on terms; settle on a price; sign off on the budget: затвердити; go ahead: починати; call off the deal: скасувати; fall through: зірватися.
+P: After the deal | follow up on the call: нагадати, продовжити; carry out the plan: виконати; roll out a product: випускати поступово; phase out: поступово припинити; cut back on; take on staff; lay off; break down: зламатися, зайти в глухий кут.
+P: Position of the object | Separable: turn the offer down, turn it down (not turn down it). Inseparable: look into it, follow up on it. In a dictionary: turn sth down, look into sth.
+P: Diplomacy | We were hoping for something closer to …. Would you be willing to …? If you could …, we would be prepared to …. I'm afraid that's not something we can do. Phrasal verbs are fine in talks; in a contract: draft, reject, postpone.
+E: If you could bring the delivery forward, we'd be prepared to take on the transport costs. | Умовна поступка: ви нам, ми вам.
+E: They turned our offer down, but they didn't rule out a smaller order. | Відхилили, але не виключили.
+E: The deal fell through because nobody followed up. | Угода зірвалася, бо ніхто не продовжив контакту.
+X: Buyer: Thanks for setting this up. Shall we go over the figures? Seller: Of course. We've drawn up two options, and I'd like to put forward the second one: five hundred chairs at sixty euros. Buyer: I'll be honest, we were hoping for something closer to fifty. Seller: I'm afraid that's not something we can do. Wood has gone up by a fifth. Buyer: I understand. Let me bring up another point, then. Do we need all of them at once? If you could deliver in two parts, we wouldn't have to pay for storage. Seller: That's interesting. In that case we'd be prepared to come down to fifty-six. Buyer: Would you be willing to throw in the covers? Seller: You're holding out for everything, aren't you? Buyer: I've been told it's my best quality. Seller: All right. Fifty-six, two deliveries, covers included, but you sign off by Friday. Buyer: Let's settle on that. I'll follow up with an email tonight. Seller: And if it falls through? Buyer: Then we'll be standing at our own conference. | figures: цифри; storage: зберігання; to throw in: додати безкоштовно; cover: чохол; included: включно
+q: What did the buyer hope for? | A price near fifty euros | Free chairs | Six hundred chairs
+q: Why is the price high? | Wood has become more expensive | The covers are expensive | Transport is slow
+q: What solved the problem? | Delivery in two parts | A new supplier | Fewer covers
+q: What must the buyer do by Friday? | Sign off on the deal | Pay for storage | Send the chairs back
+Y: Negotiate your salary with a boss. | I was hoping for … If you could …, I'd be prepared to …
+Y: Tell the story of a deal that fell through. | We had drawn up … They turned … down …
+Y: What makes a good negotiator? | Somebody who doesn't give in … but is willing to …
+t: The deal ___ through at the last moment. | fell | fall off | felt | broke #3
+t: They turned ___ (it, down). | it down | down it | it over down | down to it #5
+t: Let's ___ over the figures again. | go | make | put | bring #1
+t: Who will draw ___ the contract? | up | off | in | through #1
+t: «Call off» means: | cancel | phone | invite | begin #3
+t: If you could pay now, we ___ be prepared to lower the price. | would | will to | are | had #6
+s: Formal word for «turn down» in a letter: | reject | drop | kick out | rule #6
+s: «Hold out for a better price» means: | keep waiting and not agree | agree at once | show the price list #2
+s: We haven't ruled ___ a second order. | out | off | up | down #2
+s: The new app will be ___ out in May, the old one ___ out by autumn. | rolled, phased | phased, rolled | carried, given | laid, turned #4
+s: Correct: «I'll look it into». | I'll look into it | I'll look it in | I'll into look it #5
+s: The most diplomatic refusal: | I'm afraid that's not something we can do | No way | You must be joking #6
+s: ___ forward a proposal, ___ up a problem | put, bring | bring, put | set, look | hold, go #2
+W: A negotiation dialogue, 250 words: you organise a conference and rent a hall. | Greeting, positions, a problem, two conditional offers, a compromise, next steps. At least 10 phrasal verbs from the lesson, 3 diplomatic phrases. Then a short formal email that confirms the deal without phrasal verbs.
+M: Turn down it: займенник стоїть посередині, turn it down.
+M: Too many phrasal verbs in a contract: там draft, reject, postpone.
+C: to draw up = скласти (документ); to put forward = висунути (пропозицію); to rule out = виключити; to back down = відступити; to settle on = зупинитися на, погодитися; to fall through = зірватися; to follow up = продовжити контакт; to call off = скасувати; to meet halfway = піти назустріч; to be prepared to = бути готовим; to be willing to = погоджуватися; to throw in = додати безкоштовно; to sign off on = затвердити
+V: a negotiation = переговори; a counteroffer = зустрічна пропозиція; leverage = важіль впливу; a deadlock = глухий кут; bargaining power = сила в торгах; a bottom line price = найнижча прийнятна ціна; terms and conditions = умови; a win-win = вигідно обом; to haggle = торгуватися; a concession in talks = поступка на переговорах; to strike a deal = укласти угоду; a bluff = блеф; to walk away = піти з переговорів; an ultimatum = ультиматум; storage = зберігання; a clause = пункт договору; binding = обов'язковий до виконання; a down payment = перший внесок; an instalment = частина оплати; a bulk discount = знижка за обсяг; lead time = термін виконання; to phase out = поступово припинити; to roll out = запускати поступово; to line up = підготувати, домовитися; to bring forward = перенести на раніше; to put back = перенести на пізніше; to iron out differences = залагодити розбіжності; rapport = порозуміння
+@en67
+G: You admit the other side in ten different ways and keep the sentence elegant.
+P: Four basic patterns | although, though, even though + clause: Although it was late, … Despite, in spite of + noun or -ing: Despite the rain, Despite feeling ill. However, nevertheless: a new sentence. But, yet: one sentence. Even though is the strongest.
+P: However much | However hard you try …: хоч як старайся. However much it costs, … However expensive the treatment is, … No matter how, no matter what: the same, less formal. Whatever happens, … Wherever you go, …
+P: Albeit, much as, while | albeit + adjective or phrase: a useful, albeit expensive, test. Much as I admire him, …: хоч як я ним захоплююся. While I understand your fear, …. Whereas: contrast of two facts.
+P: Adjective + as | Tired as she was, she went on: хоч яка втомлена. Strange as it may seem, …. Try as he might, he couldn't …. For all its faults, the system works.
+P: Granted, admittedly, true | Granted, the sample is small. Still, …. It is true that …, but …. That said, …. Even so, …. A concession at the start, a turn after it.
+P: Balance in an essay | Order: concession first, your point last: the reader remembers the end. Turn it round and you change the conclusion: The drug works, although it is dear. The drug is dear, although it works.
+E: Much as doctors dislike it, patients will always search the internet. | Хоч як це не подобається лікарям, …
+E: However carefully you wash your hands, some bacteria remain. | Хоч як ретельно мий руки, …
+E: For all the progress of medicine, we still cannot cure a cold. | Попри весь поступ медицини, …
+X: Every winter my grandmother puts onions in my socks. Strange as it may seem, she has two degrees, one of them in chemistry. Much as I love her, I have never believed in the onions. There is no evidence that they draw anything out of anybody, except friends. And yet I sleep well after her visits. Doctors call this the placebo effect: patients often feel better after a treatment that contains no active substance. In one famous trial, people with a painful condition of the bowel were openly told that their pills contained nothing. Even so, they improved more than those who had received no pills at all. However odd this sounds, it does not mean that medicine is a trick. A placebo may ease pain, but it does not shrink a tumour or kill bacteria. For all its power, hope is no antibiotic. What it shows, rather, is that care itself, a voice, a ritual, ten minutes of attention, has a real, albeit limited, effect. My grandmother was not surprised when I explained the research to her. «Of course it's not the onions», she said. «Now put your socks on». | bowel: кишечник; to ease: полегшувати; to shrink: зменшувати; tumour: пухлина; ritual: обряд
+q: What does the author think of the onions? | They have no effect by themselves | They cure a cold | They are dangerous
+q: What was unusual about the trial? | Patients knew the pills were empty | Nobody got better | The pills were very strong
+q: What can a placebo not do? | Kill bacteria | Ease pain | Make people feel better
+q: What does the grandmother know? | That it is her care that helps | That onions are medicine | That research is wrong
+Y: Should people treat themselves with advice from the internet? | Much as I … That said, … However …
+Y: A habit that is not logical, but works for you. | Strange as it may seem, … Even so …
+Y: Free medicine for all or paid but faster? | While … , for all its …
+t: ___ the rain, we went out. | Despite | Although | However | Even though #1
+t: ___ it was raining, we went out. | Although | Despite | In spite of | However #1
+t: ___ hard he tries, he can't sleep. | However | Although | Whatever | Despite #2
+t: A useful, ___ expensive, test. | albeit | despite | however much | whereas #3
+t: Tired ___ she was, she went on. | as | so | how | but #4
+t: ___ happens, stay calm. | Whatever | However | Although | Despite #2
+s: Much ___ I admire him, I can't agree. | as | how | so | like #3
+s: ___ all its faults, the system works. | For | Despite of | With but | As #4
+s: Correct: «Despite of the pain, he walked». | Despite the pain, he walked | Despite the pain was, he walked | In spite the pain, he walked #1
+s: Which sentence recommends the drug? | The drug is expensive, although it works | Although it is expensive, the drug works | Neither #6
+s: «Even so» means: | попри це | навіть якщо | тому | так само #5
+s: Try ___ he might, he couldn't remember. | as | how | that | but #4
+s: Join: «He was ill. He came». | Ill as he was, he came | Ill how he was, he came | Despite he was ill, he came #4
+W: A balanced essay, 280 words: Should unhealthy food be taxed? | Introduction with a thesis, a paragraph for, a paragraph against, conclusion. At least 6 different ways of concession: although, despite, however + adjective, albeit, much as, for all, granted. Put your main point at the end of each concession.
+M: Despite of: зайве of. Правильно despite або in spite of.
+M: Although …, but …: в англійській лише одне з двох.
+C: albeit = хоч і; much as = хоч як; for all its faults = попри всі вади; strange as it may seem = хоч як це дивно; even so = попри це; granted = слід визнати; that said = утім; however much = хоч би скільки; no matter how = хоч би як; to ease = полегшити; to shrink = зменшувати(ся); a trial = випробування; whatever happens = хай що станеться
+V: a diagnosis = діагноз; chronic = хронічний; contagious = заразний; a surgeon = хірург; a surgery = операція; to vaccinate = щеплювати; immunity = імунітет; an antibiotic = антибіотик; a painkiller = знеболювальне; a tumour = пухлина; cancer = рак (хвороба); a stroke = інсульт; a heart attack = інфаркт; blood pressure = артеріальний тиск; diabetes = діабет; obesity = ожиріння; to relapse = захворіти знову; mental health = психічне здоров'я; anxiety = тривога; insomnia = безсоння; a therapist = психотерапевт; alternative medicine = нетрадиційна медицина; an epidemic = епідемія; hygiene = гігієна; to alleviate = полегшувати; a ward = палата; a general practitioner = сімейний лікар; life-threatening = небезпечний для життя
+@en68
+G: You use C1 phrasal verbs and the nouns made from them: a breakthrough, a setback, an outcome.
+P: Three-part verbs | come up against a problem: наштовхнутися; live up to expectations: виправдати; get round to doing: нарешті взятися; make up for lost time; put up with; look down on: зневажати; cut down on; run out of; stand up for: заступитися.
+P: Work and success | take off: злетіти, набрати популярності; pull off: зуміти зробити неможливе; carry through: довести до кінця; fall behind; step up: посилити, взяти відповідальність; wind down: згортати; burn out; wear off: минути (про ефект); pay off.
+P: Nouns with the particle at the end | a breakthrough: прорив; a breakdown: зрив, розклад на частини; a takeover; a layoff; a follow-up; a drawback; a turnout: явка; a setback: крок назад; a workout. The stress is on the first part: a BREAKthrough.
+P: Nouns with the particle at the front | an outcome; an outbreak: спалах; an outlook: прогноз; an income; an input; an onset: початок; a downfall: крах; an upbringing: виховання; an upturn. Often the meaning moves away from the verb.
+P: Particles have ideas | up: completely or more: use up, speed up. off: away, finish: call off, wear off. out: to the end, visible: work out, turn out. down: less, on paper: cut down, write down. through: to the end: go through, see through.
+P: Metaphors | Success is height: take off, climb, reach the top. Failure is falling: fall behind, downfall, setback. An article gains colour from one consistent metaphor, not from five.
+E: The project took off only after a serious setback. | Злетів після невдачі.
+E: She pulled it off: three jobs, two children and a degree. | Зуміла зробити майже неможливе.
+E: The outbreak was over, but the outlook remained uncertain. | Спалах минув, прогноз непевний.
+X: The most useful year of my career was the one in which nothing worked. I had set up a small company that made folding helmets for cyclists. The first model was a breakthrough, or so the newspapers said. Orders took off. Then came the setback. A single screw, worth four cents, broke in cold weather, and we had to take back nine thousand helmets. We came up against every problem at once: angry customers, a bank that backed out, a partner who burned out and left. What did I do? For a week, nothing. Then I got round to something I had been putting off for months. I called customers myself, forty a day. Most of them didn't want money. They wanted somebody to own up to the mistake. One retired engineer talked me through a better screw, over three evenings, for free. The new model never lived up to the headlines of the first. It just works. Sales picked up slowly, and the outcome is a company that is half as famous and twice as healthy. | folding: складаний; screw: гвинт; to back out: відмовитися від обіцяного; to own up: зізнатися; outcome: підсумок
+q: What broke in the first model? | A cheap screw | The folding part | The colour
+q: What did most customers want? | Someone to admit the mistake | A new helmet at once | Money
+q: Who helped to solve the technical problem? | A retired engineer | The bank | A newspaper
+q: How is the company now? | Less famous but healthier | Closed | More famous than before
+Y: Tell about a setback that turned out to be useful. | I came up against … It took me … The outcome …
+Y: What does success mean to you? | It's not about … but about pulling off … living up to …
+Y: How do you avoid burning out? | I cut down on … I wind down by …
+t: The business took ___ in 2020. | off | up to | in | out of #2
+t: A serious ___ delayed the project by a year. | setback | set-off | backset | outset #3
+t: She lived up ___ our expectations. | to | with | for | on #1
+t: The effect of the coffee wore ___ after an hour. | off | up | in | down to #2
+t: An ___ of flu closed the school. | outbreak | breakout of | break-in | outlook #4
+t: I never got round to ___ that letter. | writing | write | wrote | have write #1
+s: «He pulled it off» means: | зумів зробити важке | зірвав угоду | вимкнув | відтягнув #2
+s: The bank backed ___ at the last moment. | out | up | off of | in #5
+s: Noun: «The two firms were taken over». The ___ cost millions. | takeover | overtake | take-off | intake #3
+s: Which particle means «to the end, completely»? | up in «use up» | in in «come in» | on in «turn on» #5
+s: You should stand up ___ your colleague. | for | to | with | on #1
+s: Where is the stress in the noun «breakthrough»? | on «break» | on «through» | on both equally #3
+s: A ___ of costs by department: | breakdown | downbreak | break-up | outbreak #3
+W: An article about a setback, 250 words, for a business magazine. | A title, the fall in the first lines, three problems, the turning point, the lesson without moralising. At least 6 phrasal verbs and 5 nouns from the lesson. One metaphor from beginning to end.
+M: Income замість outcome: income це дохід, outcome це результат.
+M: Pull off it: займенник стоїть посередині, pull it off.
+C: a breakthrough = прорив; a setback = невдача, крок назад; an outcome = підсумок; an outbreak = спалах; an outlook = прогноз, погляд; to pull off = зуміти зробити; to take off = злетіти, набрати популярності; to live up to = виправдати (сподівання); to come up against = наштовхнутися на; to get round to = нарешті взятися; to back out = відмовитися від обіцяного; to own up to = зізнатися в; to wear off = минати (про дію)
+V: ambition = амбіція; perseverance = наполегливість; a workaholic = трудоголік; to climb the career ladder = підійматися кар'єрними сходами; a high achiever = той, хто досягає багато; a failure = невдача; to go under = збанкрутувати; to bounce back = оговтатися; to branch out = розширити діяльність; a downfall = крах; an upbringing = виховання; an onset = початок (хвороби); a turnout = явка; to look down on = зневажати; to stand up for = заступитися за; to put off = відкладати; to step up = посилити; to wind down operations = згортати діяльність; to talk somebody through = пояснити крок за кроком; to pick up = пожвавитися; to see through = довести до кінця, бачити наскрізь; a drawback of = недолік; to crack under pressure = зламатися під тиском; an underdog = той, на кого не ставлять; a stepping stone = сходинка; to hit rock bottom = сягнути дна; to thrive = процвітати; a comeback = повернення
+@en69
+G: You build precise words: energy-saving, underfunded, unsustainable, and write a proposal.
+P: Compound adjectives | noun + -ing: energy-saving, time-consuming. adjective + noun + -ed: long-legged, open-minded, short-sighted. adverb + participle: well-known, badly-paid. number + noun (singular): a two-year plan. noun + adjective: carbon-neutral, tax-free.
+P: The hyphen | Before a noun: a well-known scientist; after it usually no hyphen: She is well known. No hyphen after -ly: a badly designed house. Singular: a ten-storey building, a five-year-old child.
+P: Prefixes with meaning | over-: too much; under-: too little; mis-: wrongly; re-: again; out-: better or more; pre-, post-; anti-, pro-; inter-, trans-; semi-; counter-. underfunded, overcrowded, misinterpret, outnumber, counterproductive.
+P: Opposites | un-, in-, im-, il-, ir-, dis-, non-. unsustainable, inefficient, impractical, illegal, irreversible, disadvantage. Not interchangeable: learn them with the word.
+P: Chains in the exam | sustain → sustainable → unsustainable → sustainability; economy → economical; rely → reliable → unreliable → reliability. Ask: which part of speech, positive or negative, one or many?
+P: The proposal | Title, introduction: the purpose. Current situation. Suggestions with reasons. Benefits. Conclusion. Headings and short points are welcome. Language: I would like to propose …, This would enable …, The cost could be covered by ….
+E: The city needs a long-term, low-cost solution. | Два складених прикметники перед іменником, обидва з дефісом.
+E: Banning cars overnight would be counterproductive. | Counter-: дало б протилежний наслідок.
+E: The buses are overcrowded because the network is underfunded. | Over- забагато, under- замало.
+X: Proposal: warm schools, lower bills. Introduction. The purpose of this proposal is to suggest a low-cost way of heating the three oldest schools in our town. Current situation. The buildings are eighty years old and badly insulated. Last winter lessons were cancelled on eleven days, although the heating bills were record-breaking. Teachers report that one side of each building is freezing, while the other is so overheated that windows stay open in January. Suggestions. I would like to propose three steps. First, install time-controlled valves, which would enable each room to be heated separately. Second, insulate the roofs with locally produced sheep's wool, an underrated material which farmers currently throw away. Third, train two pupils in each class as energy guards. This may sound light-hearted, but in a neighbouring town it cut consumption by eight per cent. Benefits. According to our estimate, the investment would pay for itself within a four-year period. Conclusion. A far-sighted decision now would prevent a much costlier one later. We have a ready-made plan, forty volunteers and an alarming number of sheep. | insulated: утеплений; valve: клапан; wool: вовна; consumption: споживання; alarming: тривожний
+q: What is the problem in the schools? | Uneven heating and high bills | Too few pupils | Broken windows
+q: What material is suggested for the roofs? | Sheep's wool | Plastic | Wood
+q: What will «energy guards» be? | Pupils | Farmers | Teachers from another town
+q: When would the investment pay for itself? | Within four years | In eighty years | In one winter
+Y: Propose one change for your city and defend it. | I'd like to propose … This would enable … The cost …
+Y: Nuclear, wind or sun? | A long-term … cost-effective … irreversible …
+Y: Describe a person with five compound adjectives. | open-minded, hard-working, short-tempered …
+t: A building with ten storeys is a ___ building. | ten-storey | ten-storeys | ten-storeyed's | tenth-storey #1
+t: Bulbs that save energy are ___. | energy-saving | save-energy | energy-saved | saving-energy #1
+t: The hospital has too little money: it is ___. | underfunded | overfunded | misfunded | refunded #3
+t: Opposite of «reversible»: | irreversible | unreversible | disreversible | inreversible #4
+t: He understood it wrongly: he ___ it. | misinterpreted | overinterpreted | reinterpreted | outinterpreted #3
+t: Noun from «sustainable»: | sustainability | sustainment | sustainness | sustainance #5
+s: Where is the hyphen wrong? | a badly-designed house (after -ly) | a well-known actor | a tax-free shop #2
+s: She thinks about the future: she is ___. | far-sighted | short-sighted | long-looking | far-seen #1
+s: «Counterproductive» means: | with the opposite effect | very productive | without products #3
+s: Our fans ___ theirs three to one. | outnumbered | overnumbered | undernumbered | misnumbered #3
+s: Correct: «a three-years-old girl». | a three-year-old girl | a three-year-olds girl | a three years old girl #2
+s: Use the root RELY: The bus never comes on time; it is ___. | unreliable | reliable | reliability | relied #5
+s: Phrase for a proposal: | This would enable each room to be heated separately | You guys should do it | I want warm rooms #6
+W: A proposal for your city, 250 words, with headings. | Purpose, current situation with two facts, 3 suggestions with reasons, benefits, conclusion. At least 6 compound adjectives and 6 words with prefixes. Check the hyphens.
+M: A five-years plan: іменник усередині складного прикметника в однині.
+M: Unlegal, inpossible: перевір префікс у словнику.
+C: far-sighted = далекоглядний; short-sighted = короткозорий, недалекоглядний; time-consuming = такий, що забирає багато часу; cost-effective = економічно вигідний; long-term = довгостроковий; underfunded = недофінансований; overcrowded = переповнений; counterproductive = такий, що шкодить меті; irreversible = незворотний; to misinterpret = хибно витлумачити; to enable = дати змогу; insulated = утеплений; to pay for itself = окупитися
+V: carbon-neutral = вуглецево нейтральний; fossil fuels = викопне паливо; solar panels = сонячні панелі; a wind farm = вітрова електростанція; nuclear power = атомна енергія; a power cut = вимкнення світла; a power grid = енергомережа; a landfill = звалище; toxic waste = токсичні відходи; biodiversity = біорізноманіття; an ecosystem = екосистема; to run dry = висохнути; a dam = гребля; an oil spill = розлив нафти; to dispose of = позбутися (відходів); biodegradable = такий, що розкладається; eco-friendly = екологічний; energy-efficient = енергоощадний; low-income = з низьким доходом; well-being of citizens = добробут громадян; overpopulation = перенаселення; to retrofit = переобладнати; insulation = утеплення; a feasibility study = техніко-економічне обґрунтування; a pilot project = пробний проєкт; to allocate funds = виділити кошти; ready-made = готовий; groundwater = ґрунтові води
+@en70
+G: You use fixed pairs and phrases naturally and paint a portrait of a real person.
+P: Pairs that never change places | sooner or later, more or less, by and large: загалом; safe and sound: цілий і здоровий; sick and tired of: до смерті набридло; peace and quiet; pros and cons; ups and downs; first and foremost; back to square one.
+P: Character in phrases | down to earth: простий, без пихи; a heart of gold; thick-skinned; a man of few words; as stubborn as a mule; has a sharp tongue; keeps himself to himself; the life and soul of the party; a pain in the neck.
+P: Adverbial phrases | time and again: раз у раз; once in a while; out of the blue: як грім з неба; on the spur of the moment: під впливом миті; at the end of the day; to say the least: м'яко кажучи; for good: назавжди.
+P: How to use them | One idiom in 80-100 words, where it adds something. Do not change the words: a heart from gold does not exist. Ask whether the phrase is fresh: at the end of the day is worn out.
+P: A portrait shows, it does not list | Not kind, honest, funny. A habit, an object, a sentence he repeats, a contradiction. She was generous becomes: She cut the cake and took the smallest piece.
+P: Structure of a portrait | First a moment in which we see the person, then who it is, two sides that do not match, a story, and what stayed with you. Use would and used to for habits.
+E: By and large, he was a quiet man, but once in a while he exploded. | Загалом тихий, але зрідка вибухав.
+E: She left out of the blue, and for good. | Несподівано й назавжди.
+E: He would lend you his last coat and then complain about the cold, to say the least. | Would для звички, іронія наприкінці.
+X: Mr Adamek repaired clocks and never knew what time it was. He would open the shop sooner or later, usually later, and customers waiting outside would look at eleven clocks in the window showing eleven different hours. He was a man of few words, and most of those words were «hm». By and large, people took him for a grumpy old man. I did too, until my father's watch stopped. It was a cheap thing, and I knew it was not worth repairing. Mr Adamek looked at it, then at me. «Hm», he said. «Whose was it?» I told him. He worked on it for three weeks, and time and again he sent me away. When I finally came to collect it, he refused to take money. «The watch costs less than the part», he said, which was the longest sentence I ever heard from him. Then, on the spur of the moment, he added: «He held it to his ear, your father. There was a mark». Last spring the shop closed for good. They were selling off the clocks. I bought one that doesn't work. I couldn't tell you why. | grumpy: буркотливий; to collect: забрати; to refuse: відмовитися; a part: деталь; to sell off: розпродавати
+q: What was strange about Mr Adamek? | He repaired clocks but was never on time | He hated clocks | He talked too much
+q: Why did he refuse money? | The part was more expensive than the watch | He was rich | The watch was his
+q: What did he notice about the watch? | A mark from holding it to the ear | A wrong number | Gold inside
+q: What did the author buy at the end? | A clock that doesn't work | His father's watch | The shop
+Y: Describe a person who influenced you, without adjectives. | He would … She used to … Time and again …
+Y: Your ups and downs of the last year. | By and large … Out of the blue …
+Y: What makes you sick and tired? | I'm sick and tired of … To say the least …
+t: Sooner or ___ | later | after | late | then #1
+t: By and ___, it was a good year. | large | big | wide | long #1
+t: They came home safe and ___. | sound | sure | well | round #1
+t: He left for ___ (назавжди). | good | ever and | well | best #3
+t: She has a heart of ___. | gold | stone cold | silver | sugar #2
+t: The news came out of the ___. | blue | sky | red | white #3
+s: «To say the least» means: | м'яко кажучи | щонайменше двічі | коротше кажучи | останнє слово #3
+s: A person who is not offended by criticism is ___. | thick-skinned | down to earth | sharp-tongued | light-hearted #2
+s: Which sentence shows, not tells? | She cut the cake and took the smallest piece | She was very generous | She was a good person #5
+s: The plan failed. We're back to ___ one. | square | circle | number | point #1
+s: He bought it on the ___ of the moment. | spur | speed | spot | speech #3
+s: How many idioms fit into a 250-word text? | Two or three | Ten to fifteen | One in each sentence #4
+s: He ___ open the shop late every day. (звичка в минулому) | would | will be | was | had #6
+W: A portrait of a person, 250 words. | Start with a moment, not with a birthday. One object, one repeated sentence, one contradiction, one story. No more than three idioms and no list of qualities. Ask a reader: what is this person like? Compare the answer with your plan.
+M: Later or sooner, sound and safe: порядок слів у парі сталий.
+M: An idiom in every line: текст звучить як словник.
+C: by and large = загалом; safe and sound = цілий і здоровий; sick and tired of = до смерті набридло; ups and downs = злети й падіння; time and again = раз у раз; out of the blue = зненацька; on the spur of the moment = під впливом миті; to say the least = м'яко кажучи; for good = назавжди; down to earth = простий, без пихи; a heart of gold = золоте серце; back to square one = знову з початку; a man of few words = небагатослівний
+V: grumpy = буркотливий; witty = дотепний; arrogant = зарозумілий; modest about = скромний щодо; compassionate = співчутливий; temperamental = із мінливим настроєм; headstrong = норовливий; gullible = довірливий, наївний; cunning = хитрий; conscientious = сумлінний; laid-back = спокійний, розслаблений; eccentric = дивакуватий; stingy = скупий; obnoxious = нестерпний; upright = чесний, порядний; insecure = невпевнений у собі; self-centred = зациклений на собі; to have a short fuse = швидко спалахувати; a sharp tongue = гострий язик; thick-skinned = товстошкірий; a pain in the neck = надокучлива людина; first and foremost = передусім; once in a while = зрідка; a dark horse = темна конячка; a control freak = той, хто все контролює; to wear one's heart on one's sleeve = не приховувати почуттів; to be set in one's ways = мати усталені звички; a contradiction = суперечність
+@en71
+G: You no longer mix up affect and effect, economic and economical, rise and raise and 20 other pairs.
+P: Affect and effect | affect: verb: The news affected me. effect: noun: The news had an effect on me. To effect a change is rare and formal: здійснити. In psychology affect may be a noun, forget it for now.
+P: -ic and -ical | economic: пов'язаний з економікою; economical: ощадний. historic: доленосний; historical: пов'язаний з історією. classic: типовий, взірцевий; classical: класичний (музика). electric car, electrical engineer.
+P: Verbs in pairs | lie, lay, lain: лежати; lay, laid, laid: класти; lie, lied: брехати. rise and raise. borrow from, lend to. bring: сюди, take: туди. remember and remind. rob a bank, steal money. ensure: забезпечити; insure: страхувати; assure: запевняти.
+P: Similar form | principal: головний, директор; principle: принцип. complement: доповнювати; compliment: комплімент. stationary: нерухомий; stationery: канцтовари. adapt: пристосувати; adopt: перейняти, усиновити. lose: губити; loose: вільний.
+P: Meaning in one letter | less money, fewer coins; beside: поруч, besides: крім того; imply: натякати, infer: робити висновок; disinterested: неупереджений, uninterested: байдужий; sensible: розсудливий, sensitive: чутливий.
+P: How to stop mixing them up | Learn each word in its own short phrase, not as a pair: side effects, deeply affected; economic crisis, economical car. Pairs learned side by side get mixed more easily.
+E: The economic crisis taught us to be economical. | Економічна криза навчила нас ощадливості.
+E: She lay on the sofa and laid the book on the floor. | Lie, lay: лежала. Lay, laid: поклала.
+E: He implied that I was late; I inferred that he was angry. | Він натякнув, я зробив висновок.
+X: Newspapers used to have people whose only job was to protect readers from one wrong letter. My aunt was one of them. For thirty years she sat in a room without windows, looking for principals who had become principles. Her greatest fear was the word «public», which, without its fourth letter, had once cost a colleague his job. She taught me her methods. Never learn two dangerous words together, she said, because they will move in with each other. Give each one its own house: side effects, deeply affected. Today her room has been turned into a kitchen. A program corrects the spelling, and by and large it does so well. But it does not notice that a «historic» building may be merely historical, or that a minister who is uninterested in money is not necessarily disinterested. The effect is subtle. Nobody is fired, nobody writes angry letters. Words simply become a little looser, like buttons. Is that a loss? My aunt, who is eighty-one, assures me that language has always changed, and that she adores it. Then she takes out a pen and corrects the menu. | merely: лише; subtle: ледь помітний; to fire: звільнити; to adore: обожнювати; loose: розхитаний, вільний
+q: What was the aunt's job? | Correcting mistakes in a newspaper | Cooking | Writing programs
+q: What is her advice? | Learn similar words separately | Learn them in pairs | Trust the computer
+q: What does the program not notice? | A correctly spelt word in the wrong meaning | Spelling mistakes | Missing commas
+q: How does the aunt feel about change in language? | She accepts it but still corrects | She hates it | She does not notice it
+Y: Which words do you mix up? How will you remember them? | I always confuse … with … From now on …
+Y: Has the internet made language worse? | It has affected … The effect is …
+Y: Explain the difference between sensible and sensitive with a story. | A sensible person … whereas …
+t: The storm ___ thousands of people. | affected | effected | effect | affect to #1
+t: The pill has no side ___. | effects | affects | affections | effecting #1
+t: A car that uses little petrol is ___. | economical | economic | economy | economics #2
+t: Can you ___ me ten euros? | lend | borrow | loan from | owe #3
+t: There were ___ people than yesterday. | fewer | less | little | lesser #5
+t: She agreed in ___. | principle | principal | principles of | principality #4
+s: Yesterday I ___ on the beach all day. | lay | laid | lied | lain #3
+s: ___ that the door is locked. (подбай) | Ensure | Insure | Assure | Sure #3
+s: A judge must be ___ (неупереджений). | disinterested | uninterested | interesting | not interest #5
+s: The wine ___ the fish perfectly. | complements | compliments | completes with | comply #4
+s: The signing of the treaty was a ___ moment. (доленосна) | historic | historical | history | historian #2
+s: He didn't say it, but he ___ it. | implied | inferred | applied | informed #5
+s: They stole the money = they ___ the bank. | robbed | stole | thieved | burgled of #3
+W: An article about language, 250 words: One letter that changed everything. | A true or invented mistake, its result, what it says about language, your method. Use 8 pairs from the lesson correctly, each word in its own natural phrase. Check with a dictionary, not only with a program.
+M: The affect of the crisis: іменник effect.
+M: He laid on the bed: правильно lay.
+C: to affect = впливати на; an effect = вплив, наслідок; economic = економічний; economical = ощадний; historic = доленосний; historical = історичний (про минуле); principal = головний; a principle = принцип; to complement = доповнювати; to imply = натякати; to infer = робити висновок; disinterested = неупереджений; to assure = запевняти
+V: stationery = канцтовари; stationary = нерухомий; to adopt = перейняти, усиновити; to insure = застрахувати; to remind = нагадати; loose = вільний, розхитаний; besides = крім того; beside = поруч із; a typo = друкарська помилка; a proofreader = коректор; a tabloid = таблоїд; a broadsheet = серйозна газета; an editorial = редакційна стаття; a columnist = колумніст; censored = підданий цензурі; fake news = фейкові новини; to retract = відкликати (публікацію); defamation = наклеп; slang = сленг; jargon = жаргон; a dialect = діалект; a loanword = запозичення; an accent mark = знак наголосу; bilingual = двомовний; a figure of speech = стилістична фігура; to coin a word = створити нове слово; plain English = проста мова; a euphemism = евфемізм

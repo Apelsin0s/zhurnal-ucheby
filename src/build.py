@@ -14,15 +14,22 @@ raw=h
 h=re.sub(r'<link [^>]*(gstatic|googleapis)[^>]*>\n?','',h); h=re.sub(r'<meta name="claude:search"[^>]*>\n?','',h)
 icon="data:image/svg+xml,"+urllib.request.quote("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='#0a6a50' d='M0 0h16v16H0z'/><path fill='#7330a0' d='M16 0h16v16H16z'/><path fill='#d4213d' d='M0 16h16v16H0z'/><path fill='#1f3c96' d='M16 16h16v16H16z'/></svg>")
 h=h.replace('</title>',f'</title>\n<link rel="icon" href="{icon}">\n<style>{fonts}\n.ask{{border:0;border-radius:14px;padding:24px;width:min(620px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}}.ask::backdrop{{background:rgba(0,0,0,.55)}}.ask form{{display:grid;gap:16px}}</style>',1)
+def lessons_js():
+    import json,zlib
+    t=open('lessons.js',encoding='utf8').read(); d=json.loads(re.sub(r'^(\w+):(?=\{)',r'"\1":',t[t.index('{'):t.rindex('}')+1],flags=re.M).replace(',\n}','\n}'))
+    assert d==json.load(open('uroki.json',encoding='utf8'))['lessons']
+    r=json.dumps(d,ensure_ascii=False,separators=(',',':')).encode(); c=zlib.compressobj(9,zlib.DEFLATED,-15,9); z=c.compress(r)+c.flush()
+    return open('zip.js',encoding='utf8').read().replace('ZLEN',str(len(r))).replace('ZDATA',base64.urlsafe_b64encode(z).decode())
+SRC=lambda n: lessons_js() if n=='lessons.js' else open(n,encoding='utf8').read()
 def js(m):
-    t=open(m[1],encoding='utf8').read(); assert '</script' not in t and '<!--' not in t
+    t=SRC(m[1]); assert '</script' not in t and '<!--' not in t
     return '<script>\n'+t+'\n</script>'
 h=re.sub(r'<script src="([\w.]+)"></script>',js,h)
 open('ucheba.html','w',encoding='utf8').write(h); print(len(faces),'шрифтов,',len(h)//1024,'КБ')
 
 # Версия для Google: код без встроенных шрифтов, «//» внутри скриптов экранированы (редактор Google принимает их за комментарий).
 def gjs(m):
-    t=open(m[1],encoding='utf8').read(); t='\n'.join(l for l in t.split('\n') if not l.lstrip().startswith('//')).replace('://',':\\/\\/')
+    t=SRC(m[1]); t='\n'.join(l for l in t.split('\n') if not l.lstrip().startswith('//')).replace('://',':\\/\\/')
     assert '//' not in t, [l for l in t.split('\n') if '//' in l][:3]
     return '<script>\n'+t+'\n</script>'
 g=re.sub(r'<meta name="claude:search"[^>]*>\n?','',raw)

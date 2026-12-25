@@ -1,0 +1,443 @@
+@pl29
+G: Розумієш, як префікс змінює дієслово, і точно кажеш про документи: zapisać, podpisać, przepisać.
+P: Один корінь, багато значень | pisać: писати. napisać: написати (результат). zapisać: записати. podpisać: підписати. przepisać: переписати. wpisać: вписати. wypisać: виписати. dopisać: дописати. opisać: описати. Префікс робить дієслово доконаним.
+P: Головні ідеї префіксів | w-: усередину. wy-: назовні. do-: до кінця або додати. od-: геть, у відповідь: odpisać: відповісти письмово. prze-: крізь, заново: przeczytać, przerobić. pod-: знизу: podkreślić. roz-: у різні боки: rozdać. z-, s-: докупи або результат: zebrać, skończyć.
+P: Недоконана пара | Від нового дієслова утворюється своя недоконана пара: podpisać: podpisywać; zapisać: zapisywać; wypełnić: wypełniać; załączyć: załączać. На -ywać у теперішньому: podpisuję, podpisujesz, podpisują.
+P: Де префікс не такий, як в українській | wypełnić: заповнити. załączyć: додати до листа. sprawdzić: перевірити. wydrukować: роздрукувати. wymówić: вимовити, а також розірвати (угоду). zamówić: замовити. rozwiązać umowę: розірвати договір. dołączyć: долучити.
+P: Інструкція | Найпростіше: інфінітив або наказовий: Wypełnić formularz; Wypełnij formularz. Порядок: najpierw, następnie, potem, na koniec. Доконаний вид, бо важливий результат. Заборона з недоконаним: Nie podpisuj!
+E: Wpisz imię, podpisz umowę i odeślij ją pocztą. | Впиши ім'я, підпиши договір і відішли його поштою.
+E: Codziennie podpisuję dziesięć dokumentów, dziś podpisałem dwadzieścia. | Щодня підписую (недоконаний), сьогодні підписав (доконаний).
+E: Nie podpisuj niczego, czego nie przeczytałeś. | Не підписуй нічого, чого не прочитав.
+X: Jak wynająć mieszkanie i nie stracić pieniędzy? Po pierwsze, obejrzyj mieszkanie w dzień i zapisz wszystkie usterki. Zrób zdjęcia. Po drugie, sprawdź, czy osoba, z którą rozmawiasz, jest właścicielem. Poproś o dokument. Po trzecie, przeczytaj całą umowę, także to, co jest napisane małymi literami. Jeśli czegoś nie rozumiesz, podkreśl to i zapytaj. Mój kolega podpisał umowę w pięć minut, bo spieszył się na pociąg. Dopiero w domu przeczytał, że musi podlewać osiemdziesiąt roślin właściciela. Po czwarte, wypełnijcie razem protokół i spiszcie liczniki prądu, gazu i wody. Po piąte, wpłać kaucję przelewem, a nie gotówką, i zachowaj potwierdzenie. Na koniec podpiszcie dwa egzemplarze: jeden dla ciebie, drugi dla właściciela. A rośliny? Kolega przepisał umowę, wykreślił ten punkt i wysłał ją jeszcze raz. Właściciel odpisał: «Zgoda, ale proszę zostawić kaktus». | Як орендувати квартиру і не втратити гроші? По-перше, оглянь квартиру вдень і запиши всі несправності. Зроби фото. По-друге, перевір, чи людина, з якою говориш, справді власник. Попроси документ. По-третє, прочитай увесь договір, також те, що написано дрібними літерами. Якщо чогось не розумієш, підкресли й запитай. Мій приятель підписав договір за п'ять хвилин, бо поспішав на поїзд. Лише вдома прочитав, що мусить поливати вісімдесят рослин власника. По-четверте, заповніть разом протокол і спишіть показники лічильників світла, газу й води. По-п'яте, внеси заставу переказом, а не готівкою, і збережи підтвердження. Наприкінці підпишіть два примірники: один тобі, другий власникові. А рослини? Приятель переписав договір, викреслив цей пункт і надіслав ще раз. Власник відписав: «Згода, але, будь ласка, залиште кактус».
+q: Kiedy trzeba oglądać mieszkanie? | W dzień | Wieczorem | Po podpisaniu umowy
+q: Dlaczego kolega nie przeczytał umowy? | Spieszył się na pociąg | Nie znał polskiego | Umowa była za krótka
+q: Jak najlepiej zapłacić kaucję? | Przelewem | Gotówką | Po roku
+q: Na co zgodził się właściciel? | Na nową umowę, ale z kaktusem | Na niższy czynsz | Na nic
+Y: Поясни, як записатися до лікаря або на курси. | Najpierw wypełnij … Następnie … Na koniec …
+Y: Розкажи про договір або документ, який створив проблему. | Podpisałem … Dopiero potem przeczytałem …
+Y: Порадь другові, що перевірити перед орендою. | Sprawdź … Zapisz … Nie podpisuj …
+t: Proszę ___ umowę na dole strony. (підписати) | podpisać | zapisać | przepisać | opisać #1
+t: Zadanie jest brzydko napisane, muszę je ___. (переписати) | przepisać | odpisać | wypisać | dopisać #1
+t: Marta nie ___ na mój mail. (відповіла) | odpisała | podpisała | wpisała | zapisała #2
+t: Proszę ___ formularz. (заповнити) | wypełnić | dopełnić się | zapełniać | napełnić #4
+t: Codziennie ___ (podpisywać, ja) listy. | podpisuję | podpisywam | podpiszę | podpisywuję #3
+t: ___ hasło w tym polu. (впиши) | Wpisz | Odpisz | Opisz | Przepisz #2
+s: «Описати картину»: | opisać obraz | zapisać obraz | podpisać obraz | wypisać obraz #1
+s: Заборона: Nie ___ tej umowy! | podpisuj | podpisz | podpisać się | podpisywałeś #5
+s: «Розірвати договір»: | rozwiązać umowę | rozerwać umowę | zerwać się z umową | rozpisać umowę #4
+s: Недоконана пара до «zapisać»: | zapisywać | zapisować | zapiszać | zapisnąć #3
+s: Lekarz ___ mi lek. (виписав, приписав) | przepisał | podpisał | dopisał | odpisał #2
+s: Правильний порядок: | najpierw, następnie, na koniec | następnie, najpierw, na koniec | na koniec, potem, najpierw #5
+s: «Роздрукувати і додати до листа»: | wydrukować i załączyć | rozdrukować i załączyć | wydrukować i załadować | nadrukować i złączyć #4
+W: Інструкція з 6 кроків, 120 слів: як отримати документ, орендувати велосипед або зареєструватися на сайті. | Заголовок, 6 кроків у наказовому способі доконаного виду, слова najpierw, następnie, potem, na koniec, одне застереження з nie + недоконане. Щонайменше 6 дієслів із префіксами.
+M: Zapełnić formularz: бланк заповнюють словом wypełnić.
+M: Nie podpisz: у забороні недоконаний вид, nie podpisuj.
+C: podpisać = підписати; wypełnić = заповнити; odpisać = відповісти письмово; wpisać = вписати; przepisać = переписати, виписати (ліки); zapisać = записати; załączyć = додати (до листа); wydrukować = роздрукувати; podkreślić = підкреслити; wykreślić = викреслити; usterka = несправність; licznik = лічильник; egzemplarz = примірник
+V: umowa najmu = договір оренди; właściciel = власник; najemca = орендар; strona umowy = сторона договору; rozwiązać umowę = розірвати договір; przedłużyć = продовжити; unieważnić = визнати недійсним; oryginał = оригінал; kopia = копія; zeskanować = сканувати; drukarka = принтер; segregator = папка для документів; koperta = конверт; pełny adres = повна адреса; drukowane litery = друковані літери; rubryka = графа; dane osobowe = персональні дані; tożsamość = особа, тотожність; akt urodzenia = свідоцтво про народження; prawo jazdy = водійські права; termin ważności = термін дії; protokół = протокол; punkt = пункт; zobowiązanie = зобов'язання; zachować = зберегти; potwierdzenie = підтвердження; na piśmie = письмово; sfałszować = підробити
+@pl30
+G: Точно описуєш рух: wejść, wyjść, dojechać, przejść, odlecieć.
+P: Дві основи | Пішки: iść → -jść: wyjść, wejść, przyjść. Транспортом: jechać → -jechać: wyjechać, dojechać. Літак: lecieć → -lecieć. Недоконані пари: wychodzić, wchodzić, przychodzić; wyjeżdżać, dojeżdżać; odlatywać.
+P: Префікси напрямку | w-: усередину. wy-: назовні. przy-: прибуття. od-: відхід. do-: до мети. prze-: через. pod-: ближче. ob-: навколо. z-, ze-: униз. roz- się: у різні боки. za-: по дорозі, на хвилинку: zajść do sklepu.
+P: Прийменник тягнеться за префіксом | wejść do domu; wyjść z domu; dojść do rynku; przejść przez ulicę; zejść ze schodów; wejść na górę; odejść od stołu; podejść do okna; wyjechać z Kijowa do Lwowa; objechać miasto.
+P: Форми wyjść | Майбутній: wyjdę, wyjdziesz, wyjdą. Минулий: wyszedłem, wyszła, wyszli, wyszły. Наказовий: wyjdź! Так само: wejść: wszedłem, weszła; przyjść: przyszedłem, przyszła, przyjdę.
+P: Przyjść чи przyjechać | Польська суворо розрізняє: Przyszedł: пішки або взагалі з'явився. Przyjechał: транспортом. Babcia przyjechała z Odessy, а не przyszła. Pójść: рушити пішки: Poszedł do sklepu.
+P: Вид | Одна подія: wyszedłem o ósmej. Звичка: zawsze wychodzę o ósmej. Подія в процесі: Kiedy wychodziłem, zadzwonił telefon.
+E: Wyszedłem z domu, przeszedłem przez park i doszedłem do dworca. | Вийшов з дому, пройшов через парк і дійшов до вокзалу.
+E: Pociąg właśnie odjechał, a następny przyjeżdża za godzinę. | Поїзд щойно від'їхав, а наступний прибуває за годину.
+E: Zajdź po drodze do apteki. | Зайди дорогою в аптеку.
+X: To miał być najważniejszy dzień w moim życiu. Rozmowa o pracę o dziesiątej. Wyszedłem z domu o ósmej, bo wolę być wcześniej. Na przystanku przypomniałem sobie, że nie wyłączyłem żelazka. Wróciłem, wbiegłem na czwarte piętro, wszedłem do mieszkania. Żelazko stało w szafie, zimne jak lód. Zbiegłem na dół. Autobus odjechał mi sprzed nosa. Wsiadłem w tramwaj, który dojechał do mostu i stanął. Wszyscy wysiedli. Przeszedłem przez most pieszo, a na drugim brzegu zaczęło padać. Dobiegłem do biura mokry, pięć po dziesiątej. W windzie stał starszy pan z parasolem. «Trudny poranek?», zapytał. Opowiedziałem mu wszystko, od żelazka po most. Śmiał się aż do szóstego piętra. Podszedłem do recepcji i powiedziałem, że mam rozmowę z dyrektorem. «Pan dyrektor właśnie przyszedł», odpowiedziała kobieta i wskazała pana z parasolem. | Це мав бути найважливіший день мого життя. Співбесіда о десятій. Я вийшов з дому о восьмій, бо волію бути раніше. На зупинці згадав, що не вимкнув праску. Повернувся, збіг на п'ятий поверх, увійшов у квартиру. Праска стояла в шафі, холодна, як лід. Збіг униз. Автобус від'їхав з-під носа. Я сів у трамвай, який доїхав до мосту і став. Усі вийшли. Я перейшов міст пішки, а на другому березі пішов дощ. Добіг до офісу мокрий, п'ять хвилин на одинадцяту. У ліфті стояв літній чоловік із парасолькою. «Важкий ранок?», спитав він. Я розповів йому все, від праски до мосту. Він сміявся аж до сьомого поверху. Я підійшов до рецепції і сказав, що маю розмову з директором. «Пан директор щойно прийшов», відповіла жінка і показала на чоловіка з парасолькою.
+q: Dlaczego wrócił do domu? | Myślał, że nie wyłączył żelazka | Zapomniał parasola | Padał deszcz
+q: Gdzie stanął tramwaj? | Przy moście | Przed biurem | Na przystanku pod domem
+q: Kiedy doszedł do biura? | Pięć po dziesiątej | O ósmej | O dziesiątej
+q: Kim był pan z parasolem? | Dyrektorem | Kierowcą | Recepcjonistą
+Y: Розкажи, як ти одного разу запізнився. | Wyszedłem o … Autobus odjechał … Dobiegłem …
+Y: Опиши дорогу від дому до роботи. | Wychodzę z … Przechodzę przez … Dojeżdżam do …
+Y: Пригода в подорожі. | Wyjechaliśmy z … Dojechaliśmy do … Kiedy wysiedliśmy …
+t: O której ___ z domu? (вийшов) | wyszedłeś | wszedłeś | przyszedłeś | odszedłeś #2
+t: Uważaj, kiedy ___ przez ulicę. (переходиш) | przechodzisz | wychodzisz | dochodzisz | obchodzisz #2
+t: Babcia ___ pociągiem wczoraj. | przyjechała | przyszła | weszła | poszła #5
+t: Proszę ___ do środka! (увійти) | wejść | wyjść | zejść | dojść #2
+t: Samolot ___ o szóstej. (вилітає) | odlatuje | odchodzi | odjeżdża | obchodzi #1
+t: Zejdź ___ drzewa! | z | do | przez | od #3
+s: Jutro ___ (przyjść, ja) wcześniej. | przyjdę | przychodzę będę | przyszedłem | przyjścię #4
+s: Codziennie ___ do pracy autobusem. | dojeżdżam | dojadę | dochodzę | dojechałem #6
+s: Anna i Ola ___ (wyjść, мин.) o ósmej. | wyszły | wyszli | wyszłe | wyjdły #4
+s: ___ do sklepu po drodze do domu. (зайди) | Zajdź | Przejdź | Odejdź | Zejdź #2
+s: Podszedł ___ okna. | do | z | przez | na #3
+s: Kiedy ___ z domu, zadzwonił telefon. (процес) | wychodziłem | wyszedłem był | wyjdę | wychodzę #6
+s: Переклади: «Ми об'їхали все місто». | Objechaliśmy całe miasto | Odjechaliśmy całe miasto | Przejechaliśmy do całego miasta #2
+W: Як я запізнився, 120 слів. | Куди й на котру, що пішло не так, три перешкоди, фінал. Щонайменше 10 дієслів руху з різними префіксами і правильними прийменниками. Познач, де доконаний, а де недоконаний вид.
+M: Babcia przyszła z Odessy: транспортом лише przyjechała.
+M: Wyszedłam: жіноча форма wyszłam.
+C: wejść = увійти; wyjść = вийти; przyjść = прийти; odejść = відійти; dojść = дійти; przejść = перейти; zejść = зійти вниз; podejść = підійти; wyjechać = виїхати; dojechać = доїхати; przyjechać = приїхати; odlecieć = відлетіти; zajść = зайти дорогою
+V: objazd = об'їзд; skrót = скорочення шляху; ścieżka = стежка; szlak = маршрут, стежка в горах; zabłądzić = заблукати; dogonić = наздогнати; uciec = утекти; wbiec = вбігти; skoczyć = стрибнути; przewrócić się = упасти, перекинутися; poślizgnąć się = посковзнутися; zatrzymać się = зупинитися; ruszyć = рушити; zawrócić = розвернутися; minąć = минути; brzeg = берег; pieszo = пішки; żelazko = праска; bagażnik = багажник; pas bezpieczeństwa = пасок безпеки; wypadek drogowy = ДТП; lądować = сідати (про літак); startować = злітати; podróżny = подорожній; zdążyć na = встигнути на; spóźnić się na = спізнитися на; przygotowany = підготовлений; w pośpiechu = похапцем
+@pl31
+G: Передаєш чужі слова і прохання: powiedział, że; poprosił, żebym.
+P: Факт: że | Powiedział, że jest zmęczony. Час не змінюється, як в українській: «Jestem zmęczony» → powiedział, że jest zmęczony. Перед że завжди кома. Змінюється лише особа.
+P: Прохання й воля: żeby | Żeby + форма минулого часу. Закінчення особи стоять при żeby: żebym, żebyś, żeby, żebyśmy, żebyście, żeby: Poprosił, żebym przyszedł. Chcę, żebyś mi pomógł. Prosiła, żebyśmy poczekali.
+P: Один підмет: інфінітив | Я хочу сам: Chcę iść. Хочу, щоб ти: Chcę, żebyś poszedł. Мета: Uczę się, żeby zdać egzamin; Dzwonię, żeby zapytać: інфінітив, бо та сама особа.
+P: Запитання | Так чи ні: czy: Zapytał, czy mam czas. Питальне слово лишається: Zapytała, gdzie mieszkam, kiedy wrócę. Кома перед питальним словом.
+P: Дієслова мовлення | powiedzieć, odpowiedzieć, dodać, twierdzić, obiecać, przyznać, że …. poprosić, kazać (наказати, + давальний), radzić, zaproponować, żeby …. Nalegać, żeby. Kazał mi czekać: інфінітив.
+P: Непрямий переказ сварки | On twierdzi, że …; Ona odpowiada, że …; Podobno …: кажуть, начебто. Rzekomo: нібито. Moim zdaniem …; Według Anny …: на думку Анни.
+E: Szef powiedział, że spotkanie jest odwołane. | Шеф сказав, що зустріч скасовано.
+E: Mama prosiła, żebyśmy kupili chleb. | Мама просила, щоб ми купили хліба.
+E: Zapytał, czy mogę mu pożyczyć pieniądze. | Він спитав, чи можу позичити йому грошей.
+X: Wczoraj moi sąsiedzi znowu się pokłócili, a ja, niestety, mam cienkie ściany. Pani Ewa powiedziała, że pan Zbyszek nigdy jej nie słucha. Pan Zbyszek zapytał, co powiedziała. Pani Ewa powtórzyła i dodała, że prosiła go trzy razy, żeby naprawił kran. On odpowiedział, że kran jest w porządku i że ona ma za dobry słuch. Wtedy pani Ewa oświadczyła, że w takim razie sama zadzwoni po hydraulika. Pan Zbyszek krzyknął, żeby nie dzwoniła, bo hydraulik jest drogi. Zrobiło się cicho. Po kilku minutach ktoś zapukał do moich drzwi. Pan Zbyszek zapytał szeptem, czy mam klucz do rur. Poprosił też, żebym nic nie mówił żonie. Obiecałem, że nie powiem. Pięć minut później przyszła pani Ewa. Chciała, żebym jej powiedział, czy mąż przyszedł po klucz. Powiedziałem, że niczego nie widziałem. Uśmiechnęła się i poprosiła, żebym następnym razem pożyczył mu też większą lampę. | Учора мої сусіди знову посварилися, а в мене, на жаль, тонкі стіни. Пані Ева сказала, що пан Збишек ніколи її не слухає. Пан Збишек спитав, що вона сказала. Пані Ева повторила й додала, що тричі просила його полагодити кран. Він відповів, що кран у порядку, а в неї надто добрий слух. Тоді пані Ева заявила, що в такому разі сама подзвонить сантехнікові. Пан Збишек крикнув, щоб не дзвонила, бо сантехнік дорогий. Стало тихо. За кілька хвилин хтось постукав у мої двері. Пан Збишек пошепки спитав, чи маю я ключ для труб. Попросив також, щоб я нічого не казав дружині. Я пообіцяв, що не скажу. За п'ять хвилин прийшла пані Ева. Вона хотіла, щоб я сказав їй, чи чоловік приходив по ключ. Я сказав, що нічого не бачив. Вона всміхнулася й попросила, щоб наступного разу я позичив йому ще й більшу лампу.
+q: O co pani Ewa prosiła męża? | Żeby naprawił kran | Żeby kupił lampę | Żeby mówił ciszej
+q: Dlaczego pan Zbyszek nie chce hydraulika? | Hydraulik jest drogi | Hydraulik jest jego bratem | Kran działa dobrze
+q: Czego pan Zbyszek szukał u sąsiada? | Klucza do rur | Spokoju | Telefonu
+q: Czy pani Ewa wiedziała o kluczu? | Tak, domyśliła się | Nie, była zdziwiona | Zapytała hydraulika
+Y: Перекажи останню суперечку з кимось (без імен). | Powiedział, że … Odpowiedziałem, że … Poprosiła, żebym …
+Y: Чого хочуть від тебе батьки, шеф, друзі? | Mama chce, żebym … Szef prosi, żebyśmy …
+Y: Поради лікаря: перекажи їх другові. | Lekarz powiedział, że … i kazał mi …
+t: Powiedział, ___ jest chory. | że | żeby | czy | żebym #1
+t: Poprosił, ___ przyszedł wcześniej (я). | żebym | że | żebyś | czy #2
+t: Zapytała, ___ mam samochód. | czy | że | żeby | jeśli by #4
+t: Chcę, ___ mi pomógł (ти). | żebyś | żebym | że | żeby być #2
+t: Uczę się polskiego, ___ studiować w Polsce. | żeby | żebym | że | czy #3
+t: Zapytał, ___ mieszkam. | gdzie | że | żeby | czy gdzie #4
+s: «Czekaj!»: Kazał mi ___. | czekać | że czekam | żeby czekałem | czekaj #5
+s: «Jestem głodna», powiedziała Ola. | Ola powiedziała, że jest głodna | Ola powiedziała, że była głodna wtedy jestem | Ola powiedziała, żeby jest głodna #1
+s: Мама хоче, щоб ми подзвонили: Mama chce, ___. | żebyśmy zadzwonili | że zadzwonimy | żeby zadzwonić my | żebyśmy zadzwonimy #2
+s: Виправ: «Chcę, że przyjdziesz». | Chcę, żebyś przyszedł | Chcę, żebyś przyjdziesz | Chcę ty przyjść #2
+s: «Кажуть, він переїхав»: | Podobno się przeprowadził | Rzekomo że się przeprowadził | Według się przeprowadził #6
+s: «Nie dzwoń!» → Krzyknął, ___. | żeby nie dzwoniła | że nie dzwoniła | żeby nie zadzwoni | czy nie dzwoni #2
+s: Де потрібен інфінітив? | Та сама особа: Idę, żeby kupić chleb | Інша особа: Proszę, żebyś kupić chleb | Факт: Mówi, że kupić chleb #3
+W: Перекажи суперечку, 120 слів. | Хто з ким і про що, 5-6 реплік у непрямій мові, чим скінчилося, твоя думка. Щонайменше 3 речення з że, 3 з żeby в різних особах, 2 запитання з czy або питальним словом. Перевір коми.
+M: Chcę, że …: після chcieć лише żeby.
+M: Żeby ja przyszedł: особа чіпляється до żeby, żebym przyszedł.
+C: żeby = щоб; że = що; czy = чи; podobno = кажуть, начебто; twierdzić = стверджувати; dodać = додати; przyznać = визнати; obiecać = пообіцяти; kazać = наказати, веліти; radzić = радити; zaproponować = запропонувати; nalegać = наполягати; szeptem = пошепки
+V: awantura = скандал, сварка; konflikt = конфлікт; krzyczeć = кричати; szeptać = шепотіти; milczeć = мовчати; przerywać = переривати; obrazić się = образитися; pretensja = претензія; wina = вина; zarzucać = закидати, дорікати; oskarżać = звинувачувати; kłamać = брехати; kłamstwo = брехня; szczerze mówiąc = щиро кажучи; nieporozumienie = непорозуміння; porozumieć się = порозумітися; ustąpić = поступитися; mieć rację = мати рацію; mylić się = помилятися; upierać się = упиратися; uspokoić się = заспокоїтися; ton głosu = тон голосу; słuch = слух; rozsądny = розсудливий; pukać = стукати; domyślić się = здогадатися; oświadczyć = заявити; wtrącać się = втручатися
+@pl32
+G: Поєднуєш речення з który в усіх відмінках і пишеш відгук про фільм.
+P: Який рід, який відмінок | Рід і число беремо від слова перед комою, відмінок від дієслова в другій частині: film, który widziałem; kobieta, którą znam; ludzie, z którymi pracuję. Кома перед który обов'язкова.
+P: Форми | Чоловічий: który, którego, któremu, którego або który, którym, którym. Жіночий: która, której, której, którą, którą, której. Середній: które. Множина: którzy (люди-чоловіки), які решта: które; родовий których, орудний którymi.
+P: Прийменник стоїть перед który | film, o którym mówimy; miasto, w którym mieszkam; pytanie, na które nie znam odpowiedzi. Кома перед прийменником, а не після: Dom, w którym …
+P: Чий, де, хто | którego або której + іменник: чий: reżyser, którego filmy lubię: фільми якого. Gdzie замість w którym: miasto, gdzie się urodziłem. Kto після ten: Ten, kto czyta, wie więcej. To, co mówisz.
+P: Відгук | Film opowiada o + місцевий. Akcja dzieje się w …. Główną rolę gra …. Reżyserem jest …. Najbardziej podobało mi się, że …. Zakończenie rozczarowuje. Polecam + знахідний + давальний: Polecam ten film wszystkim, którzy ….
+P: Не переказуй усе | 2-3 речення про сюжет без фіналу, потім гра, музика, думка. Spoiler псує відгук.
+E: Książka, którą mi poleciłeś, jest świetna. | Книжка, яку ти порадив, чудова.
+E: To jest aktor, z którego żoną chodziłam do szkoły. | Це актор, з дружиною якого я ходила до школи.
+E: Ci, którzy lubią spokój, będą się nudzić. | Ті, хто любить спокій, нудьгуватимуть.
+X: «Ostatni autobus» to film, o którym mówi całe moje miasto, bo właśnie tu go nakręcono. Opowiada o kierowcy, który od trzydziestu lat jeździ tą samą trasą. Pewnej zimowej nocy wsiada dziewczynka, której nikt nie szuka i która nie chce powiedzieć, dokąd jedzie. To, co dzieje się później, nie jest kryminałem, choć niektórzy widzowie na to liczyli. Główną rolę gra aktor, którego znamy głównie z komedii. Tutaj prawie nic nie mówi, a mimo to rozumiemy każdą jego myśl. Najbardziej podobały mi się sceny, w których autobus jedzie przez puste miasto, a w tle słychać tylko silnik. Są też słabsze momenty. Rozmowy pasażerów, z których reżyser chciał zrobić żart, bywają sztuczne, a środek filmu jest za długi. Polecam go tym, którzy lubią ciche historie i nie patrzą co chwilę na zegarek. Ja po seansie poszedłem na przystanek i czekałem na autobus, którym nigdzie nie musiałem jechać. | «Останній автобус» це фільм, про який говорить усе моє місто, бо саме тут його зняли. Він розповідає про водія, який тридцять років їздить тим самим маршрутом. Однієї зимової ночі сідає дівчинка, яку ніхто не шукає і яка не хоче сказати, куди їде. Те, що відбувається далі, не детектив, хоча дехто з глядачів на це сподівався. Головну роль грає актор, якого ми знаємо переважно з комедій. Тут він майже нічого не говорить, а все ж ми розуміємо кожну його думку. Найбільше мені сподобалися сцени, у яких автобус їде порожнім містом, а на тлі чути лише двигун. Є і слабші моменти. Розмови пасажирів, з яких режисер хотів зробити жарт, бувають штучні, а середина фільму задовга. Раджу його тим, хто любить тихі історії і не дивиться щохвилини на годинник. Я після сеансу пішов на зупинку і чекав на автобус, яким нікуди не мусив їхати.
+q: O kim opowiada film? | O kierowcy autobusu | O policjancie | O aktorze komediowym
+q: Czego spodziewali się niektórzy widzowie? | Kryminału | Komedii | Dokumentu
+q: Co jest słabe w tym filmie? | Sztuczne rozmowy i za długi środek | Muzyka i aktor | Puste miasto
+q: Komu autor poleca film? | Tym, którzy lubią ciche historie | Dzieciom | Kierowcom
+Y: Розкажи про фільм, який тебе вразив. | Film opowiada o … Główną rolę gra … Najbardziej podobało mi się …
+Y: Опиши людину, з якою працюєш або вчишся. | To osoba, która … z którą … której …
+Y: Яку книжку ти не дочитав і чому? | Książka, którą …, była …
+t: To jest film, ___ lubię. | który | którego | którym | która #1
+t: Kobieta, ___ znam, mieszka obok. | którą | która | której | które #1
+t: Miasto, w ___ mieszkam, jest małe. | którym | który | które | którego #3
+t: Ludzie, z ___ pracuję, są mili. | którymi | których | którzy | którym #3
+t: Studenci, ___ przyszli, czekają. | którzy | które | których | który #2
+t: Film ___ o wojnie. | opowiada | mówi się | gra | dzieje #5
+s: Książka, ___ szukam (szukać czegoś), jest stara. | której | którą | która | którego #1
+s: Reżyser, ___ filmy lubię. | którego | który | których | czyj #4
+s: Де кома? | Dom, w którym mieszkam | Dom w, którym mieszkam | Dom w którym, mieszkam #3
+s: ___, kto pyta, nie błądzi. | Ten | To | Ta | Tamci #4
+s: Koleżanka, ___ pomagam (pomagać komuś). | której | którą | która | którymi #1
+s: Виправ: «Znam pana, który żona jest lekarką». | Znam pana, którego żona jest lekarką | Znam pana, którym żona jest lekarką | Znam pana, czyja żona jest lekarką #4
+s: Polecam ten film ___, lubią zagadki. | wszystkim, którzy | wszyscy, które | wszystkich, którym | wszystkim, które by #5
+W: Відгук про фільм, 120 слів. | Назва й жанр, про що (без фіналу), хто грає, що сподобалося, що слабке, кому радиш. Щонайменше 5 форм który у різних відмінках, дві з прийменником.
+M: Без коми перед który або кома після прийменника.
+M: Ludzie, które: про людей із чоловіками лише którzy.
+C: opowiadać o = розповідати про; akcja dzieje się = дія відбувається; główna rola = головна роль; reżyser = режисер; aktor = актор; widz = глядач; zakończenie = кінцівка; polecać = радити, рекомендувати; nakręcić film = зняти фільм; w tle = на тлі; sztuczny = штучний; rozczarowywać = розчаровувати; trasa = маршрут
+V: scenariusz = сценарій; scena = сцена; kryminał = детектив; komedia = комедія; dramat = драма; film dokumentalny = документальний фільм; powieść = роман; opowiadanie = оповідання; wiersz = вірш; pisarz = письменник; poeta = поет; czytelnik = читач; bohater = герой; fabuła = сюжет; rozdział = розділ; okładka = обкладинка; wydawnictwo = видавництво; recenzja = рецензія; spektakl = вистава; wystawa = виставка; obraz = картина; rzeźba = скульптура; muzeum = музей; publiczność = публіка; oklaski = оплески; seans = сеанс; napisy = субтитри; wzruszający = зворушливий; przewidywalny = передбачуваний
+@pl33
+G: Даєш поради й правила без «ти»: można, warto, da się, mówi się.
+P: Można, trzeba, warto, należy | Усі + інфінітив: Można kupić bilet w automacie. Warto zobaczyć zamek. Час показує być: można było, można będzie, warto było. Заперечення: nie można, nie trzeba, nie warto, nie należy.
+P: Widać, słychać, czuć | Видно, чути, відчувається: Z okna widać góry. Słychać muzykę. Czuć kawę. Із запереченням родовий: Nie widać gór. Минулий: widać było.
+P: Da się, udało się | Da się to zrobić: це можна зробити (технічно). Nie da się otworzyć okna. Udało mi się kupić bilet: мені вдалося; + давальний особи. Nie udało nam się.
+P: Się замість «люди» | Tu się nie pali. W Polsce je się dużo zup. Jak się pisze to słowo? Mówi się, że …: кажуть, що. Дієслово в третій особі однини; іменник у знахідному: Robi się herbatę.
+P: Стан і погода | Jest mi zimno. Chce mi się spać: хочеться спати. Nudzi mi się. Podoba mi się. Zrobiło się ciemno. Хто відчуває: давальний.
+P: Порада туристові | Warto zacząć od …. Najlepiej przyjść rano. Lepiej nie …. Nie ma sensu + інфінітив: немає сенсу. Dobrze jest mieć ….
+E: Z wieży widać całe miasto. | З вежі видно все місто.
+E: Nie udało mi się znaleźć biletów. | Мені не вдалося знайти квитки.
+E: Jak to się mówi po polsku? | Як це кажуть польською?
+X: Kraków w jeden dzień: czy to się da zrobić? Da się, ale trzeba wcześnie wstać. Najlepiej zacząć od Rynku o siódmej rano, kiedy nie ma jeszcze turystów i słychać tylko gołębie. O pełnej godzinie z wieży kościoła gra się hejnał, który nagle się urywa. Mówi się, że trębacza trafiła strzała. Na Wawel warto iść przed dziewiątą, bo potem robi się tłoczno. Bilety należy kupić wcześniej w internecie. Nie ma sensu jeździć po centrum samochodem: nie da się zaparkować. W porze obiadu dobrze jest skręcić w boczną ulicę. Tam je się lepiej i taniej niż na Rynku. Po południu można pójść na Kazimierz, gdzie czuć zapach zapiekanek i starych książek. Wieczorem chce się już tylko siedzieć nad Wisłą i patrzeć na wodę. Mnie nie udało się zobaczyć wszystkiego. I bardzo dobrze, bo teraz trzeba tam wrócić. | Краків за один день: чи це можливо? Можливо, але треба рано встати. Найкраще почати з Ринку о сьомій ранку, коли ще немає туристів і чути лише голубів. Щогодини з вежі костелу грають гейнал, який раптом обривається. Кажуть, що сурмача влучила стріла. На Вавель варто йти до дев'ятої, бо потім стає людно. Квитки слід купити заздалегідь в інтернеті. Немає сенсу їздити центром на авто: не вийде запаркуватися. В обідню пору добре звернути в бічну вулицю. Там їсться краще й дешевше, ніж на Ринку. Після обіду можна піти на Казімєж, де чути запах запіканок і старих книжок. Увечері вже хочеться лише сидіти над Віслою і дивитися на воду. Мені не вдалося побачити всього. І дуже добре, бо тепер треба туди повернутися.
+q: Dlaczego warto zacząć o siódmej? | Nie ma jeszcze turystów | Bilety są tańsze | Hejnał gra tylko rano
+q: Dlaczego hejnał się urywa? | Według legendy trębacza trafiła strzała | Trębacz jest zmęczony | Zaczyna się msza
+q: Gdzie je się lepiej i taniej? | W bocznej ulicy | Na Rynku | Na Wawelu
+q: Dlaczego autor chce wrócić? | Nie zobaczył wszystkiego | Zgubił bilet | Zostawił samochód
+Y: Поради туристові у твоєму місті. | Warto zobaczyć … Najlepiej … Nie ma sensu …
+Y: Що видно й чути з твого вікна? | Z okna widać … Słychać … Nie widać …
+Y: Що тобі вдалося і не вдалося цього року? | Udało mi się … Nie udało mi się …
+t: Z okna ___ morze. | widać | widzieć | widzi się jest | widzą się #2
+t: Nie widać ___ (góry). | gór | góry | górami | górach #2
+t: ___ zobaczyć to muzeum. (варто) | Warto | Ważne | Wartość | Musi #1
+t: Udało ___ się kupić bilet. (мені) | mi | mnie | ja | mną #3
+t: Jak się ___ to słowo? | pisze | piszą | pisać | piszesz #4
+t: Jest ___ zimno. (йому) | mu | go | on | nim #5
+s: «Це неможливо зробити»: | Nie da się tego zrobić | Nie udaje to zrobić | Nie daje się to zrobić sobie | Nie wolno się zrobić #3
+s: Минуле: «Warto iść» → | Warto było iść | Wartało iść | Warto był iść | Była warto iść #1
+s: «Хочеться спати»: | Chce mi się spać | Ja chcę się spać | Chcę mi spać | Chce się mnie śpi #5
+s: W Polsce ___ dużo zup. | je się | jedzą się | się jeść | jem się #4
+s: «Немає сенсу чекати»: | Nie ma sensu czekać | Nie jest sens czekać | Nie warto sens czekać | Bez sens czekać #6
+s: Słychać ___ (muzyka). | muzykę | muzyki | muzyka | muzyką #2
+s: «Кажуть, що тут живе привид»: | Mówi się, że tu mieszka duch | Mówią się, że tu mieszka duch | Mówić się, że tu mieszka duch #4
+W: Поради туристові в моєму місті, 120 слів. | Коли приїхати, з чого почати, де поїсти, чого не робити, що видно згори. Використай: warto, można, trzeba, nie ma sensu, da się, widać, słychać, je się, najlepiej. Жодного ty.
+M: Ja udało się: завжди давальний, udało mi się.
+M: Nie widać góry (одну чи багато): після заперечення родовий, nie widać gór.
+C: warto = варто; widać = видно; słychać = чути; czuć = відчувається; da się = можливо зробити; udało mi się = мені вдалося; nie ma sensu = немає сенсу; mówi się = кажуть; najlepiej = найкраще; chce mi się = мені хочеться; tłoczno = людно; wieża = вежа; urywać się = обриватися
+V: zabytek = пам'ятка; Stare Miasto = Старе місто; pomnik = пам'ятник; fontanna = фонтан; twierdza = фортеця; mury obronne = оборонні мури; legenda = легенда; informacja turystyczna = туристична інформація; godziny otwarcia = години роботи; wstęp wolny = вхід вільний; bilet wstępu = вхідний квиток; zniżka = знижка; oprowadzać = водити (екскурсію); boczna ulica = бічна вулиця; dzielnica = район; okolica = околиці; zwiedzający = відвідувачі; tłum = натовп; poza sezonem = поза сезоном; punkt widokowy = оглядовий майданчик; pyszny = дуже смачний; regionalny = місцевий; targ = базар; kantor = обмін валют; wart zobaczenia = вартий уваги; niezapomniany = незабутній; gołąb = голуб; zaparkować = запаркувати; na każdym kroku = на кожному кроці
+@pl34
+G: Точно кажеш ktoś, ktokolwiek, niektórzy, żaden і розповідаєш про свято.
+P: -ś: хтось конкретний, але невідомий | ktoś, coś, gdzieś, kiedyś, jakiś, jakoś, czyjś: Ktoś dzwonił. Kiedyś mieszkałem w Rydze. Відмінюється основа: kogoś, komuś, z kimś, czegoś.
+P: -kolwiek: будь-хто, байдуже хто | ktokolwiek, cokolwiek, gdziekolwiek, kiedykolwiek, jakikolwiek, którykolwiek: Zapytaj kogokolwiek. Możesz przyjść kiedykolwiek. Byle: byle co: аби що; byle kto.
+P: Ніхто | nikt, nic, nigdzie, nigdy, żaden + nie при дієслові: Nikt nie przyszedł. Nic nie wiem. Відмінювання: nikogo, nikomu, z nikim, niczego. Прийменник стоїть спереду: z nikim, o niczym (а не «ні з ким» двома словами).
+P: Частина групи | niektórzy ludzie, niektóre dzieci: деякі. Kilka, kilku: кілька. Wielu ludzi: багато людей (+ дієслово в однині: przyszło). Większość. Obaj, obie, oboje: обидва, обидві, чоловік і жінка.
+P: Кожен і решта | każdy, każda, każde; wszyscy: усі люди; wszystkie: усі речі й жінки; wszystko: все. Inny: інший; drugi: другий із двох; pozostali: решта людей.
+P: Про традиції | Zgodnie z tradycją … Zwykle … Od pokoleń … W Wigilię zostawia się wolne miejsce dla niespodziewanego gościa. Wierzono, że …
+E: Czy ktoś ma jakieś pytania? | Чи має хтось якісь запитання?
+E: Nie rozmawiałem o tym z nikim. | Я ні з ким про це не говорив.
+E: Niektórzy świętują w styczniu, inni w grudniu. | Дехто святкує в січні, інші в грудні.
+X: Na Wigilii u mojej babci zawsze stoi jeden pusty talerz. To miejsce dla kogoś, kto może przyjść niespodziewanie. Przez lata nikt nie przychodził i jako dziecko myślałem, że to talerz dla Mikołaja. Zgodnie z tradycją na stole jest dwanaście potraw i trzeba spróbować wszystkiego. Niektórzy oszukują: wujek Jan zawsze mówi, że jest uczulony na karpia. Pod obrusem leży siano, a przed kolacją każdy dzieli się z każdym opłatkiem i składa życzenia. Trzy lata temu, kiedy właśnie siadaliśmy, ktoś zapukał. Na progu stał jakiś chłopak, cały w śniegu. Zepsuł mu się samochód, nigdzie nie było zasięgu, a w żadnym domu nie paliło się światło. Szukał kogokolwiek, kto mógłby mu pomóc. Babcia nie zadała ani jednego pytania. Pokazała mu wolne miejsce. Chłopak zjadł wszystkie dwanaście potraw, nawet karpia. Od tamtej pory przyjeżdża co roku. W zeszłym roku przywiózł narzeczoną i babcia postawiła dwa puste talerze. | На Святвечір у моєї бабусі завжди стоїть одна порожня тарілка. Це місце для когось, хто може прийти несподівано. Роками ніхто не приходив, і в дитинстві я думав, що це тарілка для Миколая. За традицією на столі дванадцять страв, і треба скуштувати всього. Дехто шахраює: дядько Ян завжди каже, що має алергію на коропа. Під скатертиною лежить сіно, а перед вечерею кожен ділиться з кожним облаткою і бажає добра. Три роки тому, коли ми саме сідали, хтось постукав. На порозі стояв якийсь хлопець, увесь у снігу. У нього зламалася машина, ніде не було зв'язку, і в жодному домі не світилося. Він шукав будь-кого, хто міг би допомогти. Бабуся не поставила жодного запитання. Показала йому вільне місце. Хлопець з'їв усі дванадцять страв, навіть коропа. Відтоді приїздить щороку. Торік привіз наречену, і бабуся поставила дві порожні тарілки.
+q: Dla kogo jest pusty talerz? | Dla niespodziewanego gościa | Dla Mikołaja | Dla wujka Jana
+q: Co leży pod obrusem? | Siano | Opłatek | Prezenty
+q: Dlaczego chłopak zapukał? | Zepsuł mu się samochód | Szukał babci | Chciał sprzedać karpia
+q: Co się zmieniło w zeszłym roku? | Były dwa puste talerze | Nikt nie przyszedł | Babcia nie gotowała
+Y: Як у твоїй родині святкують Різдво або Великдень? | Zgodnie z tradycją … Każdy … Niektórzy …
+Y: Розкажи про несподіваного гостя. | Ktoś zapukał … Jakiś …
+Y: Яку традицію ти хотів би зберегти, а яку ні? | Wszyscy powinni … Nikt nie musi …
+t: ___ do ciebie dzwonił, ale nie wiem kto. | Ktoś | Ktokolwiek | Nikt | Każdy #1
+t: Możesz przyjść ___ (будь-коли). | kiedykolwiek | kiedyś | nigdy | jakkolwiek #2
+t: Nikt ___ przyszedł. | nie | (nic) | ani | bez #3
+t: Nie rozmawiałem z ___ (nikt). | nikim | nikogo | nikomu | nikt #3
+t: ___ ludzie nie lubią świąt. (деякі) | Niektórzy | Niektóre | Każdy | Kilka #4
+t: ___ dziecko dostało prezent. | Każde | Każdy | Wszystkie | Każda #5
+s: Dam to ___ (ktoś), kto tego potrzebuje. | komuś | kogoś | ktoś | kimś #1
+s: Przyszło ___ ludzi. | wielu | wiele | wielcy | dużych #4
+s: Правильно: | Nic nie wiem | Nic wiem | Nie wiem coś | Niczego wiem #3
+s: Mama i tata: ___ pracują. | oboje | obaj | obie | oba #4
+s: «Я не маю жодних питань»: | Nie mam żadnych pytań | Mam żadne pytania | Nie mam jakieś pytania | Nie mam żadne pytania #3
+s: ___ koleżanki przyszły. (усі) | Wszystkie | Wszyscy | Wszystko | Każde #5
+s: Zjem ___ (будь-що), jestem głodny. | cokolwiek | coś takie | nic | którekolwiek #2
+W: Свято в моїй родині, 120 слів. | Яке свято, хто приїздить, що на столі, хто що робить, кумедна історія. Щонайменше 8 слів із уроку: każdy, wszyscy, niektórzy, ktoś, nikt nie, żaden, cokolwiek, oboje.
+M: Nikt przyszedł: завжди з nie.
+M: Nie z kim, o ni czym: у польській z nikim, o niczym.
+C: ktoś = хтось; ktokolwiek = будь-хто; niektórzy = деякі (люди); żaden = жоден; każdy = кожен; pozostali = решта; oboje = обоє; zgodnie z tradycją = за традицією; niespodziewany = несподіваний; potrawa = страва; obrus = скатертина; próg = поріг; oszukiwać = обманювати, шахраювати
+V: siano = сіно; karp = короп; barszcz = борщ; kolęda = колядка; pasterka = різдвяна нічна служба; pisanka = писанка; święcić = освячувати; msza = меса, служба; wiara = віра; religia = релігія; narzeczony = наречений; wesele = весілля; panna młoda = молода; chrzest = хрестини; wianek = віночок; korzenie = коріння; zachować tradycję = зберегти традицію; przekazywać = передавати; pokój ludziom = мир людям; ludowy = народний; strój ludowy = народний костюм; taniec = танець; uroczystość = урочистість; uroczysty = урочистий; obchodzić święto = святкувати; powstanie = повстання, виникнення; niepodległość = незалежність; czcić = вшановувати; Trzech Króli = Богоявлення, 6 січня
+@pl87
+G: Розрізняєш ten sam і taki sam, każdy, żaden, wszyscy та порівнюєш товари.
+P: Ten sam і taki sam | Ten sam: той самий, один предмет: Mieszkamy w tym samym domu. Taki sam: такий самий, схожий: Mam taki sam telefon jak ty (два телефони). Відмінюються обидва слова: tego samego, taką samą, w tej samej szkole.
+P: Порівняння з jak | taki sam jak; tak samo drogi jak: такий самий дорогий, як. Tak … jak: Nie jest tak dobry jak myślałem. Різниця: inny niż: інший, ніж; różnić się od + родовий + орудний: Różni się od starego kolorem.
+P: Sam, sama | Сам: Zrobiłem to sam. Самотужки: samodzielnie. Лише, саме: do samego końca: до самого кінця. Same kłopoty: самі клопоти.
+P: Każdy, żaden, wszystkie | Każdy produkt ma wady. Żaden sklep nie jest idealny (+ nie). Wszystkie modele są drogie. Z obu, z tych dwóch: Który z tych dwóch jest lepszy?
+P: Переваги й вади | zaleta: перевага; wada: вада. W porównaniu z + орудний: порівняно з. Pod względem + родовий: щодо: pod względem ceny. O wiele lepszy: набагато кращий; trochę gorszy; o sto złotych tańszy: на сто злотих дешевший.
+P: Висновок | Biorąc pod uwagę cenę, …: з огляду на ціну. Warto dopłacić. Szkoda pieniędzy: шкода грошей. Opłaca się: вигідно; nie opłaca się.
+E: Chodziliśmy do tej samej szkoły i nosiliśmy takie same swetry. | Ходили до тієї самої школи (одна) і носили такі самі светри (різні, але однакові).
+E: Ten plecak jest o połowę tańszy, a tak samo wygodny. | Цей рюкзак удвічі дешевший, а такий самий зручний.
+E: Żaden z tych telefonów mi się nie podoba. | Жоден із цих телефонів мені не подобається.
+X: Kupiłem dwie pary butów na zimę i porównuję je, żebyście wy nie musieli. Obie są czarne, obie mają ten sam rozmiar i na pierwszy rzut oka wyglądają tak samo. Pierwsza para kosztowała dziewięćdziesiąt dziewięć złotych na bazarze, druga cztery razy tyle w znanym sklepie. Pod względem wygody tańsze buty wygrały: były miękkie od pierwszego dnia, a w drogich przez tydzień bolały mnie palce. Potem spadł śnieg. Tanie buty przeciekły po godzinie, drogie są suche do dziś. W marcu w tanich odkleiła się podeszwa. Sprzedawca z bazaru powiedział, że to nie ten sam model, tylko taki sam, i że nic nie może zrobić. Sklep natomiast przysłał mi za darmo nowe sznurowadła, chociaż o to nie prosiłem. Biorąc pod uwagę cenę i trwałość, droższe buty okazały się tańsze. Jak mawiał mój dziadek, nie stać mnie na tanie rzeczy. | Я купив дві пари взуття на зиму і порівнюю їх, щоб ви цього не мусили. Обидві чорні, обидві того самого розміру і на перший погляд виглядають однаково. Перша пара коштувала дев'яносто дев'ять злотих на базарі, друга вчетверо більше у відомому магазині. Щодо зручності виграла дешевша: м'яка з першого дня, а в дорогій тиждень боліли пальці. Потім випав сніг. Дешеве взуття протекло за годину, дороге сухе досі. У березні в дешевому відклеїлася підошва. Продавець із базару сказав, що це не та сама модель, а така сама, і що нічого не може зробити. Натомість магазин безкоштовно надіслав мені нові шнурівки, хоч я й не просив. З огляду на ціну і тривкість дорожче взуття виявилося дешевшим. Як казав мій дід, я не можу дозволити собі дешеві речі.
+q: Pod jakim względem wygrały tańsze buty? | Pod względem wygody | Pod względem trwałości | Pod względem koloru
+q: Co się stało, kiedy spadł śnieg? | Tanie buty przeciekły | Drogie buty przeciekły | Obie pary były suche
+q: Co przysłał sklep? | Nowe sznurowadła | Nowe buty | Rachunek
+q: Co chciał powiedzieć dziadek? | Tanie rzeczy kosztują w końcu więcej | Nie lubił zakupów | Drogie rzeczy są gorsze
+Y: Порівняй два телефони, магазини або міста. | W porównaniu z … Pod względem … jest o wiele …
+Y: Чи варто платити більше за марку? | Moim zdaniem opłaca się … Szkoda pieniędzy na …
+Y: Твоя найгірша покупка. | Kupiłem … Na pierwszy rzut oka … Okazało się …
+t: Mieszkamy w ___ domu (один дім). | tym samym | takim samym | ten sam | tej samej #1
+t: Mam ___ telefon jak ty (два телефони). | taki sam | ten sam | tak samo | tym samym #1
+t: Ta kawa jest ___ droga jak tamta. | tak samo | taka sama | ta sama | tak sam #2
+t: ___ sklep nie był otwarty. | Żaden | Każdy | Wszystkie | Nikt #4
+t: W porównaniu ___ starym model jest szybszy. | ze | od | do | niż #5
+t: Kurtka jest ___ sto złotych tańsza. | o | na | za | w #5
+s: Różni się ___ innych ceną. | od | z | niż | do #2
+s: Chodziliśmy do ___ szkoły. (та сама) | tej samej | takiej samej | ta sama | tą samą #1
+s: «З огляду на ціну»: | biorąc pod uwagę cenę | biorąc na uwagę cenę | według ceną | na względzie ceny #6
+s: «Набагато дешевший»: | o wiele tańszy | bardzo tańszy | wiele tani | dużo taniejszy #5
+s: «Невигідно»: | Nie opłaca się | Nie płaci się | Nie wart się | Nie udaje się #6
+s: Zrobiłam to ___ (жінка, без допомоги). | sama | sam | samo | samą #3
+s: Виправ: «To jest inny jak mój». | To jest inny niż mój | To jest inny od mój | To jest inny tak mój #2
+W: Порівняй два товари, 120 слів. | Що порівнюєш, схоже (taki sam, tak samo … jak), різне (różni się od, o … tańszy), по одній перевазі й ваді, висновок із biorąc pod uwagę і warto або nie opłaca się.
+M: Ten sam і taki sam: один предмет чи дві копії.
+M: Bardzo lepszy: з вищим ступенем o wiele або dużo.
+C: ten sam = той самий; taki sam = такий самий; tak samo = так само; zaleta = перевага; wada = вада; w porównaniu z = порівняно з; pod względem = щодо, з погляду; biorąc pod uwagę = з огляду на; opłaca się = вигідно; szkoda pieniędzy = шкода грошей; na pierwszy rzut oka = на перший погляд; trwałość = тривкість; nie stać mnie = не можу собі дозволити
+V: marka = марка; wzór = візерунок, зразок; podeszwa = підошва; sznurowadło = шнурівка; podróbka = підробка; oferta = пропозиція; promocja = акція; wyprzedaż = розпродаж; za darmo = безкоштовно; konsument = споживач; kupujący = покупець; dostępny = доступний; niedostępny = недоступний; rozsądna cena = розумна ціна; marnotrawstwo = марнотратство; nadmiar = надлишок; niezbędna rzecz = необхідна річ; używany = уживаний; nowoczesny = сучасний; wydajny = ефективний; bateria = батарейка, акумулятор; pojemność = місткість; ciężar = вага, тягар; długość = довжина; szerokość = ширина; wysokość = висота; dopłacić = доплатити; targować się = торгуватися; zachcianka = забаганка
+@pl35
+G: Розумієш і пишеш новини з пасивом: był budowany, został otwarty.
+P: Być і zostać | Być + дієприкметник: стан або процес: Sklep jest zamknięty. Most był budowany dwa lata. Zostać + дієприкметник доконаного дієслова: подія: Most został otwarty w maju. Майбутнє: zostanie otwarty.
+P: Дієприкметник | -ny: napisać: napisany; czytać: czytany; robić: robiony; zrobić: zrobiony; kupić: kupiony; znaleźć: znaleziony. -ty: otworzyć: otwarty; zamknąć: zamknięty; wziąć: wzięty; umyć: umyty; zabić: zabity; rozpocząć: rozpoczęty.
+P: Узгодження | Рід і число як у прикметника: list został wysłany, paczka została wysłana, listy zostały wysłane, studenci zostali zaproszeni. Чоловічо-особова: -eni, -ani, -ci: aresztowani, zatrzymani, przyjęci.
+P: Хто зробив | przez + знахідний: Książka została napisana przez młodą autorkę. Не орудний. Орудний лише для засобу: Miasto było pokryte śniegiem.
+P: У розмові інакше | Живою мовою частіше się або форми на -no, -to: Most otwarto w maju. Buduje się nową szkołę. Пасив із zostać для новин і офіційних текстів.
+P: Коротка новина | Хто, що, де, коли в першому реченні. Потім деталі, потім причини, свідки: Jak informuje policja …, Według świadków …. Без власної думки.
+E: Dwie osoby zostały ranne, nikt nie zginął. | Дві людини поранено, ніхто не загинув.
+E: Obraz został skradziony przez nieznanych sprawców. | Картину викрали невідомі.
+E: Droga jest zamknięta, bo została zalana. | Дорога закрита (стан), бо її залило (подія).
+X: Skradziony tort odnaleziony. W sobotę rano z cukierni przy ulicy Długiej w Toruniu został skradziony tort weselny o wadze dwunastu kilogramów. Jak informuje policja, drzwi nie zostały wyłamane, a pieniądze w kasie nie były ruszone. Wesele miało się zacząć o szesnastej. Sprawa została wyjaśniona po trzech godzinach. Tort został znaleziony w parku, na ławce, przez starsze małżeństwo z psem. Był nietknięty, brakowało tylko figurki pana młodego. Według świadków w parku był wcześniej widziany mężczyzna w garniturze, który rozmawiał z tortem. Okazało się, że był to sam pan młody. «Chciałem poćwiczyć przemówienie», wyjaśnił. Tort został przewieziony na salę, a wesele rozpoczęło się tylko z dziesięciominutowym opóźnieniem. Nikt nie został ukarany. Figurka nie została odnaleziona do dziś, ale uwaga policji jest skierowana na psa. | Викрадений торт знайдено. У суботу вранці з кондитерської на вулиці Длугій у Торуні викрали весільний торт вагою дванадцять кілограмів. Як повідомляє поліція, двері не виламано, а грошей у касі не чіпали. Весілля мало початися о шістнадцятій. Справу з'ясували за три години. Торт знайшло в парку, на лавці, літнє подружжя з собакою. Він був неушкоджений, бракувало лише фігурки нареченого. За словами свідків, раніше в парку бачили чоловіка в костюмі, який розмовляв із тортом. Виявилося, що це був сам наречений. «Я хотів потренувати промову», пояснив він. Торт перевезли до зали, а весілля почалося лише з десятихвилинним запізненням. Нікого не покарали. Фігурку досі не знайдено, але увага поліції спрямована на собаку.
+q: Skąd został skradziony tort? | Z cukierni | Z sali weselnej | Z parku
+q: Przez kogo został znaleziony? | Przez starsze małżeństwo | Przez policję | Przez pana młodego
+q: Czego brakowało? | Figurki pana młodego | Połowy tortu | Pieniędzy z kasy
+q: Dlaczego pan młody zabrał tort? | Chciał poćwiczyć przemówienie | Był głodny | Chciał go sprzedać
+Y: Розкажи новину тижня. | W … został … Jak informuje … Według świadków …
+Y: Що змінилося у твоєму місті? | Została otwarta … Zostały zbudowane …
+Y: Кумедна пригода у форматі новин. | Sprawa została wyjaśniona …
+t: Most ___ otwarty w maju. (подія) | został | jest był | został się | zostaje być #1
+t: Sklep jest ___ (zamknąć). | zamknięty | zamknony | zamknany | zamkniony #2
+t: Paczka została ___ (wysłać). | wysłana | wysłany | wysłane | wysłała #3
+t: Książka została napisana ___ młodą autorkę. | przez | od | z | dla #4
+t: Studenci zostali ___ (zaprosić). | zaproszeni | zaproszone | zaproszony | zaprosili #3
+t: Listy ___ wysłane wczoraj. | zostały | zostali | została | został #3
+s: Стан: «Вікно відчинене». | Okno jest otwarte | Okno zostało otwarto | Okno otworzone jest | Okno jest otwarty #1
+s: Дієприкметник від «znaleźć» (чол.): | znaleziony | znaleźony | znajdzony | znaleźnięty #2
+s: Розмовно замість «Most został otwarty»: | Most otwarto | Most otwarł | Most był otworzyć | Most się został otwarty #5
+s: Miasto było pokryte ___ (śnieg). | śniegiem | przez śnieg się | śniegu | śniegowi #4
+s: Złodzieje zostali ___ (zatrzymać). | zatrzymani | zatrzymane | zatrzymany | zatrzymali #3
+s: Майбутнє: «Школу відкриють у вересні». | Szkoła zostanie otwarta we wrześniu | Szkoła będzie została otwarta we wrześniu | Szkoła zostanie otworzyć we wrześniu #1
+s: Перше речення новини містить: | хто, що, де, коли | думку автора | довгий вступ про історію міста #6
+W: Коротка новина, 120 слів. | Заголовок, перше речення з чотирма відповідями, деталі, свідки, підсумок. Щонайменше 5 пасивних форм із zostać у різних родах, одна з być, одне przez. Без своєї думки.
+M: Został zbudowany przez robotnikami: після przez знахідний, przez robotników.
+M: Jest otwarty w maju у значенні події: треба został otwarty.
+C: zostać = стати, лишитися; skradziony = викрадений; znaleziony = знайдений; otwarty = відкритий; zamknięty = закритий; ranny = поранений; sprawca = винуватець; według świadków = за словами свідків; wyjaśnić sprawę = з'ясувати справу; aresztować = заарештувати; zatrzymany = затриманий; jak informuje = як повідомляє; małżeństwo = подружжя, шлюб
+V: pożar = пожежа; powódź = повінь; trzęsienie ziemi = землетрус; wybuch = вибух; katastrofa = катастрофа; straż pożarna = пожежна служба; karetka = швидка; ratownik = рятувальник; uratować = врятувати; ofiara = жертва; śledztwo = розслідування; podejrzany = підозрюваний; włamanie = злам, крадіжка зі зламом; napad = напад; rząd kraju = уряд країни; minister = міністр; prezydent = президент; wybory = вибори; głosować = голосувати; partia = партія; strajk = страйк; konferencja prasowa = пресконференція; rzecznik = речник; doniesienia = повідомлення (новини); na żywo = наживо; zniszczyć = знищити; odbudować = відбудувати; cukiernia = кондитерська; przemówienie = промова
+@pl36
+G: Скорочуєш речення дієприкметниками: płynąca rzeka, wyrzucone śmieci.
+P: На -ący: хто робить зараз | Від форми «вони» + -cy: czytają: czytający; pracują: pracujący; idą: idący; mówią: mówiący. Człowiek czytający gazetę = który czyta gazetę. В українській таких форм бракує, у польській вони природні.
+P: На -ny, -ty: що зроблено | wyrzucone śmieci: викинуте сміття; zniszczony las; umyte naczynia. Утворення як у пасиві. Узгоджується як прикметник у всіх відмінках: bez zniszczonego lasu.
+P: Місце | Одне слово стоїть перед іменником: płynąca woda. Зі словами після себе стоїть за іменником: woda płynąca z gór; śmieci wyrzucone do lasu. Кома зазвичай не потрібна, якщо зворот означає, який саме.
+P: Który замість дієприкметника | Минулої активної форми «той, що зробив» немає: chłopak, który zgubił klucze, а не зворот. Від dorosnąć та кількох інших є -ły: dorosły, zgniły, przyszły, były: колишній.
+P: Прикметник чи дієприкметник | gorąca woda, interesujący film, pracujący rodzice; żółte liście. Nie пишемо разом: niepalący, nieznany, nieotwarty.
+P: Говорити про проблему | Największym problemem jest …. Przyczyną jest …. Skutkiem jest …. Można temu zapobiec, + -ąc: segregując śmieci. Trzeba ograniczyć ….
+E: Ludzie mieszkający nad rzeką protestują. | Люди, які живуть біля річки, протестують.
+E: Woda płynąca z tej fabryki jest zanieczyszczona. | Вода, що тече з цієї фабрики, забруднена.
+E: Strefa dla niepalących jest na górze. | Зона для тих, хто не палить, нагорі.
+X: Nad naszą rzeką rosną stare wierzby, a pod nimi rosną góry plastiku. Butelki wyrzucone przez turystów płyną do jeziora, w którym kąpią się dzieci. Wszyscy mieszkający w okolicy widzieli problem, ale każdy czekał na kogoś innego. W kwietniu emerytowany nauczyciel, pan Leon, przyszedł nad wodę z jednym workiem. Ludzie spacerujący z psami patrzyli na niego ze zdziwieniem. Następnego dnia przyszło dwoje uczniów, a po tygodniu pracowało już trzydzieści osób. Zebrane śmieci ważyły dwie tony. Znaleziono między innymi rower, łóżko i pierścionek z wygrawerowanym imieniem «Halina». Pan Leon zamieścił zdjęcie w internecie. Po kilku dniach zadzwoniła kobieta mieszkająca dwieście kilometrów dalej. Pierścionek zgubiła, kąpiąc się w rzece czterdzieści lat temu. Przyjechała, włożyła odzyskany pierścionek na palec, wzięła worek i sprzątała z nami do wieczora. | Над нашою річкою ростуть старі верби, а під ними ростуть гори пластику. Пляшки, викинуті туристами, пливуть до озера, у якому купаються діти. Усі, хто живе поблизу, бачили проблему, але кожен чекав на когось іншого. У квітні вчитель на пенсії, пан Леон, прийшов до води з одним мішком. Люди, що гуляли з собаками, дивилися на нього здивовано. Наступного дня прийшло двоє учнів, а за тиждень працювало вже тридцятеро. Зібране сміття важило дві тонни. Знайшли, між іншим, велосипед, ліжко й перстень із вигравіюваним іменем «Галина». Пан Леон виклав фото в інтернет. За кілька днів подзвонила жінка, яка живе за двісті кілометрів. Перстень вона загубила, купаючись у річці сорок років тому. Вона приїхала, наділа повернений перстень на палець, узяла мішок і прибирала з нами до вечора.
+q: Kto zaczął sprzątać rzekę? | Emerytowany nauczyciel | Turyści | Kobieta z daleka
+q: Ile ważyły zebrane śmieci? | Dwie tony | Dwieście kilogramów | Trzydzieści ton
+q: Co miało wygrawerowane imię? | Pierścionek | Rower | Łóżko
+q: Co zrobiła Halina po odzyskaniu pierścionka? | Sprzątała razem z innymi | Od razu wyjechała | Sprzedała go
+Y: Екологічна проблема твого міста. | Największym problemem jest … Śmieci wyrzucone …
+Y: Що ти робиш для довкілля? | Segreguję … Ograniczam … Kupuję rzeczy zrobione z …
+Y: Опиши людей на вулиці просто зараз. | Kobieta idąca … Chłopak rozmawiający …
+t: Człowiek ___ (czytać) gazetę to mój wujek. | czytający | czytany | czytając | czytał #1
+t: ___ (zniszczyć) las rośnie powoli. | Zniszczony | Zniszczący | Zniszczając | Zniszczyły #2
+t: Kobieta ___ (iść) z psem jest sąsiadką. | idąca | idący | iścąca | idzieca #1
+t: Woda ___ z gór jest czysta. | płynąca | płynięta | pływana | płynący #3
+t: Strefa dla ___. (хто не палить) | niepalących | nie palonych | niepalącym | niepalących się #5
+t: ___ (umyć) owoce leżą na stole. | Umyte | Umyjące | Umyci | Umyły #2
+s: Заміни: «ludzie, którzy mieszkają nad rzeką». | ludzie mieszkający nad rzeką | ludzie mieszkane nad rzeką | ludzie mieszkając nad rzeką #1
+s: «Хлопець, який загубив ключі»: | chłopak, który zgubił klucze | chłopak zgubiący klucze | chłopak zgubiony klucze #4
+s: Nie widziałem ___ (zebrać) śmieci. | zebranych | zebrane | zbierających | zebranymi #2
+s: Rozmawiałem z ludźmi ___ (pracować) w fabryce. | pracującymi | pracujących | pracujący | pracowanymi #1
+s: «Колишній директор»: | były dyrektor | byłszy dyrektor | będący dyrektor | bywany dyrektor #4
+s: Butelki ___ przez turystów. | wyrzucone | wyrzucające | wyrzucili | wyrzucona #2
+s: «Можна цьому запобігти»: | Można temu zapobiec | Można to zapobiec | Można tego zapobiegnąć | Można zapobiec się temu #6
+W: Екологічна проблема мого міста, 120 слів. | Факт, причина, наслідок, що вже роблять, що можна зробити. Щонайменше 6 дієприкметників: 3 на -ący, 3 на -ny або -ty. Використай przyczyną jest, skutkiem jest, zapobiec.
+M: Śmieci wyrzucający przez turystów: пасивне значення, wyrzucone.
+M: Zgubiący: доконані дієслова не мають форми на -ący.
+C: mieszkający = той, хто мешкає; płynący = той, що тече; wyrzucony = викинутий; zniszczony = знищений; zanieczyszczony = забруднений; przyczyną jest = причиною є; zapobiec = запобігти; ograniczyć = обмежити; odzyskać = повернути собі; worek = мішок; kąpać się = купатися; emerytowany = на пенсії; pierścionek = перстень
+V: środowisko = довкілля; ochrona przyrody = охорона природи; zanieczyszczenie = забруднення; powietrze = повітря; smog = смог; spaliny = вихлопні гази; ocieplenie klimatu = потепління клімату; odpady = відходи; segregować śmieci = сортувати сміття; kosz na śmieci = смітник; oczyszczalnia = очисна станція; energia odnawialna = відновлювана енергія; elektrownia = електростанція; wiatrak = вітряк; węgiel = вугілля; gatunek = вид; zagrożony = під загрозою; wyginąć = вимерти; susza = посуха; gleba = ґрунт; szkodliwy = шкідливий; trujący = отруйний; opakowanie = упаковка; wielorazowy = багаторазовий; jednorazowy = одноразовий; zużywać = споживати, витрачати; wycinać drzewa = вирубувати дерева; sadzić = садити; wierzba = верба
+@pl37
+G: Пояснюєш причини, наслідки й суперечності: ponieważ, dlatego, chociaż, mimo że.
+P: Причина | bo: розмовне, не на початку речення. ponieważ, gdyż (книжне): Nie przyszedłem, ponieważ byłem chory. На початку: Ponieważ padało, zostaliśmy w domu. Іменник: z powodu + родовий: z powodu deszczu; dzięki + давальний: завдяки (добре).
+P: Наслідок | więc, dlatego, zatem (книжне), w związku z tym: Padało, więc zostaliśmy. Dlatego, że …: через те, що. Питання: dlaczego? Відповідь: dlatego, że.
+P: Допуст | chociaż, choć, mimo że, pomimo że + речення: Chociaż jestem zmęczony, pójdę. Іменник: mimo + родовий: mimo deszczu. Mimo to, jednak: попри це, однак.
+P: Протиставлення | ale, lecz, jednak, natomiast: натомість; zaś; z jednej strony … z drugiej strony; podczas gdy. Jednak зазвичай не на початку: On jednak nie przyszedł.
+P: Додавання й вибір | nie tylko …, ale także; zarówno … jak i: як …, так і; ani … ani: ні … ні (+ nie); albo … albo; im … tym. Zarówno studenci, jak i nauczyciele.
+P: Кома | Перед że, żeby, bo, ponieważ, chociaż, więc, ale, który кома є завжди. Перед i, oraz, lub, albo один раз: коми немає. Mimo że, dlatego że: кома перед усім виразом.
+E: Mimo że kurs jest drogi, warto go skończyć. | Хоча курс дорогий, його варто закінчити.
+E: Mimo wysokiej ceny jest wielu chętnych. | Попри високу ціну, охочих багато.
+E: Uczyła się zarówno rano, jak i wieczorem. | Вона вчилася як уранці, так і ввечері.
+X: Czy można nauczyć się języka przez internet? Moja siostra twierdzi, że tak, ja mam wątpliwości. Z jednej strony nauka online oszczędza czas. Nie trzeba dojeżdżać, więc można spać dłużej. Lekcje są tańsze, ponieważ szkoła nie płaci za salę. Dzięki nagraniom każdy uczy się we własnym tempie. Z drugiej strony przed komputerem łatwo udawać. Chociaż siostra ma włączoną kamerę, widziałem, że pod stołem robi na drutach. Mimo to po roku mówi po hiszpańsku lepiej niż ja, choć ja chodzę na zwykły kurs. Dlaczego? Dlatego, że rozmawia codziennie. Ani razu nie opuściła spotkania z Marią z Sewilli, a ja opuszczam zajęcia z powodu każdego deszczu. Zatem nie chodzi o internet, lecz o regularność. Zarówno sala, jak i ekran są tylko narzędziami. W zeszłym tygodniu zapisałem się na rozmowy z Marią. Siostra dała mi jedną radę: naucz się robić na drutach. | Чи можна вивчити мову через інтернет? Моя сестра стверджує, що так, я маю сумніви. З одного боку, онлайн-навчання економить час. Не треба їздити, тож можна довше спати. Уроки дешевші, бо школа не платить за приміщення. Завдяки записам кожен учиться у своєму темпі. З іншого боку, перед комп'ютером легко вдавати. Хоча в сестри ввімкнена камера, я бачив, що під столом вона в'яже. Попри це за рік вона говорить іспанською краще за мене, хоч я ходжу на звичайний курс. Чому? Бо розмовляє щодня. Вона жодного разу не пропустила зустрічі з Марією із Севільї, а я пропускаю заняття через кожен дощ. Отже, річ не в інтернеті, а в регулярності. Як аудиторія, так і екран лише інструменти. Минулого тижня я записався на розмови з Марією. Сестра дала мені одну пораду: навчися в'язати.
+q: Dlaczego lekcje online są tańsze? | Szkoła nie płaci za salę | Nauczyciele są gorsi | Lekcje są krótsze
+q: Co siostra robi pod stołem? | Robi na drutach | Pisze wiadomości | Śpi
+q: Dlaczego siostra mówi lepiej? | Rozmawia codziennie | Ma lepszą kamerę | Mieszkała w Hiszpanii
+q: Co jest najważniejsze według autora? | Regularność | Internet | Dobra sala
+Y: Плюси й мінуси навчання онлайн. | Z jednej strony … Z drugiej strony … Mimo to …
+Y: Чому ти вчиш польську? | Ponieważ … Dlatego, że … Dzięki temu …
+Y: Те, що ти робиш, хоча не любиш. | Chociaż nie lubię …, to …
+t: Nie przyszedł, ___ był chory. | ponieważ | chociaż | dlatego | więc #1
+t: Padało, ___ zostaliśmy w domu. | więc | bo | chociaż | ponieważ #2
+t: ___ jestem zmęczony, pójdę na spacer. | Chociaż | Bo | Więc | Dlatego #3
+t: Mimo ___ (deszcz) poszliśmy w góry. | deszczu | deszczem | deszcz | że deszczu #3
+t: ___ twojej pomocy zdałem egzamin. (завдяки) | Dzięki | Z powodu | Przez | Mimo #1
+t: Nie tylko mówi, ___ także pisze po polsku. | ale | i | więc | lecz nie #5
+s: Lot odwołano ___ burzy. (через) | z powodu | dzięki | mimo | ponieważ #1
+s: Zarówno studenci, ___ nauczyciele. | jak i | ale także | oraz też i | tak samo #5
+s: Де не можна поставити bo? | На початку речення | Після коми в середині | У розмові #1
+s: Nie mam ani czasu, ___ pieniędzy. | ani | i | lub | nie #5
+s: Де правильні коми? | Wiem, że masz rację, ale nie mogę | Wiem że, masz rację, ale nie mogę | Wiem że masz rację ale, nie mogę #6
+s: «Попри це він прийшов»: | Mimo to przyszedł | Mimo że przyszedł | Mimo przyszedł to że | Chociaż to przyszedł #3
+s: «Натомість» у порівнянні: Ania lubi góry, Tomek ___ morze. | natomiast | mimo to | dlatego | ponieważ #4
+W: Плюси й мінуси навчання онлайн, 120 слів. | Вступ-запитання, абзац «за», абзац «проти», висновок. Щонайменше 8 сполучників: z jednej strony, z drugiej strony, ponieważ, więc, chociaż, mimo + родовий, dzięki, zarówno … jak i. Перевір кожну кому.
+M: Dzięki korkom się spóźniłem: погана причина це z powodu або przez.
+M: Mimo że deszcz: перед іменником лише mimo, mimo deszczu.
+C: ponieważ = оскільки; dlatego = тому; chociaż = хоча; mimo że = попри те що; mimo to = попри це; z powodu = через (причину); dzięki = завдяки; natomiast = натомість; jednak = однак; zarówno … jak i = як …, так і; ani … ani = ні … ні; zatem = отже; wątpliwość = сумнів
+V: edukacja = освіта; nauka zdalna = дистанційне навчання; kurs = курс; opuszczać zajęcia = пропускати заняття; frekwencja = відвідуваність; tempo = темп; samodzielny = самостійний; skupić się = зосередитися; uwaga = увага; umysł = розум; pamięć = пам'ять; wiedza = знання; mądrość = мудрість; zdolności = здібності; motywacja = мотивація; osiągnąć = досягти; osiągnięcie = досягнення; postęp = поступ; wysiłek = зусилля; korepetycje = репетиторство; wykładowca = викладач; rozwijać = розвивати; zapamiętać = запам'ятати; udawać = вдавати; robić na drutach = в'язати спицями; oszczędzać czas = заощаджувати час; dostęp = доступ; czesne = плата за навчання; przedszkolak = дошкільник
+@pl38
+G: Пишеш офіційний лист і мотиваційний лист та готуєшся до співбесіди.
+P: Рамка листа | Місце й дата праворуч: Kraków, 12 maja 2027 r. Звертання: Szanowni Państwo, Szanowna Pani, Szanowny Panie Dyrektorze, кома, далі з малої літери. Кінець: Z poważaniem без коми, підпис. Простіше: Z wyrazami szacunku.
+P: Навіщо пишу | Piszę w sprawie + родовий. W odpowiedzi na ogłoszenie …. Zwracam się z prośbą o + знахідний. Uprzejmie proszę o + знахідний. Chciałbym ubiegać się o stanowisko + родовий.
+P: Про себе | Posiadam doświadczenie w + місцевий. Od trzech lat pracuję jako + називний: jako kierowca. Ukończyłem studia z + родовий. Do moich obowiązków należało …. Znam język angielski na poziomie B2.
+P: Чому я | Jestem przekonany, że …. Moim atutem jest …: моя перевага. Chciałbym rozwijać się w …. Кожна риса з доказом: не «odpowiedzialny», а «przez dwa lata odpowiadałem za kasę».
+P: Ввічливі займенники | У листі з великої: Pan, Pani, Państwo, Państwa firma. W załączeniu przesyłam CV: у додатку. Będę wdzięczny za odpowiedź. Jestem do dyspozycji pod numerem ….
+P: Співбесіда | Proszę opowiedzieć o sobie. Dlaczego chce pan u nas pracować? Jakie są pana mocne i słabe strony? Jakie są pana oczekiwania finansowe? Відповідь: факт, приклад, зв'язок із посадою.
+E: Zwracam się z uprzejmą prośbą o przesunięcie terminu egzaminu. | Звертаюся з ласкавим проханням перенести дату іспиту.
+E: W załączeniu przesyłam CV oraz list motywacyjny. | У додатку надсилаю CV і мотиваційний лист.
+E: Moją słabą stroną jest niecierpliwość, dlatego zapisuję wszystkie etapy pracy. | Слабка сторона і що ти з нею робиш.
+X: Szanowni Państwo, w odpowiedzi na ogłoszenie z dnia 3 marca chciałbym ubiegać się o stanowisko recepcjonisty w Państwa hotelu. Od dwóch lat pracuję w pensjonacie we Lwowie. Do moich obowiązków należy przyjmowanie gości, prowadzenie rezerwacji i rozwiązywanie nieoczekiwanych problemów. W zeszłym roku, podczas awarii prądu, zorganizowałem kolację przy świecach dla czterdziestu osób. Goście prosili potem, żeby wyłączyć światło także następnego dnia. Znam język angielski na poziomie B2, polski na poziomie B1 i codziennie nad nim pracuję. Moim atutem jest spokój: pracowałem z turystami, którzy o trzeciej w nocy szukali papugi. Szczególnie zainteresowała mnie informacja, że Państwa hotel organizuje wycieczki piesze. Znam wszystkie szlaki w okolicy i chętnie poprowadziłbym taką grupę. W załączeniu przesyłam CV. Będę wdzięczny za możliwość rozmowy. Z poważaniem, Taras Hnatiuk. PS Papuga się znalazła. | Шановні пані та панове, у відповідь на оголошення від 3 березня хотів би претендувати на посаду рецепціоніста у вашому готелі. Уже два роки працюю в пансіонаті у Львові. До моїх обов'язків належить приймати гостей, вести бронювання й розв'язувати несподівані проблеми. Торік, коли зникло світло, я організував вечерю при свічках для сорока людей. Гості потім просили вимкнути світло й наступного дня. Знаю англійську на рівні B2, польську на рівні B1 і щодня над нею працюю. Моя перевага спокій: я працював з туристами, які о третій ночі шукали папугу. Особливо зацікавила мене інформація, що ваш готель організовує піші екскурсії. Я знаю всі маршрути в околиці й охоче повів би таку групу. У додатку надсилаю CV. Буду вдячний за можливість розмови. З повагою, Тарас Гнатюк. P.S. Папуга знайшлася.
+q: O jakie stanowisko ubiega się Taras? | Recepcjonisty | Kucharza | Przewodnika
+q: Co zrobił podczas awarii prądu? | Zorganizował kolację przy świecach | Odesłał gości do domu | Zadzwonił do dyrektora
+q: Co jest jego atutem? | Spokój | Siła | Znajomość gotowania
+q: Co zainteresowało go w hotelu? | Wycieczki piesze | Wysokie zarobki | Papuga
+Y: Співбесіда: розкажи про себе за 2 хвилини. | Od … pracuję jako … Do moich obowiązków … Moim atutem jest …
+Y: Твоя слабка сторона і що ти з нею робиш. | Moją słabą stroną jest …, dlatego …
+Y: Подзвони в компанію щодо оголошення. | Dzwonię w sprawie … Czy oferta jest aktualna?
+t: ___ Państwo, | Szanowni | Drodzy moi | Szanowny | Kochani #1
+t: Piszę w ___ pracy. | sprawie | sprawę | temacie o | rzeczy #2
+t: Pracuję jako ___ (kierowca). | kierowca | kierowcą | kierowcy | kierowcę #3
+t: W ___ przesyłam CV. | załączeniu | załącznika | dodatek | środku #5
+t: Proszę ___ odpowiedź. | o | na | za | w #2
+t: Кінець листа: | Z poważaniem | Na razie | Buziaki | Cześć #1
+s: Ubiegam się ___ stanowisko kierownika. | o | na | za | do #2
+s: Do moich obowiązków ___ sprzedaż. | należała | należał | należało się | byli #3
+s: Найкраще речення для мотиваційного листа: | Przez rok odpowiadałem za kasę i nie zabrakło ani złotówki | Jestem najlepszy | Bardzo potrzebuję pieniędzy #4
+s: Після «Szanowna Pani,» перше слово пишемо | з малої літери | з великої літери | як завгодно #1
+s: «Звертаюся з проханням про»: | Zwracam się z prośbą o | Obracam się z prośbą na | Zwracam prośbę do | Zwracam się prośbą za #2
+s: Правильно в листі: | Dziękuję za Państwa odpowiedź | Dziękuję za wasz odpowiedź | Dziękuję dla Państwa odpowiedzi #5
+s: «Moje mocne strony» це: | мої сильні сторони | мої права | мої гучні сторінки | моя освіта #6
+W: Мотиваційний лист, 150 слів, на реальне оголошення. | Дата, звертання, на що відповідаєш, досвід із числом, одна історія-доказ, чому саме ця фірма, додаток, подяка, підпис. Займенники Państwo і Państwa з великої. Перевір: жодного прикметника без доказу.
+M: Pracuję jako kierowcą: після jako у значенні посади називний, jako kierowca.
+M: Z poważaniem, з комою: у польській коми немає.
+C: szanowni państwo = шановні пані та панове; z poważaniem = з повагою; ubiegać się o = претендувати на; stanowisko = посада; w załączeniu = у додатку; atut = перевага, козир; doświadczenie w = досвід у; do moich obowiązków należy = до моїх обов'язків належить; list motywacyjny = мотиваційний лист; być do dyspozycji = бути до послуг; mocna strona = сильна сторона; ukończyć studia = закінчити виш; w odpowiedzi na = у відповідь на
+V: rozmowa kwalifikacyjna = співбесіда; pracodawca = роботодавець; pracownik = працівник; kandydat = кандидат; wykształcenie = освіта (рівень); umowa o pracę = трудовий договір; umowa zlecenie = договір доручення; okres próbny = випробувальний термін; pełny etat = повна зайнятість; pół etatu = півставки; oczekiwania = очікування; zarobki = заробіток; brutto = до сплати податків; netto = після сплати податків; podatek = податок; składka = внесок; urlop płatny = оплачувана відпустка; szkolenie = навчання, тренінг; praktyka = практика, стажування; staż = стажування, стаж; branża = галузь; odpowiedzialny = відповідальний; komunikatywny = комунікабельний; punktualny = пунктуальний; samodzielnie = самостійно; umiejętność obsługi = уміння користуватися; referencje = рекомендації; wypowiedzenie = повідомлення про звільнення; rekrutacja = набір, добір
+@pl39
+G: Повторюєш увесь B1 і тренуєш формат державного іспиту.
+P: З чого складається іспит B1 | Аудіювання, читання, граматика, письмо, мовлення. Для складання потрібно щонайменше 50% у кожній частині. Дві роботи в письмі: коротка й довга. Мовлення: опис картинки, монолог, розмова.
+P: Граматика, яка трапляється щоразу | Відмінки однини й множини, види дієслова, рух із префіксами, żeby, tryb przypuszczający (gdybym miał, zrobiłbym), który, ступені порівняння, числівники, чоловічо-особова форма.
+P: Відмінок підказує дієслово | słuchać, szukać, używać, bać się, potrzebować: родовий. pomagać, dziękować, ufać: давальний. interesować się, zajmować się, być: орудний. czekać na, prosić o, dziękować za: знахідний. myśleć o, marzyć o: місцевий.
+P: Твір за 40 хвилин | 5 хвилин на план: 3 пункти. 25 хвилин писати: вступ, 3 абзаци, кінець. 10 хвилин перевірки: відмінки після дієслів, вид, коми, закінчення -ą та -ę, рід у минулому часі.
+P: Опис картинки | Na zdjęciu widzę …. Na pierwszym planie …. W tle …. Po lewej stronie …. Wydaje mi się, że …. Prawdopodobnie …. Може бути 2-3 речення припущень.
+P: Українізми, що коштують балів | Правильно: biorę udział (не приймаю), czekam na kogoś, uczę się polskiego, dzwonię do kogoś, boli mnie głowa, przepraszam za spóźnienie, w poniedziałek, na Ukrainie або w Ukrainie, zapomnieć o czymś.
+E: Gdybym miał więcej czasu, nauczyłbym się grać na pianinie. | Якби я мав більше часу, навчився б грати на піаніно.
+E: Na pierwszym planie widać kobietę, która karmi gołębie. | На передньому плані видно жінку, яка годує голубів.
+E: Moi koledzy przyszli, a koleżanki jeszcze nie przyszły. | Чоловічо-особова і решта в одному реченні.
+X: Egzamin pisałem w sali numer siedem, a obok mnie siedziała kobieta w wieku mojej mamy. Miała trzy długopisy, dwa ołówki i kanapkę. Przed słuchaniem szepnęła: «Uczę się polskiego, żeby rozmawiać z wnukiem. On nie zna ukraińskiego». Zapomniałem o stresie. Po godzinie, podczas części gramatycznej, przestałem się bać przypadków, bo zobaczyłem, że pytania są takie same jak w moich ćwiczeniach. W części pisemnej wybrałem temat «Osoba, która na mnie wpłynęła». Miałem napisać o trenerze, ale napisałem o tej kobiecie. Nie znałem jej imienia, więc nazwałem ją panią Marią. Na ustnym egzaminator zapytał, co bym zrobił, gdybym nie zdał. Odpowiedziałem, że przyszedłbym jeszcze raz i usiadł w tej samej ławce. Dwa miesiące później dostałem certyfikat. W kolejce po dokument zobaczyłem ją znowu. Stała z małym chłopcem i tłumaczyła mu coś po polsku. Chłopiec poprawiał jej końcówki. | Іспит я писав в аудиторії номер сім, а поруч сиділа жінка віку моєї мами. Вона мала три ручки, два олівці й канапку. Перед аудіюванням вона прошепотіла: «Вчу польську, щоб розмовляти з онуком. Він не знає української». Я забув про стрес. За годину, під час граматичної частини, я перестав боятися відмінків, бо побачив, що запитання такі самі, як у моїх вправах. У письмовій частині вибрав тему «Людина, яка на мене вплинула». Мав писати про тренера, але написав про цю жінку. Я не знав її імені, тож назвав її пані Марією. На усному екзаменатор спитав, що б я зробив, якби не склав. Я відповів, що прийшов би ще раз і сів за ту саму парту. За два місяці отримав сертифікат. У черзі по документ знову побачив її. Вона стояла з малим хлопчиком і щось йому пояснювала польською. Хлопчик виправляв їй закінчення.
+q: Po co kobieta uczyła się polskiego? | Żeby rozmawiać z wnukiem | Żeby znaleźć pracę | Żeby studiować
+q: Dlaczego autor przestał się bać gramatyki? | Pytania były podobne do ćwiczeń | Kobieta mu pomogła | Test był krótki
+q: O kim napisał w pracy pisemnej? | O kobiecie z sali | O trenerze | O egzaminatorze
+q: Co robił chłopiec w kolejce? | Poprawiał babci końcówki | Jadł kanapkę | Płakał
+Y: Опиши фото: ринок, вокзал або родинне свято. | Na pierwszym planie … W tle … Wydaje mi się …
+Y: Людина, яка на тебе вплинула. | Osobą, która na mnie wpłynęła, jest …
+Y: Що б ти зробив, якби не склав іспит? | Gdybym nie zdał, …
+t: Szukam ___ (klucz). | klucza | klucz | kluczem | kluczu #3
+t: Interesuję się ___ (historia). | historią | historię | historii | historia #3
+t: Gdybym ___ czas, pojechałbym w góry. | miał | mam | miałbym | mieć #2
+t: Moje koleżanki ___ (przyjść) późno. | przyszły | przyszli | przyszła | przyszłe #2
+t: Czekam ___ autobus. | na | za | o | do #3
+t: Na pierwszym ___ widać psa. | planie | tle | plan | stronie #5
+s: Правильно: | Biorę udział w konkursie | Przyjmuję udział w konkursie | Biorę udział na konkurs #6
+s: Mama chce, żebym ___ wcześniej. (чол.) | wrócił | wrócę | wracam | wrócić #2
+s: Codziennie ___ o siódmej, ale wczoraj ___ o dziewiątej. | wstaję, wstałem | wstanę, wstawałem | wstałem, wstaję #2
+s: Potrzebuję ___ (nowe buty). | nowych butów | nowe buty | nowymi butami | nowym butom #3
+s: Przepraszam ___ spóźnienie. | za | o | na | przez #6
+s: Dwaj ___ (student) zdali, dwie ___ (studentka) nie zdały. | studenci, studentki | studenty, studentki | studentów, studentek #2
+s: Скільки часу лишити на перевірку твору? | 10 хвилин | 1 хвилину | 30 хвилин #4
+W: Твір на 150 слів за 40 хвилин: Osoba, która na mnie wpłynęła. | План на 3 пункти, вступ, хто це, історія, чого навчив, кінець. Обов'язково: умовний спосіб, żeby, który із прийменником, порівняння. Перевір за списком із п'яти пунктів.
+M: Час витрачено на чернетку: пиши одразу начисто за планом.
+M: Biernik замість родового після szukać, potrzebować, używać.
+C: na pierwszym planie = на передньому плані; wpłynąć na = вплинути на; brać udział w = брати участь у; część pisemna = письмова частина; część ustna = усна частина; egzaminator = екзаменатор; certyfikat = сертифікат; końcówka = закінчення; przypadek = відмінок, випадок; karmić = годувати; wydaje mi się = мені здається; ławka = лавка, парта; stres = стрес
+V: gramatyka = граматика; słownictwo = лексика; wymowa = вимова; akcent = акцент, наголос; rzeczownik = іменник; czasownik = дієслово; przymiotnik = прикметник; liczba mnoga = множина; liczba pojedyncza = однина; tryb przypuszczający = умовний спосіб; przecinek = кома; kropka = крапка; wypracowanie = твір; streszczenie = стислий переказ; akapit = абзац; wstęp = вступ; rozwinięcie = основна частина; podsumowanie = підсумок; brudnopis = чернетка; arkusz = аркуш (іспиту); punktacja = нарахування балів; poprawna odpowiedź = правильна відповідь; wskazówka = підказка; sprawdzian = контрольна робота; nagranie = запис; zrozumiały = зрозумілий; niezrozumiały = незрозумілий; poziom zaawansowany = просунутий рівень; biegle = вільно, швидко
