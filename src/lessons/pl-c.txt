@@ -1,0 +1,294 @@
+@pl79
+G: Замінюєш іменники займенниками в усіх відмінках: go, jej, nam, z nimi.
+P: Повна таблиця | ja: mnie, mi, mną, o mnie. ty: ciebie або cię, tobie або ci, tobą, o tobie. on: jego або go, jemu або mu, nim, o nim. ona: jej, jej, ją (знахідний), nią, o niej. my: nas, nam, nami, o nas. wy: was, wam, wami, o was. oni: ich, im, nimi, o nich. one: ich, im, je (знахідний), nimi, o nich.
+P: Коротка і довга форма | Коротка (cię, go, ci, mu, mi) звичайна: Widzę cię. Daję mu książkę. Довга лише на початку, під наголосом або після прийменника: Ciebie nie pytam. Kocham jego, a nie ciebie. Czekam na ciebie.
+P: Після прийменника з'являється n | go, але do niego; jej, але dla niej; ich, але bez nich; im, але dzięki nim. Як українське «до нього», «без них». Але присвійне без n: w jego domu, dla jej brata.
+P: Ją, je, ich | Її у знахідному: ją: Znam ją. Але із запереченням родовий: Nie znam jej. Їх: про чоловіків ich, про жінок, дітей і речі je: Widzę ich (studentów). Widzę je (książki). Заперечення: завжди ich.
+P: Місце в реченні | Короткі форми не стоять на початку і тягнуться до другого місця: Wczoraj go widziałem. Порядок двох займенників: спочатку давальний, потім знахідний: Daj mi go. Powiem ci to.
+E: Zadzwoń do niej i powiedz jej, że na nią czekamy. | Подзвони їй і скажи, що ми на неї чекаємо. Три форми: родовий, давальний, знахідний.
+E: Nie widziałem ich, ale rozmawiałem z nimi przez telefon. | Я їх не бачив, але говорив з ними телефоном.
+E: Mnie to nie przeszkadza, a tobie? | Мені це не заважає, а тобі? Довгі форми, бо є протиставлення.
+X: Tomek i Bartek znają się od przedszkola. Tomek jest cichy, a Bartek mówi bez przerwy. Kiedyś Bartek pożyczył od niego rower i zgubił go w parku. Tomek nie odzywał się do niego przez tydzień. Bartek nie wiedział, co robić, więc poszedł do jego mamy i zapytał ją o radę. Powiedziała mu: «Daj mu trochę czasu, a potem powiedz mu prawdę». Bartek sprzedał swoją gitarę, kupił rower i postawił go przed domem przyjaciela. Na kierownicy była kartka: «To dla ciebie. Przepraszam cię». Tomek wyszedł, spojrzał na rower, potem na niego i zaczął się śmiać. Okazało się, że stary rower znalazła sąsiadka i stał u niej w piwnicy od trzech dni. Teraz mają dwa rowery i jeżdżą nimi razem. A gitara? Tomek odkupił ją dla niego na urodziny. | Томек і Бартек знають одне одного з дитсадка. Томек тихий, а Бартек говорить без упину. Якось Бартек позичив у нього велосипед і загубив його в парку. Томек тиждень до нього не озивався. Бартек не знав, що робити, тож пішов до його мами і попросив у неї поради. Вона сказала йому: «Дай йому трохи часу, а потім скажи йому правду». Бартек продав свою гітару, купив велосипед і поставив його перед домом друга. На кермі була записка: «Це для тебе. Вибач мені». Томек вийшов, глянув на велосипед, потім на нього і почав сміятися. Виявилося, що старий велосипед знайшла сусідка і він три дні стояв у неї в підвалі. Тепер у них два велосипеди, і вони катаються ними разом. А гітара? Томек викупив її для нього на день народження.
+q: Co zgubił Bartek? | Rower Tomka | Swoją gitarę | Klucze do domu
+q: Kogo zapytał o radę? | Mamę Tomka | Sąsiadkę | Nauczyciela
+q: Dlaczego sprzedał gitarę? | Żeby kupić rower | Bo nie umiał grać | Bo była zepsuta
+q: Gdzie był stary rower? | U sąsiadki w piwnicy | W parku | W sklepie
+Y: Розкажи, як ти познайомився з найкращим другом. | Poznałem go … Zadzwoniłem do niego … Spotykam się z nim …
+Y: Що ти подаруєш батькам на свято? | Mamie kupię … dla niej … Tacie dam mu …
+Y: Друг образився. Що ти зробиш? | Zadzwonię do niego … Powiem mu, że …
+t: Widzę ___ (ty) na zdjęciu. | cię | ci | tobą | ty #2
+t: Czekam na ___ (on). | niego | go | jego | mu #3
+t: Idę do kina z ___ (oni). | nimi | ich | im | nich #3
+t: Powiedz ___ (ona) prawdę. | jej | ją | nią | niej #1
+t: Znam ___ (ona) od roku. | ją | jej | nią | ona #4
+t: Nie znam ___ (ona). | jej | ją | nią | niej #4
+t: Ten prezent jest dla ___ (my). | nas | nam | nami | my #1
+s: Te kwiaty są piękne. Kupię ___. | je | ich | nich | im #4 ~ Речі у знахідному: je
+s: Постав займенник: «Wczoraj … (він) nie było w pracy». | go | niego | mu | jemu #5
+s: Переклади: «Дай мені його». | Daj mi go | Daj go mnie do | Daj mnie jego | Daj mi niego #5
+s: Виправ: «Myślę o jej i o jego». | Myślę o niej i o nim | Myślę o nią i o niego | Myślę o ją i o nim #3
+s: Переклади: «Мешкаю в його квартирі». | Mieszkam w jego mieszkaniu | Mieszkam w niego mieszkaniu | Mieszkam w nim mieszkaniu #3
+s: Де правильна довга форма? | Jemu wierzę, a tobie nie | Daję jemu książkę codziennie | Widzę ciebie często #2
+W: Історія про двох друзів, 100 слів. | Хто вони, як познайомилися, одна пригода, чим закінчилося. Щонайменше 10 займенників у різних відмінках: go, mu, do niego, z nim, ją, jej, z nimi. Підкресли кожен і назви відмінок.
+M: Do jego, dla jej: після прийменника потрібне n: do niego, dla niej.
+M: Nie widzę ją: після заперечення родовий, nie widzę jej.
+C: odzywać się = озиватися; pożyczyć od = позичити в когось; prawda = правда; rada = порада; kierownica = кермо; okazało się = виявилося; przedszkole = дитячий садок; bez przerwy = без упину; spojrzeć = глянути; kartka = аркуш, записка; odkupić = викупити; znać się = знати одне одного
+V: towarzystwo = товариство, компанія; znajomy = знайомий; paczka przyjaciół = компанія друзів; tajemnica = таємниця; zdradzić = зрадити; dotrzymać słowa = дотримати слова; przeprosić = перепросити; wybaczyć = пробачити; przeszkadzać = заважати; zgadzać się = погоджуватися; wspomnienie = спогад; dzieciństwo = дитинство; żartować = жартувати; plotka = плітка; zaprzyjaźnić się = подружитися; odwiedzić = відвідати; towarzyski = товариський; cichy głos = тихий голос; nieśmiały = сором'язливий; hojny = щедрий; uparty = впертий; wierny = вірний; lojalny = відданий; rozumieć się bez słów = розумітися без слів; polubić = уподобати; różnić się = відрізнятися; mieć wspólnego = мати спільне; trzymać się razem = триматися разом
+@pl80
+G: Називаєш дати, роки й століття і розповідаєш свою біографію.
+P: Порядкові числівники | pierwszy, drugi, trzeci, czwarty, piąty, szósty, siódmy, ósmy, dziewiąty, dziesiąty, jedenasty, dwudziesty, trzydziesty, setny. Відмінюються як прикметники: na drugim piętrze, po raz pierwszy. У складених змінюються десятки й одиниці: dwudziesty piąty.
+P: Дата | Który jest dzisiaj? Dzisiaj jest piąty maja. Коли? родовий: piątego maja. Місяць завжди в родовому: stycznia, lutego, marca, kwietnia, maja, czerwca, lipca, sierpnia, września, października, listopada, grudnia.
+P: Рік | 1998: tysiąc dziewięćset dziewięćdziesiąty ósmy. Змінюються лише останні два слова. У якому році? W dwa tysiące dwudziestym szóstym roku; w tysiąc dziewięćset dziewięćdziesiątym ósmym roku. 2000: dwutysięczny, w dwutysięcznym roku.
+P: Повна дата і день | Urodziłem się dwudziestego trzeciego kwietnia tysiąc dziewięćset dziewięćdziesiątego ósmego roku: усе в родовому. День тижня: we wtorek, w środę, w niedzielę. Місяць: w maju, we wrześniu, w styczniu.
+P: Століття та періоди | XX wiek: dwudziesty wiek, w dwudziestym wieku. Lata dziewięćdziesiąte: дев'яності; w latach dziewięćdziesiątych. Od 2010 do 2015 roku: od dwa tysiące dziesiątego do dwa tysiące piętnastego roku. Przed wojną, po wojnie, w połowie roku.
+P: Дієслова біографії | urodzić się, dorastać, chodzić do szkoły, skończyć studia, zacząć pracę, przeprowadzić się, poznać, ożenić się або wyjść za mąż, umrzeć. Mając 20 lat: у 20 років; w wieku 20 lat.
+E: Spotkanie jest dwunastego listopada, w środę. | Зустріч дванадцятого листопада, у середу.
+E: Kopernik żył na przełomie piętnastego i szesnastego wieku. | Коперник жив на зламі п'ятнадцятого й шістнадцятого століть.
+E: W dwa tysiące osiemnastym roku skończyłem szkołę. | У 2018 році я закінчив школу.
+X: Maria Skłodowska-Curie urodziła się siódmego listopada 1867 roku w Warszawie. Była piątym dzieckiem w rodzinie nauczycieli. Skończyła szkołę w wieku piętnastu lat i dostała złoty medal. W tamtych czasach kobiety nie mogły studiować w Warszawie, dlatego przez kilka lat pracowała jako nauczycielka i oszczędzała pieniądze. W 1891 roku wyjechała do Paryża i zaczęła studia na Sorbonie. Tam poznała Piotra Curie i wyszła za niego za mąż. W 1898 roku odkryli dwa nowe pierwiastki. Pierwszy nazwali polonem, na cześć Polski. W 1903 roku dostali razem Nagrodę Nobla z fizyki. Piotr zginął w wypadku w 1906 roku, a Maria zajęła jego miejsce na uniwersytecie. Pięć lat później dostała drugą Nagrodę Nobla, tym razem z chemii. Zmarła czwartego lipca 1934 roku. | Марія Склодовська-Кюрі народилася сьомого листопада 1867 року у Варшаві. Вона була п'ятою дитиною в родині вчителів. Закінчила школу у п'ятнадцять років і отримала золоту медаль. Тоді жінки не могли навчатися у виші у Варшаві, тому кілька років вона працювала вчителькою й заощаджувала. У 1891 році поїхала до Парижа й почала навчання в Сорбонні. Там познайомилася з П'єром Кюрі й вийшла за нього заміж. У 1898 році вони відкрили два нові елементи. Перший назвали полонієм на честь Польщі. У 1903 році разом отримали Нобелівську премію з фізики. П'єр загинув у нещасному випадку 1906 року, а Марія посіла його місце в університеті. Через п'ять років отримала другу Нобелівську премію, цього разу з хімії. Померла четвертого липня 1934 року.
+q: Ile lat miała Maria, kiedy skończyła szkołę? | Piętnaście | Osiemnaście | Dwadzieścia cztery
+q: Dlaczego nie studiowała w Warszawie? | Kobiety nie mogły tam studiować | Nie zdała egzaminu | Nie chciała
+q: Na cześć czego nazwano polon? | Na cześć Polski | Na cześć Paryża | Na cześć Piotra
+q: Z czego była druga Nagroda Nobla? | Z chemii | Z fizyki | Z literatury
+Y: Розкажи свою біографію в п'яти датах. | Urodziłem się … W … roku skończyłem … Od … do … pracowałem …
+Y: Які дати важливі у твоїй родині? | Mama ma urodziny … Rodzice pobrali się w …
+Y: Яке століття тобі найцікавіше? | Najbardziej interesuje mnie … wiek, bo …
+t: Dzisiaj jest ___ maja (5). | piąty | pięć | piątego maj | piątym #2
+t: Mam urodziny ___ (3) marca. | trzeciego | trzeci | trzy | trzecim #2
+t: Mieszkam na ___ (2) piętrze. | drugim | dwa | drugie | drugiego #1
+t: Egzamin jest ___ czerwcu. | w | we | na | o #4
+t: Spotkajmy się ___ wtorek. | we | w | na | do #4
+t: XXI w.: ___ wiek | dwudziesty pierwszy | dwadzieścia jeden | dwudziestego pierwszego | dwudziesty jeden #5
+t: Dzisiaj jest pierwszy ___ (styczeń). | stycznia | styczeń | styczniu | styczniem #2
+s: W którym roku? 2015: | w dwa tysiące piętnastym roku | w dwutysięcznym piętnastym roku | w dwa tysiące piętnaście roku | dwa tysiące piętnasty roku #3
+s: «У дев'яностих роках»: | w latach dziewięćdziesiątych | w dziewięćdziesiąte lata | w lata dziewięćdziesiątych | w dziewięćdziesięciu latach #5
+s: Urodził się ___ (20 жовтня). | dwudziestego października | dwudziesty października | dwudziestego październik | dwudziestym październiku #4
+s: «У віці тридцяти років»: | w wieku trzydziestu lat | w wieku trzydzieści lat | na wieku trzydziestu lat | w wieku trzydziestym roku #6
+s: Виправ: «Dzisiaj jest pięć maj». | Dzisiaj jest piąty maja | Dzisiaj jest piąty maj | Dzisiaj jest pięć maja #2
+s: 1998 (який?): tysiąc dziewięćset ___ | dziewięćdziesiąty ósmy | dziewięćdziesiąt ósmy | dziewięćdziesiąty osiem | dziewięćdziesiątego osiem #3
+W: Моя біографія в датах, 100 слів. | 6-7 подій: народження, школа, переїзд, робота, знайомство, план. Усі дати словами. Дієслова: urodziłem się, zacząłem, skończyłem, przeprowadziłem się, poznałem. Одне речення з w wieku … lat, одне з od … do ….
+M: Dwutysięczny dwudziesty rok: лише dwa tysiące dwudziesty.
+M: Місяць у називному: piąty maj. Правильно piąty maja.
+C: data = дата; wiek = вік, століття; po raz pierwszy = уперше; na cześć = на честь; dorastać = зростати; odkryć = відкрити; zginąć = загинути; umrzeć = померти; wypadek = нещасний випадок; na przełomie = на зламі; w połowie = у середині; nagroda = нагорода; pierwiastek = хімічний елемент
+V: styczeń = січень; luty = лютий; marzec = березень; kwiecień = квітень; maj = травень; czerwiec = червень; lipiec = липень; sierpień = серпень; wrzesień = вересень; październik = жовтень; listopad = листопад; grudzień = грудень; początek = початок; koniec = кінець; wojna = війна; pokój na świecie = мир у світі; król = король; bitwa = битва; życiorys = життєпис; wydarzenie = подія; epoka = епоха; starożytny = стародавній; średniowiecze = середньовіччя; współczesny = сучасний; przodek = предок; pogrzeb = похорон; ślub = шлюб, одруження; dzień wolny = вихідний день; święto państwowe = державне свято
+@pl81
+G: Говориш, як ти щось робиш: dobrze, szybciej, najlepiej, coraz częściej.
+P: Утворення | Від прикметника на -e або -o: ładny: ładnie, dobry: dobrze, zły: źle, szybki: szybko, wolny: wolno, wysoki: wysoko. На -ny зазвичай -nie: spokojny: spokojnie, regularny: regularnie. Прислівник відповідає на jak? і не змінюється.
+P: Прикметник чи прислівник | Jaki? прикметник: dobry obiad. Jak? прислівник: dobrze gotuje. Після być про відчуття прислівник: Jest zimno. Jest mi smutno. Але: Ona jest smutna. Wyglądasz dobrze, але: Jesteś dobry.
+P: Порівняння | -ej: ładniej, szybciej, wolniej, częściej, taniej, drożej, później, wcześniej. Найвищий ступінь naj-: najszybciej. Нерегулярні: dobrze: lepiej, najlepiej; źle: gorzej, najgorzej; dużo: więcej, najwięcej; mało: mniej, najmniej.
+P: Coraz, im … tym, jak naj- | Дедалі: coraz lepiej, coraz częściej. Чим … тим: Im więcej ćwiczę, tym lepiej się czuję. Якомога: jak najszybciej: якнайшвидше.
+P: Прислівники мови | mówić po polsku, po angielsku, po ukraińsku. Питання: Jak dobrze mówisz po polsku? Mówię trochę, słabo, nieźle, płynnie.
+P: Міра | bardzo lubię, dużo pracuję (не bardzo pracuję), za dużo, za mało, dość dobrze, całkiem nieźle, zupełnie, prawie.
+E: Biegam wolno, ale regularnie. | Бігаю повільно, але регулярно.
+E: Im wcześniej wstaję, tym więcej robię. | Чим раніше встаю, тим більше роблю.
+E: Zadzwoń jak najszybciej. | Подзвони якнайшвидше.
+X: Rok temu wchodziłem na trzecie piętro i oddychałem ciężko jak stary pies. Pewnego dnia minęła mnie sąsiadka, która ma siedemdziesiąt lat. Szła szybko, lekko i jeszcze niosła zakupy. «Trzeba się ruszać», powiedziała spokojnie. Było mi wstyd. Następnego dnia wstałem wcześniej i poszedłem biegać. Biegłem bardzo wolno i tylko pięć minut. Czułem się okropnie. Ale im częściej biegałem, tym lepiej mi szło. Po miesiącu biegałem już dwadzieścia minut, a po trzech miesiącach pięć kilometrów. Teraz śpię głębiej, jem zdrowiej i rzadziej się denerwuję. W zeszłą niedzielę był bieg w parku. Pobiegłem najszybciej, jak umiałem. Na mecie czekała już sąsiadka. Pobiegła szybciej ode mnie. «Coraz lepiej», powiedziała i podała mi wodę. | Рік тому я піднімався на третій поверх і важко дихав, як старий пес. Одного дня мене обігнала сусідка, якій сімдесят років. Вона йшла швидко, легко, та ще й несла покупки. «Треба рухатися», сказала вона спокійно. Мені було соромно. Наступного дня я встав раніше й пішов бігати. Біг дуже повільно і лише п'ять хвилин. Почувався жахливо. Але чим частіше я бігав, тим краще мені йшло. За місяць бігав уже двадцять хвилин, а за три місяці п'ять кілометрів. Тепер сплю глибше, їм здоровіше і рідше нервую. Минулої неділі був забіг у парку. Я побіг так швидко, як умів. На фініші вже чекала сусідка. Вона пробігла швидше за мене. «Дедалі краще», сказала вона й подала мені воду.
+q: Dlaczego autorowi było wstyd? | Starsza sąsiadka szła szybciej od niego | Zapomniał o zakupach | Miał starego psa
+q: Jak długo biegł pierwszego dnia? | Pięć minut | Dwadzieścia minut | Godzinę
+q: Co się zmieniło po treningach? | Lepiej śpi i rzadziej się denerwuje | Częściej choruje | Je więcej słodyczy
+q: Kto był pierwszy na mecie? | Sąsiadka | Autor | Pies
+Y: Як ти тренуєшся? Як часто? | Ćwiczę regularnie … Coraz lepiej … Najbardziej lubię …
+Y: Порівняй себе тепер і рік тому. | Teraz … lepiej, częściej, rzadziej … niż rok temu
+Y: Дай пораду тому, хто хоче почати бігати. | Zacznij wolno … Im … tym …
+t: Ona śpiewa ___ (ładny). | ładnie | ładna | ładny | ładno #1
+t: Jan gotuje bardzo ___ (dobry). | dobrze | dobry | dobro | lepszy #2
+t: To jest ___ film. | dobry | dobrze | lepiej | dobra #2
+t: Dzisiaj czuję się ___ niż wczoraj (dobrze). | lepiej | dobrzej | najlepiej | lepszy #3
+t: Mówię ___ polsku. | po | na | w | przez #5
+t: Zadzwoń jak ___ (szybko)! | najszybciej | szybko | szybciej niż | najszybszy #4
+s: ___ więcej czytam, ___ lepiej piszę. | Im, tym | Tym, im | Coraz, coraz | Czym, tym #4
+s: Mam ___ czasu niż ty (mało). | mniej | malej | najmniej | mniejszy #3
+s: Правильно: «Я багато працюю». | Dużo pracuję | Bardzo pracuję | Wiele bardzo pracuję #6
+s: «Дедалі холодніше»: | coraz zimniej | coraz zimny | bardziej coraz zimno | im zimniej #4
+s: «Мені холодно»: | Jest mi zimno | Jestem zimny | Mam zimny | Mnie zimno jestem #2
+s: Виправ: «On biega najbardziej szybko». | On biega najszybciej | On biega najszybszy | On biega szybciej najbardziej #3
+W: Як я тренуюся, 100 слів. | Що, де, як часто, що змінилося. Щонайменше 8 прислівників, 3 у вищому ступені, одне речення з im … tym, одне з coraz. Якщо не займаєшся спортом, опиши план.
+M: On mówi dobry po polsku: потрібен прислівник dobrze.
+M: Bardzo pracuję: з діями dużo, з почуттями bardzo.
+C: coraz lepiej = дедалі краще; jak najszybciej = якнайшвидше; regularnie = регулярно; wolno = повільно; ciężko = важко; lekko = легко; oddychać = дихати; ruszać się = рухатися; meta = фініш; głęboko = глибоко; zdrowo = здорово; okropnie = жахливо; całkiem = цілком, досить
+V: ćwiczyć = вправлятися, тренуватися; siłownia = спортзал; bieg = біг, забіг; zawody = змагання; drużyna = команда (спортивна); trener = тренер; mecz = матч; bramka = гол, ворота; zwycięstwo = перемога; porażka = поразка; remis = нічия; kibic = уболівальник; boisko = спортмайданчик; basen = басейн; rękawice = рукавиці; mięsień = м'яз; rozgrzewka = розминка; pompka = віджимання, насос; przysiad = присідання; schudnąć = схуднути; przytyć = погладшати; zdrowy tryb życia = здоровий спосіб життя; nawyk = звичка; silny = сильний; słaby = слабкий; płynnie = вільно (про мову); nieźle = непогано; dokładnie = точно, ретельно; ostrożnie = обережно; niestety = на жаль
+@pl82
+G: Вживаєш множину в давальному, орудному й місцевому: dzieciom, z dziećmi, o dzieciach.
+P: Три прості закінчення | У множині всі роди однакові. Давальний -om: studentom, siostrom, dzieciom. Орудний -ami: studentami, siostrami, oknami. Місцевий -ach: studentach, siostrach, oknach. Українською майже так само: студентам, студентами, у студентах.
+P: Винятки в орудному | Коротке -mi: ludźmi, dziećmi, braćmi, końmi, gośćmi, pieniędzmi, liśćmi, przyjaciółmi. Їх лише кілька, вивчи як слова.
+P: Прикметники | Давальний -ym або -im: dobrym studentom. Орудний -ymi або -imi: dobrymi studentami, tanimi butami. Місцевий -ych або -ich: o dobrych studentach, w tanich butach.
+P: Займенники | ci, te: tym, tymi, tych. moi, moje: moim, moimi, moich. ich незмінне: z ich dziećmi. Oni: im, nimi, o nich.
+P: Де це потрібно | Давальний: pomagać uczniom, dziękować rodzicom, przyglądać się ludziom. Орудний: rozmawiać z nauczycielami, interesować się językami, być studentami. Місцевий: w szkołach, o wakacjach, po lekcjach, na zajęciach.
+P: Назви в множині | Drzwi, spodnie, okulary, wakacje, urodziny, studia, zajęcia: на studiach, na wakacjach, w okularach, po urodzinach, przed zajęciami.
+E: Nauczycielka rozmawia z rodzicami o egzaminach. | Учителька розмовляє з батьками про іспити.
+E: Dziękuję wszystkim moim przyjaciołom. | Дякую всім моїм друзям.
+E: Na studiach mieszkałem z dwoma kolegami. | Під час навчання я жив із двома товаришами.
+X: Droga Mamo! Jestem w Krakowie już trzy tygodnie i dopiero teraz mam czas napisać. Mieszkam w akademiku z trzema studentami z Hiszpanii. Gotujemy razem, ale rozmawiamy po polsku, więc nasze rozmowy są czasem bardzo śmieszne. Na zajęciach siedzę w pierwszym rzędzie, bo profesor mówi cicho. Najtrudniejsze są wykłady z historii. Po lekcjach chodzę z koleżankami do biblioteki. Siedzimy między wysokimi półkami i pomagamy sobie w zadaniach. W sobotę pomagałem dzieciom w świetlicy. Czytałem im bajki, a one poprawiały moje błędy. Śmiały się głośno, ale potem dały mi rysunek z podpisem: «Naszemu nauczycielowi». Nie martw się o mnie. Jem dobrze, chodzę w ciepłych butach i myślę o Was codziennie. Pozdrów babcię i sąsiadów! Twój Danyło | Дорога мамо! Я в Кракові вже три тижні і лише тепер маю час написати. Живу в гуртожитку з трьома студентами з Іспанії. Ми готуємо разом, але розмовляємо польською, тож наші розмови часом дуже смішні. На заняттях сиджу в першому ряду, бо професор говорить тихо. Найважчі лекції з історії. Після занять ходжу з подругами до бібліотеки. Ми сидимо між високими полицями й допомагаємо одне одному із завданнями. У суботу я допомагав дітям у клубі. Читав їм казки, а вони виправляли мої помилки. Голосно сміялися, але потім дали мені малюнок із підписом: «Нашому вчителеві». Не хвилюйся за мене. Я добре їм, ходжу в теплому взутті й думаю про вас щодня. Вітай бабусю й сусідів! Твій Данило
+q: Z kim mieszka Danyło? | Z trzema studentami z Hiszpanii | Z koleżankami | Z rodzicami
+q: Dlaczego siedzi w pierwszym rzędzie? | Profesor mówi cicho | Lubi historię | Nie ma innych miejsc
+q: Co robił w sobotę? | Czytał dzieciom bajki | Pisał egzamin | Gotował obiad
+q: Co dostał od dzieci? | Rysunek z podpisem | Książkę | Ciepłe buty
+Y: Розкажи про свою школу або курси. | Na zajęciach … Rozmawiam z … Najbardziej lubię wykłady o …
+Y: Кому ти допомагаєш і хто допомагає тобі? | Pomagam … Dziękuję …
+Y: Чим ти цікавився в школі? | Interesowałem się … Uczyłem się z …
+t: Pomagam ___ (dzieci). | dzieciom | dziećmi | dzieciach | dzieci #1
+t: Rozmawiam ze ___ (studenci). | studentami | studentom | studentach | studentów #1
+t: Mieszkam z ___ (przyjaciele). | przyjaciółmi | przyjacielami | przyjaciołom | przyjaciołach #2
+t: Myślę o ___ (wakacje). | wakacjach | wakacjami | wakacjom | wakacje #6
+t: Idę do kina z ___ (dobre koleżanki). | dobrymi koleżankami | dobrych koleżankach | dobrym koleżankom | dobre koleżanki #3
+t: Dziękuję ___ (ci) ludziom. | tym | tymi | tych | te #4
+t: Chodzę w ___ (nowe buty). | nowych butach | nowymi butami | nowym butom | nowe buty #3
+s: Interesuję się ___ (języki obce). | językami obcymi | językom obcym | językach obcych | języków obcych #5
+s: Zapłaciłem własnymi ___ (pieniądze). | pieniędzmi | pieniądzami | pieniędzom | pieniędzach #2
+s: Переклади: «Ми говоримо про наших братів». | Rozmawiamy o naszych braciach | Rozmawiamy o naszymi braćmi | Rozmawiamy o naszych bratach #1
+s: Stoję przed ___ (drzwi). | drzwiami | drzwiom | drzwiach | drzwi #6
+s: Виправ: «Rozmawiam z ludziami». | Rozmawiam z ludźmi | Rozmawiam z ludziom | Rozmawiam z ludziach #2
+s: Переклади: «Під час навчання (у виші) я жив із двома друзями». | Na studiach mieszkałem z dwoma przyjaciółmi | W studiach mieszkałem z dwa przyjaciele | Na studia mieszkałem z dwoma przyjaciołami #6
+W: Лист про навчання, 100 слів. | Привітання, де ти і з ким, заняття, викладачі, вільний час, прощання. Щонайменше 8 форм множини: z kolegami, na zajęciach, nauczycielom, o egzaminach, w bibliotekach. Почни з Drogi … або Droga ….
+M: Ludziami, dzieciami: правильно ludźmi, dziećmi.
+M: Z dobrymi studentach: орудний має -ami, місцевий -ach.
+C: zajęcia = заняття; wykład = лекція; akademik = гуртожиток; rząd = ряд; świetlica = клуб, група продовженого дня; bajka = казка; błąd = помилка; poprawiać = виправляти; rysunek = малюнок; przyglądać się = придивлятися; pozdrowić = привітати; śmieszny = смішний; dopiero teraz = лише тепер
+V: szkoła podstawowa = початкова школа; liceum = старша школа; uczelnia = виш; uczeń = учень; lekcja = урок; przedmiot = предмет; ocena = оцінка; klasówka = контрольна; zdać egzamin = скласти іспит; oblać = провалити (іспит); ściągać = списувати; notatka = нотатка; zeszyt = зошит; podręcznik = підручник; tablica = дошка, табло; słownik = словник; nauka = навчання, наука; matematyka = математика; stypendium = стипендія; semestr = семестр; sesja = сесія; praca domowa = домашнє завдання; ćwiczenie = вправа; powtórka = повторення; trudność = трудність; zapisać się na = записатися на; uczyć się na pamięć = вчити напам'ять; dyplom = диплом
+@pl83
+G: Правильно відмінюєш важкі дієслова: biorę, niosę, rosnę, znajdę.
+P: Чергування перед закінченням | brać: biorę, bierzesz, bierze, bierzemy, bierzecie, biorą. У «ja» та «oni» твердий приголосний і o, в інших м'який і e. Так само: nieść: niosę, niesiesz, niosą; wieźć: wiozę, wieziesz, wiozą; prać: piorę, pierzesz, piorą.
+P: Iść, jechać, jeść, wiedzieć | idę, idziesz, idą; jadę, jedziesz, jadą; jem, jesz, jedzą; wiem, wiesz, wiedzą. Umieć: umiem, umieją. Rozumieć: rozumiem, rozumieją.
+P: На -nąć | ciągnąć: ciągnę, ciągniesz, ciągną. Rosnąć: rosnę, rośniesz, rosną. Zacząć: zacznę, zaczniesz. Минулий: ciągnąłem, ciągnęła, ciągnęli; але rosnąć: rósł, rosła, rośli.
+P: Доконані з новою основою | znaleźć: znajdę, znajdziesz, znajdą. wziąć: wezmę, weźmiesz, wezmą. usiąść: usiądę, usiądziesz. zdjąć: zdejmę. przyjąć: przyjmę. powiedzieć: powiem, powiedzą. móc: mogę, możesz, mogą. Це форми майбутнього.
+P: Минулий час із чергуванням | nieść: niósł, niosła, nieśli. wieźć: wiózł, wiozła, wieźli. znaleźć: znalazł, znalazła, znaleźli. wziąć: wziął, wzięła, wzięli. móc: mógł, mogła, mogli. usiąść: usiadł, usiadła, usiedli.
+P: Пари нести й везти | nieść: в руках, зараз; nosić: звично або про одяг: Noszę okulary. Wieźć: транспортом зараз; wozić: регулярно. Prowadzić samochód: вести авто.
+E: Biorę dwie walizki, a ty bierzesz plecak. | Я беру дві валізи, а ти береш рюкзак.
+E: Kto weźmie klucze? Ja wezmę. | Хто візьме ключі? Я візьму.
+E: Tragarze nieśli szafę, a my wieźliśmy pudełka samochodem. | Вантажники несли шафу, а ми везли коробки автом.
+X: Przeprowadzka miała zająć jeden dzień. O ósmej rano przyjechali trzej koledzy i wzięli się do pracy. Marek niósł lampę, Kuba wiózł książki windą, a ja szukałem kluczy. Znalazłem je po godzinie w kieszeni płaszcza, który leżał na dnie największego pudła. Potem zaczął padać deszcz. Kanapa nie mieściła się w windzie, więc nieśliśmy ją po schodach na piąte piętro. Na trzecim usiedliśmy na niej i zjedliśmy kanapki. Sąsiad otworzył drzwi, spojrzał na nas i przyniósł herbatę. W nowym mieszkaniu okazało się, że kanapa jest o dwa centymetry za długa. Marek powiedział: «Zdejmiemy drzwi». Zdjęliśmy. Weszła! O północy leżeliśmy na podłodze między pudłami i nikt nie mógł się ruszyć. Kuba zapytał cicho: «A gdzie są drzwi?» | Переїзд мав зайняти один день. О восьмій ранку приїхали троє друзів і взялися до роботи. Марек ніс лампу, Куба віз книжки ліфтом, а я шукав ключі. Знайшов їх за годину в кишені пальта, яке лежало на дні найбільшої коробки. Потім пішов дощ. Диван не вміщався в ліфт, тож ми несли його сходами на п'ятий поверх. На третьому сіли на нього і з'їли канапки. Сусід відчинив двері, глянув на нас і приніс чай. У новій квартирі виявилося, що диван на два сантиметри задовгий. Марек сказав: «Знімемо двері». Зняли. Диван увійшов! Опівночі ми лежали на підлозі між коробками, і ніхто не міг поворухнутися. Куба тихо спитав: «А де двері?»
+q: Gdzie były klucze? | W kieszeni płaszcza | W lampie | U sąsiada
+q: Dlaczego nieśli kanapę po schodach? | Nie mieściła się w windzie | Winda nie działała | Kanapa była lekka
+q: Co zrobił sąsiad? | Przyniósł herbatę | Zadzwonił na policję | Pomógł nieść kanapę
+q: Jak kanapa weszła do mieszkania? | Zdjęli drzwi | Wnieśli ją przez okno | Przecięli ją
+Y: Розкажи про свій переїзд або ремонт. | Najpierw … nieśliśmy … Nie mogłem znaleźć …
+Y: Що ти береш із собою в подорож? | Zawsze biorę … Tym razem wezmę …
+Y: Квартира після ремонту: що зміниться? | Znajdę … Zdejmę … Powieszę …
+t: Ja ___ (brać) prysznic rano. | biorę | bierę | bierzę | bram #1
+t: Oni ___ (brać) taksówkę. | biorą | bierzą | bierą | brają #1
+t: Marek ___ (nieść) teraz walizkę. | niesie | niosie | nosi | niósie #6
+t: Jutro ___ (wziąć, ja) wolne. | wezmę | weźmię | biorę będę | wziąę #4
+t: Oni nie ___ (wiedzieć). | wiedzą | wiedzieją | wiemią | wiedzieć #2
+t: Kto ___ (znaleźć, майб.) klucz? | znajdzie | znalezie | znajdzi | znaleźnie #4
+t: Dzieci szybko ___ (rosnąć). | rosną | rośnią | rosnęją | rośną #3
+s: Ona ___ (wziąć, мин.) moją książkę. | wzięła | wziąła | wzieła | brała się #5
+s: On ___ (nieść, мин.) dziecko na rękach. | niósł | niesł | nosił się | niosł #5
+s: Codziennie ___ okulary (nieść чи nosić). | noszę | niosę | niesię | nosię #6
+s: My ___ (usiąść, мин., чол.) na kanapie. | usiedliśmy | usiadliśmy | usiądliśmy | usiedzieliśmy #5
+s: Виправ: «Ja nie mogłem znajść telefonu». | Nie mogłem znaleźć telefonu | Nie mógłem znaleźć telefonu | Nie mogłem znajdować telefonu #4
+s: Переклади: «Ми везли меблі автомобілем». | Wieźliśmy meble samochodem | Nieśliśmy meble samochodem | Wiozliśmy meble samochodem #5
+W: Як ми переїжджали, 120 слів. | Коли, хто допомагав, що несли й везли, що пішло не так, чим закінчилося. Щонайменше 10 дієслів із уроку в минулому часі: wzięliśmy, nieśli, znalazłem, usiedliśmy, mogliśmy.
+M: Bierę, niesę: у першій особі o: biorę, niosę.
+M: Wziąść: такого слова немає, лише wziąć.
+C: brać, wziąć = брати, взяти; nieść = нести; wieźć = везти; nosić = носити; rosnąć = рости; ciągnąć = тягнути; usiąść = сісти; zdjąć = зняти; pudło = велика коробка; dno = дно; mieścić się = вміщатися; ruszyć się = поворухнутися; północ = північ, опівніч
+V: remont = ремонт; narzędzie = інструмент; młotek = молоток; gwóźdź = цвях; śruba = гвинт; śrubokręt = викрутка; wiertarka = дриль; farba = фарба; pędzel = пензель; tapeta = шпалера; kafelki = кахель; dywan = килим; żarówka = лампочка; gniazdko = розетка; kabel = кабель; rura = труба; kran = кран; przeciekać = протікати; zepsuć się = зламатися; wymienić = замінити; powiesić = повісити; postawić = поставити; położyć = покласти; przesunąć = пересунути; drabina = драбина; klucz = ключ; zamek w drzwiach = замок у дверях; karton = картонна коробка; złota rączka = майстер на всі руки
+@pl84
+G: Точно кажеш, коли, як довго і до якого часу: od, do, przez, za, w ciągu.
+P: Коли починається і закінчується | od + родовий: od poniedziałku, od dziecka. do + родовий: do piątku. Od dziewiątej do piątej. Від минулого до тепер: Uczę się polskiego od roku: теперішній час, як українською «вчуся вже рік».
+P: Перед і після | przed + орудний: przed obiadem, przed świętami. po + місцевий: po obiedzie, po świętach. Дві години тому: dwie godziny temu. Через дві години: za dwie godziny. Po dwóch godzinach: через дві години у розповіді про минуле.
+P: Як довго | przez + знахідний: przez tydzień, przez całą noc; przez можна пропустити: Czekałem godzinę. На який термін: na + знахідний: Jadę na tydzień. За який час зроблено: w + знахідний або w ciągu + родовий: Napisałem to w godzinę, w ciągu godziny.
+P: Коли саме | o ósmej, w poniedziałek, w maju, w zeszłym roku, w tym tygodniu, na początku miesiąca, pod koniec roku, w czasie wojny, podczas urlopu, rano, w nocy, nad ranem. Около: około szóstej.
+P: Як часто | co tydzień, co drugi dzień, co godzinę; raz w tygodniu, dwa razy dziennie, trzy razy w miesiącu; codziennie, co chwilę.
+P: Частини речення про час | kiedy, gdy: коли; zanim: перш ніж: Zanim wyjdziesz, zamknij okno. Dopóki nie: поки не: Czekaj, dopóki nie wrócę. Odkąd: відколи. Jak tylko: щойно. Podczas gdy: тоді як.
+E: Wyjeżdżam za tydzień na dwa miesiące. | Їду через тиждень на два місяці.
+E: Skończymy projekt w ciągu trzech dni, do piątku. | Завершимо проєкт за три дні, до п'ятниці.
+E: Zanim zadzwonisz, sprawdź pocztę. | Перш ніж дзвонити, перевір пошту.
+X: Mój szef planuje wszystko. W poniedziałek o dziewiątej powiedział: «Za dwa tygodnie otwieramy nową kawiarnię. Mamy czas do piętnastego». Przez pierwsze trzy dni malowaliśmy ściany. W czwartek przyjechały stoły, ale okazało się, że są o połowę za małe. Szef zadzwonił do fabryki i czekał na linii przez czterdzieści minut. Nowe stoły obiecali w ciągu tygodnia. Od tej chwili szef sprawdzał telefon co pięć minut. Dwa dni przed otwarciem zepsuł się ekspres do kawy. «Kawiarnia bez kawy», powtarzał szef przez całe popołudnie. Mechanik przyszedł dopiero przed północą i naprawił go w dziesięć minut. Piętnastego o ósmej rano otworzyliśmy drzwi. Pierwsza klientka weszła po minucie i poprosiła o herbatę. | Мій шеф планує все. У понеділок о дев'ятій він сказав: «Через два тижні відкриваємо нову кав'ярню. Маємо час до п'ятнадцятого». Перші три дні ми фарбували стіни. У четвер приїхали столи, але виявилося, що вони вдвічі менші, ніж треба. Шеф подзвонив на фабрику й чекав на лінії сорок хвилин. Нові столи пообіцяли протягом тижня. Від тієї миті шеф перевіряв телефон щоп'ять хвилин. За два дні до відкриття зламалася кавомашина. «Кав'ярня без кави», повторював шеф цілий вечір. Механік прийшов аж перед північчю і полагодив її за десять хвилин. П'ятнадцятого о восьмій ранку ми відчинили двері. Перша клієнтка ввійшла за хвилину і попросила чаю.
+q: Co robili przez pierwsze trzy dni? | Malowali ściany | Kupowali stoły | Czekali na mechanika
+q: Jaki był problem ze stołami? | Były za małe | Były za drogie | Nie przyjechały
+q: Kiedy zepsuł się ekspres? | Dwa dni przed otwarciem | Tydzień po otwarciu | W poniedziałek
+q: O co poprosiła pierwsza klientka? | O herbatę | O kawę | O stolik przy oknie
+Y: Розкажи про проєкт із терміном. | Mieliśmy czas do … Przez … W ciągu …
+Y: Твій графік на тиждень. | Od … do … Co drugi dzień … Raz w tygodniu …
+Y: Що ти робиш, перш ніж вийти з дому? | Zanim wyjdę, … Jak tylko …
+t: Pracuję ___ dziewiątej ___ piątej. | od, do | z, do | od, po | przez, na #1
+t: Wracam ___ godzinę (через годину). | za | przez | po | w #2
+t: Czekałem na niego ___ dwie godziny. | przez | za | po | od #3
+t: Jadę do Gdańska ___ tydzień (на тиждень). | na | przez | za | w #3
+t: Umyj ręce przed ___ (obiad). | obiadem | obiadu | obiedzie | obiad #2
+t: Po ___ (obiad) idziemy na spacer. | obiedzie | obiadem | obiadu | obiadzie #2
+t: Biegam ___ drugi dzień. | co | każdy raz | na | przez #5
+s: Uczę się polskiego ___ roku (уже рік). | od | przez | za | na #1
+s: Napisałem raport ___ dwie godziny (за дві години, готово). | w | na | przez | od #3
+s: ___ wyjdziesz, zgaś światło. | Zanim | Podczas | Odkąd | Dopóki #6
+s: «Двічі на тиждень»: | dwa razy w tygodniu | dwa razy na tygodniu | dwa raza tygodniowo | co dwa tydzień #5
+s: Виправ: «Zobaczymy się przez dwa dni» (через два дні). | Zobaczymy się za dwa dni | Zobaczymy się po dwa dni | Zobaczymy się na dwa dni #2
+s: Czekaj tu, ___ nie wrócę. | dopóki | zanim | odkąd | kiedy tylko #6
+W: План важливого проєкту, 120 слів. | Мета, початок і кінець, етапи по днях, хто що робить, що може піти не так. Щонайменше 10 виразів часу: od … do, za, przez, w ciągu, przed, po, co drugi dzień, zanim, jak tylko, pod koniec.
+M: Przez dwa dni у значенні «через два дні»: треба za dwa dni.
+M: Uczyłem się od roku, коли ще вчишся: теперішній час, uczę się od roku.
+C: w ciągu = протягом; za tydzień = через тиждень; tydzień temu = тиждень тому; co drugi dzień = через день; zanim = перш ніж; dopóki nie = поки не; jak tylko = щойно; odkąd = відколи; pod koniec = під кінець; podczas = під час; dopiero = лише, аж; ekspres do kawy = кавомашина; sprawdzać = перевіряти
+V: kalendarz = календар; harmonogram = графік; etap = етап; opóźnić = затримати; przełożyć = перенести; odwołać = скасувати; pilny = терміновий; pośpiech = поспіх; spieszyć się = поспішати; marnować czas = марнувати час; punktualnie = пунктуально; priorytet = пріоритет; zrealizować = виконати, здійснити; kolejny = черговий, наступний; ostateczny = остаточний; wstępny = попередній; natychmiast = негайно; dawno = давно; niedawno = нещодавно; wieczność = вічність; chwila = мить; doba = доба; dwa tygodnie = два тижні; nad ranem = під ранок; z góry = заздалегідь; jednocześnie = одночасно; ciągle = весь час; nadal = далі, досі; od czasu do czasu = час від часу
+@pl85
+G: Кажеш, що треба, слід, дозволено й заборонено.
+P: Musieć і nie musieć | muszę, musisz, muszą; мин. musiałem, musiała. Nie muszę: не зобов'язаний: Nie musisz płacić: можеш не платити. Це не заборона! Заборона: nie wolno або nie możesz.
+P: Powinienem | Слід, варто було б: powinienem (чол.), powinnam (жін.), powinieneś, powinnaś, powinien, powinna, powinno, powinniśmy, powinnyśmy, powinni, powinny. Минуле: powinienem był zadzwonić: слід було подзвонити.
+P: Mam + інфінітив | Домовленість або наказ: Mam być o ósmej: маю бути о восьмій. Miał przyjść, ale nie przyszedł: мав прийти. Питання: Co mam robić? Що мені робити?
+P: Безособові | trzeba + інфінітив: треба. Należy: слід (офіційно). Warto: варто. Można: можна. Wolno: дозволено. Nie wolno palić: заборонено курити. Минуле з było: trzeba było, można było. Хто? У давальному з wolno: Wolno mi. З trzeba зазвичай без особи.
+P: Мова правил | zakaz: заборона; zakaz wstępu, zakaz parkowania; obowiązek: обов'язок; być zobowiązanym do; mieć prawo do + родовий: Masz prawo do urlopu. Grozi za to mandat: за це загрожує штраф.
+P: Порада, а не наказ | Powinieneś звучить м'яко, але повчально. М'якше: Może warto …, Na twoim miejscu …, Dobrze by było …. Категорично: Musisz natychmiast ….
+E: Nie musisz zdejmować butów. | Не обов'язково роззуватися.
+E: Nie wolno zdejmować butów w pociągu. | У поїзді не можна роззуватися.
+E: Powinnam była ci powiedzieć wcześniej. | Мені слід було сказати тобі раніше (говорить жінка).
+X: Zasady naszego mieszkania. Po pierwsze, kto gotuje, nie musi zmywać. Kto je, ten zmywa. Po drugie, po dwudziestej drugiej nie wolno słuchać głośnej muzyki. Kuba, to o tobie. Po trzecie, każdy powinien wyrzucać śmieci raz w tygodniu. Lista wisi na lodówce i nie wolno jej zjadać. Kuba, twój pies też mieszka tutaj. Po czwarte, można zapraszać gości, ale trzeba uprzedzić innych dzień wcześniej. Goście mają prawo do kawy, ale nie do cudzego sera. Po piąte, czynsz należy zapłacić do dziesiątego. Kto się spóźni, ma upiec ciasto dla wszystkich. Od trzech miesięcy Magda płaci dwunastego. Powinniśmy się złościć, ale jej sernik jest doskonały. Dlatego ostatnia zasada brzmi: Magdzie wolno się spóźniać. | Правила нашої квартири. По-перше, хто готує, той не мусить мити посуд. Хто їсть, той і миє. По-друге, після двадцять другої не можна слухати гучну музику. Кубо, це про тебе. По-третє, кожен повинен виносити сміття раз на тиждень. Список висить на холодильнику, і їсти його заборонено. Кубо, твій пес теж тут живе. По-четверте, можна запрошувати гостей, але треба попередити інших за день. Гості мають право на каву, але не на чужий сир. По-п'яте, оренду слід заплатити до десятого. Хто спізниться, має спекти пиріг для всіх. Уже три місяці Магда платить дванадцятого. Нам слід було б сердитися, але її сирник чудовий. Тому останнє правило звучить так: Магді дозволено спізнюватися.
+q: Kto nie musi zmywać? | Ten, kto gotuje | Kuba | Goście
+q: Co zjadł pies Kuby? | Listę z lodówki | Ser | Sernik
+q: Co trzeba zrobić przed zaproszeniem gości? | Uprzedzić innych dzień wcześniej | Upiec ciasto | Zapłacić czynsz
+q: Dlaczego nikt nie złości się na Magdę? | Jej sernik jest doskonały | Płaci na czas | Nie mieszka tam
+Y: Правила у твоєму домі або на роботі. | Trzeba … Nie wolno … Nie musisz …
+Y: Що тобі слід було зробити минулого тижня? | Powinienem był … Miałem …, ale …
+Y: Порадь другові, який запізнюється на роботу. | Powinieneś … Może warto … Na twoim miejscu …
+t: ___ (ja, чол.) więcej spać. | Powinienem | Powinnam | Powinien | Powinni #2
+t: Anna ___ iść do lekarza. | powinna | powinien | powinno | powinnaś #2
+t: Tutaj nie ___ palić. | wolno | musi | trzeba jest | warto być #4
+t: Jutro wolne, nie ___ (ty) wstawać wcześnie. | musisz | wolno | możesz | masz prawa #1
+t: ___ kupić bilet przed podróżą. | Trzeba | Musi | Powinien | Ma #4
+t: Każdy ma prawo ___ urlopu. | do | na | dla | o #5
+s: «Не можна» (заборона) це: | nie wolno | nie muszę | nie trzeba | nie warto #1
+s: Oni ___ (powinien) zapłacić do piątku. | powinni | powinny | powinno | powinniśmy #2
+s: «Він мав прийти, але захворів»: | Miał przyjść, ale zachorował | Musiał przyjść, ale zachorował | Powinien przyjść, ale zachorował #3
+s: «Мені слід було подзвонити» (каже чоловік): | Powinienem był zadzwonić | Powinienem zadzwoniłem | Powinien byłem dzwonić | Musiałbym zadzwonić #2
+s: Минуле від «trzeba»: | trzeba było | trzebało | trzeba był | trzebiło #4
+s: Найм'якша порада: | Może warto porozmawiać z szefem | Musisz porozmawiać z szefem | Masz porozmawiać z szefem #6
+s: «Вхід заборонено»: | Zakaz wstępu | Zakaz do wstępu | Nie musisz wchodzić | Obowiązek wstępu #5
+W: Правила спільного житла, 120 слів. | 8 правил: посуд, тиша, гості, оренда, сміття, тварини. Використай усі: trzeba, nie wolno, można, należy, powinien, nie musi, ma + інфінітив, mieć prawo do. Одне правило з гумором.
+M: Nie musisz palić у значенні «не можна»: треба nie wolno palić.
+M: Ja muszę być zrobić: після muszę одразу інфінітив.
+C: musieć = мусити; powinien = повинен, слід; wolno = дозволено; należy = слід; warto = варто; zakaz = заборона; prawo do = право на; zasada = правило, принцип; uprzedzić = попередити; mandat = штраф; cudzy = чужий; doskonały = чудовий, досконалий; brzmieć = звучати
+V: ustawa = закон (акт); prawo = право; przestrzegać przepisów = дотримуватися правил; łamać prawo = порушувати закон; kara = покарання; grzywna = грошовий штраф; policja = поліція; policjant = поліціянт; kradzież = крадіжка; złodziej = злодій; świadek = свідок; sąd = суд; sędzia = суддя; adwokat = адвокат; winny = винний; niewinny = невинний; dozwolony = дозволений; zabroniony = заборонений; konieczny = необхідний; niezbędny = конче потрібний; odpowiedzialność = відповідальність; współlokator = співмешканець; regulamin = правила, регламент; cisza nocna = нічна тиша; hałas = шум; sprawiedliwy = справедливий; pozwolić = дозволити; zabronić = заборонити; zmusić = змусити
+@pl86
+G: Ввічливо звертаєшся на pan і pani та ведеш телефонну розмову.
+P: Кличний відмінок | Чоловічі: -e або -u: Janie, Adamie, panie doktorze, Marku, Tomku, synu, tato, kolego. Жіночі -o: mamo, Anno, pani Mario; пестливі -u: Aniu, Kasiu, babciu. У розмові імена часто в називному: Marek, chodź! Але з pan: Panie Marku, завжди.
+P: Pan і pani | Дієслово в третій особі: Czy pan rozumie? Gdzie pani mieszka? До групи: Czy państwo wiedzą? Знахідний і родовий: pana, panią, państwa; давальний: panu, pani, państwu; орудний: z panem, z panią. Чи це ваше? Czy to pana? Czy to pani telefon?
+P: Перехід на ти | Пропонує старший або жінка: Może przejdziemy na ty? Mów mi Adam. Не поєднуй pan + ти: «pan wiesz» звучить грубо.
+P: Телефон | Dzień dobry, z tej strony Iwan Koval. Dzwonię w sprawie + родовий: w sprawie internetu. Czy mogę rozmawiać z …? Proszę chwilę zaczekać. Łączę. Kto mówi? Oddzwonię. Pomyłka. Do usłyszenia.
+P: Ввічливі прохання | Czy mógłby pan …? Czy mogłaby pani …? Chciałbym zapytać … Proszę + інфінітив: Proszę usiąść. Byłbym wdzięczny za …. Przepraszam, nie dosłyszałem. Czy może pan powtórzyć trochę wolniej?
+P: Скарга без крику | Факт: Od trzech dni nie działa internet. Очікування: Chciałbym, żeby technik przyszedł jutro. Термін: Kiedy mogę się spodziewać odpowiedzi? Подяка: Dziękuję za pomoc.
+E: Panie Tomaszu, czy mógłby mi pan pomóc? | Пане Томаше, чи могли б ви мені допомогти?
+E: Proszę pani, zgubiła pani rękawiczkę! | Пані, ви загубили рукавичку!
+E: Dzwonię w sprawie ogłoszenia. | Телефоную щодо оголошення.
+X: Dzień dobry, z tej strony Olena Bondar. Dzwonię w sprawie internetu. Dzień dobry, pani Oleno. Mówi Michał Nowak. W czym mogę pomóc? Od dwóch dni nie działa mi internet, a pracuję z domu. Bardzo mi przykro. Czy próbowała pani wyłączyć i włączyć router? Tak, pięć razy. Rozumiem. A czy świeci się zielona lampka? Nie, proszę pana, świeci się czerwona. Czy mogłaby pani sprawdzić, czy kabel jest podłączony? Chwileczkę. Och, panie Michale, to niemożliwe. Co się stało? Kot siedzi z kablem w zębach. Czyli problem mamy z kotem? Na to wygląda. Czy mógłby pan przysłać nowy kabel? Oczywiście, będzie jutro do południa. Czy mogę jeszcze w czymś pomóc? Nie, dziękuję, to wszystko. Dziękuję za rozmowę i proszę pozdrowić kota. Do usłyszenia! | Добрий день, це Олена Бондар. Телефоную щодо інтернету. Добрий день, пані Олено. Говорить Міхал Новак. Чим можу допомогти? У мене два дні не працює інтернет, а я працюю з дому. Дуже прикро. Чи пробували ви вимкнути й увімкнути роутер? Так, п'ять разів. Розумію. А чи світиться зелена лампочка? Ні, пане, світиться червона. Чи могли б ви перевірити, чи кабель під'єднаний? Хвилинку. Ох, пане Міхале, це неможливо. Що сталося? Кіт сидить із кабелем у зубах. Тобто проблема в коті? Схоже на те. Чи могли б ви надіслати новий кабель? Звичайно, буде завтра до полудня. Чи можу ще чимось допомогти? Ні, дякую, це все. Дякую за розмову і вітайте кота. До почутого!
+q: W jakiej sprawie dzwoni pani Olena? | W sprawie internetu | W sprawie kota | W sprawie pracy
+q: Jaka lampka się świeci? | Czerwona | Zielona | Żadna
+q: Dlaczego internet nie działa? | Kot wyciągnął kabel | Router jest stary | Była burza
+q: Kiedy przyjdzie nowy kabel? | Jutro do południa | Za tydzień | Dzisiaj wieczorem
+Y: Розіграй дзвінок: у тебе не працює опалення. | Z tej strony … Dzwonię w sprawie … Od … nie działa …
+Y: Запитай дорогу в літньої пані. | Przepraszam panią, czy mogłaby mi pani …?
+Y: Запропонуй колезі перейти на ти. | Pracujemy razem od … Może przejdziemy na ty?
+t: ___ (pan Marek), proszę usiąść. | Panie Marku | Pan Marek | Panie Marek | Pana Marku #1
+t: ___ (Kasia), chodź tutaj! | Kasiu | Kasio | Kasię | Kasi #1
+t: Czy ___ pani kawę? | ma | masz | mają pani | macie #2
+t: Dzwonię ___ sprawie ogłoszenia. | w | na | o | do #4
+t: Rozmawiałem z ___ (pani) wczoraj. | panią | pani | panie | paniom #2
+t: Czy mógłby ___ (pan) powtórzyć? | pan | pana | ty | panu #5
+t: Dzień dobry, z tej ___ Jan Lis. | strony | sprawy | linii | rozmowy #4
+s: Чого не можна поєднувати? | «Pan» і форму «wiesz» | «Pani» і форму «wie» | «Państwo» і форму «wiedzą» #3
+s: ___ (doktor), boli mnie głowa. | Panie doktorze | Pan doktor | Panie doktoru | Pana doktorze #1
+s: Do ___ (państwo) przyjdzie technik. | państwa | państwu | państwem | państwie #2
+s: Найввічливіше прохання: | Czy mogłaby pani zamknąć okno? | Zamknij okno, proszę | Pani zamknie okno #5
+s: Ви не почули. Скажіть: | Przepraszam, nie dosłyszałem | Co? | Pan źle mówi #5
+s: Переклади: «Коли я можу очікувати на відповідь?» | Kiedy mogę się spodziewać odpowiedzi? | Kiedy mogę czekać odpowiedź? | Kiedy spodziewam odpowiedzi? #6
+W: Телефонна розмова зі службою підтримки: діалог, 120 слів. | Привітання, хто дзвонить, у якій справі, факт із терміном, два запитання працівника, домовленість, подяка. Усе на pan і pani, 3 форми кличного, 2 прохання з mógłby або mogłaby.
+M: Pan masz, pani wiesz: потрібна третя особа, pan ma, pani wie.
+M: Pani Anna, proszę …: у звертанні кличний, pani Anno.
+C: w sprawie = щодо, у справі; z tej strony = це (по телефону); spodziewać się = очікувати; połączyć = з'єднати; oddzwonić = передзвонити; pomyłka = помилка (не той номер); do usłyszenia = до почутого; działać = працювати, діяти; ogłoszenie = оголошення; dosłyszeć = дочути; przejść na ty = перейти на ти; świecić się = світитися; bardzo mi przykro = мені дуже прикро
+V: obsługa klienta = обслуговування клієнтів; infolinia = гаряча лінія; numer telefonu = номер телефону; rozmowa = розмова; rozłączyć się = від'єднатися; słuchawka = слухавка; poczta głosowa = голосова пошта; awaria = аварія, поломка; usterka = несправність; naprawa = ремонт (пристрою); gwarancja = гарантія; reklamacja = рекламація, скарга; zwrot = повернення; zwrócić = повернути; wymiana = обмін; usługa = послуга; abonament = абонплата; rachunek za prąd = рахунок за світло; prąd = струм, електрика; ogrzewanie = опалення; uprzejmie proszę = люб'язно прошу; wdzięczny = вдячний; zakłopotany = зніяковілий; grzeczny = чемний; niegrzeczny = нечемний; cierpliwy = терплячий; cierpliwość = терпіння; wyjaśnić = пояснити; potwierdzić = підтвердити; anulować = скасувати

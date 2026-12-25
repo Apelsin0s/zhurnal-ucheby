@@ -1,0 +1,370 @@
+@en35
+G: You use inversion, fronting and do/does/did to make a speech stronger without sounding theatrical.
+P: Why invert | Normal order gives information, inversion gives weight. Move a negative or limiting expression to the front and use question order: I have never seen → Never have I seen. It belongs to speeches, essays and journalism, not to everyday chat.
+P: Negative adverbials | Never, rarely, seldom, hardly … when, no sooner … than, not only … but also, not until, under no circumstances, on no account, at no time, in no way, little. Not until 1990 did they publish it. The inversion is in the main clause.
+P: Only | Only then did I understand. Only by listening can a leader learn. Only when the crisis ended did he resign: the clause after when keeps normal order, the main one is inverted. But no inversion when only describes the subject: Only Anna knew.
+P: So, such and place | So great was the pressure that two managers left. Such was the noise that … After an adverb of place a full verb moves whole, without do: On the wall hung a portrait. Here comes the bus. With a pronoun no change: Here it comes.
+P: Conditionals without if | Had I known, I would have come. Were she to resign, the team would collapse. Should you need help, call me. Formal and compact. Negative: Had it not been for you …: not is never contracted.
+P: Other ways to emphasise | do, does, did: I do believe in this team. Fronting: This I cannot accept. What matters is … Use one strong device per paragraph. Three in a row sound like a parody.
+E: Not only did she admit the mistake, but she also thanked the critic. | Не лише визнала помилку, а й подякувала критикові. Інверсія лише в першій частині.
+E: Little did they know that the boss was listening. | Вони й гадки не мали. Little на початку має заперечне значення.
+E: Had it not been for the interns, we would have failed. | If it hadn't been for … у формальному варіанті.
+X: Seldom do we thank the people who tell us we are wrong. Ten years ago I ran a small team, and I was proud of how quietly our meetings went. Nobody argued. Nobody ever interrupted me. Little did I realise that this silence was the loudest warning I would ever get. Not until our biggest client left did a junior designer, Petra, say what everyone had known for months: the product was too slow, and all of them had been afraid to tell me. So embarrassed was I that I went home without my coat. That night I made a rule. At every meeting, one person is asked to disagree. Only by hearing the weak points early can you repair them cheaply. Had Petra kept silent, there would be no company today. She runs it now, by the way. And under no circumstances does she let me skip a meeting. What makes a leader, then? Not a loud voice. A leader is someone people dare to contradict. | warning: попередження; junior: молодший; embarrassed: присоромлений; to dare: наважуватися; to contradict: заперечувати
+q: What did the silence at the meetings really mean? | People were afraid to tell the truth | Everyone agreed | The team was tired
+q: When did Petra speak up? | After the biggest client had left | At the first meeting | When she became the boss
+q: What is the new rule? | One person has to disagree | Nobody may interrupt | Meetings are held at night
+q: What is Petra's position now? | She runs the company | She is a junior designer | She left with the client
+Y: Give a one-minute speech: a mistake that taught you something. | Little did I know … Only then did I … Had I …
+Y: What makes a good leader? | Not only … but … Under no circumstances should … What matters is …
+Y: Persuade your colleagues to try a risky idea. | Never have we had … Were we to … I do believe …
+t: Never ___ such courage. | have I seen | I have seen | I saw | did I saw #2
+t: Not until midnight ___ home. | did he get | he got | got he | he did get #2
+t: Only then ___ the truth. | did we learn | we learned | learned we | we did learn #3
+t: ___ I known, I would have told you. | Had | If | Have | Should #5
+t: Here ___ the bus! | comes | does come | is come | it comes #4
+t: No sooner had she sat down ___ the phone rang. | than | when | then | that #2
+s: Which sentence is correct? | Only Anna knew the answer | Only did Anna know the answer | Only Anna did she know #3
+s: Only when he left ___ how much he did. | did we realise | we realised | had we realise | realised we #3
+s: ___ great was the demand that the site crashed. | So | Such | Too | Very #4
+s: ___ you need any help, do not hesitate to call. | Should | Had | Were | Would #5
+s: Formal version: «If it hadn't been for you, …» | Had it not been for you, | Hadn't it been for you, | Had not it been for you, #5
+s: Emphasise the verb: «I believe in this team». | I do believe in this team | I am do believe in this team | I believe do in this team #6
+s: On the wall ___ an old map. | hung | did hang | it hung | was hang #4
+W: A 2-minute speech to a team in trouble (about 260 words). | Open with an inversion, one short story, one honest admission, a rule or a promise. Use 4 different devices from the lesson, one per paragraph. Read it aloud: if a line sounds false, simplify it.
+M: Not until he left did we realise, but not: Not until did he leave we realised. Інвертується головна частина.
+M: Hadn't I known: у формальній інверсії not стоїть після підмета, Had I not known.
+C: seldom = рідко; little did I know = я й гадки не мав; no sooner … than = щойно …, як; under no circumstances = за жодних обставин; on no account = у жодному разі; had it not been for = якби не; to dare = наважуватися; to contradict = заперечувати, суперечити; a warning = попередження; embarrassed = присоромлений; to speak up = висловитися вголос; to resign = піти у відставку
+V: to delegate = делегувати; accountability = підзвітність; integrity = порядність, цілісність; to lead by example = вести власним прикладом; charisma = харизма; to inspire = надихати; to micromanage = контролювати кожну дрібницю; a visionary = візіонер; to empower = надавати повноваження; morale = бойовий дух; to undermine = підривати; a mandate = повноваження, мандат; to step down = піти з посади; to appoint = призначити; a successor = наступник; resilient = стійкий, витривалий; decisive = рішучий; to rally = згуртувати; a figurehead = номінальний керівник; to command respect = викликати повагу; ruthless = безжальний; humility = смирення, скромність; to take the lead = очолити; to foster = сприяти, плекати; a grievance = скарга, образа; candid = відвертий; to hold somebody to account = притягти до відповідальності
+@en36
+G: You put the focus exactly where you want it with it is … that, what … is and similar patterns.
+P: It-clefts | Take a simple sentence and cut it in two: Money causes the delay → It is money that causes the delay. The focus often corrects somebody: No, it was Tuesday that we met. For people who or that: It was my aunt who taught me.
+P: What can be in focus | Subject, object, time, place, reason: It was in Lviv that they met. It was because of the rain that we stayed. Not a verb and not an adjective: for those use what-clefts. The verb to be is singular: It is the children who suffer.
+P: What-clefts | What I need is a rest. What annoys me is the noise. What he did was (to) call a lawyer: for verbs. What happened was that the lights went out: for the whole event. The verb after what … is usually singular.
+P: Other openings | The reason why I left was that … (not because). The thing that worries me is … The person who helped most was … The place where … All I want is a day off: all means the only thing.
+P: Reversed clefts | A rest is what I need. That is why I called. This is where we disagree. That was when it hit me. In conversation they are more frequent than the long versions.
+P: In an essay | A cleft is useful in a thesis and at a turning point: It is not a lack of time that prevents us, but a lack of priorities. One or two per page are enough.
+E: What I love about this city is that nobody hurries. | Що я люблю в цьому місті, то це …
+E: It wasn't until I had children that I understood my parents. | Лише коли в мене з'явилися діти, я зрозумів батьків.
+E: All she did was smile. | Вона лише всміхнулася. Після did дієслово без to.
+X: What nobody tells you about time management is that it has very little to do with time. It is choices that we find difficult, not calendars. Consider my friend Oleh. He had three apps, a paper diary and a coach, and yet every evening he felt he had achieved nothing. What he did next was surprisingly simple. He wrote down everything he had done for a week, and next to each line he wrote who had chosen it. The result shocked him. It was other people who had chosen eighty per cent of his day. The reason why he was always tired was that he was living according to a list written by his inbox. So all he changed was the first hour. From eight to nine he does one thing that he has chosen, and it is only after that that he opens his email. That was two years ago. He still has too much work. But it is in that one hour that he wrote his first book. | to have little to do with: мало стосуватися; to achieve: досягти; according to: згідно з; inbox: вхідні
+q: What does the author find difficult in time management? | Making choices | Using apps | Waking up early
+q: What did Oleh write next to each activity? | Who had chosen it | How long it took | How much it cost
+q: What was his discovery? | Others had chosen most of his day | He slept too much | His coach was right
+q: What did he change? | The first hour of the day | His job | His email address
+Y: What annoys you most about your daily routine? | What annoys me is … The reason why … is that …
+Y: Talk about a turning point in your life. | It was in … that … That was when …
+Y: What are your three priorities this year? | What matters most is … All I need is …
+t: ___ I need is a holiday. | What | That | It | Which #3
+t: It was Tom ___ broke the window. | who | what | which he | he #1
+t: The reason why I'm late is ___ the bus broke down. | that | because of | why | what #4
+t: All I want ___ some peace. | is | are | be | does #4
+t: What he did was ___ the police. | call | calling to | called | that call #3
+t: It is the children who ___ most. | suffer | suffers | is suffering | suffering #2
+s: Put «in Lviv» in focus: They met in Lviv. | It was in Lviv that they met | It was Lviv that they met | What they met was in Lviv #2
+s: Focus on the verb: He sold the car. | What he did was sell the car | It was sold that he the car | It was sell what he did #3
+s: Correct: «The reason is because I was ill». | The reason is that I was ill | The reason is why I was ill | The reason is for I was ill #4
+s: «That was ___ it hit me» (момент). | when | where | what | which #5
+s: Which one corrects a wrong guess about the day? | No, it was Tuesday that we met | No, we met Tuesday on | No, what was Tuesday we met #1
+s: It ___ until I moved out that I learned to cook. | wasn't | isn't being | didn't | hadn't #2
+s: Best thesis: | It is not a lack of money that slows us down, but a lack of trust | What is it is money and trust | Money, it is what, and trust #6
+W: An opinion essay, 250 words: Is being busy the same as being productive? | A thesis with a cleft, two arguments, one counterargument, a conclusion. Use one it-cleft, one what-cleft, one reason why … is that, one reversed cleft. The other sentences must be plain.
+M: The reason is because: правильно the reason is that.
+M: What I need are a rest: дієслово в однині, коли у фокусі однина.
+C: what matters is = важливо те, що; all I want is = усе, чого я хочу, це; the reason why = причина, чому; to have little to do with = мало стосуватися; to achieve = досягти; a turning point = переломний момент; that was when = саме тоді; that is why = саме тому; to annoy = дратувати; a choice = вибір; a lack of = брак, нестача; according to = згідно з
+V: urgent = терміновий; to take precedence over = мати перевагу над; to allocate = розподіляти; a time slot = часове вікно; to overcommit = набрати забагато зобов'язань; to say no to = відмовляти; trivial = дріб'язковий; crucial = вирішальний; to streamline = спростити, впорядкувати; a backlog = накопичені справи; to multitask = робити кілька справ одразу; to defer = відкласти; essential = суттєвий; to lose sight of = випустити з уваги; to put first = ставити на перше місце; a compromise = компроміс; work-life balance = баланс роботи й життя; to spread oneself too thin = розпорошуватися; to drop everything = кинути все; a to-do list = список справ; to tick off = викреслити зі списку; a time waster = пожирач часу; undivided attention = цілковита увага; to dedicate = присвятити; the big picture = загальна картина; tangible = відчутний; to be snowed under = бути заваленим роботою
+@en37
+G: You connect different times in one condition: a past cause and a present result, and the reverse.
+P: Past cause, present result | If + Past Perfect, would + infinitive: If the bank had checked the clients, it would still exist. Read it as two facts: it did not check, it does not exist.
+P: Present cause, past result | If + Past Simple, would have + third form: If I were more careful, I wouldn't have signed that contract. The first part is a permanent feature: he is not careful, therefore he signed.
+P: Other combinations | Past cause, future result: If I had got the visa, I would be flying to Boston tomorrow. Real past condition: If he left at six, he is already at home: no unreal meaning at all.
+P: Modals in the result | would: certain; could: possible; might: perhaps. If they had saved more, they could be living on their savings now. Might have been avoided: the crisis might have been avoided if …
+P: Instead of if | Without the loan, they would be on the street now. But for his help, … Had they listened, … Otherwise: They got help; otherwise they would have gone bankrupt. Assuming that, provided that: for real conditions.
+P: Reasoning about history | Counterfactuals (припущення всупереч фактам) are honest when you show a chain: event, mechanism, result. Mark certainty: would probably, might well, it is hard to say whether.
+E: If I hadn't lost my job in 2009, I wouldn't be a baker now. | Минула причина, теперішній результат.
+E: If she spoke German, she would have got the post. | Вона взагалі не говорить німецькою, тому тоді не отримала посади.
+E: But for the state guarantee, savers would have rushed to the banks. | Якби не державна гарантія, вкладники кинулися б до банків.
+X: In September 2008 my uncle worked for a bank in London and earned more in a month than my parents did in a year. The bank had lent money to people who could not possibly repay it, then packed those loans together and sold them on. For years nobody asked questions. On a Monday morning the staff were told to put their things in boxes. He was forty-one. If the bank had been more careful, he would probably be sitting in that glass tower today. Instead, he took a course in baking, because there was one near his flat and it was cheap. He failed with bread for months. If he weren't so stubborn, he would have given up after the first week. Now he owns two bakeries and starts work at three in the morning. I once asked him whether he regretted anything. If I had kept my job, he said, I would be rich, and I would still be asking myself what I am for. He paused. But I would have slept more. | to lend: позичати комусь; to repay: повертати борг; loan: позика; stubborn: впертий; to regret: шкодувати
+q: Why did the bank get into trouble? | It lent money to people who couldn't repay it | It paid its staff too much | It bought bakeries
+q: Why did the uncle choose baking? | The course was near and cheap | He had always loved bread | His parents were bakers
+q: Which feature helped him not to give up? | He is stubborn | He is rich | He is careful
+q: What does he miss about the old job? | Sleep | Money for the staff | The glass tower
+Y: How would your life be different if you had chosen another profession? | If I had chosen …, I would be … now
+Y: A family event that changed everything. | If … hadn't …, I wouldn't …
+Y: What might have happened without the internet? | Without …, we might … But for …
+t: If I had saved money, I ___ a flat now. | would have | would have had | had | will have #1
+t: If she ___ braver, she would have asked him. | were | had been being | is | would be #2
+t: If he had taken the train, he ___ here now. | would be | would have been | was | is #1
+t: ___ for your help, I would be lost. | But | If | Not | Out #5
+t: Hurry up; ___ we'll miss it. | otherwise | unless | but for | provided #5
+t: If I had got the visa, I ___ to Boston tomorrow. | would be flying | would have flown | flew | will fly #3
+s: «If I spoke Polish, I would have got the job». What is true? | I don't speak Polish and I didn't get the job | I speak Polish now | I got the job #2
+s: «If they hadn't argued, they would still be friends». What is true? | They argued and aren't friends now | They are still friends | They never argued #1
+s: Choose the careful version: | The crisis might have been avoided if … | The crisis was surely avoided if … | The crisis must avoided if … #4
+s: Correct: «If I would have known, I would be there now». | If I had known, I would be there now | If I have known, I would be there now | If I knew, I had been there now #1
+s: ___ they listened, the bank would exist today. | Had | Would | Have | Did #5
+s: Which condition is real, not imaginary? | If he left at six, he is already home | If he had left at six, he would be home | If he left at six tomorrow, he would be home #3
+s: The strongest counterfactual argument shows … | event, mechanism, result | a loud opinion | one number without a source #6
+W: What would have happened without the 2008 crisis? 220 words. | One paragraph about people, one about the economy, one about limits of such guesses. At least 3 mixed conditionals, one but for or without, two modals of possibility (might, could).
+M: If I would have: у частині з if не буває would.
+M: Змішувати часи без змісту: спершу визнач, коли причина і коли результат.
+C: otherwise = інакше; but for = якби не; to lend = позичати (комусь); to repay = повертати (борг); a loan = позика; stubborn = впертий; to avoid = уникнути; provided that = за умови що; assuming that = якщо припустити, що; a guarantee = гарантія; to go bankrupt = збанкрутувати; to give up = здатися
+V: a recession = рецесія; a downturn = спад; a bubble = бульбашка (на ринку); to collapse = обвалитися; a bailout = порятунок державними грошима; default = дефолт; foreclosure = відчуження заставного житла; austerity = жорстка економія; unemployment = безробіття; a creditor = кредитор; a borrower = позичальник; to be in debt = бути в боргу; to trigger = спричинити, запустити; a domino effect = ефект доміно; aftermath = наслідки, період після; stagnation = застій; to rebound = відновитися, відскочити; volatile = мінливий, нестабільний; reckless = безрозсудний; to bear the brunt = зазнати найбільшого удару; a safety net = соціальний захист; liquidity = ліквідність; to restore trust = відновити довіру; a root cause = першопричина; to foresee = передбачити; a rescue plan = план порятунку; to write off = списати
+@en38
+G: You say exactly as much as your data allow: careful but clear conclusions.
+P: Why hedge | Hedging (обережне формулювання) is not weakness. It shows how sure you are. Coffee causes insomnia is a claim about everybody. Coffee may cause insomnia in some adults is a claim you can defend.
+P: Modal verbs as a scale | will, must: almost certain; should: expected; may, could, might: possible; can: happens sometimes. Can't have: impossible. Choose the weakest word that is still true.
+P: Verbs | seem, appear, tend, suggest, indicate, imply. The results suggest that … Prices tend to rise in winter. The drug appears to reduce pain. In the past: appears to have reduced. Prove is almost never right for one study.
+P: Adverbs, nouns, quantity | probably, possibly, apparently (мабуть, як чути), presumably, roughly, largely, to some extent. There is some evidence that … It is likely that … most, many, a majority of; not all.
+P: Distance | According to Smith … It has been suggested that … In our sample … Under these conditions … This limits the claim to a source, a group or a situation.
+P: Do not hedge twice | It may possibly perhaps suggest: one hedge is enough. And state facts plainly: Water boils at 100 degrees at sea level needs no may.
+E: Our data suggest that shorter meetings may improve concentration. | Data suggest: множина в науковому стилі. Одне suggest і одне may: уже межа.
+E: People who cycle tend to take fewer sick days, but this does not mean cycling is the cause. | Зв'язок ще не причина.
+E: The city appears to have been abandoned suddenly. | Схоже, місто покинули раптово. Appear to have + третя форма.
+X: Last month a headline announced: Chocolate makes you smarter! I looked for the study behind it. It turned out that the researchers had been far more modest. They had asked 968 people about their diet and tested their memory. Those who ate chocolate at least once a week tended to score slightly higher. The authors wrote that chocolate «may be associated with» better results, and that «further research is needed». Nowhere did they claim that one causes the other. Perhaps people with better health eat more of everything. Perhaps those with higher incomes can afford both chocolate and good schools. The study could not tell. By the time the story reached the newspaper, may had become does, and slightly had disappeared. I do not blame the journalist alone. A careful sentence rarely sells. But next time you read that something «proves» a miracle, it is probably worth asking three questions. How many people? Compared with whom? And what exactly did the authors say? | modest: скромний; to be associated with: бути пов'язаним з; income: дохід; to claim: стверджувати; miracle: диво
+q: What did the researchers find? | Chocolate eaters scored slightly higher | Chocolate makes people smarter | Memory gets worse with chocolate
+q: What other explanation is mentioned? | Higher incomes | Younger age | More sleep
+q: What happened to the word «may» in the newspaper? | It became «does» | It was repeated | It was explained
+q: What does the author advise? | Asking three questions about the study | Eating chocolate weekly | Not reading newspapers
+Y: Describe the results of a small survey among your friends. | Most of them tend to … This suggests that …
+Y: Is remote work better? Answer like a researcher. | There is some evidence that … To some extent …
+Y: Correct an exaggerated headline. | The study doesn't prove … It appears to …
+t: The results ___ that sleep helps memory. | suggest | prove for ever | shout | are suggest #3
+t: Prices ___ to rise in winter. | tend | are tending | must | may #3
+t: Which is the most careful? | It might rain | It will rain | It must rain #2
+t: ___ to Smith, the method is reliable. | According | Accorded | In accordance | Regarding #5
+t: The drug ___ to reduce pain. | appears | is appear | looks like | may #3
+t: Which fact needs no hedge? | Kyiv is the capital of Ukraine | Coffee improves mood | Dogs are happier than cats #6
+s: Too much hedging: which sentence should be shortened? | It may possibly perhaps be true | It may be true | It is probably true #6
+s: The city appears to ___ abandoned suddenly. | have been | has been | had | be being #3
+s: Rewrite carefully: «Video games cause violence». | There is some evidence linking games to aggression | Video games surely cause violence | Everyone knows games are violent #4
+s: «Presumably» means: | мабуть, як можна припустити | безсумнівно | нещодавно | приблизно #4
+s: Correlation: people with umbrellas get wet more often. Best conclusion: | Both are linked to rain | Umbrellas make people wet | People should throw umbrellas away #1
+s: Which verb is too strong for one small study? | prove | indicate | suggest | imply #3
+s: It is ___ that the figures will change. | likely | probably | maybe | apparently #4
+W: A paragraph of conclusions from data (160 words). Data: 120 students; those who slept 8 hours scored 74 points on average, those who slept 6 hours scored 66. | Main result with numbers, careful interpretation, two other explanations, one limit of the study, what to check next. Use suggest, tend to, may, to some extent. No more than one hedge per clause.
+M: The study proves: одне дослідження рідко щось доводить.
+M: It is probably that: правильно it is likely that або it probably …
+C: to suggest = свідчити, вказувати на; to tend to = мати схильність; to appear to = здаватися; to indicate = вказувати; evidence = докази, свідчення; presumably = імовірно, треба гадати; to be associated with = бути пов'язаним з; a sample = вибірка; to claim = стверджувати; to some extent = певною мірою; largely = здебільшого; modest = скромний
+V: a correlation = кореляція, зв'язок; causation = причинність; a variable = змінна; a survey = опитування; a participant = учасник; a control group = контрольна група; a finding = результат, висновок; significant = суттєвий, значущий; to interpret = тлумачити; bias = упередженість; reliable data = надійні дані; a margin of error = межа похибки; to replicate = відтворити (дослід); peer review = рецензування; to draw a conclusion = зробити висновок; tentative = попередній, обережний; plausible = правдоподібний; to exaggerate = перебільшувати; an outlier = викид у даних; a questionnaire = анкета; a respondent = респондент; to refute = спростувати; inconclusive = непереконливий, без висновку; to shed light on = пролити світло на; a limitation = обмеження; robust = надійний, стійкий; questionable = сумнівний
+@en39
+G: You turn a lively spoken text into compact academic prose and know when not to.
+P: What nominalisation is | A verb or adjective becomes a noun: people consume more → an increase in consumption; the economy grew quickly → rapid economic growth. The action turns into a thing that you can measure, compare and link.
+P: Endings | -tion: produce, production; -ment: develop, development; -ance or -ence: exist, existence; -al: arrive, arrival; -ity: able, ability; -ness: weak, weakness; -th: grow, growth; no ending: a rise, a fall, an increase.
+P: Links between ideas | The noun sums up the previous sentence: Prices rose by 9%. This increase led to … Useful nouns: this trend, this process, this failure, this shift. The text begins to hold together.
+P: Academic style | No contractions, no you, no phrasal verbs if there is a one-word verb: go up, increase; find out, establish; look into, investigate; get, obtain. Neutral instead of emotional: a serious problem, not a terrible one.
+P: The passive and the invisible author | The data were collected in 2024. It can be seen that … Many journals allow we: We argue that … Choose one way and keep it.
+P: Do not overdo it | The implementation of the improvement of the situation: a chain of nouns kills meaning. If a sentence has three nominalisations and only is as a verb, bring back an active verb.
+E: Because more people moved to cities, wages in villages went up. | Migration to cities led to higher wages in rural areas.
+E: Poor countries often grow faster than rich ones. This phenomenon is known as convergence. | This phenomenon підсумовує попереднє речення.
+E: The government failed to react, and that made things worse. | The government's failure to react aggravated the situation.
+X: Why do some countries grow rich while others stay poor? For a long time the answer seemed simple: savings. Countries that save more can invest more, and investment leads to growth. The experience of the last sixty years, however, has complicated this picture. South Korea and Ghana had similar levels of income per person around 1960. Two generations later the difference between them was enormous. Capital accumulation alone cannot explain this divergence. Attention has therefore shifted to education, trade and, above all, institutions. Where property is protected and contracts are respected, people have a reason to plan for the future. Where they are not, even a hard-working farmer has little incentive to improve the land. This argument is persuasive, but it raises a further question. If good institutions produce growth, what produces good institutions? The absence of a clear answer is not a failure of economics. It is an invitation. | savings: заощадження; divergence: розходження; incentive: стимул; persuasive: переконливий; property: власність
+q: What was the old explanation of growth? | Savings and investment | Good weather | Trade with neighbours
+q: Why are South Korea and Ghana compared? | They had similar incomes around 1960 | They have the same institutions | They are neighbours
+q: What does the text put above all? | Institutions | Education | Capital
+q: What question remains open? | What produces good institutions | How much Ghana saves | Who protects farmers
+Y: Explain in simple words what makes a country rich. | Growth depends on … This means that people …
+Y: Say it twice: first to a friend, then to a professor. Topic: why food is expensive. | Prices went up because … The rise in … is due to …
+Y: What has changed in your city in ten years? | There has been a rapid … This shift …
+t: Noun from «grow»: | growth | growing up | grown | growness #2
+t: Noun from «fail»: | failure | failment | failness | failing out #2
+t: Academic verb for «find out»: | establish | get to know | dig up | see #4
+t: Prices fell sharply. This ___ surprised analysts. | decline | falling down | go down | less #3
+t: Which is suitable for an academic text? | The data were collected in 2024 | We've got the data in 2024 | You can grab the data #5
+t: Noun from «arrive»: | arrival | arrivation | arrivement | arriving in #2
+s: Nominalise: «The economy grew quickly». | rapid economic growth | quick economy grew | the growing of quickly economy #1
+s: «Go up» in academic style: | increase | jump up | get bigger | go higher up #4
+s: Which sentence is overloaded? | The implementation of the improvement of the evaluation is needed | The method needs testing | We evaluated the method #6
+s: The government's ___ to react made things worse. | failure | fail | failing of | failed #3
+s: Neutral version of «a terrible, horrible crisis»: | a severe crisis | an awful crisis | a super bad crisis #4
+s: Replace: «Many people moved to cities». | large-scale migration to cities | many moving peoples to cities | the big go to cities #1
+s: Noun from «able»: | ability | ableness | ablement | enable #2
+W: Rewrite in academic style (150 words): «Lots of folks left the village because there weren't any jobs. The school closed, shops went bust, and it got even harder to live there. Then somebody started a cheese factory, and things picked up». | Find verbs that can become nouns: departure, closure, lack, recovery. Link sentences with this process, this trend. No contractions, no phrasal verbs. Keep at least one active verb in every sentence.
+M: Ланцюжок з of … of … of: поверни дієслово.
+M: The growing of the economy: є готовий іменник, growth.
+C: growth = зростання; consumption = споживання; a decline = спад; an incentive = стимул; divergence = розходження; convergence = зближення; to establish = встановити, з'ясувати; to obtain = отримати; to aggravate = погіршити; a shift = зсув, зміна; persuasive = переконливий; property = власність; institution = інституція
+V: prosperity = добробут; wealth = багатство; GDP per capita = ВВП на особу; developing countries = країни, що розвиваються; living standards = рівень життя; productivity = продуктивність; human capital = людський капітал; foreign aid = іноземна допомога; urbanisation = урбанізація; industrialisation = індустріалізація; a workforce = робоча сила; rural = сільський; urban = міський; subsistence = прожиток; to alleviate poverty = зменшувати бідність; to accumulate = накопичувати; to flourish = процвітати; infant mortality = дитяча смертність; life expectancy = тривалість життя; literacy = грамотність; corruption = корупція; the rule of law = верховенство права; disparity = нерівність, розрив; to catch up = наздогнати; emerging markets = ринки, що розвиваються; long-term = довгостроковий; to stem the tide = стримати хвилю
+@en62
+G: You make formal demands and proposals with the subjunctive: we demand that he be informed.
+P: The form | After that use the base form of the verb for all persons, in any tense: We suggest that he go. They demanded that she leave. The board insists that every member be present. No -s, no past.
+P: Verbs that call for it | suggest, recommend, propose, demand, insist, request, require, ask, urge, advise, order. Meaning: somebody wants an action. When suggest means «свідчить», no subjunctive: The data suggest that he is right.
+P: Adjectives | It is essential, vital, crucial, important, necessary, advisable that he be told. Nouns: the demand that, the recommendation that, on condition that.
+P: Negative and passive | We ask that the road not be closed. They insisted that he not smoke. Passive: be + third form: We request that the decision be reviewed.
+P: British and American | The bare form is normal in the USA and formal in Britain. British speakers often say should: We suggest that he should go, or simply goes. In an exam choose one variant and be consistent.
+P: Frozen phrases | if need be: якщо треба; be that as it may: хай там як; God save the King; long live; so be it; far be it from me to criticise: не мені критикувати; as it were: так би мовити; come what may: хай буде що буде.
+E: The residents request that the park remain open until ten. | Мешканці просять, щоб парк залишався відчиненим до десятої.
+E: It is vital that every child have access to water. | Have, а не has.
+E: She insisted that she was innocent. She insisted that he be released. | Перше: твердила факт. Друге: вимагала дії.
+X: To the City Council. We, the residents of Linden Street, ask that the plan to close our library be reconsidered. We understand that money is short. Be that as it may, the report on which the decision is based contains two mistakes. It counts only borrowed books, and it ignores the eighty people who come every day to work, to study or simply to be warm. We therefore request that the council take three steps. First, we propose that the closure be postponed until June. Second, we recommend that an independent expert count the visitors, not only the books. Third, it is essential that local people be heard before a final vote. We do not demand that nothing change. If need be, the opening hours could be shortened, and twelve of us are ready to work as volunteers on Saturdays. We insist only that the door not be locked before we have spoken. Signed by 412 residents, the youngest of whom is six and signed with a drawing of a cat. | to reconsider: переглянути; closure: закриття; to postpone: відкласти; to ignore: не зважати; volunteer: волонтер
+q: What mistake is in the report? | It counts only borrowed books | It is too long | It names the wrong street
+q: What do the residents propose first? | Postponing the closure until June | Building a new library | Closing the library on Saturday
+q: What are twelve residents ready to do? | Volunteer on Saturdays | Pay for the books | Count the visitors
+q: What do they insist on? | Being heard before the door is locked | Changing nothing | Longer opening hours
+Y: Present a demand to your landlord, politely but firmly. | We request that … It is essential that …
+Y: What should your school or office change? | I would recommend that … I propose that …
+Y: Role play: a council meeting about a new road. | Far be it from me to …, but … We ask that …
+t: I suggest that he ___ a doctor. | see | sees to | saw to | seeing #1
+t: It is vital that she ___ informed. | be | is being been | were being | being #3
+t: They demanded that the shop ___ closed. | be | is being | been | was be #4
+t: We ask that the door ___ locked. | not be | don't be | not is | be not to #4
+t: The data suggest that he ___ right. | is | be | were be | being #2
+t: Come what ___, we'll stay. | may | might be | comes | will #6
+s: «She insisted that he ___ (leave) at once» (вимога). | leave | left already | has left | leaves always #2
+s: «She insisted that she ___ innocent» (факт). | was | be | were be | being #2
+s: It is essential that every member ___ a vote. | have | having | to have | had have #3
+s: «If need ___», the hours could be shortened. | be | is | was | will #6
+s: British alternative: «We suggest that he ___ go». | should | would to | must to | shall be #5
+s: «Be that as it may» means: | хай там як | якщо пощастить | як завжди | може бути #6
+s: We request that the decision ___. | be reviewed | is review | reviewed be | to review #4
+W: A petition, 200 words: ask your council or university to change one rule. | Who we are, what we ask, two facts, three steps, a compromise, a polite ending. Use five subjunctives: ask that, propose that, recommend that, it is essential that, not be. One fixed phrase.
+M: We demand that he goes to be informed: у формальній вимозі база, he be informed.
+M: Suggest somebody to do: suggest that somebody do або suggest doing.
+C: to demand = вимагати; to request = просити (офіційно); to propose = пропонувати; to urge = наполегливо закликати; essential that = конче важливо, щоб; to reconsider = переглянути (рішення); to postpone = відкласти; if need be = якщо буде треба; be that as it may = хай там як; come what may = хай буде що буде; so to speak = так би мовити; closure = закриття
+V: a petition = петиція; a referendum = референдум; to vote for = голосувати за; a ballot = голосування, бюлетень; a constituency = виборчий округ; a member of parliament = депутат; to run for office = балотуватися; a coalition = коаліція; the opposition = опозиція; to pass a law = ухвалити закон; a bill = законопроєкт; to amend = внести поправки; to veto = накласти вето; a regulation = правило, норма; to comply with = дотримуватися; bureaucracy = бюрократія; a policy = політика (курс дій); a politician = політик; to lobby = лобіювати; public hearing = громадські слухання; a protest = протест; to boycott = бойкотувати; to overturn = скасувати (рішення); a majority vote = рішення більшості; to abstain = утриматися; grassroots = низовий, від громади; to implement = впроваджувати
+@en63
+G: You leave out what is already clear and answer naturally: I might, I hope so, not that one.
+P: Leave out after an auxiliary | Have you finished? Not yet, but I will. She said she would call, and she did. He's older than I am. If the verb is clear, the auxiliary is enough. The last word is never shortened: Yes, I am, not Yes, I'm.
+P: Leave out after to | Would you like to come? I'd love to. I didn't call because I forgot to. He plays less than he used to. Keep to. With be keep it too: She isn't as shy as she used to be.
+P: So and not | I think so. I hope so. I'm afraid so. I suppose so. Negative: I hope not. I'm afraid not. But: I don't think so. If so: якщо так; if not: якщо ні. He told me so. I guess not.
+P: Do so, do it, do that | Do so is formal: Those who wish to leave may do so now. In speech: do it, do that. With verbs of state no do so: He knows the answer, and I do too.
+P: One, ones, that, those | The red one, the ones on the shelf. After my or a number usually no one: mine, two. In formal texts: The climate of Spain is warmer than that of Poland. Prices here are higher than those in Kraków.
+P: What friends drop | Heard the news? Coming? Sounds great. Want some tea? Been there. Subject and auxiliary disappear at the beginning. Fine for a friend, not for an application letter.
+E: Are they coming? I hope so, but Anna might not. | Сподіваюся, але Анна може й не прийти.
+E: You can borrow my car, if you want to. | To лишаємо замість borrow my car.
+E: Her second novel is better than that of any other young writer. | That замість the novel.
+X: Hey, stranger! Busy? Not really. Why? Fancy a coffee? I'd love to, but I can't. Waiting for a delivery. The sofa? Yes, the green one. I thought you were buying the grey one. I was going to, but Lena said it looked like an elephant. Did it? A bit, yes. So she chose the green one, and now she isn't sure she likes it. Typical. Is she home? Hope not. She said she'd be late, and she usually is. Why? Because it's her birthday on Friday, and I haven't got a present. Have you? No! I completely forgot to. You always do. Do I? Last year you gave her a book you had borrowed from her. OK, I did. But she loved it. She did, because she'd been looking for it. So, any ideas? How about concert tickets? There are two left for Saturday, the ones near the stage. Expensive? Not as expensive as a sofa. Shall we share? Let's. And don't tell her. I won't. You will. I might. | delivery: доставка; to fancy: хотіти (розмовне); completely: зовсім; stage: сцена
+q: What is the speaker waiting for? | A green sofa | Lena | A parcel with a book
+q: Why didn't they buy the grey sofa? | Lena said it looked like an elephant | It was too expensive | It was sold
+q: What was wrong with last year's present? | The book was Lena's own | It came too late | It was a ticket
+q: What do they decide to buy? | Concert tickets | A new sofa | A book
+Y: Continue the dialogue: Lena comes in and asks what you are talking about. | Nothing. Why? … I might … I hope not …
+Y: Invite a friend three times; the friend always finds an excuse. | I'd love to, but … I was going to, but …
+Y: How has your friendship changed over the years? | We don't … as much as we used to …
+t: Would you like to join us? ___ | I'd love to | I'd love | I'd love it to | I love to it #2
+t: Is it going to rain? ___ (Сподіваюся, що ні.) | I hope not | I don't hope so | I hope no | I not hope #3
+t: Will he pass? ___ (Гадаю, що так.) | I think so | I think it | I so think | I think yes it #3
+t: Are you tired? ___ | Yes, I am | Yes, I'm | Yes, am I | I'm yes #1
+t: I prefer the blue shoes to the brown ___. | ones | one | those one | them #5
+t: She said she would help, and she ___. | did | does it | helped so did | would #1
+s: The population of Poland is larger than ___ of Czechia. | that | those | the one it | one #5
+s: He plays less than he ___. | used to | used | was used | did use it #2
+s: Formal: «Passengers who wish to change seats may ___». | do so | do | make so | so do #4
+s: «If ___, please call us» (якщо ні). | not | no | isn't | don't #3
+s: Which one can start a message to a friend but not a job application? | Heard the news? | Have you received my letter? | I am writing to apply #6
+s: She isn't as shy as she ___. | used to be | used to | was used | used be #2
+s: Prices in Oslo are higher than ___ in Lviv. | those | that | ones | these ones of #5
+W: A natural dialogue, 200 words: two old friends plan a surprise. | At least 6 short answers with auxiliaries, two with to, I hope so or not, one or ones, two dropped beginnings (Coming? Sounds good). Then read it aloud: if you stumble, shorten the line.
+M: I think that yes: правильно I think so.
+M: I'd love, without to: треба I'd love to.
+C: I hope so = сподіваюся, що так; I hope not = сподіваюся, що ні; I'm afraid not = боюся, що ні; if so = якщо так; to do so = зробити це (офіційно); I'd love to = залюбки; I used to = колись я так робив; I was going to = я збирався; I might = може, й так; to fancy = хотіти (розмовне); a delivery = доставка; completely = цілковито
+V: a bond = зв'язок (між людьми); to stand by somebody = підтримати в біді; to hit it off = одразу порозумітися; a childhood friend = друг дитинства; to betray = зрадити; loyalty = відданість; to fall out with = посваритися; to patch things up = помиритися; a shoulder to cry on = той, хто втішить; inseparable = нерозлучний; to lose touch = втратити зв'язок; like-minded = з однаковими поглядами; to see eye to eye = сходитися в поглядах; mutual = взаємний; to go back a long way = знатися здавна; to open up = розкритися (про людину); an inside joke = жарт для своїх; judgemental = схильний засуджувати; to vent = виговоритися; to count on = розраховувати на; to be there for somebody = бути поруч у біді; unconditional = безумовний; to grow apart = віддалитися з роками; a fair-weather friend = друг лише в добрі часи; to hold a grudge = тримати образу; empathy = співпереживання; to surprise = здивувати
+@en64
+G: You shorten clauses with -ing, third forms and having done without losing the subject.
+P: Instead of who and which | People living here = who live here. The letter sent yesterday = which was sent. The first woman to win = who won. After first, second, last, only use to + infinitive.
+P: Time and reason | Walking home, I met Ira: while I was walking. Being shy, he said nothing: because he was shy. Having lost the key, she called a neighbour: first the key, then the call. Not knowing the way, we asked.
+P: Passive forms | Built in 1890, the station still works. Having been warned, they stayed at home. Being treated like a child is unpleasant. Third form alone: Seen from the plane, the city looks like a toy.
+P: The same subject | The subject of both parts must be one: Walking home, the rain started is wrong, the rain was not walking. Repair: Walking home, I was caught in the rain, or While I was walking home, the rain started.
+P: With and without its own subject | With the children asleep, we could talk. With prices rising, people save. Without saying a word, he left. Formal: The meeting being over, they went out.
+P: After conjunctions | When crossing the border, have your documents ready. While waiting, she learned ten words. If asked, say yes. Although exhausted, they went on. Once opened, use within three days.
+E: Having spent all his money on the ticket, he slept at the station. | Витративши всі гроші на квиток, він спав на вокзалі. Як українське «-вши».
+E: Told that the train was full, she decided to wait. | Почувши, що поїзд повний, … Пасивне скорочення.
+E: She was the only passenger to survive. | Єдина пасажирка, що вижила.
+X: Born in a village near Ternopil, my great-grandmother left home in 1912, aged nineteen, with one suitcase and a cousin's address written on her hand. Having never seen the sea before, she spent the first two days of the voyage on deck, holding the rail and refusing to go down. Arriving in New York, she discovered that the address had been washed off by salt water. Not speaking a word of English, she sat on her suitcase and began to sing, thinking that somebody might recognise the song. For an hour people walked past. Then a man selling apples stopped and joined in the second verse. He was from the next village. Given a room by his sister, she found work in a bakery within a week. She never went back, but every year, when baking bread for Easter, she sang the same song. Asked once if she had been afraid that day, she shrugged. «Afraid? I was hungry». | voyage: морська подорож; deck: палуба; rail: поручень; verse: куплет; to shrug: знизати плечима
+q: Why did she lose the address? | Salt water washed it off her hand | She left it at home | Her cousin moved
+q: Why did she start singing? | She hoped someone would know the song | She was happy | She was asked to
+q: Who helped her? | A man selling apples | A policeman | Her cousin
+q: What does she say about her fear? | She was hungry rather than afraid | She was terrified | She doesn't remember
+Y: Tell the story of someone who moved to another country. | Born in … Having left … Not knowing …
+Y: Describe a journey when something went wrong. | Arriving at …, I discovered …
+Y: Why do people emigrate? | With … rising … People looking for …
+t: The people ___ next door are from Peru. | living | lived | live | to living #1
+t: ___ the key, she called a neighbour. | Having lost | Lost having | Have lost | Been lost #2
+t: ___ in 1890, the bridge is still used. | Built | Building | Having build | Been building #3
+t: She was the first woman ___ the prize. | to win | winning of | won | wins #1
+t: ___ knowing what to say, he smiled. | Not | No | Don't | Without not #2
+t: While ___ for the bus, I read the news. | waiting | waited | I waiting | to wait #6
+s: Which sentence is correct? | Walking home, I was caught in the rain | Walking home, the rain started | Walking home, my umbrella broke by itself #4
+s: ___ the children asleep, we could talk. | With | By | As | Being #5
+s: «Having been warned, they stayed at home» means: | Someone had warned them | They had warned someone | They will be warned #3
+s: Although ___, they kept walking. | exhausted | exhausting them | exhaust | being exhaust #6
+s: Shorten: «Because she was tired, she went to bed». | Being tired, she went to bed | Been tired, she went to bed | Tiring, she went to bed #2
+s: Shorten: «The letter which was sent on Monday». | the letter sent on Monday | the letter sending on Monday | the letter to sent on Monday #1
+s: ___ from the plane, the city looks like a toy. | Seen | Seeing | Having seen | To seen #3
+W: A true story about a move or a journey, 250 words. | Six reduced clauses of different types: -ing, having + third form, third form, the first to, with + noun + -ing, when or while + -ing. Check each: who does the action? It must be the subject of the main part.
+M: Being a sunny day, we went out: підмет різний. Правильно: It being a sunny day або Since it was sunny.
+M: Having finish, having went: після having третя форма, having finished, having gone.
+C: having lost = загубивши; not knowing = не знаючи; aged nineteen = у віці дев'ятнадцяти років; a voyage = морська подорож; to recognise = впізнати; to shrug = знизати плечима; to refuse = відмовлятися; exhausted = виснажений; to discover = виявити; a verse = куплет; to wash off = змити; within a week = протягом тижня
+V: a refugee = біженець; asylum = притулок; to emigrate = емігрувати; an immigrant = іммігрант; a border = кордон; to flee = утікати; to settle in = обжитися; citizenship = громадянство; a work permit = дозвіл на роботу; to deport = депортувати; an origin = походження; ancestors = предки; a diaspora = діаспора; to integrate = інтегруватися; a mother tongue = рідна мова; brain drain = відплив умів; hospitality to strangers = гостинність до чужих; to be uprooted = бути відірваним від коріння; a sense of belonging = відчуття належності; prejudice = упередження; a host country = країна перебування; to send money home = надсилати гроші додому; shelter = прихисток; hardship = нестатки; to cross illegally = перетнути незаконно; a melting-pot society = змішане суспільство; to assimilate = асимілюватися
+@en65
+G: You guess, criticise and tell about fate with may well, needn't have, was to, might as well.
+P: Degrees of probability | may well: цілком можливо; is bound to: неодмінно; is likely to: імовірно; can hardly: навряд; might just: ледь можливо. She may well be right. It can hardly be a coincidence.
+P: Guesses about the past | must have been: майже певен; may, might, could have been: можливо; can't, couldn't have been: неможливо. Process: must have been waiting. Passive: may have been stolen.
+P: Needn't have and didn't need to | I needn't have cooked: I cooked, but it was unnecessary. I didn't need to cook: it was not necessary (and probably I did not). One was a waste, the other a relief.
+P: Criticism | You should have told me: слід було. You might have called! докір: міг би й подзвонити. You could at least have said sorry. Shouldn't have: не варто було. The stress is on might.
+P: Was to, is to | A plan or an order: The queen is to visit Poland in May. Fate: He was to become president. They were never to meet again. Not happened: She was to have married a prince.
+P: Will, would, might as well | Habit: She would sit for hours. He will keep interrupting: вперто перебиває. Might as well: чом би й ні, раз нічого кращого: We might as well walk. Dare: How dare you! I daren't ask.
+E: They can't have left: the lights are on. | Не могли піти: світло горить.
+E: You needn't have brought food, but thank you! | Не треба було приносити, але дякую.
+E: Little did he know that he was never to see his home again. | Йому не судилося більше побачити дім.
+X: In December 1872 the ship Mary Celeste was found drifting in the Atlantic. The cargo was in place, there was enough food for months, and nobody was on board. The small boat was missing. What can have happened? It can't have been pirates: the valuables had not been touched. A storm is unlikely, since a cup was reported to be still standing on a table, though some of these details may well have been invented later. One theory seems more convincing than the rest. The ship was carrying 1,700 barrels of alcohol, and nine of them turned out to be empty. The captain, who had his wife and little daughter with him, may have smelled the gas and feared an explosion. He must have ordered everyone into the boat for an hour or two. They might have been tied to the ship by a rope, and the rope could have broken. They needn't have left at all: the ship never exploded. It sailed for twelve more years. The ten people were never to be seen again. | to drift: дрейфувати; cargo: вантаж; valuables: цінності; barrel: бочка; rope: мотузка; explosion: вибух
+q: Why can't it have been pirates? | The valuables were untouched | There was a storm | The ship was empty of food
+q: What was unusual about the barrels? | Nine of them were empty | They were full of water | They had exploded
+q: Why may the captain have left the ship? | He feared an explosion | He was ill | He saw pirates
+q: Why was leaving unnecessary? | The ship never exploded | Another ship was near | The boat was missing
+Y: Your neighbour's door is open and nobody answers. What has happened? | They can't have … They may well have … They must have …
+Y: Complain to a friend who came two hours late. | You might have … You could at least have …
+Y: Tell a mystery from history or from your family. | It may have been … It can hardly be …
+t: The lights are on. They ___ gone out. | can't have | mustn't have | shouldn't | needn't #2
+t: You ___ told me earlier! (докір) | might have | must have | can have | may had #4
+t: She ___ well be right. | may | is | has | does #1
+t: There's no bus. We ___ as well walk. | might | must | need | ought #6
+t: He ___ have been tired: he fell asleep at once. | must | can't | shouldn't | needn't #2
+t: They were never ___ again. | to meet | meeting to | met | meet #5
+s: I ___ cooked: they had already eaten. (наготував даремно) | needn't have | didn't need to | mustn't have | couldn't have #3
+s: «I didn't need to pay». What do we know for sure? | Paying wasn't necessary | I paid for nothing | I refused to pay #3
+s: The painting ___ stolen by someone from the museum. | may have been | may has been | might been | can be have #2
+s: «It can hardly be a coincidence» means: | навряд чи це збіг | це важкий збіг | це точно збіг #1
+s: They ___ for hours: their coffee was cold. | must have been waiting | must been waiting | must have wait | must waiting #2
+s: The president ___ visit Warsaw in May. (офіційний план) | is to | is bound | would to | has #5
+s: Which one is the most certain? | It is bound to happen | It may happen | It might just happen | It could happen #1
+W: A theory about a historical event, 220 words. | Facts first, then three versions: impossible (can't have), possible (may have), most likely (must have). One needn't have, one was to. End with what evidence would prove you right.
+M: Mustn't have been для «не могло бути»: правильно can't have been.
+M: Must had, may has: після модального завжди have + третя форма.
+C: may well = цілком можливо; can hardly = навряд чи може; might as well = чом би й ні; needn't have = не треба було (але зробили); was never to = не судилося; you might have = міг би й; to drift = дрейфувати; cargo = вантаж; a rope = мотузка; an explosion = вибух; a coincidence = збіг; valuables = цінності; convincing = переконливий
+V: a mystery = таємниця; to vanish = зникнути; an ancient civilisation = стародавня цивілізація; an archaeologist = археолог; ruins = руїни; a tomb = гробниця; an artefact = артефакт; to excavate = розкопувати; a legend = легенда; a conspiracy theory = теорія змови; unsolved = нерозкритий; a treasure = скарб; to decipher = розшифрувати; an empire = імперія; to conquer = завоювати; a ruler = правитель; a rebellion = повстання; a plague = чума, пошесть; an heir = спадкоємець; to overthrow = повалити; a siege = облога; a shipwreck = корабельна аварія; medieval = середньовічний; to date back to = сягати часів; an eyewitness = очевидець; a manuscript = рукопис; far-fetched = притягнутий за вуха
+@en66
+G: You choose absolutely, very or rather correctly and place adverbs so that the sentence sounds natural.
+P: Gradable and extreme | Gradable: cold, tired, good: very, extremely, rather, a bit. Extreme: freezing, exhausted, perfect, huge, tiny, furious: absolutely, completely, utterly. Not very freezing and not absolutely cold.
+P: Really, pretty, quite | Really works with both. Pretty and fairly: досить. Quite has two faces: quite good: досить добрий; quite perfect, quite impossible: цілковито. Rather often adds surprise or criticism: rather expensive.
+P: Strong pairs | highly likely, recommended, successful; deeply moved, disappointed; bitterly cold, disappointed; fully aware; perfectly clear; widely known; strongly believe; ridiculously cheap; painfully slow; utterly useless.
+P: Where the adverb goes | Frequency and certainty before the main verb and after be: I always forget, she is probably right. Manner and place at the end: He spoke quietly at the meeting. Usual order: manner, place, time.
+P: Meaning changes | Only: Only I saw her; I saw only her. Even and just stand before the word they strengthen. Honestly, he spoke: a comment on the sentence; he spoke honestly: how he spoke. Hard: старанно; hardly: ледве. Late: пізно; lately: останнім часом.
+P: Reviews | Do not write very nice five times. One exact word works better: a peaceful courtyard, a painfully slow lift. Balance: one strong plus, one honest minus, who will like it.
+E: The view is absolutely stunning, but the stairs are rather steep. | Краєвид приголомшливий, але сходи крутуваті.
+E: I could hardly hear him. He was working hard. | Ледве чув. Працював старанно.
+E: Interestingly, the cheapest room is by far the quietest. | Коментар до всього речення на початку.
+X: The Lighthouse Hotel, three stars, and it honestly deserves four. Let me start with the bad news. The road is painfully slow, the last bus leaves at six, and the lift is so tiny that you have to choose between yourself and your suitcase. If you are looking for nightlife, you will be bitterly disappointed. Now the good news. The hotel is a real lighthouse, built in 1887, and from the top room you can see absolutely nothing but water. We arrived completely exhausted, and the owner, Mrs Doyle, brought us soup without being asked. The room is fairly simple: a bed, a desk, a lamp. But the silence is utterly perfect. I had hardly slept for a month, and here I slept for ten hours. Breakfast is served from seven to nine, and the bread is still warm. It is highly unlikely that you will find the place by accident, so book well in advance. Only bring what you can carry. And whatever you do, don't ask for the wifi password. Mrs Doyle will simply give you a book. | lighthouse: маяк; to deserve: заслуговувати; nightlife: нічне життя; in advance: заздалегідь; by accident: випадково
+q: What is wrong with the lift? | It is tiny | It is broken | It is noisy
+q: Who will be disappointed? | Those who want nightlife | Those who like silence | Families with children
+q: What did Mrs Doyle bring without being asked? | Soup | A book | Warm bread
+q: What happens if you ask for the wifi password? | You get a book | You pay extra | You get a paper with numbers
+Y: Recommend a place you love, with one honest minus. | It's absolutely … The only drawback is … I'd highly recommend …
+Y: Describe your worst journey. | It was utterly … I could hardly …
+Y: Compare two hotels or cafes for a friend. | … is by far … rather … fairly …
+t: The water was absolutely ___. | freezing | cold | cool | chilly #1
+t: I'm ___ tired. | very | absolutely | utterly | completely perfect #1
+t: The concert was highly ___. | successful | tired | cold | big #3
+t: She ___ late. | is always | always is being | is late always | always be #4
+t: I could ___ hear you: it was so noisy. | hardly | hard | harder | barelyly #5
+t: Have you seen him ___? (останнім часом) | lately | late | later | latest #5
+s: «It's quite impossible» means: | цілком неможливо | трохи неможливо | майже можливо #2
+s: He was ___ disappointed with the result. | bitterly | highly | strongly | widely #3
+s: Natural order: | She sang beautifully at the concert last night | She sang last night at the concert beautifully | She sang at the concert beautifully last night so #4
+s: «I saw only her» means: | I saw nobody else | Nobody else saw her | I saw her once #5
+s: Extreme form of «angry»: | furious | very annoyed | upset | nervous #1
+s: ___ , he didn't answer the question. (коментар мовця) | Honestly | Honest | Honesty | Honester #5
+s: I ___ believe that we should go. | strongly | highly | bitterly | utterly #3
+W: A review of a place, 250 words, for a travel site. | Title, one-line verdict, minuses, pluses with details, who it is for, one practical tip. Use 4 strong pairs (highly recommended), 2 extreme adjectives with absolutely or utterly, one comment adverb at the beginning. No very nice.
+M: Very perfect, absolutely good: перевір, чи прикметник граничний.
+M: I like very much this place: прислівник не розриває дієслово й додаток, I like this place very much.
+C: absolutely = абсолютно; utterly = цілковито; rather = доволі; fairly = досить; highly recommended = вельми рекомендований; bitterly disappointed = гірко розчарований; painfully slow = нестерпно повільний; hardly = ледве; lately = останнім часом; furious = розлючений; exhausted = виснажений; freezing = крижаний; to deserve = заслуговувати
+V: stunning = приголомшливий; a lighthouse = маяк; picturesque = мальовничий; steep = крутий; remote = віддалений; a cobbled street = брукована вулиця; bustling = гамірний, жвавий; a tourist trap = туристична пастка; unspoilt = незайманий; scenery = краєвиди; a cliff = скеля; a bay = бухта; a valley = долина; secluded = усамітнений; to wander = блукати, прогулюватися; to stumble upon = випадково натрапити; a hidden gem = прихована перлина; overwhelming = приголомшливий, надмірний; cosy = затишний; run-of-the-mill = пересічний; a day trip = одноденна поїздка; to soak up the atmosphere = вбирати атмосферу; a backpacker = мандрівник з рюкзаком; inaccessible = недоступний; deserted = безлюдний; mild climate = м'який клімат; worth a detour = вартий гаку

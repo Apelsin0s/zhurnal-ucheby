@@ -271,6 +271,8 @@ Exam, speaking: exchanging opinions and the long turn | Culture | A 2-minute tal
 Common B2 mistakes of Ukrainian speakers | Grammar review | Correct three of your own texts
 Exam, timed reading and listening | Strategy review | Analyse your mistakes by task type
 Final check: mock exam 3 | Review of topics | A letter and an essay, timed
+[en60] Questions, question tags, so do I | Small talk | A dialogue at a party, 150 words
+[en61] Unreal past: it's time, would rather, as if | Preferences and habits | A letter about changing your habits, 150 words
 Your weakest topics from the mock exams | Review | Two pieces of writing on weak topics
 Final check: mock exam 4 and exam day plan | Review of topics | A letter and an essay, timed` },
 { id: 'C1', sub: '', dur: 1, words: 2000, book: 'Complete Advanced або Destination C1&C2', extra: 'Academic Vocabulary in Use', listen: 'лекції Yale і LSE, подкасти The Economist, Planet Money', read: 'The Economist, Financial Times, розділи підручників з економіки',
@@ -280,6 +282,11 @@ Cleft sentences: It is... that, What... is | Priorities | An opinion essay, 250 
 Mixed conditionals | Economic crises | What would have happened without the 2008 crisis
 Hedging: may, tend to, appear to | Research | A paragraph of conclusions from data
 Nominalisation and academic style | Growth and development | Rewrite an informal text in academic style
+[en62] Subjunctive and formal requests: I suggest he go | Rules and politics | A petition, 200 words
+[en63] Ellipsis and substitution: so, one, do | Friendship | A natural dialogue, 200 words
+[en64] Reduced and participle clauses, advanced | Migration | A true story, 250 words
+[en65] Modals, advanced: may well, needn't have, was to | Mysteries and history | A theory about a historical event, 220 words
+[en66] Gradable adjectives, intensifiers, adverb position | Travel and places | A review of a place, 250 words
 Academic vocabulary: Academic Word List, part 1 | University | A summary of an article, 200 words
 Academic vocabulary: Academic Word List, part 2 | Research methods | A description of a method, 200 words
 Economics collocations: raise, cut, soar, plunge | Markets | A description of two graphs
@@ -288,6 +295,11 @@ Reading a textbook: finding the thesis and the argument | Macroeconomics | A cha
 Paraphrasing and citing without plagiarism | Academic integrity | Three paragraphs with APA sources
 The essay: thesis, argument, counterargument | State and market | An essay, 350 words
 Phrasal verbs in business English | Negotiation | A negotiation dialogue
+[en67] Concession: although, however much, albeit | Health and medicine | A balanced essay, 280 words
+[en68] Phrasal verbs, C1, and nouns made from them | Work and success | An article about a setback, 250 words
+[en69] Compound adjectives and C1 word formation | Environment and energy | A proposal for your city, 250 words
+[en70] Fixed phrases and binomials: by and large, sooner or later | Character | A portrait of a person, 250 words
+[en71] Words people confuse: affect, effect, economic, economical | Media and language | An article about language, 250 words
 Formal emails to lecturers and the dean's office | University life | Four emails
 Presentations: structure and transitions | Business idea | A 7-minute presentation
 Seminars: agreeing, disagreeing, clarifying | Debates in economics | 15 phrases and a recorded discussion
@@ -299,6 +311,10 @@ Describing data: trends, shares, comparisons | Statistics | A data report, 300 w
 Punctuation and editing | Written work | Correct three of your own texts
 Listening to different accents | Global economy | Notes on three talks
 Literature review and report | Research project | A mini-report, 500 words
+[en72] C1 exam: Use of English | Technology and AI | An essay on AI, 260 words
+[en73] C1 exam, writing: report, proposal, review | Law and crime | A report, 250 words
+[en74] C1 exam, speaking: compare, speculate, discuss | Psychology | A 2-minute talk on each of 5 topics
+[en75] C1 exam, listening and long reading | Art and literature | A book review, 260 words
 Final check C1: a full mock exam | Review of topics | Analysis of mistakes and a maintenance plan` } ] };
 
 const AWL = `analyse:аналізувати;approach:підхід;assess:оцінювати;assume:припускати;available:доступний;benefit:користь, вигода;concept:поняття;consistent:послідовний;constitute:становити;context:контекст;derive:виводити, походити;distribute:розподіляти;estimate:оцінювати, оцінка;evidence:докази;factor:чинник;identify:визначати;imply:означати, передбачати;indicate:вказувати;involve:передбачати, залучати;issue:питання, проблема;major:основний;occur:траплятися;policy:політика (курс дій);principle:принцип;require:вимагати;significant:значущий;similar:подібний;source:джерело;structure:структура;vary:різнитися;affect:впливати на;achieve:досягати;acquire:набувати;appropriate:доречний;consequence:наслідок;considerable:значний;evaluate:оцінювати;maintain:підтримувати;obtain:отримувати;whereas:тоді як`;

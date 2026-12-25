@@ -16,6 +16,18 @@ for f in sorted(glob.glob('lessons/*.txt')):
         elif k=='X': two(); cur['text']=dict(t=a,tr=b)
         elif k=='Q': two(); cur.setdefault('quest',[]).append(dict(q=a,a=b))
         elif k=='Y': two(); cur.setdefault('speak',[]).append(dict(q=a,a=b))
+        elif k in ('t','s','q'):
+            # Коротко: питання | правильно | неправильно | неправильно #пункт ~ пояснення
+            body,_,ex=v.partition(' ~ '); m=re.match(r'^(.*?)(?: #((?:[a-z]+\d+\.)?\d+))?$',body.strip()); z=[c.strip() for c in m[1].split(' | ')]
+            if len(z)<3 or len(set(z[1:]))<len(z)-1 or '' in z or (k!='q')!=bool(m[2]): bad.append(f'{f}:{n} {line[:60]}'); continue
+            t=dict(q=z[0],a=z[1]+('' if not ex else ('' if z[1][-1] in '.?!' else '.')+' '+ex.strip()),o=z[1:],**({'d':2} if k=='s' else {}))
+            if m[2]: t['ref']=m[2]
+            cur.setdefault('quest',[]).append(t) if k=='q' else cur['tasks'].append(t)
+        elif k=='V':
+            for c in v.split('; '):
+                x,e,y=c.partition(' = ')
+                if not e: bad.append(f'{f}:{n} слово {c}')
+                cur.setdefault('voc',[]).append(dict(f=x.strip(),b=y.strip()))
         elif k=='M': cur['mistakes'].append(v)
         elif k=='C':
             for c in v.split('; '):
@@ -27,6 +39,18 @@ for f in sorted(glob.glob('lessons/*.txt')):
             except Exception as e: ok=False; v+=f' ({e})'
             if not ok: bad.append(f'{f}:{n} НЕВЕРНО {v}')
         else: bad.append(f'{f}:{n} ? {line[:50]}')
+# Слова без повторов внутри языка
+seen={}; dup=0
+for i in sorted(L,key=lambda i:(i[:2],int(i[2:]))):
+    x=L[i]
+    for c in x['cards']: seen.setdefault((i[:2],c['f'].lower()),i)
+    own={c['f'].lower() for c in x['cards']}; v=[]
+    for c in x.get('voc',[]):
+        k=(i[:2],c['f'].lower())
+        if k in seen or c['f'].lower() in own: dup+=1; continue
+        seen[k]=i; v.append(c)
+    if v: x['voc']=v
+print('повторов слов убрано',dup,'слов',{l:sum(a==l for a,_ in seen) for l in('en','pl')},'уроки, где мало слов',[(i,len(x.get('voc',[]))) for i,x in L.items() if i[:2] in('en','pl') and len(x.get('voc',[]))<21][:60])
 for i,x in L.items():
     lang=i[:2]
     if not(x['goal'] and len(x['points'])>=3 and len(x['examples'])>=2 and len(x['tasks'])>=8 and len(x['mistakes'])>=2 and len(x['cards'])>=8 and x.get('write')): bad.append(f'{i} неполный: '+str({k:len(v) for k,v in x.items() if isinstance(v,(list,str))}))
@@ -39,6 +63,13 @@ for f in sorted(glob.glob('lessons/*.o')):
         if l[0]=='@': cur=O.setdefault(l[1:].strip(),[])
         else: cur.append(l)
 for i,x in L.items():
+    for t in x['tasks']:
+        r=t.pop('ref',None)
+        if r:
+            k,_,n=r.rpartition('.')
+            if (k or i) not in L or not 1<=int(n)<=len(L[k or i]['points']): bad.append(f'{i} пункт {r}: '+t['q'][:40]); continue
+            t['p']=r if k and k!=i else int(n)
+    if x['tasks'] and 'o' in x['tasks'][0] and i not in O: continue
     it=[(0,t) for t in x['tasks']]+[(1,t) for t in x.get('quest',[])]; a=O.get(i,[])
     if len(a)!=len(it): bad.append(f'{i} вариантов {len(a)}, заданий {len(it)}'); continue
     for l,(qu,t) in zip(a,it):

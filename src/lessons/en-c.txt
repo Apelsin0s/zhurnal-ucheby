@@ -1,0 +1,362 @@
+@en27
+G: You write a balanced B2 essay and a lively article in 60 minutes, each in its own style.
+P: Two tasks, two readers | An essay is for a teacher or an examiner: neutral, organised, arguments first. An article is for readers of a magazine who may stop at any moment: a title, a hook (гачок), a personal voice. The most common failure is an article that reads like an essay.
+P: The essay in four paragraphs | 1. Introduction: rephrase the topic and say what you will discuss. 2. One side: a topic sentence, a reason, an example. 3. The other side in the same way. 4. Conclusion: your opinion and nothing new. About 200 words means 40, 60, 60, 40.
+P: Essay language | It is often argued that … Those in favour point out that … On the other hand … Admittedly (слід визнати), … To conclude, I firmly believe that … Avoid: I think it's cool, a lot of stuff, contractions like don't.
+P: The article | A title that promises something: Is your phone stealing your weekends? Then a question or a scene: Picture this. It is Saturday morning and … Speak to the reader as you. Finish with a call or a thought that stays: So why not switch it off for one day?
+P: A controversial topic without anger | Attack ideas, not people. Replace Everyone knows … with Many people assume … Replace It is stupid to … with It may be unwise to … A concession (поступка) makes you stronger: While cars are convenient, they …
+P: Time | Essay: 5 minutes to plan, 20 to write, 5 to check. Article: the same. Check in this order: task covered, paragraphs, verbs, articles, spelling.
+E: Some people say zoos should be closed. | Essay: The question of whether zoos should be closed divides public opinion. This essay will look at both sides.
+E: Some people say zoos should be closed. | Article: Would you like to spend your whole life in one room? No? Then think about the tiger in our city zoo.
+E: While zoos protect rare species, they cannot replace the wild. | A concession first, then the main idea. One sentence shows both sides.
+X: Is your phone stealing your weekends? Picture this. It is Saturday morning, the sun is shining, and you decide to check your messages for just one minute. When you look up, it is almost noon. Sounds familiar? Last month I decided to try something radical: one day a week without a screen. The first Saturday was awful. I reached for my pocket every five minutes and felt strangely lonely. By the third week, however, something had changed. I had finished two books, repaired my bike and had a proper conversation with my neighbour, whose name I had never known. Admittedly, it is not for everyone. If you are on call at work or have elderly parents, you cannot simply disappear. But most of us are not that important. The world survived without me for a day, and it will survive without you too. So why not put your phone in a drawer this Saturday and see what happens? | radical: радикальний; to reach for: тягнутися до; proper: справжній; on call: на чергуванні; drawer: шухляда
+q: What did the writer decide to do? | Spend one day a week without a screen | Sell the phone | Work on Saturdays
+q: How did the first Saturday feel? | Awful and lonely | Relaxing | Too short
+q: What changed by the third week? | He had read, repaired a bike and talked to a neighbour | He bought a new bike | He lost interest in the idea
+q: Who may find this day off impossible? | People on call or with elderly parents | People who like books | People without neighbours
+Y: Should cities ban cars from the centre? Give one argument for each side. | It is often argued that … Admittedly, … On balance, I …
+Y: Tell the reader of an article about a habit you changed. | Picture this … To my surprise … So why not …?
+Y: Is social media good for friendship? Speak for 2 minutes. | Those in favour point out … While it is true that …
+t: Which first sentence suits an article? | Have you ever forgotten your own phone number? | This essay will discuss phone numbers | It is necessary to consider the issue of telephones #4
+t: Which sentence belongs in an essay? | It is often argued that exams cause stress | Guess what? Exams are awful! | You know that feeling before an exam? #3
+t: What must not appear in a conclusion? | A new argument | Your opinion | The word overall #2
+t: Choose the calm version of «It is stupid to ban cars». | It may be unwise to ban cars | Only idiots ban cars | Everyone knows cars are fine #5
+t: How many words should each middle paragraph have in a 200-word essay? | About 60 | About 20 | About 120 #2
+t: ___ zoos protect rare species, they cannot replace the wild. | While | Despite | However | Because #5
+s: Which title is best for an article about sleep? | Why your pillow is smarter than your phone | Sleep | An essay about advantages of sleep #4
+s: Replace the informal phrase: «Loads of people think that …» | A large number of people believe that | Tons of folks reckon that | Everybody and his dog says that #3
+s: Which word means «слід визнати»? | Admittedly | Apparently | Eventually | Hardly #3
+s: You have 30 minutes for one text. How do you split them? | 5 plan, 20 write, 5 check | 30 write | 15 plan, 15 write #6
+s: Which sentence is a concession? | Although it is expensive, it saves lives | It is expensive and useless | It saves lives, so we need it #5
+s: What is wrong: «In conclusion, zoos are bad. Also, tickets are expensive». | A new argument in the conclusion | The word zoos | The essay has no title #2
+W: Write an essay (200 words): Should public transport be free? Then an article (180 words) on the same topic for a student magazine. | Essay: introduction, for, against, your view. Linking words: it is often argued that, admittedly, to conclude. Article: a title, a scene, one personal story, a final question to the reader. Compare the two texts: the same ideas must sound different.
+M: Writing an article with «This essay will discuss».
+M: Contractions and slang in an essay: don't, stuff, kids.
+M: A conclusion that brings a new argument.
+C: controversial = суперечливий; a hook = гачок, чіпкий початок; to point out = зазначити; admittedly = слід визнати; it is often argued that = часто стверджують, що; on balance = зважаючи на все; to divide opinion = розділяти думки; firmly = твердо; unwise = нерозумний, необачний; a concession = поступка; the public = громадськість; a reader = читач
+V: to ban = заборонити; to legalise = узаконити; a supporter = прихильник; an opponent = супротивник; heated debate = гостра дискусія; to spark = викликати, розпалити; to be torn between = розриватися між; common sense = здоровий глузд; a compelling argument = переконливий аргумент; flawed = хибний, з вадами; to raise concerns = викликати занепокоєння; animal testing = досліди на тваринах; censorship = цензура; freedom of speech = свобода слова; privacy = приватність; to restrict = обмежувати; ethical = етичний; to infringe on = посягати на; a loophole = лазівка в законі; to enforce = забезпечувати виконання; to abolish = скасувати; death penalty = смертна кара; gun control = контроль над зброєю; surveillance = стеження; to condemn = засуджувати; to tolerate = терпіти; a taboo = табу
+@en28
+G: You choose make, do, take or get without hesitation and use 40 business collocations.
+P: Make | You produce or cause something: make a decision, a mistake, a profit, progress, an effort, an offer, a complaint, arrangements, a difference, sure. Idea: at the end there is something new.
+P: Do | An activity or a job: do business, research, a course, damage, somebody a favour, your best, without, the accounts (вести рахунки). With general words always do: do something, do nothing.
+P: Take | You accept, receive or spend: take a risk, responsibility, action, notes, part in, advantage of, measures, into account (враховувати), place (відбуватися), time. It takes two hours to …
+P: Get | A change of state or receiving: get better, fired, promoted, paid, in touch with, rid of, used to, a reply, the message. In formal writing use become, receive, obtain.
+P: Other business verbs | Hold a meeting, meet a deadline, reach an agreement, run a company, launch a product, set a price, place an order, sign a contract, raise money, cut costs.
+P: How to remember them | Learn the whole phrase with a noun, not the verb alone. Translate by phrases: приймати рішення is make a decision, приймати ліки is take medicine, приймати гостей is have guests.
+E: We made a profit, but we made two mistakes on the way. | Прибуток і помилки: в обох випадках make.
+E: Please take the delivery time into account. | Врахуй, будь ласка, час доставки.
+E: She got promoted after the team reached an agreement with the supplier. | Її підвищили, коли команда дійшла згоди з постачальником.
+X: Project report: opening an online shop. In January our team made the decision to launch an online shop for handmade soap. We did three weeks of market research and took notes on twelve competitors. It took longer than planned, but the effort paid off: we found out that nobody in the region offered delivery on the same day. In March we held a meeting with two suppliers and reached an agreement on prices. We also made a serious mistake. We did not take the cost of packaging into account, so in the first month we made a loss of 400 euros. In April we took action: we cut costs by ordering boxes in bulk and raised the minimum order. Since then we have made a small but steady profit. Two members of the team got promoted. We recommend taking on a part-time assistant, because the manager can no longer do the accounts alone. | to pay off: окупитися; supplier: постачальник; in bulk: оптом; steady: стабільний; part-time: на неповний день
+q: What did the research show? | Nobody offered same-day delivery | Soap was too expensive | There were no competitors
+q: Why did they lose money in the first month? | They forgot the cost of packaging | They paid for advertising | The suppliers left
+q: How did they cut costs? | They ordered boxes in bulk | They fired two people | They stopped deliveries
+q: What does the report recommend? | Taking on a part-time assistant | Closing the shop | Finding a new manager
+Y: Describe a project you took part in. | We made the decision to … It took us … We reached …
+Y: What makes a good boss? | Someone who takes responsibility, makes … and does …
+Y: Persuade your partner to take a risk. | If we take advantage of … We could make a profit of …
+t: We need to ___ a decision today. | make | do | take off | get #1
+t: Could you ___ me a favour? | do | make | take | give in #2
+t: The meeting will ___ place on Friday. | take | make | have | get #3
+t: She ___ promoted last week. | got | did | made | took #4
+t: They ___ business with a Polish firm. | do | make | take | get #2
+t: It ___ me two hours to finish. | took | made | did | got #3
+s: Which phrase means «враховувати»? | take into account | make an account | do the accounts | get on account #3
+s: Correct: «We did a mistake in the contract». | We made a mistake | We took a mistake | We got a mistake #1
+s: Formal version: «We got your letter». | We have received your letter | We have taken your letter | We have made your letter #4
+s: ___ a meeting, ___ an agreement, ___ a product | hold, reach, launch | make, do, open | take, get, throw #5
+s: Translate: «Ми дійшли згоди і підписали контракт». | We reached an agreement and signed the contract | We came to the agree and wrote the contract | We made agree and did the contract #5
+s: Translate: «приймати ліки, приймати рішення». | take medicine, make a decision | accept medicine, accept a decision | do medicine, take a solution #6
+s: The storm ___ a lot of damage and ___ us change our plans. | did, made | made, did | took, got | got, took #2
+W: A project report, 180 words, with headings: Aim, What we did, Problems, Recommendations. | Use at least 10 collocations: make a decision, do research, take action, reach an agreement, meet a deadline, cut costs. Neutral style, past tenses for results, Present Perfect for what is true now. In recommendations: We recommend + -ing.
+M: Do a mistake, do a decision: with these nouns only make.
+M: Get everywhere in a formal report: use receive, become, obtain.
+C: to make a profit = отримати прибуток; to make an effort = докласти зусиль; to do research = проводити дослідження; to take into account = враховувати; to take advantage of = скористатися; to take place = відбуватися; to take responsibility = взяти відповідальність; to get rid of = позбутися; to reach an agreement = дійти згоди; to launch a product = випустити продукт; to hold a meeting = провести нараду; to cut costs = скоротити витрати
+V: a supplier = постачальник; a retailer = роздрібний продавець; wholesale = гуртовий; a competitor = конкурент; market share = частка ринку; turnover = обіг, плинність кадрів; revenue = виручка; to outsource = передати підрядникам; a merger = злиття; a takeover = поглинання; a subsidiary = дочірня компанія; headquarters = головний офіс; a shareholder = акціонер; to negotiate = вести переговори; a stakeholder = зацікавлена сторона; to break even = вийти в нуль; to go bankrupt = збанкрутувати; a start-up = стартап; a target audience = цільова аудиторія; customer loyalty = лояльність клієнтів; to boost sales = підвищити продажі; an invoice number = номер рахунку; a purchase = покупка; to dispatch = відправити; a consignment = партія товару; a bottleneck = вузьке місце; the bottom line = головне, підсумок
+@en29
+G: You hold a two-minute talk and discuss opinions with a partner so that both of you speak.
+P: Exchanging opinions | The examiner gives a situation and a list. The task is not to win but to reach a decision together. Speak, ask, react. A good turn has two parts: a reaction to the partner and your new idea.
+P: Reactions | Agree: Absolutely. That's just what I was thinking. Partly: I see your point, but … That may be true, although … Disagree: I'm not so sure about that. I'd say the opposite. Ask back: What about you? How do you feel about …?
+P: Moving forward | Shall we start with …? Let's leave that one for now. So we agree on … What's left? If you are silent for too long, sum up: So far we have chosen two.
+P: The long turn: a skeleton | 30 seconds to prepare: write 4 words, not sentences. Then: opening (I'd like to talk about …), first point with an example, second point with an example, a contrast (Having said that, …), an ending (All in all, …).
+P: How to win time | Fillers (слова-паузи) that sound natural: well, actually, the thing is, what I mean is, let me put it another way. A pause is fine; er … er … er is not.
+P: Follow-up questions | After the talk you get two or three questions. Answer in 3-4 sentences: direct answer, reason, small story. If you have no opinion: I've never really thought about it, but I suppose …
+E: I think the museum is the best choice for the group. | I see your point, but what about those who have small children? How about the park first?
+E: Talk about a book that influenced you. | I'd like to talk about a novel I read at school. What struck me first was … Having said that, … All in all, …
+E: So we've agreed on the park and the concert. Shall we move on? | Підсумок і рух далі: саме це шукає екзаменатор.
+X: Examiner: Your town has money for one new cultural project. Discuss the ideas and choose one. Ivan: Shall we start with the open-air cinema? Personally, I think it's the cheapest option. Lena: Absolutely, and it brings people together. I'm just worried about the weather. We only have three warm months. Ivan: I see your point. In that case, what about a library café? It works all year round. Lena: That's just what I was thinking. The thing is, young people hardly ever go to the library now. A café could change that. How do you feel about the street art festival? Ivan: Well, I love the idea, but it lasts only two days, so it's a lot of money for a weekend. Lena: Fair point. So we agree the festival is out. Which one is better value, the cinema or the café? Ivan: I'd go for the café. We could show films there in winter too. Lena: Brilliant! Let's go with that. | open-air: просто неба; worried about: стурбований; value: користь за гроші; to go for: обрати; to be out: відпадати
+q: Why is Lena worried about the cinema? | There are only three warm months | It is too expensive | Nobody likes films
+q: What is wrong with the festival? | It lasts only two days | It is boring | It is for children only
+q: What do they choose? | The library café | The open-air cinema | The festival
+q: How can the café replace the cinema? | They can show films there in winter | It has a big garden | It will sell tickets to the cinema
+Y: Choose the best present for a teacher with your partner: a book, a plant, a dinner. | Shall we start with …? I see your point, but … So we agree …
+Y: Talk for 2 minutes: a cultural event you remember. | I'd like to talk about … What struck me … Having said that … All in all …
+Y: Should museums be free? | On the one hand … The thing is … I suppose …
+t: Your partner is partly right. Say: | I see your point, but … | You are wrong | No comment #2
+t: Which phrase starts the discussion? | Shall we start with …? | All in all … | Let me finish #3
+t: Which phrase ends a long talk? | All in all, … | First of all, … | For instance, … #4
+t: What do you write in the 30 seconds before the talk? | Four key words | Full sentences | Nothing at all #4
+t: How ___ you feel about the park? | do | are | does | have #2
+t: Which filler sounds natural? | The thing is, … | Er, er, er … | Mmm, no words … #5
+s: What does «Having said that» introduce? | A contrast | A result | An example | A greeting #4
+s: Your partner speaks too little. What do you do? | Ask: What about you? | Speak faster | Wait in silence #1
+s: Choose the best answer to «Do you like art?» | I do, mainly photography. Last month, for example, I … | Yes | Art is a very important thing in the life of every human #6
+s: Complete: «Let me ___ it another way». | put | say to | make | speak #5
+s: Which reply shows full agreement? | That's just what I was thinking | That may be true, although | I'm not so sure #2
+s: What does the examiner look for in the discussion? | Both speak and move to a decision | You win the argument | You use the longest words #1
+W: Write key words for 5 two-minute talks (a journey, a teacher, a film, a useful skill, a tradition), record each one. | For each talk: 4 words, opening, two points with examples, a contrast, an ending. Listen to the recording and count er: aim for fewer than 5.
+M: Learning a talk by heart: the examiner hears it and asks something else.
+M: Answering only yes or no to a follow-up question.
+C: to exchange opinions = обмінюватися думками; I see your point = я розумію твою думку; having said that = водночас, утім; all in all = загалом; the thing is = річ у тім, що; what struck me = що мене вразило; fair point = слушно; to go for = обрати; in that case = у такому разі; to sum up = підсумувати; a follow-up question = додаткове запитання; the opposite = протилежне
+V: an exhibition = виставка; a masterpiece = шедевр; a sculpture = скульптура; a performance = вистава, виступ; a rehearsal = репетиція; a stage = сцена; a plot = сюжет; a character = персонаж; a sequel = продовження (фільму); to be based on = бути заснованим на; a cast = акторський склад; gripping = захопливий; moving = зворушливий; dull = нудний; an audience = глядачі, публіка; applause = оплески; a venue = місце проведення; heritage = спадщина; folk music = народна музика; a contemporary artist = сучасний художник; a critic = критик; overrated = переоцінений; a must-see = те, що обов'язково треба побачити; to be set in = відбуватися в (про сюжет); a novel = роман; an extract = уривок; a crowd = натовп
+@en30
+G: You find and correct the 25 mistakes that Ukrainian speakers make most often at B2.
+P: Articles and nouns | No article is the number one mistake: I have a car, She is a doctor, the sun. Uncountable: advice, information, news, furniture, money, homework: The news is good; a piece of advice.
+P: Verbs that need another preposition | Listen to, wait for, depend on, explain something to somebody, answer a question (без to), discuss a problem (без about), enter a room, call somebody (без to), agree with a person.
+P: Word order | Adverbs do not split the verb and the object: I speak English well, not I speak well English. Questions inside sentences: I don't know where he is, not where is he.
+P: Tenses | If I will have: after if and when Present: when I come. I am agree: I agree. Since two years: for two years. I live here five years: I've lived here for five years.
+P: False friends (хибні друзі) | actual: справжній (актуальний is current, relevant); accurate: точний; magazine: журнал; sympathetic: співчутливий (симпатичний is nice, likeable); eventually: врешті; perspective: погляд (перспектива is prospect); intelligent: розумний.
+P: Direct translation | Make a photo: take a photo. I feel myself good: I feel good. How do you call it: What do you call it. It depends from: depends on. People is: people are. I very like: I really like. In the picture, on Monday, at home, by car.
+E: He explained me the rule. | He explained the rule to me. Після explain: щось, потім to кому.
+E: I don't know what does it mean. | I don't know what it means. У непрямому запитанні порядок звичайний.
+E: She is sympathetic. | Вона співчутлива. «Вона симпатична» це She is nice.
+X: Dear diary of mistakes, today I counted. In one page of my essay there were eleven mistakes, and nine of them were old friends. Three times I forgot the article. Twice I wrote «discuss about». Once I told my teacher that she was very sympathetic, and she thanked me for noticing how she worries about her students. I had only wanted to say she was nice. So I have made a plan. I keep a list of my ten favourite mistakes on the first page of the notebook. Before I hand in any text, I read it ten times, and each time I look for only one mistake. The first time I check only articles, the second time only prepositions. It sounds boring, but it takes six minutes. Last week my essay had two mistakes, and both of them were new. My teacher said she had never been so happy to see new mistakes. | to hand in: здати роботу; to notice: помічати; favourite: улюблений; both: обидва
+q: How many of the eleven mistakes were old? | Nine | Two | Three
+q: What did the teacher think «sympathetic» meant? | That she cares about her students | That she is pretty | That she is strict
+q: How does the writer check a text? | Ten times, one type of mistake each time | Once, very slowly | With a friend
+q: Why was the teacher happy? | The mistakes were new | There were no mistakes | The essay was short
+Y: Which three mistakes do you make most often? | I tend to forget … I still mix up … To fix this, I …
+Y: Explain to a friend how to use for and since. | You use for with … and since with …
+Y: Tell a funny story about a misunderstanding. | Once I said … but I actually meant …
+t: Correct: «He gave me a good advice». | He gave me some good advice | He gave me good advices | He gave me the good advices #1
+t: Correct: «I'm agree with you». | I agree with you | I agreed to you | I am agreeing you #4
+t: Correct: «Can you explain me this?» | Can you explain this to me? | Can you explain to me it? | Can you explain me about this? #2
+t: Correct: «I speak very well English». | I speak English very well | I very well speak English | I speak English very good #3
+t: Correct: «We discussed about the plan». | We discussed the plan | We discussed on the plan | We discussed for the plan #2
+t: «When I will come home, I'll call you». Correct the first part. | When I come home | When I would come home | When I'll came home #4
+s: What does «actual» mean? | справжній | актуальний | активний | акуратний #5
+s: Correct: «I don't know where is the station». | I don't know where the station is | I don't know where does the station | I don't know the station where is #3
+s: Correct: «I live here since five years». | I have lived here for five years | I live here for five years ago | I have lived here since five years #4
+s: Translate: «Вона дуже симпатична». | She is very nice | She is very sympathetic | She is very sympathy #5
+s: Correct: «It depends from the weather». | It depends on the weather | It depends of the weather | It is depends on the weather #6
+s: Correct: «The news are bad». | The news is bad | The news were bad | A news is bad #1
+s: Translate: «Я почуваюся добре». | I feel good | I feel myself good | I'm feel well myself #6
+W: Take three of your own texts and correct them. Write out every mistake in two columns: how it was, how it should be. | Read each text six times: articles, prepositions, word order, tenses, false friends, spelling. Count mistakes of each type and choose the three most frequent. Add them to the «Помилки» section.
+M: Checking everything at once: the eye slides over old mistakes.
+M: Correcting without writing the rule: the mistake comes back in a week.
+C: a false friend = хибний друг перекладача; sympathetic = співчутливий; accurate = точний; current = поточний, актуальний; a prospect = перспектива; to hand in = здати (роботу); a piece of advice = порада; to mix up = плутати; to notice = помітити; frequent = частий; to depend on = залежати від; likeable = симпатичний
+V: awkward = незграбний, незручний; a slip of the tongue = обмовка; to mispronounce = неправильно вимовити; literal = буквальний; a native speaker = носій мови; an equivalent = відповідник; to translate word for word = перекладати дослівно; to stem from = походити від; a pattern = закономірність; an exception = виняток; redundant = зайвий; to omit = пропускати; ambiguous = двозначний; to make sense = мати сенс; a tense = граматичний час; spelling = правопис; a comma = кома; a full stop = крапка; a capital letter = велика літера; to highlight = виділити; to correct = виправляти; to get the hang of = набити руку; by heart = напам'ять; gradually = поступово; to stick in one's memory = закарбуватися в пам'яті; fabric = тканина; a decade = десятиліття
+@en31
+G: You do B2 reading and listening at exam speed and know where you lose points.
+P: Where the time goes | Reading: about 40 seconds per question. If a question takes 90, mark it, guess, move on. An empty answer is always wrong, a guess is right in one case out of three or four.
+P: Reading for the main idea | First and last sentences of paragraphs, then the question, then the exact place. The answer is almost never in the same words: the text says costs little, the option says is affordable. If an option repeats the text word for word, be careful.
+P: Three types of wrong options | Not said: sounds logical but is not in the text. Too strong: all, never, only. Half true: the first part is right, the second is not.
+P: Listening: prediction | Before the recording look at the gap and predict: a number, a name, a noun? In multiple choice, underline what differs between the options, not what is the same.
+P: Listening: the correction trap | Speakers change their mind: Let's meet at six. Oh, wait, the shop closes at six, so make it five. The answer is the last version. Signals: actually, no, sorry, or rather, instead.
+P: Analysis after the test | Write down for each mistake: vocabulary, trap, speed or attention. After three tests you see your main type and train only that.
+E: Text: The course is free for students under 25. Option: All students can take the course for free. | Too strong: all. Старші за 25 платять.
+E: The train leaves at 8.15. Sorry, that's the old timetable, it's 8.50 now. | Відповідь 8.50. Перше число це пастка.
+E: The text says «hardly anyone came»; the option says «the event was not popular». | Правильна відповідь: перефразування.
+X: Announcement: Good morning, and welcome to the City Library. I'd like to tell you about some changes. From Monday we open at nine instead of ten, but only on weekdays. On Saturdays the hours stay the same, and we remain closed on Sundays. The reading room on the first floor is being painted, so please use the one on the second floor until the end of the month. Now, about the book club. It normally meets on Tuesdays, but this month we've moved it to Wednesday, because the author we have invited can't come on Tuesday. Tickets for the meeting are free for members, and visitors pay five pounds. Actually, no, sorry, that was last year's price. It's seven pounds now. You can book online or at the desk. Finally, someone has left a green umbrella and a pair of glasses near the entrance. The glasses have already been collected, but the umbrella is still here. Thank you, and enjoy your day. | weekdays: будні; to remain: залишатися; entrance: вхід; to collect: забрати; desk: стійка
+q: When does the library open on Saturday now? | At ten, as before | At nine | It is closed
+q: When does the book club meet this month? | On Wednesday | On Tuesday | On Monday
+q: How much do visitors pay? | Seven pounds | Five pounds | Nothing
+q: What is still at the desk? | An umbrella | Glasses | Both things
+Y: Which part of the exam is hardest for you and why? | I tend to lose points when … The problem is usually …
+Y: Tell a partner about a change of plans. | We were going to … Actually, … So let's … instead.
+Y: How do you read a long article quickly? | First I skim … Then I look for …
+t: The text says «costs little». Which option means the same? | It is affordable | It is free | It is worthless #2
+t: You are stuck on a question for 90 seconds. What do you do? | Guess, mark it and move on | Leave it empty | Read the whole text again #1
+t: «Let's meet at six. No, make it five». When? | At five | At six | At half past five #5
+t: Option: «Nobody liked the film». Text: «Few people liked it». What is wrong? | The option is too strong | It is not said | It is correct #3
+t: What do you do before the recording starts? | Read the options and predict | Close your eyes | Write the answers #4
+t: Which word signals a correction? | Actually | Moreover | Therefore | Firstly #5
+s: An option repeats the text word for word. You should … | check it with care: it may be a trap | choose it at once | always cross it out #2
+s: The text does not mention the price, but the option says it was high. Type of trap? | Not said | Too strong | Half true #3
+s: «She left the job because of the pay, not the hours». Why did she leave? | Because of the pay | Because of the hours | Both #5
+s: You lost 6 points on unknown words and 1 on speed. What do you train? | Vocabulary | Reading speed | Handwriting #6
+s: Text: «hardly anyone». Option: | very few people | everyone with difficulty | a hard person #2
+s: A gap in the notes: «Meet at the ___ gate». What can you predict? | An adjective or a name of the gate | A verb | A price #4
+W: After a timed test write an analysis: a table with the type of each mistake and a one-week plan. | Four types: vocabulary, trap, speed, attention. Count them, choose one or two and write exactly what you will do on each of 7 days for 15 minutes.
+M: Choosing an option because you see the same words in the text.
+M: Listening to the first number and not waiting for the correction.
+C: to skim through = переглянути побіжно; a trap = пастка; to underline = підкреслити; hardly anyone = майже ніхто; or rather = чи радше; to predict = передбачити; instead = натомість; an option = варіант; attention = увага; timetable = розклад; to be stuck = застрягнути; word for word = слово в слово
+V: a paragraph = абзац; to match = зіставити; a statement = твердження; to rule out = виключити; precise = точний; vague = розпливчастий; an excerpt = уривок; tone = тон; to infer = робити висновок з натяку; background noise = фоновий шум; a recording = запис; to mumble = бурмотіти; to rewind = перемотати; subtitles = субтитри; to miss the point = не зрозуміти суті; a gist = суть; in short = коротко кажучи; a genre = жанр; to paraphrase = перефразувати; a distractor = відволікальний варіант; to jump to conclusions = робити поспішні висновки; instantly = миттєво; a footnote = виноска; a glance = швидкий погляд; to glance at = глянути на; patience = терпіння; on second thoughts = поміркувавши ще раз
+@en32
+G: You pass a full mock exam and know exactly which topics to repeat before C1.
+P: A mock test is a rehearsal | Same time of day, same order, no phone, no pauses. Listening, reading, writing in one go: 2 hours 40 minutes. Speaking the next day, recorded.
+P: How to count | Count the percent for each part separately. 75% and more: ready. 60-74%: two weeks of work on this part. Less than 60%: go back to the topics in this journal.
+P: Grammar that brings the most points | Conditionals, passive, reported speech, relative clauses, articles, perfect tenses. If you make fewer than 2 mistakes per 10 in these six, you are above B2.
+P: Writing: check yourself against four questions | Did I answer every point of the task? Can the reader follow the paragraphs? Did I use at least 5 structures above A2? Are there fewer than 5 mistakes per 100 words?
+P: Common reasons for a lost point | Too few words, the wrong style, one point of the task forgotten, no paragraphs. None of them is about grammar, and all of them can be fixed in a day.
+E: Listening 80%, reading 72%, writing 68%, speaking 75% | Plan: reading speed and one timed text every second day.
+E: If I had known about the traffic, I would have left earlier. | Перевірка себе: третій умовний без пауз означає B2.
+E: The report, which was written by two students, had been lost before anyone read it. | Означальне речення, пасив і Past Perfect в одному реченні.
+X: When I sat my first mock exam, I was sure I would do well. I had been learning English for ten years, and I watched series without subtitles. The result was a cold shower. I got ninety per cent for listening and only fifty-five for writing. I had written a lovely story, but the task had asked for a report. My teacher told me something I have never forgotten: the exam does not check how much you know, it checks whether you can do what you are asked to do. For the next month I did one thing. Before writing a single word, I underlined every verb in the task: describe, compare, suggest. Then I ticked each of them after writing. In the second mock exam my writing went up to seventy-eight, although my English had hardly changed. If I had listened to my pride, I would still be writing lovely stories. | a cold shower: холодний душ; to tick: поставити галочку; pride: гордість; hardly: майже не
+q: Why was the first writing result so low? | The task asked for a report, not a story | There were many spelling mistakes | He had no time
+q: What does the exam check, according to the teacher? | If you can do what you are asked | How many words you know | How long you have studied
+q: What did the writer underline? | Verbs in the task | New words | His mistakes
+q: What changed by the second exam? | The writing result | His level of English | The teacher
+Y: What would you have done differently in your last test? | If I had …, I would have … Next time I'll …
+Y: Describe your plan for the next month. | I'm going to … By the end of January I'll have …
+Y: Is it fair to judge people by exams? | On the one hand … Having said that …
+t: By June I ___ all the B2 topics. | will have finished | will finished | have finished | finish #3
+t: The letter ___ yesterday. | was sent | is sent | sent | has been sent #3
+t: She asked me where I ___. | lived | do live | did live | live in #3
+t: This is ___ most useful book I've ever read. | the | a | an | (nothing) #3
+t: A part with 68% needs … | two weeks of work on this part | nothing | starting English from zero #2
+t: The man ___ car was stolen called the police. | whose | who | which | who's #3
+s: If I ___ about it, I would have come. | had known | knew | would know | have known #3
+s: The task asks you to describe, compare and suggest. You described and compared. What happens? | You lose points for the missing part | Nothing | You get extra points for style #5
+s: I wish I ___ more time now. | had | have | would have had | will have #3
+s: He denied ___ the window. | breaking | to break | break | that break #3
+s: How do you do a mock exam? | In one go, with no phone | In four parts over a week | With a dictionary #1
+s: You got 90% for grammar and 55% for writing. The likely reason: | the task or style was misunderstood | your grammar is weak | you know too few tenses #5
+W: A letter and an essay, timed: 60 minutes for both. | Underline every verb in the tasks. After writing answer the four questions from the lesson. Count words and mistakes per 100 words, write the result into «Перевірки».
+M: Doing a mock exam with pauses: the result tells you nothing.
+M: Repeating the parts you are already good at because it is pleasant.
+C: a rehearsal = репетиція; in one go = за один раз; a cold shower = холодний душ; pride = гордість; to tick = поставити галочку; to judge = судити, оцінювати; the wrong style = не той стиль; separately = окремо; fair = справедливий; a point = бал, пункт; to do well = успішно впоратися; ready = готовий
+V: an outcome of the test = підсумок тесту; borderline = межовий; a pass mark = прохідний бал; to resit = перескладати; certificate = сертифікат; nerve-racking = нервовий, виснажливий; to go blank = забути все в голові; to breeze through = пройти легко; to scrape through = ледве скласти; to stay focused = зберігати зосередженість; intense = напружений; a time limit = обмеження в часі; valid = дійсний; to register = зареєструватися; an entry fee = внесок за участь; identification = документ, що посвідчує особу; an invigilator = спостерігач на іспиті; to cheat = списувати; strict rules = суворі правила; to be allowed to = мати дозвіл; to calm one's nerves = заспокоїти нерви; a good night's sleep = добрий сон; brain = мозок; to boost confidence = додати впевненості; to live up to = виправдати (сподівання); a turning point = переломний момент; to aim for = прагнути до
+@en33
+G: You turn your list of weak topics into a two-week plan and repair them one by one.
+P: Choose three, not ten | Open «Помилки» in the journal. Take the three rules with the most mistakes. Working on ten at once gives nothing. One weak topic takes two or three days.
+P: The repair cycle | 1. Read the rule and say it in your own words. 2. Ten controlled sentences. 3. A short text where the rule is needed. 4. Speak for a minute using it. 5. Return in 3 days and in 10 days.
+P: Find the root | A mistake in reported speech may come from Past Perfect; a mistake in the passive may come from the third form of the verb. If the repair does not work, go one step lower.
+P: Mixed practice | When every task in a row is about one rule, you do not have to choose, so it is easy. Mix three rules in one exercise: choosing the rule is the real skill.
+P: Words are weak points too | If you understand the grammar but lose the meaning, count unknown words. More than 5 in 100: choose easier texts and add 10 words a day.
+E: Weak: third conditional. Root: had + third form. | Спочатку 20 неправильних дієслів, потім сама умова.
+E: Mix: If he (come) earlier, he (meet) her. She said she (wait) an hour. | had come, would have met; had waited. Два правила, одна форма.
+E: I can explain it to my little brother. | Тест на розуміння: якщо пояснив просто, то зрозумів.
+X: Olena had a list of nineteen weak topics, and every evening she looked at it and felt tired. One day her brother, who repairs old radios, asked her a question: when a radio does not work, do I replace all the parts? No. I look for the one that stops the others. So Olena sorted her mistakes. It turned out that eleven of the nineteen had the same root: she did not know the third form of about thirty verbs. She wrote them on cards and learned them in six days. Suddenly the passive became clear, then Present Perfect, and after that the third conditional, which she had been afraid of for years. Only then did she take the next topic, articles. It was harder, because there was no single root. She read one short text a day and explained every article aloud. A month later her list had four topics. She was no longer tired. She was curious. | to sort: сортувати; it turned out: виявилося; a root: корінь; single: єдиний; curious: допитливий
+q: What does the brother repair? | Old radios | Cars | Clocks
+q: What was the root of eleven topics? | The third form of verbs | Articles | Word order
+q: Why were articles harder? | There was no single root | There were too many rules in the book | She had no time
+q: How many topics were left after a month? | Four | Nineteen | Eleven
+Y: What are your three weak topics? How did you find them? | It turned out that … The root of the problem is …
+Y: Explain one rule to a beginner in one minute. | Imagine that … For example, … So remember: …
+Y: What helps you to keep learning when you are tired? | What works for me is …
+t: How many weak topics do you repair at the same time? | Three | Ten | All of them #1
+t: You keep making mistakes in the passive. Where can the root be? | In the third form of the verb | In articles | In spelling #3
+t: What makes practice harder and more useful? | Mixing several rules | Repeating one rule 50 times | Reading the answers first #4
+t: When do you come back to a repaired topic? | In 3 days and in 10 days | Never | In a year #2
+t: She has ___ (write) three letters. | written | wrote | writed | writing #3
+t: More than 5 unknown words in 100. What do you do? | Take an easier text | Read faster | Stop reading #5
+s: If he had ___ (come), we would have ___ (win). | come, won | came, won | come, win | came, winned #3
+s: The bridge ___ (build) in 1900. | was built | built | was build | has built #3
+s: ___ sun was hot, so we bought ___ ice cream. | The, an | A, the | The, the | (nothing), a #4
+s: She said she ___ (see) the film before. | had seen | has saw | saw yet | had saw #4
+s: How do you know you understand a rule? | You can explain it simply | You have read it twice | You like it #2
+s: He suggested ___ to the lake. | going | to go | go to | us to go #4
+W: Two pieces of writing (150 words each) in which your three weak rules are needed. | Before writing, make a list of 10 sentences you want to use. Underline each place with a weak rule and explain it in the margin. Return in 3 days and rewrite one of the texts from memory.
+M: Making a new long list instead of closing three topics.
+M: Doing only easy exercises on one rule and thinking the topic is closed.
+C: it turned out that = виявилося, що; a root = корінь; to sort = сортувати; to repair = лагодити; a weak point = слабке місце; aloud = уголос; curious = допитливий; single = єдиний; in one's own words = своїми словами; to replace = замінювати; suddenly = раптом; no longer = більше не
+V: to mend = лагодити; to patch up = підлатати, залагодити; trial and error = метод спроб і помилок; deliberate = свідомий, навмисний; a breakthrough moment = момент прориву; to crack = розколоти, розгадати; to nail it = зробити бездоганно; mental = розумовий; to digest = засвоїти; from time to time = час від часу; every other day = через день; to sharpen = нагострити; a skill set = набір умінь; to be stuck in a rut = застрягти в рутині; to build on = спиратися на; solid foundation = міцна основа; to work wonders = творити дива; tricky = підступний; to get to the bottom of = докопатися до суті; to iron out = усунути, згладити; a remedy for = засіб від; to lag behind = відставати; keen = завзятий; to make up ground = надолужити; sceptical = скептичний; to stay motivated = зберігати мотивацію; to break a habit = позбутися звички
+@en34
+G: You complete the B2 level: the last mock exam and a clear plan for exam day.
+P: Is B2 really behind you? | Four signs: three mock tests above 75%, you talk for two minutes without notes, you write 200 words in 30 minutes, you understand a film with English subtitles.
+P: The last week | No new topics. Every day: one timed part, 20 minutes of mistakes, cards. Two days before: only light repetition. The evening before: documents, route, sleep.
+P: Exam day | Eat, arrive 30 minutes early, speak a little English aloud on the way so that you start warm. In listening do not think about the answer you missed: you will lose the next two.
+P: Speaking: the first minute | Greet, smile, answer the easy questions in 2-3 sentences. The examiner forms an impression in the first minute, and you calm down.
+P: After B2: what changes at C1 | B2: people understand you. C1: you choose how you sound. The new topics: emphasis, reduced clauses, register, collocations, academic writing. Less «is it correct?» and more «is it the best way to say it?»
+E: B2: Many people think that the law is bad. | C1: The law is widely regarded as flawed.
+E: B2: I didn't know that it was so hard. | C1: Little did I know how hard it would be.
+E: I'm afraid I missed the question. Could you say it again, please? | На іспиті перепитати дозволено.
+X: The night before the exam I laid out my passport, two pens and a bottle of water, set two alarms and went to bed at ten. I had expected not to sleep at all, but I slept like a log. In the morning I talked to my cat in English while making breakfast, which must have sounded strange to the neighbours. In the listening part I missed one answer completely. A month before, I would have panicked. This time I put a small cross next to it and moved on, and the next four questions went well. The essay was about city transport, a topic I had written about twice. In the speaking part the examiner asked whether I preferred the sea or the mountains. I nearly laughed, because it was the very first question in my notebook. Three weeks later an email arrived. I read the number, closed the laptop, and opened it again just to make sure. | to lay out: розкласти; to sleep like a log: спати як убитий; a cross: хрестик; to make sure: переконатися
+q: What did the writer do while making breakfast? | Talked to the cat in English | Read the notes | Called a friend
+q: What happened when one answer was missed? | The writer marked it and moved on | The writer panicked | The recording was repeated
+q: What was the essay about? | City transport | The sea | Animals
+q: Why did the writer nearly laugh? | The question was the first one in the notebook | The examiner made a joke | The cat was there
+Y: Tell the story of your most stressful day. | The night before, I … I had expected … but …
+Y: What will you do differently at C1? | From now on, I'm going to … rather than …
+Y: The sea or the mountains? Why? | I'd go for … The thing is …
+t: What do you do in the last week? | One timed part a day and old mistakes | Learn five new topics | Nothing at all #2
+t: You missed an answer in listening. What next? | Mark it and listen on | Think about it | Raise your hand #3
+t: At C1 the main question is … | Is it the best way to say it? | Is it long enough? | Is it fast? #5
+t: Which sentence sounds like C1? | The law is widely regarded as flawed | The law is bad | Many people don't like the law #5
+t: How early do you arrive? | 30 minutes | 2 minutes | 3 hours #3
+t: The email, ___ arrived on Friday, made me happy. | which | that | who | what #1
+s: I had expected ___ badly, but I slept well. | to sleep | sleep | slept | sleeping me #1
+s: Little ___ I know how hard it would be. | did | do | was | had #5
+s: He must ___ strange to the neighbours. | have sounded | sounded | has sounded | to sound #1
+s: Which is a sign that B2 is behind you? | Three mock tests above 75% | One lucky test | You have a B2 textbook #1
+s: «I slept like a log» means: | very well | very little | on the floor #1
+s: The examiner's question is not clear. What do you say? | Could you say it again, please? | What? | I don't know #4
+W: A letter and an essay, timed. Then a page «What I can do now that I could not do in autumn». | Compare with your first text from topic 1: length, mistakes per 100 words, structures. Write three goals for C1 with dates.
+M: Studying until 2 a.m. the night before: sleep gives more points.
+M: Stopping English after the exam: a month without practice takes back a lot.
+C: to lay out = розкласти; to sleep like a log = спати як убитий; to make sure = переконатися; widely regarded as = загальновизнаний як; an impression = враження; to panic = панікувати; from now on = відтепер; nearly = майже, ледь не; flawed = хибний, з вадами; register = стиль мовлення; to calm down = заспокоїтися; the very first = найперший
+V: to keep one's fingers crossed = тримати кулаки; butterflies in one's stomach = мандраж; to do one's utmost = зробити все можливе; to rise to the occasion = виявитися на висоті; a sigh of relief = зітхання полегшення; to celebrate = святкувати; well deserved = заслужений; to congratulate on = вітати з; a reward = нагорода; to take a break = зробити перерву; to be over the moon = бути на сьомому небі; to look forward = дивитися вперед; proficiency = високий рівень володіння; to refine = відточувати; nuance = нюанс; subtle = тонкий, ледь помітний; to convey = передати (думку); eloquent = красномовний; to elaborate on = розповісти докладніше; spontaneous = спонтанний; to come across as = справляти враження; a native-like accent = вимова як у носія; to embrace = прийняти, обійняти; to set the bar high = поставити високу планку; thought-provoking = той, що змушує думати; to strive for = прагнути до; lifelong learning = навчання впродовж життя
+@en60
+G: You ask any question naturally, use tags and short reactions, and keep small talk going.
+P: Subject and object questions | Who called you? (who is the subject: no do/did). Who did you call? (you is the subject: did). What happened? What did you do?
+P: Prepositions at the end | Who are you waiting for? What is it about? Where are you from? What … like? asks for a description: What's your boss like? How is she? asks about health.
+P: Indirect questions | Could you tell me where the bank is? Do you know if she works here? After the opening the word order is normal, without do. They are softer than direct ones.
+P: Question tags | Positive sentence, negative tag and the other way round: You're tired, aren't you? She doesn't smoke, does she? Special: I'm late, aren't I? Let's go, shall we? Nobody came, did they? Falling voice: you are sure; rising voice: you really ask.
+P: So do I, neither do I | The same auxiliary: I like tea. So do I. I can't swim. Neither can I. I've been there. So have I. If you differ: I don't like it. Really? I do.
+P: Keep the ball in the air | Echo questions: I've just come back from Peru. Have you? Follow-up: What was it like? Two reactions before your own story: Really? How come? Then: Something similar happened to me.
+E: Who told you that? Who did you tell? | Хто тобі сказав? Кому ти сказав?
+E: Do you have any idea what time it starts? | Не what time does it start.
+E: I've never eaten snails. Neither have I. You wouldn't, would you? | Я теж ні. Ти б не став, правда?
+X: Mark: Lovely evening, isn't it? Sofia: It is. You're a friend of Anna's, aren't you? Mark: That's right, we used to work together. And you are …? Sofia: Sofia, her neighbour. I live upstairs. Mark: Oh, do you? So you're the one who plays the piano! Sofia: Oh dear. You can't hear it from her flat, can you? Mark: No, no. She told me about it. She says it's like having a free concert. Sofia: How nice of her. Do you play anything? Mark: I used to play the guitar, but I gave it up. Sofia: So did I, actually, before the piano. What made you stop? Mark: My neighbours, to be honest. Sofia: No! Really? What did they say? Mark: They didn't say anything. They bought a drum kit. Sofia: You're joking, aren't you? Mark: I wish I were. Shall we get something to drink? Sofia: Good idea. Do you know where Anna keeps the glasses? | upstairs: поверхом вище; to give up: кинути; drum kit: ударна установка; to be honest: чесно кажучи
+q: How does Sofia know Anna? | She is her neighbour | They work together | They are sisters
+q: What instrument did both of them give up? | The guitar | The piano | The drums
+q: What did Mark's neighbours do? | They bought a drum kit | They called the police | They moved out
+q: What does Sofia ask at the end? | Where the glasses are | Where Anna is | What time it is
+Y: You are at a party and know nobody. Start a conversation. | Lovely …, isn't it? You're …, aren't you? What's … like?
+Y: Ask a partner five questions about work without «do you» at the start. | Could you tell me …? I was wondering …
+Y: React to the news: your friend has quit a job. | Have you? How come? What are you going to …?
+t: You live here, ___? | don't you | aren't you | do you | isn't it #4
+t: She can't swim, ___? | can she | can't she | does she | is she #4
+t: I love jazz. ___ | So do I | So I do | Neither do I | So am I #5
+t: Who ___ you that book? | gave | did give | did you give | gives did #1
+t: Could you tell me where ___? | the station is | is the station | does the station | station it is #3
+t: I haven't finished. ___ | Neither have I | So have I | Neither I have | Neither do I #5
+s: Let's order a pizza, ___? | shall we | will you | don't we | do we #4
+s: Nobody called, ___? | did they | didn't they | did he not | has it #4
+s: What does «What's he like?» ask about? | His character | His health | His hobbies | His choice of food #2
+s: Correct: «Do you know what time does it start?» | Do you know what time it starts? | Do you know what time starts it? | Know you what time it starts? #3
+s: Ask about the underlined person: «Olha called TOM». | Who did Olha call? | Who called Olha? | Who Olha called? #1
+s: «I've just come back from Peru». The best echo: | Have you? What was it like? | Did it? And then? | Aren't you? Peru? #6
+s: I'm late, ___? | aren't I | am not I | isn't I | don't I #4
+W: A dialogue at a party, 150 words: two strangers find something in common. | At least 3 tags, 2 echo questions, 1 indirect question, So do I and Neither do I. Each person reacts before telling their own story.
+M: Isn't it? after every sentence: the tag repeats the verb of the sentence.
+M: Word order in indirect questions: where is he after Do you know.
+C: a question tag = розділове запитання; so do I = я теж; neither do I = я теж ні; how come? = як так сталося?; what is it like? = яке воно?; to be honest = чесно кажучи; I was wondering = я хотів спитати; upstairs = нагорі; to have in common = мати спільне; a stranger = незнайомець; to react = реагувати; you're joking = ти жартуєш
+V: small talk = світська бесіда; to break the ice = розтопити лід; an awkward silence = незручна тиша; to gossip = пліткувати; a host = господар (вечірки); a guest = гість; to introduce = знайомити; to mingle = спілкуватися з гостями; sociable = товариський; shy = сором'язливий; chatty = балакучий; to nod = кивати; to shake hands = потиснути руки; to compliment = робити комплімент; a dress code = дрес-код; to be running late = спізнюватися; to pour = наливати; to propose a toast = проголосити тост; cheers = будьмо; to stay in touch = бути на зв'язку; to overhear = випадково почути; to wave = махати рукою; a housewarming party = новосілля; to turn into = перетворитися на; to get along = ладнати; to feel out of place = почуватися не у своїй тарілці; to be the life of the party = бути душею компанії
+@en61
+G: You talk about unreal situations and preferences with it's time, would rather, as if, suppose.
+P: One idea: past form, unreal meaning | After these phrases a past tense does not mean the past. It means: this is not so, but I want or imagine it. The same idea as in If I had and I wish I had.
+P: It's time | It's time to go: neutral. It's time we went: we should already be going. It's high time you found a job: strong criticism. After the subject always the past form.
+P: Would rather | About yourself: I'd rather stay at home (without to). Than: I'd rather walk than drive. About another person: I'd rather you didn't smoke here. About the past: I'd rather you had told me.
+P: Would prefer | I'd prefer to stay. I'd prefer you to stay. In general: I prefer tea to coffee, I prefer reading to watching TV. Rather and prefer have different grammar.
+P: As if, as though | He talks as if he knew everything (he does not). He looks as if he is tired (perhaps he is). About the past: She looked as if she had seen a ghost.
+P: Suppose, imagine, what if | Suppose you lost your job, what would you do? What if we moved to Kraków? A soft suggestion. If only I were taller! Were for all persons in careful style.
+E: It's high time we changed our habits. | Давно пора змінити звички. Минула форма, а йдеться про зараз.
+E: I'd rather you called me tomorrow. | Краще зателефонуй мені завтра.
+E: He spends money as if he were a millionaire. | Він витрачає гроші, наче мільйонер.
+X: Dear Kate, thanks for your honest letter. You wrote that I live as if I had two lives and was saving the second one for later. It hurt, but you are right. It's high time I changed something. So here is my plan, and I'd rather you didn't laugh. First, sleep. I go to bed at two and feel as if I had been hit by a bus every morning. From Monday I switch off the lights at eleven. Second, food. I'd rather cook simple soup than order another pizza. Suppose I managed it for just a month: I would save enough for a trip to see you. Third, work. My boss calls at nine in the evening as though it were normal. Yesterday I finally said: I'd prefer you to write to me during working hours. And you know what? He said sorry! If only I had said it a year ago. It's time we met. What if I came in March? Love, Dan | honest: чесний; to save for later: приберегти; to manage: упоратися; working hours: робочий час
+q: What did Kate write? | Dan lives as if he had two lives | Dan is a good cook | Dan should change his boss
+q: What time will Dan switch off the lights? | At eleven | At two | At nine
+q: How did the boss react? | He said sorry | He got angry | He fired Dan
+q: What does Dan suggest at the end? | Coming in March | Moving to Kate's city | Ordering a pizza
+Y: What is it high time you changed? | It's high time I … I'd rather … than …
+Y: Suppose you could live anywhere for a year. | Suppose I …, I would …
+Y: A flatmate does something annoying. Ask him to stop politely. | I'd rather you didn't … Would you mind …?
+t: It's time we ___ home. | went | go | will go | gone #2
+t: I'd rather ___ here. | stay | to stay | staying | stayed me #3
+t: I'd rather you ___ here. | didn't smoke | don't smoke | not smoke | not to smoke #3
+t: I prefer tea ___ coffee. | to | than | from | over than #4
+t: He acts as if he ___ the boss. | were | will be | has been be | is being been #5
+t: Suppose you ___ a million. What would you do? | won | win did | will win | have winning #6
+s: I'd rather you ___ me yesterday. | had told | told | tell | have told #3
+s: It's ___ time you apologised! | high | tall | big | long ago #2
+s: She looked as if she ___ a ghost. | had seen | sees | has see | will see #5
+s: Correct: «I'd prefer stay at home». | I'd prefer to stay at home | I'd prefer staying than home | I'd prefer that stay home #4
+s: What is the meaning of «It's time we left»? | We should already be leaving | We left some time ago | We will leave next year #1
+s: Translate: «Краще б ти не приходив завтра». | I'd rather you didn't come tomorrow | I'd rather you won't come tomorrow | I'd rather not you come tomorrow #3
+s: What ___ we tried another way? | if | about | when | does #6
+W: A letter to a friend about changing your habits, 150 words. | It's high time I …, I'd rather … than …, as if …, Suppose …, If only … Three habits: what is wrong, what you will do, one honest doubt.
+M: It's time we go: after the subject the past form is needed.
+M: I'd rather to stay: no to after rather.
+C: it's high time = давно пора; would rather = радше, краще б; would prefer = волів би; as if = наче, ніби; as though = неначе; suppose = припустімо; what if = а що, як; if only = якби ж; honest = чесний; to manage = упоратися; a ghost = привид; working hours = робочий час
+V: a bad habit = погана звичка; to bite one's nails = гризти нігті; to procrastinate = відкладати на потім; willpower = сила волі; to resist = опиратися; temptation = спокуса; to give in to = піддатися; a couch potato = домосід, ледар; to turn over a new leaf = почати з чистого аркуша; a resolution = обіцянка собі; in moderation = помірно; to indulge in = дозволяти собі, балувати; self-control = самовладання; to crave = жадати (їжі); to nag = чіплятися, докоряти; a night owl = сова (людина); addicted to = залежний від; to cut down = зменшити; a craving = сильне бажання; to reward oneself = нагородити себе; to slip back = повернутися до старого; lazy = лінивий; a lifestyle = спосіб життя; fussy = вередливий; a preference = уподобання; to be used to = бути звиклим до; spare time = вільний час
