@@ -5,6 +5,8 @@ window.GAS = true;
   const isO = x => x && typeof x === 'object' && !Array.isArray(x);
   const merge = (a, b) => { const r = isO(a) ? { ...a } : {}; for (const k in b) r[k] = isO(b[k]) ? merge(r[k], b[k]) : b[k]; return r; };
   window.savePage = (t, n) => call('savePage', t, n);
+  /* Учитель: старий код Google цих функцій ще не має. */
+  if (typeof google.script.run.tutor === 'function') { window.tutorCall = q => call('tutor', q); window.tutorKey = k => call('tutorKey', k); window.tutorState = () => call('tutorState'); }
   let batch = {}, wait = [], timer = 0, chain = Promise.resolve(), saves = 0, onData = null, onFail = null, last = 0, loading = false;
   /* Кілька змін поспіль ідуть одним запитом, запити йдуть по черзі. */
   const send = () => { const b = batch, w = wait; batch = {}; wait = []; timer = 0; saves++; chain = chain.then(() => call('save', JSON.stringify(b))).then(() => { saves++; w.forEach(x => x[0]()); }, e => { saves++; w.forEach(x => x[1](e)); }); };

@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 29;
+const BUILD = 30;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1248,8 +1248,295 @@ function vErrors() {
   <div><h3 style="margin-bottom:12px">Записано: ${list.length}</h3>${list.slice(0, 200).map(e => `<div class="li"><div><span class="tag ${esc(e.l)}">${esc(LN[e.l])}</span><s class="mut">${esc(e.w)}</s><p><b>${esc(e.r)}</b></p>${e.n ? `<p class="sm mut">${esc(e.n)}</p>` : ''}</div><button class="lk" id="xe-${e.id}" data-a="delerr" data-v="${e.id}">Видалити</button></div>`).join('') || '<p class="mut">Помилок поки немає. Після тесту або розмови запиши сюди 3-5 найчастіших.</p>'}</div></div>`;
 }
 
+/* ---------- учитель ----------
+   Намальований учитель говорить голосом браузера, слухає через розпізнавання Chrome.
+   Без ключа урок іде за готовим сценарієм із матеріалів теми. З ключем кожну репліку складає Claude: запит надсилає приватний скрипт Google, сторінка ключа не бачить. */
+const TN = { en: 'Emma', pl: 'Kasia', jp: 'Yuki' }, TS = { en: 'en', pl: 'pl', jp: 'ja' }, TJ = { en: 'en', pl: 'pl', ja: 'jp' }, TV = { en: 'en-GB', pl: 'pl-PL', ja: 'ja-JP', uk: 'uk-UA' }, TW = { en: 'англійською', pl: 'польською', ja: 'японською', uk: 'українською' };
+const TLOOK = {
+  en: { h: '#7a3b22', d: '#5c2917', s: '#f6cfb4', sh: '#e8b496', c: '#2f6f8f', i: '#4b7a46', b: '#6b3a28' },
+  pl: { h: '#e2b45c', d: '#c4923b', s: '#fbd8c2', sh: '#efbda1', c: '#fff4e6', i: '#3f79b5', b: '#a87732' },
+  jp: { h: '#26202c', d: '#110d16', s: '#f8d6b8', sh: '#e9bb97', c: '#f3b8c4', i: '#4a3024', b: '#2a2230' }
+};
+function face(l) {
+  const k = TLOOK[l], hair = {
+    en: [`<path fill="${k.d}" d="M104 206C84 96 142 52 202 52s116 46 96 154c-4 40 8 62 16 84-30 22-198 22-228 0 10-24 22-44 18-84z"/>`, `<path fill="${k.h}" d="M112 196c-14-84 32-128 90-128s100 40 88 126c-10-30-24-50-40-66-36 26-88 24-112 14-10 14-20 30-26 54z"/><path fill="none" stroke="${k.d}" stroke-width="3" stroke-linecap="round" opacity=".5" d="M150 100c18-14 40-18 62-16M236 92c18 8 32 24 40 46"/>`],
+    pl: [`<path fill="${k.d}" d="M106 200C90 100 140 50 200 50s112 50 94 150c0 26 4 40 8 54H98c4-14 8-28 8-54z"/><g fill="${k.h}" stroke="${k.d}" stroke-width="3"><path d="M292 226c22 6 26 26 14 42-18-4-30-18-26-38z"/><path d="M302 262c20 10 20 30 6 44-16-8-24-24-16-42z"/><path d="M304 300c16 12 14 30 0 42-14-10-18-26-10-42z"/></g><path fill="#d4213d" d="M290 336h22l4 12h-30z"/><path fill="${k.h}" d="M289 348h24c2 14-4 26-12 34-8-8-14-20-12-34z"/>`, `<path fill="${k.h}" d="M110 200C98 112 142 66 202 66s102 44 90 132c-8-34-22-58-52-78-30 34-88 34-108 24-12 14-18 32-22 56z"/><path fill="none" stroke="${k.d}" stroke-width="3" stroke-linecap="round" opacity=".55" d="M240 120c-20-20-46-30-70-30M252 112c18 14 28 34 32 54"/>`],
+    jp: [`<path fill="${k.d}" d="M102 210C86 96 140 50 200 50s114 46 98 160c0 44 6 84 10 122-40 14-176 14-216 0 4-38 10-78 10-122z"/>`, `<path fill="${k.h}" d="M108 214C92 116 138 64 200 64s108 52 92 150c-8-14-12-30-14-50-6 4-12 4-16 2l-4-14-8 16c-12 3-26 3-36 1l-6-18-8 18c-14 2-26 1-36-1l-8-15-6 14c-8 2-14 1-20-3-4 18-10 36-22 50z"/><path fill="none" stroke="#5a4c66" stroke-width="4" stroke-linecap="round" opacity=".7" d="M148 96c22-14 62-18 96-4"/>`]
+  }[l], eye = x => `<g class="ey"><ellipse cx="${x}" cy="194" rx="15" ry="13.5" fill="#fff"/><g class="pu"><circle cx="${x}" cy="195" r="9.5" fill="${k.i}"/><circle cx="${x}" cy="195" r="5" fill="#17141f"/><circle cx="${x + 3.5}" cy="191" r="3" fill="#fff"/></g><path fill="none" stroke="#2a1d1a" stroke-width="4" stroke-linecap="round" d="M${x - 16} 192c4-12 28-14 32-1"/></g>`;
+  return `<svg class="tch" id="t-face" viewBox="0 0 400 420" role="img" aria-label="Учителька ${TN[l]}">
+  <g class="bd"><path fill="${k.c}" d="M48 420c4-66 46-96 104-104h96c58 8 100 38 104 104z"/>${l === 'en' ? '<path fill="#fff" d="M152 316l48 46 48-46-14-10h-68z"/>' : l === 'pl' ? '<path fill="none" stroke="#d4213d" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round" d="M140 330c30 34 90 34 120 0"/>' : '<path fill="#fff" d="M150 316c10 34 90 34 100 0l-16-8h-68z"/>'}</g>
+  <g class="hd">${hair[0]}<path fill="${k.sh}" d="M168 262h64v52c-10 22-54 22-64 0z"/>
+  <ellipse cx="116" cy="206" rx="12" ry="18" fill="${k.sh}"/><ellipse cx="284" cy="206" rx="12" ry="18" fill="${k.sh}"/>
+  <path fill="${k.s}" d="M118 178c0-56 36-86 82-86s82 30 82 86c0 58-34 114-82 114s-82-56-82-114z"/>
+  <ellipse cx="146" cy="228" rx="16" ry="9" fill="#ee8d7d" opacity=".35"/><ellipse cx="254" cy="228" rx="16" ry="9" fill="#ee8d7d" opacity=".35"/>
+  ${eye(164)}${eye(236)}
+  <g class="br" fill="none" stroke="${k.b}" stroke-width="5.5" stroke-linecap="round"><path d="M144 168c10-8 26-9 36-3"/><path d="M220 165c10-6 26-5 36 3"/></g>
+  <path fill="none" stroke="${k.sh}" stroke-width="4.5" stroke-linecap="round" d="M200 200c-2 12-8 18-6 23 3 4 10 4 14 1"/>
+  <clipPath id="t-mc"><path id="t-mo" d="M176 252Q200 262 224 252Q200 264 176 252z"/></clipPath>
+  <g clip-path="url(#t-mc)"><rect x="150" y="230" width="100" height="60" fill="#6d1f2b"/><ellipse id="t-tg" cx="200" cy="288" rx="22" ry="12" fill="#e2747c"/><rect x="164" y="236" width="72" height="17" rx="5" fill="#fff"/></g>
+  <path id="t-ml" fill="none" stroke="#b8464f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M176 252Q200 262 224 252Q200 264 176 252z"/>
+  ${hair[1]}${l === 'en' ? '<g fill="none" stroke="#2b2b38" stroke-width="4"><circle cx="164" cy="195" r="25"/><circle cx="236" cy="195" r="25"/><path d="M189 191c6-5 16-5 22 0M139 190l-18-6M261 190l18-6"/></g>' : ''}</g></svg>`;
+}
+/* Форма рота: ширина, відкритість, округлення для кожного звука. */
+const MO = { r: [1, 0], a: [1.02, 1], e: [1.12, .55], i: [1.2, .3], o: [.72, .8], u: [.52, .5], m: [.96, .02], f: [1, .16], c: [1.02, .3] };
+const mouthOf = (c, j) => { if (j) { const v = Object.keys(VOW).findIndex(q => VOW[q].includes(c.replace(/[\u30a1-\u30f6]/, z => String.fromCharCode(z.charCodeAt() - 96)))); return v < 0 ? /[\u3040-\u9fff]/.test(c) ? 'e' : 'r' : 'aiueo'[v]; }
+  return /[aąàаяæ]/i.test(c) ? 'a' : /[eęеєэ]/i.test(c) ? 'e' : /[iyіїиj]/i.test(c) ? 'i' : /[oоё]/i.test(c) ? 'o' : /[uówуюł]/i.test(c) ? 'u' : /[mbpмбп]/i.test(c) ? 'm' : /[fvфв]/i.test(c) ? 'f' : /[\p{L}\d]/u.test(c) ? 'c' : 'r'; };
+let mt = null, mw = 1, mh = 0, mraf = 0;
+function lips() {
+  const p = $('t-mo'); if (!p) { mraf = 0; return; }
+  let k = 'r'; if (mt) { const n = mt.from + (performance.now() - mt.t) / 1000 * mt.v; k = n < mt.s.length ? mouthOf(mt.s[Math.floor(n)], mt.j) : 'r'; }
+  const [w, h] = MO[k]; mw += (w - mw) * .32; mh += (h - mh) * .38;
+  const W = 25 * mw, H = 30 * mh, y = (251 - 2 * (1 - mh)).toFixed(1), q = (y - -5 * (1 - mh) - -1.3 * H).toFixed(1), a = (200 - W).toFixed(1), z = (200 + W).toFixed(1), d = `M${a} ${y}Q200 ${(259 - 14 * mh).toFixed(1)} ${z} ${y}C${z} ${q} ${a} ${q} ${a} ${y}z`;
+  p.setAttribute('d', d); $('t-ml').setAttribute('d', d); $('t-tg').setAttribute('cy', (262 + H * .75).toFixed(1));
+  mraf = requestAnimationFrame(lips);
+}
+/* Голос. Утримується лише один виклик: новий або зупинка скасовують попередній. */
+let tk = 0, twd = 0;
+const tvoice = c => { const g = x => (/female|sonia|libby|hazel|zofia|zosia|paulina|agnieszka|nanami|haruka|ayumi|polina|google/i.test(x.name) ? 0 : 2) + (/natural|online|google|premium|enhanced/i.test(x.name) ? 0 : 1) + (/\bmale|ryan|thomas|george|marek|adam|keita|ichiro|ostap/i.test(x.name) ? 4 : 0); return (window.speechSynthesis?.getVoices() || []).filter(x => x.lang.replace('_', '-').slice(0, 2) === c).sort((a, b) => g(a) - g(b) || (b.lang.replace('_', '-') === TV[c]) - (a.lang.replace('_', '-') === TV[c]))[0]; };
+const tmute = () => { tk++; clearTimeout(twd); mt = null; window.speechSynthesis?.cancel(); };
+const cps = (c, r) => (c === 'ja' ? 6.5 : 14) * r;
+function tsay(segs, done) {
+  hush(); tmute(); const id = tk, L = segs.flatMap(s => (s.l === 'ja' ? sents(s.t) : s.t.split(/(?<=[.!?…])\s+/)).filter(x => x.trim()).map(t => ({ l: s.l, t: t.trim() }))), sy = window.speechSynthesis;
+  const go = i => {
+    if (id !== tk) return; clearTimeout(twd); mt = null; if (i >= L.length) return done?.();
+    const { l, t } = L[i], v = tvoice(l), r = T_?.slow ? .7 : l === 'en' ? 1 : l === 'uk' ? 1 : .85, est = t.length / cps(l, r) * 1000; let off = false; const next = () => { if (off) return; off = true; go(i + 1); };
+    tcap(l, t); if (!mraf) mraf = requestAnimationFrame(lips);
+    if (!sy || !v && sy.getVoices().length) { twd = setTimeout(next, Math.max(1400, t.length * 42)); return; }
+    const o = new SpeechSynthesisUtterance(t); o.lang = TV[l]; if (v) o.voice = v; o.rate = r;
+    o.onstart = () => { if (id === tk && !off) mt = { s: t, j: l === 'ja', from: 0, t: performance.now(), v: cps(l, r) }; };
+    o.onboundary = e => { if (mt && id === tk && !off && e.charIndex >= 0) { mt.from = e.charIndex; mt.t = performance.now(); } };
+    o.onend = o.onerror = next; T_.utt = o; sy.speak(o); twd = setTimeout(() => { if (!off && id === tk) { sy.cancel(); next(); } }, est * 2.6 + 5000);
+  };
+  go(0);
+}
+/* Слух: мікрофон сам закривається після паузи. */
+let te = null;
+const tdeaf = () => { if (te) { const x = te; te = null; clearTimeout(x.w); try { x.r.abort(); } catch { } } };
+function tear(done) {
+  tdeaf(); const R = SR(); if (!R || V.nosr) return tset('wait');
+  const r = new R(), me = te = { r, w: 0 }; let fin = '', live = '', alts = [], err = '';
+  r.lang = TV[T_.hl]; r.maxAlternatives = 5; r.interimResults = true; r.continuous = true;
+  const arm = ms => { clearTimeout(me.w); me.w = setTimeout(() => { try { r.stop(); } catch { } }, ms); };
+  r.onresult = e => { const p = []; live = ''; for (const x of e.results) { const t = x[0].transcript.trim(); if (!x.isFinal) { live += ' ' + t; continue; } p.length && t.startsWith(p.at(-1)) ? p[p.length - 1] = t : p.push(t); } fin = p.join(' '); if (e.results.length === 1) alts = [...e.results[0]].map(a => a.transcript); if (te === me) { const q = $('t-live'); if (q) q.textContent = (fin + live).trim(); arm(live || T_.live ? 1800 : 700); } };
+  r.onerror = e => { err = e.error; };
+  r.onend = () => { if (te !== me) return; te = null; clearTimeout(me.w); const t = (fin || live).trim(); if (t) return done(t, alts.length ? alts : [t]);
+    if (/not-allowed|service|audio-capture|language/.test(err)) { V.nosr = true; T_.er = 'Мікрофон тут недоступний. Дозволь його в налаштуваннях сайту (значок ліворуч від адреси) або друкуй відповіді.'; } else T_.er = err === 'network' ? 'Розпізнавання потребує інтернету.' : 'Не почула тебе. Натисни «Говорити» і спробуй ще раз.'; tset('wait'); };
+  try { r.start(); arm(9000); tset('hear'); } catch { te = null; tset('wait'); }
+}
+/* ---------- перебіг уроку ---------- */
+let T_ = null;
+const TST = { say: 'говорить', hear: 'слухає тебе', think: 'думає', wait: 'чекає на твою відповідь', end: 'урок закінчено' };
+const tl = () => { const a = TL.filter(l => TN[l]); return a.includes(V.tl_) ? V.tl_ : a.find(l => l === 'pl') || a[0]; };
+const tunit = l => cur(l) || COURSE[l].units.at(-1);
+const xlang = l => l === 'en' ? 'en' : S.settings?.tx || (tvoice('uk') ? 'uk' : 'en');
+const tcap = (l, t) => { const c = $('t-cap'); if (c) { c.textContent = t; c.lang = l; } };
+const tseg = s => s.l === 'uk' ? esc(s.t) : `<button class="vx" data-a="say" data-v="${esc(s.t)}" data-l="${TJ[s.l]}" data-r=".9">${esc(s.t)}</button>`;
+function tset(st) { if (!T_) return; T_.st = st; tdraw(); }
+function tdraw() { if (tab() !== 'tutor' || V.focus || !$('t-ctl')) return; $('t-face')?.setAttribute('data-st', T_.st); $('t-st').textContent = TST[T_.st]; const b = $('t-brd'), h = tboard(); if (b.innerHTML !== h) b.innerHTML = h; $('t-log').innerHTML = tlog(); const e = document.activeElement, f = $('t-ctl').contains(e) && e.id, at = f === 'tq' ? e.selectionStart : null; $('t-ctl').innerHTML = tctl(); if (f && $(f)) { $(f).focus({ preventScroll: true }); if (at != null) $(f).setSelectionRange(at, at); } $('t-log').scrollTop = 1e6; if (!mraf) mraf = requestAnimationFrame(lips); }
+const tnote = (who, h) => { T_.log.push({ who, h }); };
+/* Репліка вчителя: показати, сказати, потім слухати або йти далі. */
+function tspeak(m, then) {
+  tnote('t', m.html = `<p>${m.say.map(tseg).join(' ')}</p>${m.tr ? `<p class="sm mut">${esc(m.tr)}</p>` : ''}${(m.fix || []).map(f => `<p class="fx"><s>${esc(f.w)}</s> → <b>${esc(f.r)}</b>${f.n ? `<br><span class="sm">${esc(f.n)}</span>` : ''}</p>`).join('')}`);
+  if (m.board) T_.board = m.board; T_.last = m; T_.er = ''; tset('say');
+  tsay(m.say, () => { if (then) return then(); const k = tk; setTimeout(() => k === tk && tlisten(), 200); });
+}
+const tlisten = () => { if (!T_ || T_.st === 'end') return; if (T_.hands && !V.nosr && SR()) tear(tanswer); else tset('wait'); };
+function tanswer(t, alts) { tdeaf(); tmute(); T_.er = ''; tnote('me', `<p>${esc(t)}</p>`); T_.brain(t, alts || [t]); }
+function tstop() { tmute(); tdeaf(); if (T_ && ['say', 'hear'].includes(T_.st)) T_.st = 'wait'; }
+function tbegin(l, live) {
+  const u = tunit(l); if (!les(u)) return toast('До цієї теми ще немає готового уроку'); hush(); recStop();
+  T_ = { l, u, live, at: Date.now(), of: +(V.draft.tmin || 15), st: 'think', log: [], board: null, hl: TS[l], hands: true, fix: [], words: [], cost: 0, n: 0, ok: 0, er: '' };
+  if (live) { T_.sys = tsys(l, u, T_.of); T_.hist = []; T_.brain = tclaude; tclaude(null); } else { T_.brain = tcheck; T_.plan = tplan(l, u); T_.i = -1; const T = T_; setTimeout(() => T_ === T && T.i < 0 && tnext(), 300); }
+  setTimeout(() => { const n = document.querySelector('nav'), t = $('t-face'); if (t) scrollTo({ top: n.offsetTop, behavior: 'smooth' }); }, 60);
+}
+function tend(sum) {
+  const T = T_, m = Math.max(1, Math.min(120, Math.round((Date.now() - T.at) / 6e4))), k = today(); tdeaf(); T.m = m; T.sum = sum;
+  if (T.n) { patch('u-' + k.slice(0, 4), { t: { [uid()]: { l: T.l, u: T.u.id, d: k, m, live: !!T.live, sum: str(sum, 700), n: T.n, a: Date.now() } } }); setDay(k, { [T.l]: { m: mins(k, T.l) + m } }); }
+  tset('end');
+}
+
+/* ---------- урок без ключа: сценарій із матеріалів теми ---------- */
+const CUE = {
+  en: { hi: ['Hi! I am Emma, your English teacher. How are you today?', 'Привіт! Я Емма. Як справи сьогодні?'], nice: ['Lovely, thank you. Let us start.', 'Чудово, дякую. Почнімо.'], rep: ['Listen and repeat.', 'Послухай і повтори.'], ok: ['Very good!', 'Дуже добре!'], ok2: ['Well done!', 'Молодець!'], no: ['Not quite. Listen again.', 'Не зовсім. Послухай ще раз.'], go: ['Let us move on.', 'Ідемо далі.'], rule: ['Now, today’s rule. Look at the board.', 'Тепер правило. Дивись на дошку.'], ex: ['Here are some examples.', 'Ось приклади.'], q: ['Choose the right answer.', 'Обери правильну відповідь.'], ans: ['The right answer is:', 'Правильна відповідь:'], how: ['How do you say this in English?', 'Як це буде англійською?'], bye: ['That is all for today. Great work! See you soon.', 'На сьогодні все. Чудова робота! До зустрічі.'] },
+  pl: { hi: ['Cześć! Jestem Kasia, twoja nauczycielka. Powiedz: cześć!', 'Привіт! Я Кася, твоя вчителька. Скажи: cześć!'], nice: ['Bardzo mi miło. Zaczynamy!', 'Дуже приємно. Починаємо!'], rep: ['Posłuchaj i powtórz.', 'Послухай і повтори.'], ok: ['Bardzo dobrze!', 'Дуже добре!'], ok2: ['Świetnie!', 'Чудово!'], no: ['Jeszcze raz. Posłuchaj.', 'Ще раз. Послухай.'], go: ['Idziemy dalej.', 'Ідемо далі.'], rule: ['Teraz zasada. Popatrz na tablicę.', 'Тепер правило. Подивись на дошку.'], ex: ['Oto przykłady.', 'Ось приклади.'], q: ['Wybierz dobrą odpowiedź.', 'Обери правильну відповідь.'], ans: ['Dobra odpowiedź to:', 'Правильна відповідь:'], how: ['Jak to powiedzieć po polsku?', 'Як це сказати польською?'], bye: ['To wszystko na dzisiaj. Dobra robota! Do zobaczenia!', 'На сьогодні все. Гарна робота! До побачення!'] },
+  jp: { hi: ['こんにちは。ゆきです。こんにちは、と言ってください。', 'Добрий день. Я Юкі. Скажи: こんにちは.'], nice: ['はじめまして。はじめましょう。', 'Приємно познайомитися. Почнімо.'], rep: ['聞いて、言ってください。', 'Послухай і скажи.'], ok: ['いいですね！', 'Добре!'], ok2: ['よくできました！', 'Молодець!'], no: ['もう一度、聞いてください。', 'Послухай ще раз.'], go: ['次です。', 'Далі.'], rule: ['ルールです。黒板を見てください。', 'Правило. Подивись на дошку.'], ex: ['例です。', 'Приклади.'], q: ['答えはどれですか。', 'Яка відповідь правильна?'], ans: ['答えは、', 'Правильна відповідь:'], how: ['日本語で何と言いますか。', 'Як це буде японською?'], bye: ['今日はここまでです。お疲れさまでした！', 'На сьогодні все. Гарна робота!'] }
+};
+function tplan(l, u) {
+  const x = les(u), z = x.points.map((p, i) => ({ p, i: i + 1 })).find(q => q.p.more) || { p: x.points[0], i: 1 }, C = (pool(u).C.filter(r => Math.floor(+r.split(':')[2] / 100) === z.i)), c = (C.length ? C : [...sel(u, 'c', 20)].sort((p, q) => /^(Напиши|Write)/.test(item(p).t.q) - /^(Напиши|Write)/.test(item(q).t.q))).slice(0, 3);
+  const w = sel(u, 'z', 4), a = w.filter(r => item(r)?.w).slice(0, 3), e = w.length > 2 ? [] : x.examples.map(q => ({ say: pure(q.a, l), tr: q.b, l })).filter(q => q.say && !cyr.test(q.say)).slice(0, 4);
+  return [{ k: 'hi' }, ...w.map(r => ({ k: 'rep', r })), ...e.map(it => ({ k: 'rep', it })), { k: 'rule', z }, ...c.map(r => ({ k: 'ch', r })), ...sel(u, 'v', 2).map(r => ({ k: 'rep', r })), ...a.map(r => ({ k: 'how', r })), { k: 'bye' }];
+}
+const titem = s => s.it || s.r && item(s.r);
+const tcue = (n, more = [], x = {}) => { const [t, tr] = CUE[T_.l][n]; return { say: [...(x.pre || []), { l: TS[T_.l], t }, ...more], tr, ...x }; };
+function tnext() {
+  if (!T_) return; const s = T_.plan[++T_.i], l = TS[T_.l], it = s && titem(s); T_.t = 0; T_.opts = null; T_.wait = null; if (!s) return; if (s.r && !it) return tnext();
+  const pre = T_.pre || []; T_.pre = null; const go = (n, more, x) => { const m = tcue(n, more, { ...x, pre }); tspeak(m, x?.then); };
+  if (s.k === 'hi') return go('hi', [], { board: { t: T_.u.g, tr: les(T_.u).goal } });
+  if (s.k === 'rep') return go('rep', [{ l, t: it.say }], { board: { t: it.say, tr: it.w?.b || it.tr || '' } });
+  if (s.k === 'how') { const m = CUE[T_.l].how; return tspeak({ say: [...pre, { l, t: m[0] }, ...(tvoice('uk') ? [{ l: 'uk', t: it.w.b }] : [])], tr: m[1] + ' ' + it.w.b, board: { t: it.w.b, tr: 'Скажи або надрукуй переклад' } }); }
+  if (s.k === 'ch') { const t = it.t, o = t.o.map((v, i) => [mix(i + t.q), i]).sort((a, b) => a[0] - b[0]).map(v => v[1]); T_.opts = o; const q = asked(t, T_.l); return go('q', q && T_.l !== 'jp' ? [{ l, t: q }] : [], { board: { t: t.q, tr: '' } }); }
+  if (s.k === 'rule') { const { p } = s.z, e = (p.more?.e || x3(T_.u)).slice(0, 3), en = T_.l === 'en'; const say = [{ l: en ? 'en' : 'uk', t: p.t }], ex = e.map(v => ({ l, t: pure(v[0], T_.l) || v[0] })).filter(v => !cyr.test(v.t)); return go('rule', [...(en || tvoice('uk') ? say : []), { l, t: CUE[T_.l].ex[0] }, ...ex], { board: { t: p.h, h: `<p>${vtext(p.t, T_.l)}</p>${e.map(v => `<p><b>${fx(v[0], T_.l)}</b> ${snd(v[0], T_.l)}<br><span class="sm">${fx(v[1], T_.l)}</span></p>`).join('')}` }, then: () => { T_.wait = 'next'; tset('wait'); } }); }
+  const sum = tsum();
+  go('bye', [], { board: { t: T_.u.g, tr: sum }, then: () => tend(sum) });
+}
+const tagain = () => T_.fix.length ? ' Повторити: ' + T_.fix.map(f => f.r.replace(/[.!?。]+$/, '')).join('; ') + '.' : '', tsum = () => `Тема «${T_.u.g}». Правильно ${T_.ok} з ${T_.n}.${tagain()}`;
+const x3 = u => les(u).examples.map(e => [e.a, e.b]);
+/* Перевірка відповіді в сценарії. */
+function tcheck(t, alts) {
+  const s = T_.plan[T_.i], it = titem(s), l = TS[T_.l], praise = () => { const c = CUE[T_.l][T_.n % 2 ? 'ok' : 'ok2']; return [{ l, t: c[0] }]; };
+  if (s.k === 'hi') { T_.pre = [{ l, t: CUE[T_.l].nice[0] }]; return tnext(); } if (s.k === 'rule') return tnext();
+  let ok; if (s.k === 'ch') { const o = it.t.o, b = o.map((v, i) => [Math.max(spoken(alts, v, T_.l).p, canon(t) === canon(v) ? 2 : 0), i]).sort((a, c) => c[0] - a[0])[0]; if (b[0] < .6) { T_.er = 'Не розпізнала варіант. Натисни на нього або скажи ще раз.'; return tset('wait'); } ok = b[1] === 0; }
+  else { const core = v => v.replace(/^(to|an?|the) /, ''); ok = spoken(alts, core(it.say), T_.l).p >= .85 || s.k === 'how' && alts.some(v => judge(v, { ...it, k: 'w', a: it.a || [it.say] }).r > 0); }
+  tverdict(ok, it, s, praise);
+}
+function tverdict(ok, it, s, praise) {
+  const l = TS[T_.l]; T_.t++; if (T_.t === 1) T_.n++;
+  if (ok) { if (T_.t === 1) T_.ok++; T_.pre = praise(); return tnext(); }
+  const right = s.k === 'ch' ? it.say || it.t.o[0] : it.say, sayR = cyr.test(right) ? [] : [{ l, t: right }];
+  if (T_.t === 1) { if (s.k !== 'ch' && !T_.fix.some(f => f.r === it.say)) T_.fix.push({ r: it.say }); if (s.k === 'ch') toCard(T_.l, it.t.q, it.t.a); else if (it.w) toCard(T_.l, it.w.f, it.w.b); }
+  if (T_.t < 2 && s.k !== 'ch') return tspeak(tcue('no', sayR, { board: { t: it.say, tr: it.w?.b || it.tr || '' } }));
+  if (s.k === 'ch') { T_.opts = null; T_.wait = 'next'; return tspeak(tcue('ans', sayR, { board: { t: it.t.o[0], h: it.why || '' } }), () => { T_.wait = 'next'; tset('wait'); }); }
+  T_.pre = [{ l, t: CUE[T_.l].go[0] }]; tnext();
+}
+
+/* ---------- жива розмова через Claude ---------- */
+const TOBJ = (p, r = Object.keys(p)) => ({ type: 'object', properties: p, required: r, additionalProperties: false }), TSTR = { type: 'string' }, TENUM = { type: 'string', enum: ['en', 'pl', 'ja', 'uk'] };
+const TFMT = TOBJ({ say: { type: 'array', items: TOBJ({ l: TENUM, t: TSTR }) }, tr: TSTR, board: TOBJ({ t: TSTR, tr: TSTR }), answer_in: TENUM, hint: TSTR, fix: { type: 'array', items: TOBJ({ w: TSTR, r: TSTR, n: TSTR }) }, words: { type: 'array', items: TOBJ({ f: TSTR, b: TSTR }) }, end: { type: 'boolean' }, summary: TSTR });
+const LEN = { en: 'English', pl: 'Polish', jp: 'Japanese' };
+function tsys(l, u, of) {
+  const x = les(u), N = LEN[l], c = TS[l], xl = xlang(l), dm = doneMap(), done = COURSE[l].units.filter(q => dm[q.id]).map(q => q.g).slice(-20), er = items('e-', 'e').filter(e => e.l === l).sort((a, b) => b.a - a.a).slice(0, 10), wk = weak().filter(g => g.l === l).slice(0, 5).map(g => g.r.z.h), was = items('u-', 't').filter(q => q.l === l && q.sum).sort((a, b) => b.a - a.a)[0];
+  const ex = l === 'en' ? 'Speak only English, natural B2 to C1 English, and explain grammar in English. Leave "tr" empty.' : `Explain in ${xl === 'uk' ? 'Ukrainian' : 'clear, simple English (the student has B2 English)'}, and use ${N} for everything the student already can follow. ${xl === 'uk' ? '' : 'The student\'s device has no Ukrainian voice, so do not put Ukrainian into "say". '}Put a natural Ukrainian translation of the whole reply into "tr".`;
+  return `You are ${TN[l]}, a warm, experienced private teacher of ${N}. This is a live spoken lesson with one adult student, ${of} minutes long. The student sees a drawn picture of you, hears your words through text-to-speech, and answers by voice (speech recognition turns it into text) or by typing.
+
+<student>
+Native language: Ukrainian. ${N} level: ${l === 'en' ? 'about B2, preparing for a B2 ESOL certificate exam, then C1' : `beginner, course level ${label(COURSE[l].levels[u.lv])}`}.
+Topics already finished: ${done.join('; ') || 'none, this is the first topic'}.
+${er.length ? 'Recent mistakes: ' + er.map(e => `"${str(e.w, 80)}" should be "${str(e.r, 80)}"`).join('; ') + '.' : ''}
+${wk.length ? 'Weak rules: ' + wk.join('; ') + '.' : ''}
+${was ? `Last lesson with you (${was.d}): ${was.sum}` : 'This is your first lesson together.'}
+</student>
+
+<topic>
+${u.g}. ${u.t || ''}
+Goal: ${x.goal}
+Rules:
+${x.points.map(p => `- ${p.h}: ${p.t}${p.more ? ' Examples: ' + p.more.e.map(e => e[0]).join(' | ') + '. Typical mistakes: ' + p.more.b.map(b => `${b[0]} -> ${b[1]}`).join(' | ') : ''}`).join('\n')}
+Words: ${allW(x).slice(0, 40).map(w => `${w.f} = ${w.b}`).join('; ')}
+${x.write ? 'Writing task of the topic: ' + x.write.q : ''}
+</topic>
+
+How to run the lesson:
+1. Greeting and a short warm-up question. If there was a last lesson or there are recent mistakes, check one or two of them.
+2. Teach the topic in small steps: one idea, one or two examples, then immediately a question that makes the student use it.
+3. Practise: make the student speak more than you do. Vary the tasks: repeat after me, answer about yourself, translate one sentence, correct my wrong sentence, a short role play.
+4. Free conversation on the topic, with the new words and rules.
+5. In the last two minutes finish: say what went well and the two or three things to repeat, set "end" to true, and write "summary".
+
+How to speak:
+- One reply is one to three short sentences, plus at most one question or task. It is a conversation, not a lecture. Never ask two things at once.
+- ${ex}
+- "say" is read aloud in order. Give every part its own language in "l", and never mix two languages inside one part, otherwise the wrong voice reads it. Plain words only: no markdown, emoji, brackets, phonetic signs or lists.
+- When you want the student to repeat something, say it on its own as one part.
+- If the student asks a question, in any language, answer it first, then return to the lesson. If they are lost, make the task easier and give a model answer.
+
+How to correct:
+- If the answer has a real mistake in grammar, word choice or word order, put it into "fix" (w: what the student said, r: the correct version in ${N}, n: the reason in ${l === 'en' ? 'English' : 'Ukrainian'}, one short sentence), say the correct version aloud and ask the student to say it again. Correct the one or two most useful mistakes, not everything. If there is no mistake, "fix" is an empty list. Never invent a mistake, and do not praise a wrong answer.
+- The student's words come from speech recognition. Punctuation, capital letters and spelling are not their mistakes. If the text looks like a sound-alike of the right answer, treat it as probably right or ask them to repeat it. You cannot hear the accent, so do not judge it; you can only say that a word was not recognised and model it again.
+
+Other fields:
+- "board": the key sentence or word on the board, in ${N}, with its Ukrainian translation in "tr". Repeat the previous one if it still applies.
+- "answer_in": the language you expect the next answer in, normally "${c}". It switches the microphone language.
+- "hint": a short beginning of a possible answer in ${N}, or an empty string.
+- "words": new useful words from this reply that are not in the topic list, f in ${N}, b in Ukrainian. Usually an empty list.
+- "summary": empty until "end" is true. Then 2 or 3 sentences in ${l === 'en' ? 'English' : 'Ukrainian'} for the student's journal: what you practised, what to repeat, where to start next time.
+- Never use Russian anywhere.
+Each student message ends with the current minute of the lesson in square brackets. That line comes from the journal, not from the student.`;
+}
+const TERR = { key: 'Немає ключа Claude. Додай його на початку розділу «Учитель».', limit: 'Денний запас реплік вичерпано. Завтра можна продовжити.', credit: 'На рахунку Claude API немає коштів. Поповни його в розділі Billing на platform.claude.com.', auth: 'Ключ Claude не працює. Перевір, чи його не видалено, і встав новий.', busy: 'Claude зараз перевантажений. Спробуй ще раз за хвилину.', other: 'Не вдалося отримати відповідь. Спробуй ще раз.' };
+async function tclaude(t, alts) {
+  const T = T_, mi = Math.min(T.of + 5, Math.floor((Date.now() - T.at) / 6e4)), more = (alts || []).slice(1, 3).filter(a => a !== t);
+  if (t !== undefined) T.ask = `${t == null ? 'Please start the lesson.' : str(t, 1500)}${more.length ? `\n[other recognition variants: ${more.join(' | ')}]` : ''}\n[minute ${mi} of ${T.of}]`;
+  const msgs = [...T.hist, { role: 'user', content: T.ask }]; T.retry = false; tset('think');
+  let e = 'other';
+  for (let i = 0; i < 2; i++) {
+    let r; try { r = JSON.parse(await window.tutorCall(JSON.stringify({ system: T.sys, messages: msgs, schema: TFMT }))); } catch { r = { err: 'other' }; }
+    if (T_ !== T) return; if (r.err) { e = r.err; if (e === 'other' && !i) continue; break; }
+    const b = r.body, g = b.usage || {}; T.cost += ((g.input_tokens || 0) * 4 + (g.cache_creation_input_tokens || 0) * 5 + (g.cache_read_input_tokens || 0) * .2 + (g.output_tokens || 0) * 20) / 1e6;
+    let d; if (b.stop_reason === 'end_turn') try { d = JSON.parse(b.content.filter(c => c.type === 'text').at(-1).text); } catch { }
+    const say = arr(d?.say, 12).map(s => ({ l: s?.l, t: str(s?.t, 600).trim() })).filter(s => TV[s.l] && s.t); if (!say.length) continue;
+    T.hist = [...msgs, { role: 'assistant', content: b.content }]; if (t != null) T.n++;
+    const fix = arr(d.fix, 3).map(f => ({ w: str(f?.w, 200), r: str(f?.r, 200), n: str(f?.n, 300) })).filter(f => f.w && f.r && canon(f.w) !== canon(f.r)), wd = arr(d.words, 4).map(w => ({ f: str(w?.f, 80), b: str(w?.b, 120) })).filter(w => w.f && w.b);
+    for (const f of fix) if (T.fix.length < 10 && !T.fix.some(q => canon(q.r) === canon(f.r))) { T.fix.push(f); patch('e-' + today().slice(0, 4), { e: { [uid()]: { l: T.l, w: f.w, r: f.r, n: f.n, a: Date.now() } } }); addCards([{ l: T.l, f: 'Виправ: ' + f.w, b: f.r + (f.n ? ` (${f.n})` : '') }]); }
+    for (const w of wd) if (T.words.length < 10 && !T.words.some(q => q.f === w.f)) { T.words.push(w); toCard(T.l, w.f, w.b); }
+    if (TV[d.answer_in]) T.hl = d.answer_in; T.hint = str(d.hint, 200); T.showH = false; T.ask = null;
+    return tspeak({ say, tr: str(d.tr, 1500), fix, board: d.board?.t ? { t: str(d.board.t, 300), tr: str(d.board.tr, 300) } : null }, d.end ? () => tend(str(d.summary, 700) || 'Урок закінчено.') : null);
+  }
+  T.er = TERR[e] || TERR.other; T.retry = true; tset('wait');
+}
+
+/* ---------- вигляд ---------- */
+const tboard = () => { const b = T_.board, l = T_.l, m = T_.last, rep = m && T_.st !== 'end' && !b?.h ? `<div class="rpl">${m.html}</div>` : ''; if (!b) return rep || `<p class="mut">${TN[l]} готується до уроку…</p>`; return `<p class="bt">${esc(b.t)}</p>${b.tr && T_.st !== 'end' ? `<p>${esc(b.tr)}</p>` : ''}${b.h || ''}${!b.h && !cyr.test(b.t) && !/_/.test(b.t) ? `<div class="row">${sayBtn(b.t, l, 'Слухати', .95)}${sayBtn(b.t, l, 'Повільно', .65)}</div>` : ''}${rep}`; };
+const tlog = () => T_.log.slice(-40).slice(0, T_.st !== 'end' && T_.log.at(-1)?.who === 't' && !T_.board?.h ? -1 : undefined).map(x => `<div class="${x.who}"><b class="sm">${x.who === 't' ? TN[T_.l] : 'Ти'}</b>${x.h}</div>`).join('');
+function tctl() {
+  const T = T_, c = TS[T.l], er = T.er ? `<p class="no" role="alert">${T.er}</p>` : '';
+  if (T.st === 'end') return `<div class="note"><b>Урок закінчено: ${num(T.m, 'хвилина', 'хвилини', 'хвилин')}</b><p>${esc(T.sum)}</p>${T.fix.length ? `<p class="sm mut">${T.live ? `Помилок у картках: ${T.fix.length}. Вони повернуться` : 'Складні слова й запитання додано в картки, вони повернуться'} в розділі «Повторення».</p>` : ''}${T.live ? `<p class="sm mut">Цей урок коштував приблизно $${T.cost.toFixed(2)}.</p>` : ''}</div><div class="row"><button class="go" id="tq0" data-a="tquit">Готово</button></div>`;
+  if (T.st === 'think') return '<p class="mut">Хвилинку…</p><div class="row"><button id="tx" data-a="tfin">Закінчити</button></div>';
+  if (T.st === 'say') return `<div class="row"><button class="go" id="tsk" data-a="tskip">${T.wait || !T.live && T.plan[T.i]?.k === 'rule' ? 'Далі' : 'Відповісти зараз'}</button><button id="tx" data-a="tfin">Закінчити</button></div>`;
+  if (T.wait === 'next') return `${er}<div class="row"><button class="go" id="tnx" data-a="tnext">Далі</button><button id="trp" data-a="trep">Повторити</button><button id="tx" data-a="tfin">Закінчити</button></div>`;
+  const mic = SR() && !V.nosr, op = T.opts ? `<div class="op">${T.opts.map(i => `<button id="to-${i}" data-a="topt" data-v="${i}">${fx(item(T.plan[T.i].r).t.o[i], T.l)}</button>`).join('')}</div>` : '';
+  return `${er}${op}${T.retry ? '<div class="row"><button class="go" id="tre" data-a="tretry">Спробувати ще раз</button></div>' : `
+  ${T.st === 'hear' ? '<p id="t-live" class="txt" aria-live="polite">…</p>' : ''}
+  <div class="row">${mic ? `<button class="mic big3${T.st === 'hear' ? ' on' : ' go'}" id="tmic" data-a="tmic">${T.st === 'hear' ? 'Я все сказав' : 'Говорити'}</button><div class="row" role="group" aria-label="Мова відповіді">${[...new Set([c, ...(T.live ? ['uk'] : [])])].length > 1 ? [c, 'uk'].map(v => `<button id="th-${v}" data-a="thl" data-v="${v}" aria-pressed="${T.hl === v}">${TW[v]}</button>`).join('') : ''}</div>` : `<p class="sm mut">${NOMIC}</p>`}</div>
+  <form class="tyf" id="ftut"><input id="tq" data-draft value="${val('tq')}" lang="${c}" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="600" aria-label="Відповідь текстом" placeholder="або надрукуй відповідь"><button>Надіслати</button></form>${T.l === 'pl' ? `<div class="kk">${[...KEYS.pl].map(k => `<button data-a="tkey" data-v="${k}">${k}</button>`).join('')}</div>` : ''}`}
+  <div class="row"><button id="trp" data-a="trep">Повторити</button><button id="tslo" data-a="tslow" aria-pressed="${!!T.slow}">Говорити повільніше</button>${T.live && T.hint ? T.showH ? `<span>${esc(T.hint)}</span>` : '<button id="thn" data-a="thint">Підказка</button>' : ''}${T.live ? '<button id="tdk" data-a="tdunno">Не розумію</button>' : '<button id="tnx" data-a="tnext">Пропустити</button>'}${mic ? `<button id="thf" data-a="thands" aria-pressed="${T.hands}">Автомікрофон</button>` : ''}<button id="tx" data-a="tfin">Закінчити</button></div>`;
+}
+let TK = null, TC = '';
+const tprobe = () => { if (TK || !window.tutorCall) return; TK = { wait: 1 }; window.tutorState().then(k => { TK = { ok: !!k }; later(); }, () => { TK = { ok: false }; later(); }); };
+const tcode = () => { if (TC || !GAS || window.tutorCall) return; TC = '-'; fetch(HOME + 'src/google/Code.gs?t=' + Date.now()).then(r => r.ok ? r.text() : '').then(t => { TC = /function tutor\(/.test(t) ? t : ''; later(); }).catch(() => { TC = ''; }); };
+const KEYP = `<ol class="how"><li>Відкрий <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener">platform.claude.com</a> і ввійди. Це окремий акаунт, підписка Claude тут не діє.</li><li>У розділі Billing поповни рахунок, а в розділі Limits постав місячний ліміт витрат, наприклад $10.</li><li>У розділі API keys створи ключ, скопіюй його і встав сюди.</li></ol>
+  <form id="ftkey"><label class="f">Ключ Claude API<input id="tkey" type="password" autocomplete="off" required placeholder="sk-ant-…"></label><p class="sm mut">Ключ збережеться лише у твоєму приватному скрипті Google. Журнал його не показує і нікуди більше не надсилає.</p><div><button class="go" id="tkgo">Зберегти ключ</button></div></form>`;
+function tsetup() {
+  if (!GAS) return '<div class="note"><b>Жива розмова працює в журналі, який відкривається за посиланням Google</b><p>У цьому файлі доступний урок за сценарієм.</p></div>';
+  if (!window.tutorCall) { tcode(); return `<details id="lv-tset" data-lv="tset"${V.open.tset ? ' open' : ''}><summary><b>Увімкнути живу розмову з Claude</b></summary><div class="mats"><p>Спочатку один раз онови код у Google, на комп’ютері. Прогрес не зміниться.</p><ol class="how"><li><button class="go" id="tcc" data-a="tcode"${TC.length > 9 ? '' : ' disabled'}>Скопіювати новий код</button></li><li>Відкрий <a href="https://script.google.com/home" target="_blank" rel="noopener">script.google.com</a>, свій проєкт журналу, файл Code.gs. Клацни в код: Ctrl+A, Ctrl+V, Ctrl+S.</li><li>Угорі вибери функцію <b>dozvil</b>, натисни «Виконати» (Run) і дай дозвіл. Google попросить доступ до зовнішнього сервісу: це Claude.</li><li>«Розгорнути» (Deploy) → «Керувати розгортаннями» (Manage deployments) → олівець → «Нова версія» (New version) → «Розгорнути».</li><li>Онови цю сторінку. Тут з’явиться поле для ключа.</li></ol></div></details>`; }
+  tprobe(); if (!TK || TK.wait) return '<p class="mut">Перевіряю ключ…</p>';
+  return `<details id="lv-tset" data-lv="tset"${V.open.tset ?? !TK.ok ? ' open' : ''}><summary><b>${TK.ok ? 'Ключ Claude додано' : 'Додай ключ Claude для живої розмови'}</b></summary><div class="mats">${KEYP}${TK.ok ? '<div><button class="lk" id="tkdel" data-a="tkdel">Видалити ключ</button></div>' : ''}</div></details>`;
+}
+function vTutor() {
+  const L = TL.filter(l => TN[l]); if (!L.length) return '<h2>Учитель</h2><p>Увімкни хоча б одну мову в розділі «План».</p>';
+  if (T_) return `<div class="tut"><div class="stg ${T_.l}"><p class="tnm"><b>${TN[T_.l]}</b> <span id="t-st" role="status">${TST[T_.st]}</span></p>${face(T_.l).replace('<svg ', `<svg data-st="${T_.st}" `)}<p id="t-cap" class="cap"></p></div><div class="tr"><div id="t-brd" class="brd">${tboard()}</div><div id="t-ctl" class="tct">${tctl()}</div><div id="t-log" class="tlg" tabindex="0" aria-label="Розмова">${tlog()}</div></div></div>`;
+  const l = tl(), u = tunit(l), liveOk = !!(window.tutorCall && TK?.ok), past = items('u-', 't').filter(x => TL.includes(x.l)).sort((a, b) => b.a - a.a).slice(0, 5), uv = tvoice('uk'), miss = (window.speechSynthesis?.getVoices().length || 0) && !tvoice(TS[l]);
+  return `<div class="tut"><div class="stg ${l}"><p class="tnm"><b>${TN[l]}</b> <span>вчителька, ${LN[l].toLowerCase()} мова</span></p>${face(l)}</div><div class="tr"><div><h2>Урок з учителем</h2><p class="mut">${TN[l]} говорить голосом, слухає тебе, ставить запитання й виправляє помилки.</p></div>
+  ${L.length > 1 ? `<div class="row" role="group" aria-label="Мова">${L.map(q => `<button id="tl-${q}" data-a="tlang" data-v="${q}" aria-pressed="${q === l}">${LN[q]}</button>`).join('')}</div>` : ''}
+  <p class="big2">Тема: ${esc(u.g)}</p>
+  <div class="row">${liveOk ? `<button class="go" id="tgo" data-a="tgo" data-v="1"${dis()}>Почати живу розмову</button><button id="tgs" data-a="tgo" data-v=""${dis()}>Урок за сценарієм</button>` : `<button class="go" id="tgs" data-a="tgo" data-v=""${dis()}>Почати пробний урок</button>`}</div>
+  ${liveOk ? `<div class="g3"><label class="f">Тривалість<select id="tmin" data-draft>${[10, 15, 20, 30].map(m => `<option value="${m}"${+(V.draft.tmin || 15) === m ? ' selected' : ''}>${m} хвилин</option>`).join('')}</select></label>${l === 'en' ? '' : `<label class="f">Пояснення<select id="ttx"><option value="uk"${xlang(l) === 'uk' ? ' selected' : ''}>українською</option><option value="en"${xlang(l) === 'en' ? ' selected' : ''}>англійською</option></select></label>`}</div>${l !== 'en' && !uv ? '<p class="sm mut">На цьому пристрої немає українського голосу, тому пояснення звучатимуть англійською, а переклад буде на екрані.</p>' : ''}` : '<p class="sm mut">Пробний урок без ключа йде за сценарієм: слова, правило, запитання, вимова. На довільні запитання вчителька відповідає лише в живій розмові.</p>'}
+  ${miss ? `<p class="no">На цьому пристрої немає голосу для мови: ${LN[l].toLowerCase()}. Відкрий журнал у Chrome.</p>` : ''}${tsetup()}
+  ${past.length ? `<div><h3>Минулі уроки</h3>${past.map(x => `<div class="li"><div><span class="tag ${esc(x.l)}">${esc(LN[x.l])}</span>${fmt(x.d)}, ${num(x.m, 'хвилина', 'хвилини', 'хвилин')}<p class="sm">${esc(x.sum)}</p></div></div>`).join('')}</div>` : ''}</div></div>`;
+}
+const TACT = {
+  tlang: v => { V.tl_ = v; }, tgo: v => { tbegin(tl(), !!v); }, tquit: () => { tstop(); T_ = null; },
+  tmic: () => { if (T_.st === 'hear') { try { te?.r.stop(); } catch { } } else { T_.er = ''; tmute(); tear(tanswer); } },
+  tskip: () => { const k = !T_.live && T_.plan[T_.i]?.k; tmute(); if (k === 'rule') return tnext(); if (k === 'bye') return tend(T_.last.board.tr); if (T_.wait === 'next') return tnext(); if (SR() && !V.nosr) tear(tanswer); else tset('wait'); },
+  tnext: () => { tdeaf(); tmute(); tnext(); }, trep: () => { const m = T_.last, w = T_.wait; if (!m) return; tdeaf(); tset('say'); tsay(m.say, () => w ? tset('wait') : tlisten()); },
+  tslow: () => { T_.slow = !T_.slow; }, thands: () => { T_.hands = !T_.hands; if (!T_.hands && T_.st === 'hear') { tdeaf(); T_.st = 'wait'; } }, thl: v => { T_.hl = v; if (T_.st === 'hear') tear(tanswer); }, thint: () => { T_.showH = true; },
+  tdunno: () => tanswer('Я не розумію. Поясни простіше і дай приклад відповіді.'), tretry: () => { tclaude(); },
+  topt: v => { const s = T_.plan[T_.i], it = item(s.r); tdeaf(); tmute(); tnote('me', `<p>${fx(it.t.o[+v], T_.l)}</p>`); tverdict(+v === 0, it, s, () => [{ l: TS[T_.l], t: CUE[T_.l].ok[0] }]); },
+  tkey: v => { const e = $('tq'); e.setRangeText(v, e.selectionStart, e.selectionEnd, 'end'); V.draft.tq = e.value; toEl = 'tq'; },
+  tfin: () => { tmute(); tdeaf(); if (!T_.n) { T_ = null; return; } tend(T_.live ? `Тема «${T_.u.g}», урок закінчено раніше.${tagain()}` : tsum()); },
+  tcode: async () => { toast(await copyText(TC) ? 'Код скопійовано' : 'Браузер не дозволив копіювання'); },
+  tkdel: () => { window.tutorKey('').then(() => { TK = { ok: false }; toast('Ключ видалено'); render(); }, () => toast('Не вдалося. Спробуй ще раз.')); }
+};
+document.addEventListener('submit', async e => {
+  if (e.target.id === 'ftut') { const t = $('tq').value.trim(); if (!t || !T_) return; clean('tq'); $('tq').value = ''; tanswer(t.slice(0, 600)); $('tq')?.focus({ preventScroll: true }); }
+  if (e.target.id === 'ftkey') { const i = $('tkey'), k = i.value.trim(); i.value = ''; $('tkgo').disabled = true; let r; try { r = await window.tutorKey(k); } catch { r = 'net'; } if (r === 'ok') { TK = { ok: true }; V.open.tset = false; } toast({ ok: 'Ключ працює. Можна починати розмову.', bad: 'Claude не прийняв цей ключ. Перевір, чи скопійовано його повністю.' }[r] || 'Не вдалося перевірити ключ. Спробуй ще раз.'); render(); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'ttx') { patch('settings', { tx: e.target.value }); render(); } });
+document.addEventListener('input', e => { if (e.target.id === 'tq' && T_?.st === 'hear') { V.draft.tq = e.target.value; tdeaf(); tset('wait'); } });
+addEventListener('visibilitychange', () => { if (document.hidden && T_) { tstop(); tdraw(); } });
+window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (!T_ && tab() === 'tutor') later(); });
+
 /* ---------- малювання ---------- */
-const VIEWS = { today: vToday, review: vReview, fit: vFit, plan: vPlan, report: vReport, tests: vTests, errors: vErrors };
+const VIEWS = { today: vToday, review: vReview, fit: vFit, plan: vPlan, report: vReport, tests: vTests, errors: vErrors, tutor: vTutor };
 let here = location.hash.slice(1);
 const tab = () => VIEWS[here] ? here : 'today';
 const nav = t => { here = t; if (GAS) opened(); else location.hash = t; };
@@ -1261,7 +1548,7 @@ function render() {
   dirty = false; const id = document.activeElement?.id, el = document.activeElement, pos = el && 'selectionStart' in el ? (() => { try { return [el.selectionStart, el.selectionEnd]; } catch { } })() : null;
   hero(); badge(); const fh = V.focus ? vFocus() : ''; $('focus').innerHTML = fh; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : VIEWS[tab()]();
   document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab() ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  $('tip').hidden = true; cmSeek();
+  $('tip').hidden = true; cmSeek(); if (T_) { if (fh || tab() !== 'tutor') tstop(); else { $('t-log').scrollTop = 1e6; if (!mraf) mraf = requestAnimationFrame(lips); } }
   if (id && $(id) && $(id) !== document.activeElement) { $(id).focus({ preventScroll: true }); if (pos && pos[0] != null) try { $(id).setSelectionRange(...pos); } catch { } }
 }
 /* Оновлення з сервера чекає, поки людина друкує або тримає кнопку миші. */
@@ -1339,7 +1626,7 @@ const ACT = {
   exgo: l => { let E = exam(l); if (E?.done) return toast('Сьогодні контрольну вже написано. Нова буде завтра: після сну перевірка точніша.');
     if (!E) { const dm = doneMap(), a = COURSE[l].units.filter(u => LB[u.id] && dm[u.id]).sort((p, q) => dm[p.id] < dm[q.id] ? 1 : -1).slice(0, 4).map(u => u.id); E = EX_[l] = makeExam(l, { k: 't', u: a }, true); keepEx(); }
     openFocus(l + '.x'); if (V.focus) { V.focus.end = Date.now() + V.focus.left; keep(); $('focus').scrollTop = 0; } },
-  say: (v, b) => say(v, b.dataset.l, +b.dataset.r || 1, b),
+  say: (v, b) => { if (T_) { tstop(); tdraw(); } say(v, b.dataset.l, +b.dataset.r || 1, b); },
   pick: (v, b) => {
     const n = +b.dataset.n, ok = n ? 0 : 1, k = b.dataset.k, id = k === 'c' ? `${b.dataset.u}-c${b.dataset.i}` : v; V.pick[v] = { n, k: today() };
     if (!markedNow(id)) { const r = !ok && k === 't' && ruleOf(unit(b.dataset.u), les(unit(b.dataset.u))?.tasks[+b.dataset.i]?.p); patch('marks', { m: { [id]: ok }, d: { [id]: DN() }, ...(r ? { r: { [r.k + '-' + r.n]: DN() } } : {}) }); }
@@ -1376,6 +1663,7 @@ const ACT = {
   undo: () => { undo?.(); undo = null; $('toast').hidden = true; },
   copy: async () => toast(await copyText(reportText()) ? 'Звіт скопійовано' : 'Браузер не дозволив копіювання')
 };
+Object.assign(ACT, TACT);
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
   if (!ready && !['day', 'goday', 'lang', 'elang', 'plang', 'week', 'more', 'copy', 'umat', 'fday'].includes(b.dataset.a)) return;

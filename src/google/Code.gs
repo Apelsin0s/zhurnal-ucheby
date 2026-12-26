@@ -108,3 +108,51 @@ function save(text) {
     lock.releaseLock();
   }
 }
+
+// ---------- Учитель ----------
+// Ключ Claude лежить у властивостях цього скрипта. Сторінка може його записати або видалити, але не прочитати.
+var CLAUDE = 'https://api.anthropic.com/v1/', TUTOR_MODEL = 'claude-opus-5-6', TUTOR_DAY = 300;
+
+// Запусти один раз у редакторі: Google попросить дозвіл звертатися до Claude.
+function dozvil() {
+  sheet_();
+  UrlFetchApp.fetch(CLAUDE + 'models', { muteHttpExceptions: true });
+  console.log('Готово. Тепер створи нову версію розгортання.');
+}
+
+function tutorState() {
+  return !!PropertiesService.getScriptProperties().getProperty('CLAUDE_KEY');
+}
+
+function tutorKey(key) {
+  var props = PropertiesService.getScriptProperties();
+  key = String(key || '').trim();
+  if (!key) { props.deleteProperty('CLAUDE_KEY'); return 'ok'; }
+  if (!/^sk-ant-[\w-]{20,300}$/.test(key)) return 'bad';
+  var code = UrlFetchApp.fetch(CLAUDE + 'models/' + TUTOR_MODEL, { muteHttpExceptions: true, headers: { 'x-api-key': key, 'anthropic-version': '2026-10-21' } }).getResponseCode();
+  if (code !== 200) return code === 401 || code === 403 ? 'bad' : 'net';
+  props.setProperty('CLAUDE_KEY', key);
+  return 'ok';
+}
+
+// Одна репліка вчителя. Модель, довжину відповіді й денну кількість реплік визначає цей файл, а не сторінка.
+function tutor(text) {
+  var props = PropertiesService.getScriptProperties(), key = props.getProperty('CLAUDE_KEY');
+  if (!key) return JSON.stringify({ err: 'key' });
+  var d = Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd'), was = String(props.getProperty('tutor-day') || '').split(' '), n = was[0] === d ? Number(was[1]) : 0;
+  if (n >= TUTOR_DAY) return JSON.stringify({ err: 'limit' });
+  props.setProperty('tutor-day', d + ' ' + (n + 1));
+  var q = JSON.parse(text), res = UrlFetchApp.fetch(CLAUDE + 'messages', {
+    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+    headers: { 'x-api-key': key, 'anthropic-version': '2026-10-21', 'anthropic-beta': 'server-side-fallback-2026-07-01' },
+    payload: JSON.stringify({
+      model: TUTOR_MODEL, max_tokens: 6000, fallbacks: 'default', cache_control: { type: 'ephemeral' },
+      system: q.system, messages: q.messages,
+      output_config: { effort: 'low', format: { type: 'json_schema', schema: q.schema } }
+    })
+  });
+  var code = res.getResponseCode(), body = res.getContentText();
+  if (code === 200) return JSON.stringify({ body: JSON.parse(body) });
+  console.log(code + ' ' + body.slice(0, 500));
+  return JSON.stringify({ err: /credit balance/i.test(body) ? 'credit' : code === 401 || code === 403 ? 'auth' : code === 429 || code >= 500 ? 'busy' : 'other' });
+}
