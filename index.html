@@ -86,6 +86,7 @@ form{display:grid;gap:14px}.g3{display:grid;grid-template-columns:repeat(auto-fi
 .qz{border-top:1px solid var(--line);padding:16px 0 18px;display:grid;gap:12px}.qz>p{font-weight:500}.qz>p b{font-size:14px}.op{display:flex;flex-wrap:wrap;gap:8px}.op button{text-align:left;font-weight:400;line-height:1.35;overflow-wrap:anywhere;max-width:100%}.op [aria-disabled]{cursor:default}.op [aria-disabled]:hover{border-color:var(--line)}.op button.r,.op button.r:hover,.card .op button.r{background:#0a6a50;border-color:#0a6a50;color:#fff}.op button.x,.op button.x:hover,.card .op button.x{background:#b3152f;border-color:#b3152f;color:#fff}.card .op button.r,.card .op button.x{border-color:#fff}.fb{display:grid;gap:10px}.fb:empty{display:none}.qz .fb p{margin:0}.rule{background:var(--soft);color:var(--ink);border-radius:8px;padding:14px 16px;display:grid;gap:6px}.rule h4{margin:0}.rule details{margin-top:6px;border-bottom:0}.rule .ans{display:grid;gap:12px}.card .op{margin-bottom:14px}.wk{max-width:none;margin-top:12px}.tpc{display:grid;gap:26px;max-width:70ch;padding-top:8px}.tpc section{display:grid;gap:10px;border:0}.tpc section>p,.tpc .exm p{margin:0}.tpc .exm{display:grid;gap:6px;margin:0}.tpc p.exm{display:block}.tpc h4{margin:0}.rule .tpc .exm{background:var(--bg)}
 .snd{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}.snd button,.snd .yg{min-height:44px;font-size:14px}.snd .yg{display:inline-flex;align-items:center;padding:0 6px;color:inherit}.say.hum{border-color:light-dark(#0a6a50,#5fd0ae);font-weight:600}.exm>p{margin:0}.exm .snd{margin-top:8px}.wl>div .snd{justify-content:flex-end}.stepv .ans a,.les .ans a{color:inherit}.vx{all:unset;cursor:pointer;text-decoration:underline dotted 1.5px light-dark(#0a6a50,#5fd0ae);text-underline-offset:4px;border-radius:4px}.vx:hover{background:var(--soft)}.vx:focus-visible{outline:2px solid currentColor;outline-offset:2px}.vx.on,.say.on{background:light-dark(#d6efe6,#123d31)}.card .row+.op{margin-top:16px}.card .vx{text-decoration-color:currentColor}.card .snd a{color:inherit}.txt .vx{text-decoration-color:var(--line)}.txt .vx:hover{text-decoration-color:currentColor}.hear{margin:8px 0 12px;align-items:center}.yt{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}.rec{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}.rec audio{max-width:100%;height:44px}
 .kana{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px}.kana>*{display:grid;justify-items:center;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 4px;font-size:14px}.kana b{font-size:34px;line-height:1.2;font-weight:500}.ok{color:light-dark(#0a6a50,#5fd0ae)}.no{color:light-dark(#b3152f,#ff8c9c)}.nxt{position:sticky;bottom:0;background:var(--bg);padding:12px 0;border-top:1px solid var(--line)}@media(max-width:600px){.nxt .go{flex:1}.fc{gap:14px}.fc h2{font-size:22px}.fc .clk{font-size:32px}.stepv h3{font-size:23px}}
+.tyf{display:flex;flex-wrap:wrap;gap:8px}.tyf input{flex:1 1 240px;width:auto}.qz>input{max-width:520px}.keys{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:6px;padding:8px 0}.keys button{min-width:44px;padding:6px;font-size:18px}.mic.on{background:light-dark(#b3152f,#ff8c9c);border-color:transparent;color:light-dark(#fff,#17141f)}.free{display:grid;gap:10px;margin-top:12px}.qz s{opacity:.8}.xsc{display:block;font:400 44px/1.1 "Dela Gothic One",sans-serif}.xt{cursor:default}.xt i{width:28px;height:28px;border-radius:6px;background:var(--sun);color:#17141f;display:grid;place-content:center;font-style:normal;font-weight:700}
 </style>
 </head>
 <body>
@@ -950,7 +951,7 @@ function build() {
       lv.from = C.units.length; lv.start = span(l, sd);
       const push = b => {
         const std = l === 'ec' ? 240 / GOAL(l) : (b.dur || 1) * ({ 15: 28, 30: 14, 60: 4, 90: 3, 120: 3 })[GOAL(l)], e = ed[b.id] || {}, u = { days: std, ...b, ...e, id: b.id, lang: l, lv: li }; u.std = std; if (!u.days) u.days = std; u.days = Math.max(1, Math.min(400, +u.days || 1)); UM[u.id] = u;
-        if (!u.x) { u.i = C.units.length; u.at = span(l, sd); sd += u.days; C.units.push(u); }
+        if (!u.x) { u.i = C.units.length; u.at = span(l, sd); sd += u.days + (u.i % 2); C.units.push(u); }
         (by[b.id] || []).forEach(c => push({ ...c, sj: c.sj ?? u.sj, ects: c.sj === u.sj ? u.ects : '', book: c.sj === u.sj ? u.book : '', own: true }));
       };
       lv.base.forEach(push); lv.to = C.units.length; lv.end = span(l, sd);
@@ -961,7 +962,7 @@ function build() {
 build();
 const unit = id => UM[id];
 const note = id => S['n-' + id.slice(-1)]?.n?.[id] || '';
-const doneDays = l => span(l, COURSE[l].units.reduce((x, u) => x + (doneMap()[u.id] ? u.days : 0), 0));
+const doneDays = l => { const a = COURSE[l].units.filter(u => doneMap()[u.id]); return span(l, a.reduce((x, u) => x + u.days, 0) + Math.floor(a.length / 2)); };
 function unitFor(l, k) {
   const e = day(k)[l], t = today(); if (e?.u && unit(e.u)) return unit(e.u);
   const c = cur(l); if (!c || k <= t) return c;
@@ -1096,7 +1097,7 @@ function tasks(u, k) {
 }
 
 /* ---------- стан екрана ---------- */
-let V = { planL: 'ec', date: null, lang: 'all', draft: {}, open: {}, pick: {}, tries: {}, show: false, q: '', limit: 40, edit: null, unit: null, set: {}, focus: null, skip: [], mat: null };
+let V = { planL: 'ec', date: null, lang: 'all', draft: {}, open: {}, pick: {}, tries: {}, ty: {}, fr: {}, show: false, q: '', limit: 40, edit: null, unit: null, set: {}, focus: null, skip: [], mat: null };
 let undo = null;
 const val = id => esc(V.draft[id] ?? '');
 const dis = () => ready ? '' : ' disabled';
@@ -1114,11 +1115,11 @@ function hero() {
 /* ---------- домашня робота (документи t-<понеділок>) ---------- */
 const work = (l, k) => S['t-' + monday(k)]?.d?.[k]?.[l] || '';
 const FB = {};
-function workBox(l, k) {
-  const f = FB[l + k], w = work(l, k);
-  return `<label class="f">Моя домашня робота й нотатки<textarea id="n-${l}" data-note="${l}" maxlength="4000" placeholder="${l === 'ec' ? 'Розв’язки задач, висновки, запитання' : 'Речення, переклад, письмова робота'}"${dis()}>${esc(w)}</textarea></label>
-  ${asker ? `<div class="row"><button id="ck-${l}" data-a="check" data-l="${l}"${f === 1 || !ready ? ' disabled' : ''}>${f === 1 ? 'Claude перевіряє…' : 'Перевірити роботу'}</button></div>` : ''}
-  ${f?.err ? `<p class="sm">${esc(f.err)}</p>` : f?.sum ? `<div class="note" style="background:var(--bg)"><p>${esc(f.sum)}</p>${f.e.map(x => `<p style="margin-top:8px"><s class="mut">${esc(x.w)}</s><br><b>${esc(x.r)}</b>${x.n ? `<br><span class="sm mut">${esc(x.n)}</span>` : ''}</p>`).join('')}${f.e.length ? `<button style="margin-top:10px" id="cf-${l}" data-a="saveerr" data-l="${l}"${f.ok ? ' disabled' : ''}>${f.ok ? 'Помилки в журналі' : 'Занести помилки в журнал'}</button>` : ''}</div>` : ''}`;
+function workBox(l, k, goal) {
+  const f = FB[l + k], w = work(l, k), u = unitFor(l, k);
+  return `<label class="f">Моя домашня робота й нотатки<textarea id="n-${l}" data-note="${l}" maxlength="4000" lang="${VOICE[l].slice(0, 2)}" placeholder="${l === 'ec' ? 'Розв’язки задач, висновки, запитання' : 'Речення, переклад, письмова робота'}"${dis()}>${esc(w)}</textarea></label>
+  <div class="row">${u ? `<button id="lt-${l}" data-a="auto" data-v="${l + k}" data-l="${l}" data-u="${u.id}" data-g="${esc(goal || '')}"${f === 2 || !ready ? ' disabled' : ''}>Перевірити граматику</button>` : ''}${asker ? `<button id="ck-${l}" data-a="check" data-l="${l}"${f === 1 || !ready ? ' disabled' : ''}>${f === 1 ? 'Claude перевіряє…' : 'Перевірити з Claude'}</button>` : ''}</div>
+  ${fbHtml(l + k, l)}`;
 }
 
 /* ---------- матеріали і готові уроки ---------- */
@@ -1138,7 +1139,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 28;
+const BUILD = 29;
 const PACK = 2;
 const HOME = 'https:\/\/raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1420,7 +1421,7 @@ async function recStart(id) {
   } catch { V.rec = null; toast('Немає доступу до мікрофона. Дозволь його в налаштуваннях сайту або запиши себе на диктофон телефона.'); }
 }
 const shadow = (u, a, id) => `<div class="mis">${a.map(t => `<div class="exm"><p><b>${esc(t)}</b></p>${snd(t, u.lang)}</div>`).join('')}</div>${recBtn(id)}`;
-const talk = (u, list, p) => `<div>${list.map((t, i) => { const id = `${u.id}-${p}${i}`, f = frames(t.a); return `<section><h4>${i + 1}. ${u.lang === 'en' ? vtext(t.q, u.lang) : fx(t.q, u.lang)}</h4>${f.length ? shadow(u, f, id) : `<p>${vtext(t.a, u.lang)}</p>${recBtn(id)}`}</section>`; }).join('')}</div>`;
+const talk = (u, list, p) => `<div>${list.map((t, i) => { const id = `${u.id}-${p}${i}`, f = frames(t.a); return `<section><h4>${i + 1}. ${u.lang === 'en' ? vtext(t.q, u.lang) : fx(t.q, u.lang)}</h4>${f.length ? shadow(u, f, id) : `<p>${vtext(t.a, u.lang)}</p>${recBtn(id)}`}${free(u, id)}</section>`; }).join('')}</div>`;
 const SAY3 = 'Спочатку послухай зразок і повтори його тричі. Потім натисни «Записати себе» і порівняй із зразком. Кнопка «У відео» покаже, як цю фразу кажуть люди.';
 /* Під кожним правилом, для якого є повна тема, стоїть її розбір: без нього до тем без власного завдання в уроці не дістатися. */
 const expl = (u, pts, k = 'x') => pts.map(p => { const n = p.more ? les(u).points.indexOf(p) + 1 : 0, r = n ? ruleOf(u, n) : null; return `<section><h4>${fx(p.h, u.lang)}</h4><p>${vtext(p.t, u.lang)}</p>${hear([p.t], u.lang)}${r ? lazy(`${u.id}-${k}${n}`, `Розібрати детально: приклади, помилки, ${PQ(r).length} завдань`, () => topic(r)) : ''}${vids(`${u.id}.${les(u).points.indexOf(p) + 1}`)}</section>`; }).join('') + (pts[0] === les(u).points[0] ? vids(u.id) : '');
@@ -1458,7 +1459,7 @@ function topic(r, own = []) {
 function weak() {
   const m = S.marks?.m || {}, dd = S.marks?.d || {}, by = {};
   for (const id in m) {
-    const z = /^(.+)-([a-z]+)(\d+)$/.exec(id), t = z && !['q', 'y', 'lq', 'wq', 'wt', 'wm'].includes(z[2]) && LB[z[1]]?.tasks[z[3]]; if (!t?.o || m[id] == null) continue;
+    const z = /^(.+)-([a-z]+)(\d+)$/.exec(id), t = z && !['q', 'y', 'lq', 'wq', 'wt', 'wm', 'tw', 'ts', 'ty', 'tz', 'tf', 'td', 'tv'].includes(z[2]) && LB[z[1]]?.tasks[z[3]]; if (!t?.o || m[id] == null) continue;
     const k = z[1] + '|' + z[3], d = dd[id] ?? -1, c = by[k]; if (!c || d > c.d || d === c.d && !m[id]) by[k] = { id: z[1], i: +z[3], d, ok: m[id], t, l: z[1].slice(0, 2) };
   }
   const g = {}; for (const w of Object.values(by)) {
@@ -1468,8 +1469,262 @@ function weak() {
     if (!hit && !need && !busy) continue;
     const z = g[k] ||= { k, r, l: w.l, d: -1, n: 0, a: [] }; if (hit) z.a.push({ u, t: { ...w.t, i: w.i } }); z.n += !w.ok; z.need = need; z.d = Math.max(z.d, w.d);
   }
+  for (const k in S.marks?.r || {}) { if (g[k] || S.marks.r[k] == null) continue; const i = k.lastIndexOf('-'), id = k.slice(0, i), u = unit(id), r = u && ruleOf(u, `${id}.${k.slice(i + 1)}`), q = r ? PQ(r).length : 0; if (q && solved(r) < Math.ceil(q * .8)) g[k] = { k, r, l: id.slice(0, 2), d: S.marks.r[k], n: 0, a: [], need: true }; }
   return Object.values(g).sort((a, b) => b.d - a.d);
 }
+/* ---------- завдання, які треба надрукувати або сказати ----------
+   Посилання на завдання: «вид:урок:номер». Номер правила і рядка в ньому: n * 100 + j.
+   w слово за перекладом (друк), m слово з варіантів, c завдання уроку, C завдання теми, q запитання до тексту, g пропуск (друк), f виправ речення (друк),
+   d і s диктант (приклад правила, речення тексту), v, y, z вимова (приклад правила, речення тексту, слово). */
+const PRE = { w: 'tw', m: 'wm', c: 'ex', C: 'g', q: 'lq', g: 'gp', f: 'tf', d: 'td', s: 'ts', v: 'tv', y: 'ty', z: 'tz' };
+const cyr = /[\u0400-\u04ff]/, uncy = t => t.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+const strip = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
+const canon = t => String(t || '').toLowerCase().normalize('NFC').replace(/[’`ʼ]/g, "'").replace(/\([^)]*\)/g, ' ').replace(/[.,!?;:…«»"“”„()–—\-。、？！]/g, ' ').replace(/(^|\s)'|'(?=\s|$)/g, ' ').replace(/\s+/g, ' ').trim();
+/* Повні й короткі форми англійської рівноцінні: I'm = I am. */
+const full = t => canon(t).replace(/\bcan't\b|\bcan not\b/g, 'cannot').replace(/\bwon't\b/g, 'will not').replace(/\bshan't\b/g, 'shall not').replace(/n't\b/g, ' not').replace(/\blet's\b/g, 'let us').replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will').replace(/\b(it|he|she|that|there|what|who|where|here|how)'s\b/g, '$1 is').replace(/([a-z]{3})is(e|es|ed|ing|ation)\b/g, '$1iz$2');
+/* Японська: латиниця перетворюється на кану, катакана порівнюється як хіраґана. */
+const RK = (() => { const m = {}, put = (r, k) => r.split(' ').forEach((x, i) => { m[x] = k.split(' ')[i]; });
+  put('a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa wo', 'あ い う え お か き く け こ さ し す せ そ た ち つ て と な に ぬ ね の は ひ ふ へ ほ ま み む め も や ゆ よ ら り る れ ろ わ を');
+  put('ga gi gu ge go za ji zu ze zo da de do ba bi bu be bo pa pi pu pe po si ti tu hu zi vu fa fi fe fo', 'が ぎ ぐ げ ご ざ じ ず ぜ ぞ だ で ど ば び ぶ べ ぼ ぱ ぴ ぷ ぺ ぽ し ち つ ふ じ ゔ ふぁ ふぃ ふぇ ふぉ');
+  for (const [r, k] of [['ky', 'き'], ['gy', 'ぎ'], ['ny', 'に'], ['hy', 'ひ'], ['by', 'び'], ['py', 'ぴ'], ['my', 'み'], ['ry', 'り'], ['sh', 'し'], ['ch', 'ち'], ['j', 'じ'], ['sy', 'し'], ['ty', 'ち'], ['jy', 'じ']]) put(['a', 'u', 'o'].map(v => r + v).join(' '), ['ゃ', 'ゅ', 'ょ'].map(v => k + v).join(' ')); return m; })();
+const toKana = t => { let s = t.toLowerCase().replace(/ō/g, 'ou').replace(/ū/g, 'uu').replace(/-/g, 'ー'), o = ''; while (s) { if (/^([bcdfghjkmpqrstvwyz])\1/.test(s) || /^tch/.test(s)) { o += 'っ'; s = s.slice(1); continue; } const n = [3, 2, 1].find(i => RK[s.slice(0, i)]); if (n) { o += RK[s.slice(0, n)]; s = s.slice(n); continue; } if (/^n/.test(s)) { o += 'ん'; s = s.slice(s[1] === "'" || s[1] === 'n' && !/^nn[aiueoy]/.test(s) ? 2 : 1); continue; } o += s[0]; s = s.slice(1); } return o; };
+const VOW = { 'あ': 'あかさたなはまやらわがざだばぱゃぁ', 'い': 'いきしちにひみりぎじぢびぴぃ', 'う': 'うくすつぬふむゆるぐずづぶぷゅぅゔ', 'え': 'えけせてねへめれげぜでべぺぇ', 'お': 'おこそとのほもよろをごぞどぼぽょぉ' };
+const JPK = '私わたし学生がくせい先生せんせい大学だいがく大学生だいがくせい日本にほん日本人にほんじん日本語にほんご人じん英語えいご経済けいざい専攻せんこう趣味しゅみ音楽おんがく仕事しごと会社員かいしゃいん会社かいしゃ学校がっこう水みず友達ともだち名前なまえ何なん何時なんじ映画えいが円えん鞄かばん昨日きのう今日きょう明日あした一昨日おととい去年きょねん先月せんげつ先週せんしゅう今年ことし今週こんしゅう今月こんげつ来週らいしゅう来年らいねん毎日まいにち毎朝まいあさ午前ごぜん午後ごご店みせ休やす誕生日たんじょうび土曜日どようび日曜日にちようび月曜日げつようび火曜日かようび水曜日すいようび木曜日もくようび金曜日きんようび百ひゃく千せん万まん半はん時じ分ふん月がつ日にち食た飲の行い来き帰かえ見み聞き書か読よ寝ね起お働はたら勉強べんきょう買か話はな住す国くに方かた本ほん朝あさ昼ひる夜よる晩ばん飯はん御ご初はじ最後さいご次つぎ一緒いっしょ家いえ電車でんしゃ駅えき田中たなか幾いく下くだ願ねが宜よろ一いち二に三さん四よん五ご六ろく七なな八はち九きゅう十じゅう'.match(/[\u4e00-\u9fff]+[\u3040-\u309f]+/g).map(x => { const i = x.search(/[\u3040-\u309f]/); return [x.slice(0, i), x.slice(i)]; }).sort((a, b) => b[0].length - a[0].length);
+const kanaOf = t => { let s = String(t || '').normalize('NFKC').replace(/\s+/g, ''); if (/[a-z]/i.test(s)) s = toKana(s); for (const [k, r] of JPK) s = s.split(k).join(r); s = s.replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt() - 96)).replace(/[^\u3040-\u309fー\u4e00-\u9fff0-9]/g, ''); return [...s].map((c, i, a) => c === 'ー' ? Object.keys(VOW).find(v => VOW[v].includes(a[i - 1])) || '' : c).join('').replace(/は/g, 'わ').replace(/を/g, 'お').replace(/へ/g, 'え').replace(/ぢ/g, 'じ').replace(/づ/g, 'ず'); };
+const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
+/* Найдовша спільна послідовність: які слова кожного рядка збіглися. */
+function align(a, b, eq = (x, y) => x === y) {
+  const n = a.length, m = b.length, t = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1)), A = a.map(() => false), B = b.map(() => false);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) t[i][j] = eq(a[i], b[j]) ? t[i + 1][j + 1] + 1 : Math.max(t[i + 1][j], t[i][j + 1]);
+  for (let i = 0, j = 0; i < n && j < m;) if (eq(a[i], b[j]) && t[i][j] === t[i + 1][j + 1] + 1) { A[i++] = true; B[j++] = true; } else t[i + 1][j] >= t[i][j + 1] ? i++ : j++;
+  return { A, B, n: t[0][0] };
+}
+const wordsOf = (t, l) => l === 'jp' ? [...kanaOf(t)] : canon(t).split(' ').filter(Boolean);
+/* Оцінка надрукованого: 2 правильно, 1 майже (без польських рисочок, одна літера, одне слово диктанту), 0 неправильно. */
+function judge(v, it) {
+  const l = it.l; let best = null;
+  for (const e of it.a) {
+    const x = l === 'jp' && !cyr.test(e) ? kanaOf(v) : full(v), y = l === 'jp' && !cyr.test(e) ? kanaOf(e) : full(e), a = wordsOf(v, l), b = wordsOf(e, l), g = align(a, b), art = z => z.replace(/^(?:to|a|an|the) /, '');
+    const r = !x || it.bad && x === full(it.bad) ? 0 : x === y || it.k === 'w' && art(x) === art(y) ? 2 : strip(x) === strip(y) ? 1 : it.k === 'w' && y.length > 4 && lev(x, y) === 1 ? 1 : 'ds'.includes(it.k) && g.n / Math.max(a.length, b.length) >= .8 ? 1 : 0;
+    const z = { r, e, a, A: g.A, p: b.length ? g.n / b.length : 0, dia: r === 1 && strip(x) === strip(y) }; if (!best || r > best.r || r === best.r && z.p > best.p) best = z;
+  }
+  return best;
+}
+const NUMW = { en: /^(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thir|fif|twen|for|hundred|thousand|first|second|third)/, pl: /^(zer|jed|dw|trz|czter|czwar|pię|piąt|sześ|szós|sied|siód|osiem|ósm|dzies|dziew|st|tysi|pierwsz|drug|pół)/ };
+/* Вимова: частка слів зразка, які розпізнала машина. Береться найкращий із варіантів розпізнавання. */
+function spoken(alts, phrase, l) {
+  const e = wordsOf(phrase, l), same = (h, w) => h === w || l !== 'jp' && (strip(h) === strip(w) || w.length > 4 && lev(h, w) === 1 || /^\d/.test(h) && !!NUMW[l]?.test(w)); let best = { p: -1, h: '' };
+  for (const h of [].concat(alts)) { const g = align(l === 'en' ? full(h).split(' ') : wordsOf(h, l), l === 'en' ? full(phrase).split(' ') : e, same), n = l === 'en' ? full(phrase).split(' ').length : e.length, p = n ? g.n / n : 0; if (p > best.p) best = { p, h, B: align(wordsOf(h, l), e, same).B }; }
+  return best;
+}
+const voiceR = p => p >= .85 ? 2 : p >= .6 ? 1 : 0;
+const goodS = (t, l) => !cyr.test(t) && !/\d|e\.g|i\.e|etc\.|\w\.\w/.test(t) && unsyl(t) === t && !/[A-ZĄĆĘŁŃÓŚŹŻ]{2}[a-ząćęłńóśźż]|[a-ząćęłńóśźż][A-ZĄĆĘŁŃÓŚŹŻ]{2}/.test(t) && !/[→=/()_\[\]+…*]/.test(t) && (l === 'jp' ? [...t].length > 3 && [...t].length < 26 : canon(t).split(' ').length > 1 && canon(t).split(' ').length < 13);
+const isSign = f => /^[\u3040-\u30ff]$/.test(f);
+const wopts = (u, w) => { const all = allW(les(u)); return [w.f, ...all.filter(y => y.f !== w.f && y.b !== w.b).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1])]; };
+function item(ref) {
+  const [k, id, n] = ref.split(':'), i = +n, u = unit(id) || { id, lang: id.slice(0, 2), g: '', lv: 0 }, x = les(u), l = u.lang; if (!x) return null;
+  const pn = Math.floor(i / 100), j = i % 100, M = x.points[pn - 1]?.more, z = { ref, k, u, l, i, id: `${id}-${PRE[k]}${i}` };
+  if ('wmz'.includes(k)) {
+    const w = allW(x)[i]; if (!w) return null; z.w = w; z.say = w.f;
+    if (k === 'm') return { ...z, q: esc(w.b), t: { q: '', a: w.f, o: wopts(u, w) }, pk: 'w' }; if (k === 'z') return z;
+    if (l === 'jp' && isSign(w.f)) { const hi = w.f.replace(/[\u30a1-\u30f6]/, c => String.fromCharCode(c.charCodeAt() - 96)); return { ...z, q: `Як читається <b>${w.f}</b>?`, a: [w.b, Object.keys(RK).find(r => RK[r] === hi) || w.b].map(y => y.replace('・', ' ')), sign: true }; }
+    if (l === 'jp' && /[\u4e00-\u9fff]/.test(w.f)) return { ...z, q: `Як читається <b>${esc(w.f)}</b>? <span class="mut">${esc(w.b.replace(/^[^,]+,\s*/, ''))}</span>`, a: [w.b.split(',')[0].trim()], say: w.b.split(',')[0].trim() };
+    const c = uncy(w.f), nw = c.split(' ').length; return { ...z, q: `${esc(w.b)}${l === 'jp' ? '' : ` <span class="mut">(${esc(c[0])}…${nw > 1 ? `, ${num(nw, 'слово', 'слова', 'слів')}` : ''})</span>`}`, a: [w.f, ...(/ \/ |, /.test(c) && !/^\S+ .*,/.test(c) ? c.split(/ \/ |, /) : [])] };
+  }
+  if ('cg'.includes(k)) { const t = x.tasks[i]; return t?.o ? { ...z, q: fx(t.q, l), t, a: [t.o[0]], say: filled(t, l), pk: 't', rule: t.p, why: expA(t, u) } : null; }
+  if (k === 'C') { const t = M?.q[j]; return t ? { ...z, q: fx(t.q, l), t, say: filled(t, l), pk: 'g', rule: pn, why: expA(t, u) } : null; }
+  if (k === 'q') { const t = x.quest?.[i]; return t?.o ? { ...z, q: fx(t.q, l), t, say: filled(t, l), pk: 'q', why: expA(t, u) } : null; }
+  if (k === 'f') { const b = M?.b[j]; return b ? { ...z, q: `Виправ: «${esc(b[0])}»`, a: [b[1]], bad: b[0], say: b[1], rule: pn, why: `<p>${vtext(b[2], l === 'en' ? 'ec' : l)}</p>` } : null; }
+  const s = 'dv'.includes(k) ? M?.e[j]?.[0] : sents(x.text?.t || '')[i]; if (!s) return null;
+  return { ...z, a: [s], say: s, tr: 'dv'.includes(k) ? M.e[j][1] : '', q: 'ds'.includes(k) ? 'Послухай і запиши речення' : '' };
+}
+/* Усе, що можна взяти з уроку для друку, диктанту й вимови. */
+const PL = new Map();
+function pool(u) {
+  const x = les(u); if (!x) return null; if (PL.get(u.id)?.x === x) return PL.get(u.id);
+  const l = u.lang, o = { x, w: [], z: [], c: [], h: [], C: [], q: [], g: [], f: [], d: [], s: [], v: [], y: [] }, put = (k, i) => o[k].push(`${k}:${u.id}:${i}`);
+  allW(x).forEach((w, i) => { if (/…/.test(w.f) || cyr.test(w.f)) return; put('w', i); if (l !== 'ec' && !isSign(w.f)) put('z', i); });
+  x.tasks.forEach((t, i) => { if (!t.o) return; put('c', i); if (t.d) o.h.push(`c:${u.id}:${i}`); if ((l === 'en' || l === 'pl') && BLANK.test(t.q) && /\([^)]*[a-zà-ž]{2}[^)]*\)/i.test(t.q) && !cyr.test(t.o[0]) && !/[/…()]/.test(t.o[0]) && t.o[0].split(' ').length < 5) put('g', i); });
+  x.points.forEach((p, n) => { const m = p.more; if (!m) return; const b = (n + 1) * 100;
+    m.q.forEach((t, j) => put('C', b + j)); m.e.forEach((e, j) => { if (l !== 'ec' && goodS(e[0], l)) { put('d', b + j); put('v', b + j); } });
+    m.b.forEach((e, j) => { if (l !== 'ec' && goodS(e[1], l) && !cyr.test(e[0]) && !/[=…\[]/.test(e[0]) && full(e[0]) !== full(e[1])) put('f', b + j); }); });
+  if (x.text && l !== 'ec') sents(x.text.t).forEach((s, i) => { if (goodS(s, l)) { put('s', i); put('y', i); } });
+  (x.quest || []).forEach((t, i) => t.o && put('q', i)); PL.set(u.id, o); return o;
+}
+/* Чергуємо правила, щоб поспіль не йшло кілька завдань на одне. */
+const spreadBy = (a, f) => { const n = {}; return a.map((r, i) => { const k = f(r); n[k] = (n[k] || 0) + 1; return [n[k], i, r]; }).sort((p, q) => p[0] - q[0] || p[1] - q[1]).map(p => p[2]); };
+const ruleKey = r => { const [k, id, n] = r.split(':'); return 'Cfdv'.includes(k) ? `${id}.${Math.floor(n / 100)}` : `${id}.${les(unit(id))?.tasks[n]?.p}`; };
+const sel = (u, k, n, from = 0) => { const p = pool(u)?.[k] || [], a = p.map(r => [mix(r), r]).sort((a, b) => a[0] - b[0]).map(r => r[1]), b = 'Cfdv'.includes(k) ? spreadBy(a, ruleKey) : a; return b.slice(from, from + n).length ? b.slice(from, from + n) : b.slice(0, n); };
+
+const setMark = (id, ok, r) => { if (!markedNow(id)) patch('marks', { m: { [id]: ok }, d: { [id]: DN() }, ...(r ? { r: { [r.k + '-' + r.n]: DN() } } : {}) }); };
+const toCard = (l, f, b) => { if (!cards().some(c => c.l === l && c.f === f)) addCards([{ l, f, b }]); };
+const KEYS = { pl: 'ąćęłńóśźż' };
+const keys = l => KEYS[l] ? `<div class="keys" role="group" aria-label="Польські літери">${[...KEYS[l]].map(c => `<button data-a="key" data-v="${c}" aria-label="Літера ${c}">${c}</button>`).join('')}</div>` : l === 'jp' ? '<p class="sm mut">Можна писати каною або латиницею: watashi перетвориться на わたし.</p>' : '';
+const field = (it, attr, v) => `<input ${attr} id="ti-${it.ref}" value="${esc(v)}" lang="${it.sign ? 'uk' : VOICE[it.l].slice(0, 2)}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="300" aria-labelledby="qz-${it.ref}"${dis()}>`;
+const mine = (a, A, l) => a.map((w, i) => A[i] ? esc(w) : `<b class="no">${esc(w)}</b>`).join(l === 'jp' ? '' : ' ');
+/* Завдання з друком: перша відповідь іде в рахунок, далі можна виправити; після другої помилки видно відповідь. */
+function typed(ref, n) {
+  const it = item(ref); if (!it) return ''; const s = V.ty[ref] || {}, m = markedNow(it.id) ? SC[it.id] : null, hearIt = 'ds'.includes(it.k), done = s.r === 2 || m === 1 && !s.n, open = s.show || s.n > 1;
+  const good = it.sign ? esc(it.w.b) : esc(it.a[0]);
+  const fb = done ? `<b class="ok">${m === 0 ? 'Тепер правильно' : 'Правильно'}</b><p><b>${good}</b></p>${it.why || (it.tr ? `<p>${esc(it.tr)}</p>` : '')}`
+    : s.n ? `<b class="no">${s.r === 1 ? s.dia ? 'Майже: перевір польські літери' : 'Майже, є дрібна помилка' : 'Ще ні'}</b>${s.a?.length && !it.sign ? `<p>${mine(s.a, s.A, it.l)}</p>` : ''}${open ? `<p>Правильно: <b>${good}</b></p>${it.why || ''}<p class="sm mut">Надрукуй правильний варіант, щоб він запам’ятався.</p>${'wgf'.includes(it.k) && s.r === 0 ? `<button type="button" class="lk" data-a="tok" data-v="${ref}">Мій варіант теж правильний</button>` : ''}` : '<p class="sm mut">Виправ і перевір ще раз.</p>'}` : '';
+  return `<div class="qz"><p id="qz-${ref}">${n}. ${it.q}</p>${hearIt ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати', .95)}${sayBtn(it.say, it.l, 'Повільно', .65)}</div>` : ''}
+  ${done ? '' : `<form class="tyf" data-ty="${ref}">${field(it, `data-ti="${ref}"`, s.v || '')}<button>Перевірити</button>${s.n && !open ? `<button type="button" class="lk" data-a="tshow" data-v="${ref}">Показати відповідь</button>` : ''}</form>`}
+  <div class="fb" role="status">${fb}${done && it.say && it.l !== 'ec' ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати')}</div>` : ''}</div></div>`;
+}
+function checkTyped(ref) {
+  const it = item(ref), s = V.ty[ref] || {}; if (!it || !s.v?.trim()) return toast('Спочатку надрукуй відповідь');
+  const j = judge(s.v, it), first = !s.n; V.ty[ref] = { ...s, r: j.r, a: j.a, A: j.A, dia: j.dia, n: (s.n || 0) + 1 };
+  if (first && !markedNow(it.id)) { setMark(it.id, j.r === 2 ? 1 : 0, j.r === 0 && it.rule ? ruleOf(it.u, it.rule) : null); if (j.r === 0) { if (it.k === 'w') toCard(it.l, it.w.f, it.w.b); if (it.k === 'g') toCard(it.l, it.t.q, it.t.a); } }
+}
+/* Розпізнавання мовлення вбудоване в Chrome: звук обробляє браузер, у журнал приходить лише текст. */
+const SR = () => window.SpeechRecognition || window.webkitSpeechRecognition;
+let hr = null;
+function hark(id, l, free, done) {
+  if (hr) { const same = hr.id === id; hr.r.stop(); if (same) return; }
+  hush(); recStop(); const R = SR(); if (!R) { V.nosr = true; return; }
+  const r = new R(); let got = null, txt = '', err = ''; r.lang = VOICE[l]; r.maxAlternatives = 5; r.interimResults = false; r.continuous = !!free;
+  r.onresult = e => { if (!free) { got = [...e.results[0]].map(a => a.transcript); return; } const p = []; for (const x of e.results) if (x.isFinal) { const t = x[0].transcript.trim(); p.length && t.startsWith(p.at(-1)) ? p[p.length - 1] = t : p.push(t); } txt = p.join(' '); };
+  r.onerror = e => { err = e.error; };
+  r.onend = () => { if (hr?.r === r) hr = null; if (V.hr === id) V.hr = null; if (got || txt) done(got || txt);
+    else if (/not-allowed|service|audio-capture|language/.test(err)) { V.nosr = true; toast('Мікрофон недоступний. Дозволь його в налаштуваннях сайту або продиктуй у поле з клавіатури.'); }
+    else if (err !== 'aborted') toast(err === 'network' ? 'Розпізнавання потребує інтернету. Спробуй ще раз.' : 'Нічого не почув. Скажи ще раз, ближче до мікрофона.'); render(); };
+  hr = { id, r }; V.hr = id; try { r.start(); } catch { hr = null; V.hr = null; V.nosr = true; }
+}
+const micBtn = (id, attr, name = 'Сказати') => `<button class="mic${V.hr === id ? ' on' : ''}" data-a="talk" data-v="${id}" ${attr}${dis()}>${V.hr === id ? 'Слухаю… Натисни, щоб зупинити' : name}</button>`;
+const canSay = () => !!SR() && !V.nosr;
+const NOMIC = 'Розпізнавання тут недоступне. Постав курсор у поле і продиктуй: на телефоні це мікрофон на клавіатурі, на Windows клавіші Win + H.';
+const marked = (it, B) => it.l === 'jp' ? esc(it.say) : it.say.split(/\s+/).map((w, i, a) => { const at = a.slice(0, i).reduce((n, y) => n + wordsOf(y, it.l).length, 0), k = wordsOf(w, it.l).length, ok = !k || B.slice(at, at + k).every(Boolean); return ok ? `<span class="ok">${esc(w)}</span>` : `<button class="vx no" data-a="say" data-v="${esc(uncy(w))}" data-l="${it.l}" data-r=".7">${esc(w)}</button>`; }).join(' ');
+function voiceItem(ref, n) {
+  const it = item(ref); if (!it) return ''; const s = V.ty[ref] || {}, r = s.h != null ? voiceR(s.p) : null, m = markedNow(it.id) ? SC[it.id] : null;
+  return `<div class="qz"><p id="qz-${ref}" class="big2">${n}. ${s.B ? marked(it, s.B) : esc(it.say)}</p>${it.w || it.tr ? `<p class="sm mut">${esc(it.w?.b || it.tr)}</p>` : ''}
+  <div class="row">${sayBtn(it.say, it.l, 'Слухати зразок', .9)}${canSay() ? micBtn(ref, '', s.h != null ? 'Сказати ще раз' : 'Сказати') : ''}</div>
+  ${canSay() ? '' : `<form class="tyf" data-ty="${ref}">${field(it, `data-ti="${ref}"`, s.v || '')}<button>Перевірити</button></form>`}
+  <div class="fb" role="status">${r == null ? m == null ? '' : `<b class="${m ? 'ok' : 'no'}">${m ? 'Сьогодні вже вийшло' : 'Сьогодні ще не вийшло'}</b>` : `<b class="${r === 2 ? 'ok' : 'no'}">${r === 2 ? 'Зрозуміло' : r ? 'Майже зрозуміло' : 'Поки незрозуміло'}: ${Math.round(s.p * 100)}%</b><p>Почуто: ${esc(s.h)}</p>${r === 2 ? '' : `<p class="sm mut">${it.l === 'jp' ? 'Послухай зразок і повтори повільніше.' : 'Натисни на червоне слово, послухай і повтори речення.'}</p>`}`}</div></div>`;
+}
+function heard(ref, alts) {
+  const it = item(ref), b = spoken(alts, it.say, it.l), s = V.ty[ref] || {}; V.ty[ref] = { ...s, h: b.h, p: b.p, B: b.B, k: (s.k || 0) + 1 };
+  /* На вимову дається три спроби: зараховується, щойно вийшло. */
+  if (voiceR(b.p) === 2) patch('marks', { m: { [it.id]: 1 }, d: { [it.id]: DN() } }); else if (V.ty[ref].k > 2) setMark(it.id, 0);
+}
+const one = (ref, n) => { const k = ref[0]; if ('vyz'.includes(k)) return voiceItem(ref, n); if ('wgfds'.includes(k)) return typed(ref, n); const it = item(ref); return it ? choice(it.u, it.id, `${n}. ${it.q}`, it.t, it.pk, it.i) : ''; };
+const listOf = (refs, l) => `${refs.some(r => 'wgfds'.includes(r[0]) && !item(r)?.sign) ? keys(l) : ''}<div>${refs.map((r, i) => one(r, i + 1)).join('')}</div>`;
+const TYH = 'Друкуй відповідь і натискай Enter. У рахунок іде перша спроба, потім можна виправити.';
+const MICH = () => canSay() ? 'Послухай зразок, натисни «Сказати» і прочитай уголос. Chrome покаже, які слова розпізнав. Він перевіряє, чи тебе розуміють, а не акцент. <button class="lk" data-a="nomic">Мікрофон не працює</button>' : NOMIC;
+const hwT = (n, w, refs, l, t = TYH) => refs.length ? [{ n, w, nb: 1, ref: refs, h: hint(t) + listOf(refs, l) }] : [];
+const hwV = (n, w, refs, l) => refs.length ? [{ n, w, nb: 1, ref: refs, h: hint(MICH()) + listOf(refs, l) }] : [];
+/* Вільне мовлення: журнал записує текстом, далі перевірка граматики. */
+const free = (u, id) => { if (!canSay()) return ''; const t = V.fr[id]; return `<div class="free"><div class="row">${micBtn('fr|' + id, `data-l="${u.lang}"`, t ? 'Наговорити ще раз' : 'Сказати й отримати текст')}${t ? `<button data-a="auto" data-v="${id}" data-u="${u.id}">Перевірити граматику</button>` : ''}</div>${t ? `<p class="txt">${esc(t)}</p><p class="sm mut">Сказано слів: ${wordsOf(t, u.lang).length}</p>${fbHtml('fr' + id, u.lang)}` : ''}</div>`; };
+
+/* ---------- автоматична перевірка тексту (LanguageTool) ---------- */
+const LTC = { TYPOS: 'Орфографія', GRAMMAR: 'Граматика', PUNCTUATION: 'Пунктуація', CASING: 'Велика літера', STYLE: 'Стиль', REDUNDANCY: 'Зайве слово', CONFUSED_WORDS: 'Схожі слова', TYPOGRAPHY: 'Оформлення', SYNTAX: 'Будова речення' };
+const goalOf = q => { const m = /(\d+)(?:\s*[-–]\s*(\d+))?\s*(речен|sentences|слів|слова|words)/i.exec(q || ''); return m && { n: +m[1], s: /речен|sent/i.test(m[3]) }; };
+const usedOf = (t, u) => { const x = les(u), a = wordsOf(t, u.lang), all = a.join(' '); return x ? allW(x).filter(w => { const c = canon(w.f).split(' ').sort((p, q) => q.length - p.length)[0] || ''; return u.lang === 'jp' ? all.replace(/ /g, '').includes(kanaOf(w.f)) && w.f.length > 1 : c.length > 2 && a.some(y => strip(y).startsWith(strip(c.slice(0, Math.max(3, c.length - 2))))); }).map(w => w.f) : []; };
+async function autoCheck(key, text, u, q) {
+  const l = u.lang, t = text.trim(); if (t.length < 5) return toast('Спочатку напиши текст'); FB[key] = 2; render();
+  const n = wordsOf(t, l).length, s = sents(t).length, g = goalOf(q), used = usedOf(t, u), got = g?.s ? s : n;
+  const sum = [`${l === 'jp' ? 'Знаків' : 'Слів'}: ${n}, речень: ${s}.`, g && l !== 'jp' ? got >= g.n * .9 ? 'Обсягу достатньо.' : `За завданням треба ${g.n} ${g.s ? 'речень' : 'слів'}, допиши.` : '', used.length ? `Слова теми: ${used.slice(0, 8).join(', ')}.` : 'Слів теми поки немає. Додай хоча б три.'].filter(Boolean).join(' ');
+  try {
+    const r = await fetch('https:\/\/api.languagetool.org/v2/check', { method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', body: new URLSearchParams({ language: VOICE[l], text: t.slice(0, 9000) }) }); if (!r.ok) throw r.status;
+    const e = arr((await r.json()).matches, 30).map(m => { const a = t.lastIndexOf(' ', Math.max(0, m.offset - 2)) + 1, end = t.indexOf(' ', m.offset + m.length + 1), b = end < 0 ? t.length : end, v = str(m.replacements?.[0]?.value, 200), c = LTC[m.rule?.category?.id] || 'Перевір це місце'; return { w: t.slice(a, b), r: m.replacements?.length ? t.slice(a, m.offset) + v + t.slice(m.offset + m.length, b) : '', n: l === 'en' || l === 'ec' || l === 'pl' && (u.lv > 1 || !m.replacements?.length) ? `${c}. ${str(m.message, 300)}` : c }; });
+    FB[key] = { sum: `${sum} ${e.length ? `Знайдено помилок: ${e.length}.` : 'Помилок не знайдено.'}`, e, lt: true };
+  } catch (e) { FB[key] = { sum, e: [], err: e === 429 ? 'Забагато перевірок поспіль. Спробуй через хвилину.' : 'Граматику зараз перевірити не вдалося, потрібен інтернет.' }; }
+  later();
+}
+const fbHtml = (key, l) => { const f = FB[key]; return f === 2 ? '<p class="sm">Перевіряю…</p>' : !f || f === 1 ? '' : `${f.err ? `<p class="sm no">${esc(f.err)}</p>` : ''}${f.sum ? `<div class="note" style="background:var(--bg)"><p>${esc(f.sum)}</p>${f.e.map(x => `<p style="margin-top:8px"><s class="mut">${esc(x.w)}</s>${x.r ? `<br><b>${esc(x.r)}</b>` : ''}${x.n ? `<br><span class="sm mut">${esc(x.n)}</span>` : ''}</p>`).join('')}${f.e.some(x => x.r) ? `<button style="margin-top:10px" id="cf-${key}" data-a="saveerr" data-k="${key}" data-l="${l}"${f.ok ? ' disabled' : ''}>${f.ok ? 'Помилки в журналі' : 'Занести помилки в журнал'}</button>` : ''}${f.lt ? '<p class="sm mut" style="margin-top:8px">Перевірив <a href="https:\/\/languagetool.org" target="_blank" rel="noopener" style="color:inherit">LanguageTool</a>: орфографія і граматика. Зміст і природність перевіряє Claude.</p>' : ''}</div>` : ''}`; };
+
+/* Підсумок домашнього: що зроблено сьогодні і що виправити. */
+function hwSum(u, st, ids = []) {
+  const refs = [...new Set(st.flatMap(s => s.ref || []))], all = [...new Set([...ids, ...refs.map(r => item(r)?.id).filter(Boolean)])], did = all.filter(markedNow), ok = did.filter(i => SC[i]).length, bad = refs.filter(r => { const it = item(r); return it && markedNow(it.id) && SC[it.id] === 0 && V.ty[r]?.r !== 2; });
+  return { n: 'Результат домашнього', w: 1, nb: 1, h: `<div class="note"><b>${did.length ? `Правильно ${ok} з ${did.length}, це ${Math.round(100 * ok / did.length)}%` : 'Тут буде результат домашнього'}</b><p>${did.length < all.length ? `Ще не зроблено: ${num(all.length - did.length, 'завдання', 'завдання', 'завдань')}. Повернися кнопкою «Назад».` : 'Усі завдання зроблено.'}</p></div>${bad.length ? `<h4>Повтори те, що не вийшло</h4>${listOf(bad, u.lang)}` : ''}` };
+}
+
+/* ---------- контрольні ----------
+   Документи x-РРРР. k: t після двох тем, r перескладання, b підсумкова за 10 тем, l іспит рівня. s: бали за розділами, b: посилання на помилки. */
+const XN = { t: 'Велика контрольна', r: 'Перескладання контрольної', b: 'Підсумкова контрольна', l: 'Іспит рівня' }, XM = { t: 25, r: 25, b: 35, l: 45 }, XK = 'zhurnal-kontrolna';
+const SEC = { w: ['Слова', .2], g: ['Граматика', .3], f: ['Виправлення речень', .15], a: ['Аудіювання й диктант', .2], v: ['Вимова', .15] };
+const secOf = r => 'wm'.includes(r[0]) ? 'w' : 'cC'.includes(r[0]) ? 'g' : 'gf'.includes(r[0]) ? 'f' : 'qds'.includes(r[0]) ? 'a' : 'v';
+const EX_ = (() => { try { return JSON.parse(localStorage.getItem(XK)) || {}; } catch { return {}; } })();
+const keepEx = () => { try { localStorage.setItem(XK, JSON.stringify(EX_)); } catch { } };
+const recs = l => items('x-', 'x').filter(r => r.l === l).sort((a, b) => a.a - b.a);
+const grade = p => Math.max(1, Math.round(p * 12 / 100));
+/* Що писати далі: перескладання через 3 дні, іспит рівня, підсумкова за 10 тем або звичайна за нові теми. Між останньою темою й контрольною має минути ніч. */
+function dueExam(l) {
+  const dm = doneMap(), t = today(), R = recs(l), U = COURSE[l].units.filter(u => LB[u.id]), seen = new Set(R.flatMap(r => r.u)), fin = U.filter(u => dm[u.id]), rested = a => a.every(u => String(dm[u.id]) < t);
+  if (l === 'ec' && !pd(t).getDay()) return null;
+  const re = R.find(r => r.sc < 75 && r.k !== 'r' && diff(r.d, t) >= 3 && !R.some(z => z.p === r.id || z.a > r.a && z.k !== 't' && r.u.every(i => z.u.includes(i)))); if (re) return { k: 'r', u: re.u, p: re.id, lv: re.lv };
+  const C = COURSE[l]; for (let i = 0; i < C.levels.length; i++) { const a = U.filter(u => u.lv === i); if (a.length > 5 && a.length === C.units.filter(u => u.lv === i).length && a.every(u => dm[u.id]) && rested(a) && !R.some(r => r.k === 'l' && r.lv === i)) return { k: 'l', u: a.map(u => u.id), lv: i }; }
+  const last = R.filter(r => 'bl'.includes(r.k)).at(-1), since = new Set(R.filter(r => r.k === 't' && (!last || r.a > last.a)).flatMap(r => r.u)); if (since.size >= 10) return { k: 'b', u: [...since] };
+  const fresh1 = fin.filter(u => !seen.has(u.id)); if (fresh1.length < 2 || !rested(fresh1.slice(0, 2))) return null;
+  const a = fresh1.filter(u => String(dm[u.id]) < t).slice(0, 10).map(u => u.id); return { k: a.length > 6 ? 'b' : 't', u: a };
+}
+function makeExam(l, d, man) {
+  const id = `${l}${today().replace(/-/g, '')}${d.k}${man ? 'm' : ''}`, U = d.u.map(unit).filter(u => u && les(u)), inU = new Set(d.u), old = [...new Set(recs(l).flatMap(r => r.u))].filter(i => !inU.has(i)).map(unit).filter(u => u && les(u));
+  const rank = (r, was) => { const s = SC[item(r)?.id]; return was ? s === 0 ? 0 : s == null ? 1 : 2 : s == null ? 0 : s === 0 ? 1 : 2; };
+  const take = (us, n, f, was) => { const L = us.map(u => [mix(id + u.id), spreadBy(f(u).map(r => [rank(r, was), mix(id + r), r]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(r => r[2]), 'w' === f(u)[0]?.[0] ? r => r : ruleKey)]).filter(x => x[1].length).sort((a, b) => a[0] - b[0]).map(x => x[1]), o = []; for (let i = 0; o.length < n && L.some(a => a[i]); i++) for (const a of L) if (a[i] && o.length < n) o.push(a[i]); return o; };
+  const big = d.k === 'l' ? 1.5 : d.k === 'b' ? 1.25 : 1, N = x => Math.round(x * big), one = d.k === 'l' || d.k === 'b' || !old.length, P = (u, ...ks) => { const p = pool(u); return ks.map(k => p[k]).find(a => a.length) || []; };
+  const W = u => P(u, 'w'), G = u => { const p = pool(u); return p.C.length ? [...p.C, ...p.h] : p.c; }, short = u => P(u, 'd', 's').filter(r => wordsOf(item(r).say, l).length < (l === 'jp' ? 16 : 10)), say1 = u => { const p = pool(u); return p.v.length ? p.v : p.y.length ? p.y : p.z; };
+  const w = [...take(U, N(one ? 10 : 8), W), ...(one ? [] : take(old, 4, u => W(u).map(r => 'm' + r.slice(1)), 1))], g = [...take(U, N(one ? 14 : 10), G), ...(one ? [] : take(old, 5, G, 1))];
+  const f = l === 'en' || l === 'pl' ? [...take(U, N(3), u => pool(u).f), ...take(U, N(2), u => pool(u).g)] : [], a = l === 'ec' ? [] : take(U, N(3), short), v = l === 'ec' ? [] : take(U, N(3), say1);
+  const T = l === 'ec' ? [] : U.filter(u => pool(u).q.length).sort((p, q) => mix(id + p.id) - mix(id + q.id)).slice(0, d.k === 'l' ? 2 : 1), q = T.flatMap(u => pool(u).q.slice(0, 4));
+  return { id, l, k: d.k, u: d.u, ...(d.p ? { p: d.p } : {}), ...(d.lv != null ? { lv: d.lv } : {}), ...(man ? { man: 1 } : {}), c: Date.now(), a: {}, r: [...w, ...g, ...f, ...q, ...a, ...v] };
+}
+/* Контрольна цього дня: здана сьогодні, розпочата або та, що настала. */
+const recOn = (l, k) => recs(l).find(r => r.d === k);
+function exam(l) {
+  if (!ready || !start()) return null; const R = recs(l), r = R.filter(z => z.d === today()).at(-1), E = EX_[l]; if (E && !R.some(z => z.id === E.id || z.a > E.c)) return E; if (r) return { ...r, done: true };
+  const d = dueExam(l); if (!d) return null; EX_[l] = makeExam(l, d); keepEx(); return EX_[l];
+}
+const exAuto = l => { const E = exam(l); return E && !E.man ? E : null; };
+const exName = E => E.k === 'l' ? `${XN.l} ${label(COURSE[E.l].levels[E.lv])}` : XN[E.k];
+const exTopics = E => E.k === 'l' || E.u.length > 6 ? num(E.u.length, 'тема', 'теми', 'тем') : E.u.map(i => unit(i)?.g).filter(Boolean).join('; ');
+const answered = (E, r) => { const a = E.a[r]; return typeof a === 'number' || !!(a?.h ?? a)?.toString().trim(); };
+function exItem(E, r, n) {
+  const it = item(r), a = E.a[r]; if (!it) return ''; const sx = secOf(r);
+  if (it.t && !'g'.includes(it.k)) return `<div class="qz"><p id="qz-${r}">${n}. ${it.q}</p><div class="op">${it.t.o.map((t, i) => [mix(E.id + r + i), t, i]).sort((p, q) => p[0] - q[0]).map(([, t, i]) => `<button id="xo-${r}-${i}" data-a="exa" data-l="${E.l}" data-v="${r}" data-n="${i}" aria-pressed="${a === i}">${fx(t, it.l)}</button>`).join('')}</div></div>`;
+  if (sx === 'v') return `<div class="qz"><p id="qz-${r}" class="big2">${n}. ${esc(it.say)}</p>${canSay() ? `<div class="row">${micBtn(r, `data-e="${E.l}"`, a?.h ? 'Сказати ще раз' : 'Сказати')}</div>` : field(it, `data-ex="${r}" data-l="${E.l}"`, typeof a === 'string' ? a : a?.h || '')}${a?.h ? `<p class="sm">Почуто: ${esc(a.h)}</p>` : ''}</div>`;
+  return `<div class="qz"><p id="qz-${r}">${n}. ${it.q}</p>${'ds'.includes(it.k) ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати', .95)}${sayBtn(it.say, it.l, 'Повільно', .65)}</div>` : ''}${field(it, `data-ex="${r}" data-l="${E.l}"`, a || '')}</div>`;
+}
+function exSteps(l) {
+  const E = exam(l); if (!E) return [{ n: 'Контрольних зараз немає', w: 1, h: '' }]; if (E.done) return [{ n: 'Результат контрольної', w: 1, h: exRes(E) }];
+  const by = {}; E.r.forEach(r => (by[secOf(r)] ||= []).push(r)); const W = { w: 5, g: 8, f: 5, a: 7, v: 3 }, HT = { w: 'Надрукуй слово за перекладом. Перша літера підказує, яке саме слово потрібне.', g: 'Обери відповідь. Правильні варіанти побачиш після здачі.', f: 'Надрукуй речення або слово правильно.', a: 'Послухай текст двічі, дай відповіді, потім запиши диктант.', v: canSay() ? 'Прочитай уголос. Є три спроби, рахується найкраща. Якщо зараз не можеш говорити, пропусти: розділ не вплине на оцінку.' : NOMIC };
+  const out = Object.keys(SEC).filter(s => by[s]).map(s => { const rs = by[s], q = rs.filter(r => r[0] === 'q'), rest = rs.filter(r => r[0] !== 'q'), T = [...new Set(q.map(r => r.split(':')[1]))]; let n = 0;
+    return { n: SEC[s][0], w: W[s], h: `${hint(HT[s])}${'wfa'.includes(s) ? keys(l) : ''}${T.map(i => `${listen(unit(i), les(unit(i)))}<div>${q.filter(r => r.split(':')[1] === i).map(r => exItem(E, r, ++n)).join('')}</div>`).join('')}<div>${rest.map(r => exItem(E, r, ++n)).join('')}</div>` }; });
+  const miss = E.r.filter(r => secOf(r) !== 'v' && !answered(E, r)).length;
+  return [{ n: 'Перед початком', w: 1, h: `<p class="big2">${esc(exTopics(E))}</p>${hint(`Завдань: ${E.r.length}. Працюй без конспекту, перекладача й підказок. Відповіді зберігаються на цьому пристрої, тому можна зробити перерву.`)}<p>Потрібно 75%. ${E.r.some(r => !E.u.includes(r.split(':')[1])) ? 'Приблизно третина завдань зі старіших тем, щоб вони не забувалися.' : ''} Якщо буде менше, через 3 дні з’явиться перескладання з іншими завданнями.</p>` }, ...out,
+    { n: 'Здати роботу', w: 1, h: `<div class="note"><b>${miss ? `Без відповіді: ${num(miss, 'завдання', 'завдання', 'завдань')}` : 'На всі завдання є відповідь'}</b><p>${miss ? 'Пропуск рахується як помилка. Спробуй відповісти хоч щось.' : 'Перевір ще раз місця, де вагався, і здавай.'}</p></div>` }];
+}
+const exPoint = (E, r) => { const it = item(r), a = E.a[r]; if (!it) return null; if (it.t && it.k !== 'g') return a === 0 ? 1 : 0; if (secOf(r) === 'v') { if (!answered(E, r)) return null; const p = typeof a === 'string' ? spoken(a, it.say, it.l).p : a.p; return voiceR(p) / 2; } return judge(a || '', it).r / 2; };
+function handIn(l) {
+  const E = EX_[l]; if (!E) return; const s = {}, b = [], m = {}, d = {}, rr = {}; let w = 0, sum = 0, add1 = [];
+  for (const r of E.r) { const p = exPoint(E, r); if (p == null) continue; const k = secOf(r), it = item(r); (s[k] ||= [0, 0]); s[k][0] += p; s[k][1]++;
+    if (it.k !== 'q') { m[it.id] = p === 1 ? 1 : 0; d[it.id] = DN(); } if (p === 1) continue; b.push(r); const z = it.rule && ruleOf(it.u, it.rule); if (z && p < 1 && !(p && it.k === 'f')) rr[z.k + '-' + z.n] = DN();
+    if ('wm'.includes(it.k)) add1.push({ l, f: it.w.f, b: it.w.b }); else if (it.t && it.k !== 'q') add1.push({ l, f: it.t.q, b: it.t.a }); }
+  for (const k in s) { w += SEC[k][1]; sum += SEC[k][1] * s[k][0] / s[k][1]; } const sc = Math.round(100 * sum / (w || 1)), k = today();
+  patch('marks', { m, d, r: rr }); const have = new Set(cards().filter(c => c.l === l).map(c => c.f)); add1 = add1.filter((c, i, a) => !have.has(c.f) && a.findIndex(y => y.f === c.f) === i); if (add1.length) addCards(add1);
+  const { a, r, id, c, ok, ...z } = E; patch('x-' + k.slice(0, 4), { x: { [id]: { ...z, d: k, a: Date.now(), sc, s, b } } });
+  if (E.k === 'l') patch('tests', { t: { [uid()]: { l, lv: l === 'ec' ? COURSE[l].levels[E.lv].id : COURSE[l].levels[E.lv].id, sc, dt: k, n: 'Іспит у журналі' } } });
+  E.ok = 1; keepEx(); setDay(k, { [l]: { x: id, m: mins(k, l) + XM[E.k] } }); toast(`Роботу здано: ${sc}%`);
+}
+const wrongRules = R => { const o = {}; for (const r of R.b || []) { const it = item(r), z = it?.rule && ruleOf(it.u, it.rule); if (z) o[z.k + z.n] = z; } return Object.values(o); };
+function exRes(R, brief1) {
+  const E = EX_[R.l]?.id === R.id ? EX_[R.l] : null, bad = (R.b || []).map(r => [r, item(r)]).filter(x => x[1]), rules = wrongRules(R);
+  return `<div class="note"><b class="xsc">${R.sc}%</b><p>За шкільною шкалою ${grade(R.sc)} з 12. ${R.sc >= 75 ? 'Складено.' : R.k === 'r' ? 'Повтори слабкі правила в розділі «Помилки», завдання повернуться в картках.' : `Потрібно 75%. Перескладання з іншими завданнями відкриється ${fmt(add(R.d, 3))}.`}</p></div>
+  <div>${Object.keys(SEC).filter(k => R.s?.[k]).map(k => `<div class="li"><span>${SEC[k][0]}</span><b>${String(R.s[k][0]).replace('.', ',')} з ${R.s[k][1]}</b></div>`).join('')}${R.l !== 'ec' && !R.s?.v ? '<div class="li"><span>Вимова</span><span class="mut">не перевірено</span></div>' : ''}</div>
+  ${rules.length ? `<h4>Повтори ці правила</h4><div>${rules.map(r => lazy(`xr-${R.id}-${r.k}_${r.n}`, fx(r.z.h, r.u.lang), () => topic(r))).join('')}</div>` : ''}
+  ${bad.length ? `<h4>Де були помилки</h4><div>${bad.map(([r, it]) => { const a = E?.a[r], my = a == null ? '' : it.t && it.k !== 'g' ? it.t.o[a] : a.h ?? a, okA = it.t && it.k !== 'g' ? it.t.o[0] : it.sign ? it.w.b : it.a?.[0] || it.say; return `<div class="qz"><p>${it.q || 'Прочитай уголос'}</p><div class="fb"><p>${E ? `Твоя відповідь: ${my ? `<s>${fx(my, it.l)}</s>` : 'немає'}<br>` : ''}Правильно: <b>${fx(okA, it.l)}</b></p>${it.why || ''}${it.say && it.l !== 'ec' ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати правильно')}</div>` : ''}</div></div>`; }).join('')}</div>` : '<p>Жодної помилки.</p>'}`;
+}
+/* Домашнє в день контрольної: робота над помилками і текст, що поєднує теми. */
+function exHome(E, u) {
+  if (!E.done) return [{ n: 'Спочатку здай контрольну', w: 1, h: hint('Після неї тут з’явиться робота над помилками.') }];
+  const l = E.l, U = E.u.map(unit).filter(Boolean), T = [...U].sort((a, b) => mix(E.id + a.id) - mix(E.id + b.id)).slice(0, 2), rules = wrongRules(E), bad = (E.b || []).filter(item), n = l === 'ec' ? 120 : [60, 80, 120, 150, 180][Math.min(4, T[0]?.lv ?? 0) + (l === 'en' ? 1 : 0)] || 180;
+  const st = [...(rules.length ? [{ n: 'Розбери правила, де помилився', w: 5, nb: 1, h: rules.slice(0, 6).map(r => lazy(`xh-${E.id}-${r.k}_${r.n}`, fx(r.z.h, r.u.lang), () => topic(r))).join('') }] : []), ...(bad.length ? [{ n: 'Виправ свої помилки', w: 5, nb: 1, h: hint('Ті самі завдання, тепер без підказки. Спробуй ще раз.') + listOf(bad.slice(0, 15), l) }] : []),
+    { n: 'Напиши текст', w: 8, h: `<p class="big2">${l === 'jp' ? 'Напиши 5 речень' : `Напиши ${n} слів`}: поєднай теми ${T.map(t => `«${esc(t.g)}»`).join(' і ')}.</p>${hint('Використай обидва правила і хоча б 6 слів із цих тем. Потім натисни «Перевірити граматику».')}${T.map(t => wline(t, (les(t)?.cards || []).slice(0, 8))).join('')}` }];
+  return st;
+}
+const nextExam = l => { const E = exam(l); if (E && !E.done) return `${exName(E)} чекає: ${esc(exTopics(E))}.`; const seen = new Set(recs(l).flatMap(r => r.u)), n = COURSE[l].units.filter(u => LB[u.id] && doneMap()[u.id] && !seen.has(u.id)).length, re = recs(l).find(r => r.sc < 75 && r.k !== 'r' && !recs(l).some(z => z.p === r.id)); return `${n > 1 ? 'Наступна контрольна завтра.' : `Наступна контрольна після ще ${num(2 - n, 'теми', 'тем', 'тем')}.`}${re ? ` Перескладання ${fmt(add(re.d, 3))}.` : ''}`; };
+const examBox = () => `<div><h3 style="margin-bottom:6px">Контрольні в журналі</h3><p class="mut">Після кожних двох тем журнал дає велику контрольну: слова, граматика, виправлення речень, аудіювання, диктант і вимова. Після 10 тем буде підсумкова, у кінці рівня іспит.</p></div><div class="two">${TL.map(l => { const R = recs(l).reverse(), E = exam(l), can = COURSE[l].units.some(u => LB[u.id] && doneMap()[u.id]); return `<div class="lang ${l}"><h3>${LN[l]}</h3><p>${can || E ? nextExam(l) : 'Перша контрольна буде після двох пройдених тем.'}</p>${E && !E.done || can ? `<div class="row"><button class="${E && !E.done ? 'go' : ''}" id="xg-${l}" data-a="exgo" data-v="${l}"${dis()}>${E && !E.done ? 'Почати контрольну' : 'Написати додаткову зараз'}</button></div>` : ''}<div>${R.slice(0, 12).map(r => lazy(`xx-${r.id}`, `${esc(exName(r))}, ${fmt(r.d)}: <b class="${r.sc >= 75 ? 'ok' : 'no'}">${r.sc}%</b>`, () => exRes(r))).join('')}</div></div>`; }).join('')}</div>`;
+
 /* Першого уроку повторювати нічого: крок з'являється лише після пройденої теми. */
 function prevStep(u) {
   const a = COURSE[u.lang].units, p = a[a.indexOf(u) - 1], x = p && les(p), t = x && hard(x).slice(0, 2);
@@ -1483,6 +1738,7 @@ function ecSteps(u, x, n, f) {
     { n: 'Розбери приклади', w: 15, h: `${hint('Спочатку спробуй розв’язати сам, потім відкрий розбір.')}${qa(u, x.examples.map(q => ({ q: q.a, a: q.b })), 'x')}` },
     { n: 'Вивчи терміни', w: 10, h: `${hint('Прочитай кожен термін уголос. Після кнопки «Далі» вони самі потраплять у картки.')}${words(u, x.cards)}`, add: x.cards }]
     : [{ n: 'Розв’яжи завдання', w: 25, h: `${hint('Спочатку розв’яжи письмово. ' + HOW)}${quiz(u, e)}` },
+      ...hwT('Надрукуй терміни', 6, sel(u, 'w', 6), 'ec'),
       { n: 'Перевір, чи немає цих помилок', w: 5, h: errs(u, x) },
       { n: 'Напиши конспект з пам’яті', w: 15, h: `${hint('Закрий урок. Англійською, пів сторінки: дай відповідь на запитання нижче своїми словами й додай один свій приклад до кожного. Потім відкрий і звір.')}${recap(u, x.points, 'k')}` }];
   return f === 'l' ? [{ n: 'Поясни тему вголос', w: 10, h: `${hint('Говори за кожним пунктом хвилину, краще англійською. Потім відкрий і перевір себе.')}${recap(u, x.points, 'r')}` },
@@ -1505,10 +1761,10 @@ function langPart(u, x, i, half) {
   const signs = x.cards.filter(c => c.f.length === 1);
   if (signs.length > 9) {
     const mid = Math.ceil(signs.length / 2), A = cut(signs.slice(0, mid)), B = cut(signs.slice(mid)), pm = Math.ceil(x.points.length / 2);
-    const nw = (c, p) => ({ l: [S1('Нові знаки', 6, `${hint('Натисни на знак і послухай. Потім закрий переклад рукою і назви кожен.')}<div class="kana">${c.map(s => `<button data-a="say" data-v="${esc(s.f)}" data-l="jp" data-r=".8"><b>${s.f}</b>${esc(s.b)}</button>`).join('')}</div>`, { add: c }), S1('Пояснення', 4, expl(u, cut(p)))], h: [S1('Пропиши', 6, `${hint('Кожен знак 10 разів, промовляючи звук. Потім закрий зразок і напиши всі з пам’яті.')}<div class="kana">${c.map(s => `<span><b>${s.f}</b></span>`).join('')}</div>`), S1('Згадай знак за звуком', 4, wtest(u, c, 'n'))] });
+    const nw = (c, p) => ({ l: [S1('Нові знаки', 6, `${hint('Натисни на знак і послухай. Потім закрий переклад рукою і назви кожен.')}<div class="kana">${c.map(s => `<button data-a="say" data-v="${esc(s.f)}" data-l="jp" data-r=".8"><b>${s.f}</b>${esc(s.b)}</button>`).join('')}</div>`, { add: c }), S1('Пояснення', 4, expl(u, cut(p)))], h: [S1('Пропиши', 6, `${hint('Кожен знак 10 разів, промовляючи звук. Потім закрий зразок і напиши всі з пам’яті.')}<div class="kana">${c.map(s => `<span><b>${s.f}</b></span>`).join('')}</div>`), ...hwT('Надрукуй, як читається', 4, c.map(y => `w:${u.id}:${allW(x).indexOf(y)}`), l, 'Подивись на знак і надрукуй звук українською або латиницею.')] });
     return [nw(A, x.points.slice(0, pm)),
       { l: [S1('Прочитай слова', 10, `${hint('Спочатку прочитай сам, потім послухай.')}${exs(u, x.examples)}`)], h: [S1('Завдання', 10, quiz(u, cut(e)))] },
-      { l: [S1('Диктант', 10, dict(u, x))], h: [S1('Повторюй за голосом', 5, listen(u, x) + text(u, x))] },
+      { l: [...hwT('Диктант', 10, dictR(u, 5), l, DICTH)], h: [S1('Повторюй за голосом', 5, listen(u, x) + text(u, x))] },
       nw(B, x.points.slice(pm)),
       { l: [S1('Читання на час', 10, `${hint('Прочитай усе вголос і засічи час. Мета: менше ніж півтори хвилини.')}${text(u, x)}`)], h: [S1('Письмове завдання', 10, `<p class="big2">${esc(x.write.q)}</p><p>${vtext(x.write.a, u.lang)}</p>`)] },
       { l: [S1('Говори вголос', 10, hint(SAY3) + talk(u, x.speak, 's'))], h: [S1('Складніші завдання', 10, quiz(u, cut(h)))] },
@@ -1517,21 +1773,22 @@ function langPart(u, x, i, half) {
   const test = [...e.slice(0, 3), ...h], big = GOAL(l) >= 45;
   return [
     { l: [S1('Розбери правило', 22, `${hint(`Після уроку: ${low(x.goal)}`)}${expl(u, cut(x.points))}`), S1('Подивись на приклади', 7, `${hint('Прочитай уголос і придумай по одному своєму прикладу.')}${exs(u, cut(x.examples))}`), ...(big ? [S1('Перша перевірка', 6, hint(HOW) + quiz(u, e.slice(0, 3)))] : [])],
-      h: [S1('Вправи', 15, `${hint('Спочатку скажи відповідь сам. ' + HOW)}${quiz(u, big ? e.slice(3) : cut(e))}`)] },
+      h: [S1('Вправи', 15, `${hint('Спочатку скажи відповідь сам. ' + HOW)}${quiz(u, big ? e.slice(3) : cut(e))}`), ...hwT('Виправ речення', 5, sel(u, 'f', 3), l), ...hwV('Скажи вголос', 4, sel(u, 'v', 3), l)] },
     { l: [S1('Вивчи нові слова', 12, `${hint('Прочитай уголос, потім закрий ліву сторону і згадай. Після кнопки «Далі» слова самі потраплять у картки.')}${words(u, cut(x.cards))}`, { add: cut(x.cards) })],
-      h: [S1('Склади речення', 10, `${hint('Напиши 5 речень про себе. У кожному одне нове слово і правило цієї теми.')}${wline(u, cut(x.cards).slice(0, 8))}`)] },
+      h: [...hwT('Надрукуй слова', 5, sel(u, 'w', 8, half ? 8 : 0), l), S1('Склади речення', 10, `${hint('Напиши 5 речень про себе. У кожному одне нове слово і правило цієї теми.')}${wline(u, cut(x.cards).slice(0, 8))}`)] },
     T ? { l: [S1('Слухай, не дивлячись у текст', 10, `${hint('Послухай двічі й дай відповіді на запитання. Текст поки не відкривай.')}${listen(u, x)}${qa(u, x.quest, 'q')}`), S1('Слухай і читай', 6, listen(u, x) + text(u, x)), ...(big ? [more('Живе мовлення', 'Голос комп’ютера рівний, тому послухай ще й людей. Візьми перше джерело, яке підійде.', u)] : [])],
-      h: [S1('Диктант', 10, dict(u, x)), S1('Перекажи', 5, hint('Закрий текст і напиши 4-5 речень про те, що в ньому було.'))] } : { l: [more('Аудіювання', 'Слухай 15 хвилин: спочатку без тексту, потім із текстом.', u)], h: [S1('Перекажи', 10, hint('Напиши 5 речень про те, що зрозумів.'))] },
-    { l: [S1('Згадай правило', 5, `${hint('Скажи правило вголос і лише потім відкрий.')}${recap(u, cut(x.points), 'r')}`), S1('Складніші завдання', 15, hint(HOW) + quiz(u, cut(h)))], h: [S1('Перевір, чи немає цих помилок', 5, errs(u, x))] },
+      h: [...hwT('Диктант', 10, dictR(u, 5), l, DICTH), S1('Перекажи', 5, hint('Закрий текст, перекажи його вголос і напиши 4-5 речень про те, що в ньому було.') + free(u, u.id + '-rt'), { goal: '4 речення' })] } : { l: [more('Аудіювання', 'Слухай 15 хвилин: спочатку без тексту, потім із текстом.', u)], h: [S1('Перекажи', 10, hint('Напиши 5 речень про те, що зрозумів.'))] },
+    { l: [S1('Згадай правило', 5, `${hint('Скажи правило вголос і лише потім відкрий.')}${recap(u, cut(x.points), 'r')}`), S1('Складніші завдання', 15, hint(HOW) + quiz(u, cut(h)))], h: [S1('Перевір, чи немає цих помилок', 5, errs(u, x)), ...hwT('Надрукуй правильну форму', 6, [...sel(u, 'g', 4), ...sel(u, 'f', 3, 3)], l)] },
     { l: [...(T ? [S1('Прочитай текст', 15, `${hint('Прочитай уголос, підкресли приклади правила. Потім обери відповіді на запитання.')}${text(u, x)}${qa(u, x.quest, 'y')}`)] : []), ...(big ? [more('Ще один текст', 'Прочитай одну сторінку або статтю. Випиши не більше 5 слів.', u)] : []), S1('Склади план письма', 10, `<p class="big2">${esc(x.write?.q || u.wr)}</p>${x.write ? `<p>${vtext(x.write.a, u.lang)}</p>` : ''}${hint('До кожного пункту запиши ключові слова, поки без речень.')}`)],
       h: [S1('Напиши текст', 20, `<p class="big2">${esc(x.write?.q || u.wr)}</p>${x.write ? rev(u.id + '-w', 'План', `<p>${vtext(x.write.a, u.lang)}</p>`) : ''}`), S1('Перевір за списком', 5, errs(u, x))] },
     { l: [S1('Говори', 25, `${hint('На кожен пункт 1 хвилина підготовки і 2 хвилини мовлення. ')}${hint(SAY3)}${talk(u, x.speak || [{ q: `Розкажи на тему «${u.t}»`, a: 'Використай правило і нові слова.' }], 's')}`), ...(T ? [S1('Повторюй за голосом', 10, `${hint('Повторюй одразу за голосом, копіюй ритм і наголос.')}${listen(u, x)}${text(u, x)}${recBtn(u.id + '-tx')}`)] : [])],
-      h: [S1('Послухай свій запис', 10, hint('Знайди 3 помилки або місця, де застряг. Запиши правильний варіант і повтори відповідь цілком.')), S1('Ще раз складні завдання', 10, quiz(u, h, 'g'))] },
+      h: [...hwV('Скажи речення з тексту', 6, sel(u, 'y', 4), l), S1('Послухай свій запис', 6, hint('Знайди 3 помилки або місця, де застряг. Запиши правильний варіант і повтори відповідь цілком.')), S1('Ще раз складні завдання', 10, quiz(u, h, 'g'))] },
     { l: [S1('Поясни правило вголос', 8, recap(u, x.points, 'j')), S1('Згадай слова', 8, `${hint('Скажи слово вголос, потім відкрий.')}${wtest(u, x.cards, 'm')}`), S1('Міні-тест', 20, `${hint('Без підказок. У рахунок іде перша відповідь.')}${quiz(u, test, 't')}`)],
       h: [S1('Підсумок', 3, verdict(u, test.map(t => tid(u, t, 't')))), S1('Виправ помилки', 15, `${hint('Дай відповідь ще раз там, де помилився, і придумай ще один такий самий приклад.')}${quiz(u, test.filter(t => SC[tid(u, t, 't')] === 0), 'z')}${errs(u, x)}`)] }
   ][i];
 }
-const dict = (u, x) => `${hint('Послухай, запиши, послухай ще раз. Відкрий речення і підкресли, що пропустив.')}<div>${sents(x.text.t).slice(0, 6).map((s, i) => `<div class="dc">${sayBtn(s, u.lang, 'Слухати ' + (i + 1), .85)}${rev(`${u.id}-d${i}`, 'Показати', `<p>${esc(s)}</p>`)}</div>`).join('')}</div>`;
+const DICTH = 'Послухай, надрукуй, послухай ще раз і перевір. Розділові знаки не рахуються.';
+const dictR = (u, n) => { const p = pool(u), a = p ? p.s.slice(0, n) : []; return a.length ? a : p?.d.slice(0, n) || []; };
 /* Для теми без уроку: пункти програми по порядку. */
 function planSteps(u, k, f) {
   const t = tasks(u, k), pts = (u.lang === 'ec' ? u.t : u.g).split(/[,;:]\s+/).filter(Boolean), w = lessonHtml(u);
@@ -1555,17 +1812,23 @@ function fast(u, x, n, f) {
     () => [...w, S1('Говори', 14, `${hint('На кожен пункт 1 хвилина підготовки і 2 хвилини мовлення. ')}${hint(SAY3)}${talk(u, x.speak || [{ q: `Розкажи на тему «${u.t}»`, a: 'Використай правило і нові слова.' }], 's')}`), S1('Склади план письма', 6, `<p class="big2">${esc(x.write?.q || u.wr)}</p>${x.write ? `<p>${vtext(x.write.a, u.lang)}</p>` : ''}${hint('До кожного пункту запиши ключові слова й обери 6 нових слів, які використаєш.')}`)],
     () => [...w, S1('Поясни правило вголос', 5, `${hint('Скажи правило вголос і лише потім відкрий.')}${recap(u, x.points, 'j')}`), S1('Контрольна: слова', 4, `${hint('Слова з усіх днів цієї теми.')}${wquiz(u, allW(x).map((y, i) => [mix(i + u.id), y]).sort((a, b) => a[0] - b[0]).slice(0, 12).map(y => y[1]), 'wm')}`), S1('Контрольна: граматика', 12, `${hint('Без підказок. У рахунок іде перша відповідь.')}${quiz(u, test, 't')}`)]
   ][d]();
+  /* Домашнє щодня: тест, друк, вимова або письмо з перевіркою, наприкінці результат. */
+  const l = u.lang, K = n => Math.round(n * Math.min(2, Math.max(1, pt(l).h / 15))), wn = K(6), wq = x.write?.q || u.wr || '', end = (st, ids) => [...st, hwSum(u, st, ids)];
   return [
-    () => [S1('Вправи', 8, `${hint('Спочатку скажи відповідь сам. ' + HOW)}${quiz(u, e.slice(3))}`), S1('Склади речення', 7, `${hint('Напиши 6 речень про себе. У кожному одне нове слово і правило цієї теми.')}${wline(u, ws)}`)],
-    () => [...(T ? [S1('Диктант', 9, dict(u, x)), S1('Перекажи', 6, hint('Закрий текст і перекажи його вголос за одну хвилину, потім напиши 4-5 речень. Використай нові слова дня.'))] : [S1('Перекажи', 10, hint('Напиши 5 речень про те, що зрозумів.'))])],
-    () => [S1('Напиши текст', 13, `<p class="big2">${esc(x.write?.q || u.wr)}</p>${x.write ? rev(u.id + '-w', 'План', `<p>${vtext(x.write.a, u.lang)}</p>`) : ''}`), S1('Перевір за списком', 2, errs(u, x))],
-    () => [S1('Підсумок', 3, verdict(u, test.map(t => tid(u, t, 't')))), S1('Виправ помилки', 12, `${hint('Дай відповідь ще раз там, де помилився, і придумай ще один такий самий приклад.')}${quiz(u, test.filter(t => SC[tid(u, t, 't')] === 0), 'z')}${errs(u, x)}`)]
+    () => end([S1('Вправи', 4, `${hint('Спочатку скажи відповідь сам. ' + HOW)}${quiz(u, e.slice(3))}`, { nb: 1 }), ...hwT('Виправ речення', 3, sel(u, 'f', K(3)), l), ...hwV('Скажи приклади вголос', 2, sel(u, 'v', K(3)), l), S1('Склади речення', 5, `${hint('Напиши 3 речення про себе. У кожному одне нове слово і правило цієї теми. Потім натисни «Перевірити граматику».')}${wline(u, ws)}`, { goal: '3 речення' })], e.slice(3).map(t => tid(u, t, 'a'))),
+    () => end([...hwT('Диктант', 6, dictR(u, K(4)), l, DICTH), ...hwT('Надрукуй слова', 3, sel(u, 'w', wn), l), ...hwV('Скажи речення з тексту', 2, sel(u, 'y', K(3)), l), S1('Перекажи', 4, `${hint('Закрий текст і перекажи його вголос за одну хвилину. Журнал запише сказане текстом і перевірить граматику. Якщо зручніше, напиши 4-5 речень у полі.')}${free(u, u.id + '-rt')}`, { goal: '4 речення' })]),
+    () => end([S1('Напиши текст', 11, `<p class="big2">${esc(wq)}</p>${x.write ? rev(u.id + '-w', 'План', `<p>${vtext(x.write.a, l)}</p>`) : ''}${rev(u.id + '-we', 'Перевір перед здачею', errs(u, x))}${hint('Напиши сам, натисни «Перевірити граматику» і виправ помилки. Потім «Перевірити з Claude»: він подивиться на зміст.')}`, { goal: wq }), ...hwT('Надрукуй слова', 3, sel(u, 'w', wn, wn), l)]),
+    () => { const st = [...hwT('Надрукуй правильну форму', 4, [...sel(u, 'g', K(3)), ...sel(u, 'f', K(3), K(3))], l), ...hwT('Слова теми', 3, sel(u, 'w', wn, 2 * wn), l), ...hwV('Вимова', 2, sel(u, 'v', K(3), K(3)), l)], bad = test.filter(t => SC[tid(u, t, 't')] === 0); return [...(bad.length ? [S1('Виправ помилки контрольної', 3, `${hint('Дай відповідь ще раз там, де помилився.')}${quiz(u, bad, 'z')}`, { nb: 1 })] : []), ...st, hwSum(u, st), S1('Підсумок теми', 2, verdict(u, test.map(t => tid(u, t, 't'))), { nb: 1 })]; }
   ][d]();
 }
+/* Контрольна дня: замість уроку, а домашнє стає роботою над помилками. */
+const xDay = (l, k) => { if (k === today()) return exAuto(l); const r = recOn(l, k); return r && !r.man ? { ...r, done: true } : null; };
 function steps(u, k, f) {
-  const l = u.lang, g = GOAL(l), x = les(u), sun = l === 'ec' && !pd(k).getDay(), total = pt(l)[f]; let a;
+  if (f === 'x') { const a = exSteps(u.lang), E = exam(u.lang), n = a.reduce((x, y) => x + y.w, 0); return a.map(y => ({ ...y, m: E && !E.done ? Math.max(1, Math.round(y.w * XM[E.k] / n)) : 5 })); }
+  const l = u.lang, g = GOAL(l), x = les(u), sun = l === 'ec' && !pd(k).getDay(), total = pt(l)[f], xd = f === 'h' && xDay(l, k); let a;
   const n = k > today() ? diff(today(), k) + (l === 'ec' ? u.i : 0) : logged(u, k);
-  if (sun) a = weekSteps(k, f) || [{ n: 'Повторення тижня', w: 1, h: `<p class="big2">${esc(tasks(u, k)[f === 'l' ? 1 : 2])}</p>` }];
+  if (xd) a = exHome(xd, u);
+  else if (sun) a = weekSteps(k, f) || [{ n: 'Повторення тижня', w: 1, h: `<p class="big2">${esc(tasks(u, k)[f === 'l' ? 1 : 2])}</p>` }];
   else if (!x) a = planSteps(u, k, f);
   else if (l === 'ec') a = ecSteps(u, x, n, f);
   else if (g < 45) a = langPart(u, x, (n >> (g < 30 ? 2 : 1)) % 7, g < 30 ? n >> 1 & 1 : null)[n % 2 ? 'h' : 'l'];
@@ -1604,15 +1867,18 @@ function vFit() {
 }
 
 /* ---------- одна справа за раз ---------- */
-const ORDER = ['ec.l', 'ec.c', 'en.l', 'en.c', 'pl.l', 'pl.c', 'fit', 'ec.h', 'en.h', 'pl.h', 'jp.l', 'jp.c', 'jp.h'];
+const ORDER = ['ec.x', 'ec.l', 'ec.c', 'en.x', 'en.l', 'en.c', 'pl.x', 'pl.l', 'pl.c', 'fit', 'ec.h', 'en.h', 'pl.h', 'jp.x', 'jp.l', 'jp.c', 'jp.h'];
 function queue() {
   const k = today(), all = ORDER.map(id => {
     if (id === 'fit') return fitDay(k) ? { id, m: FIT[fitDay(k)][1], n: 'Тренування: ' + low(FIT[fitDay(k)][0]), done: !!fitLog(k).ok } : null;
-    const [l, f] = id.split('.'), u = TL.includes(l) && unitFor(l, k), m = pt(l)[f]; if (!u || !m) return null; const t = tasks(u, k);
-    return { id, l, f, u, m, n: `${LN[l]}: ${f === 'l' ? low(t[0]) : f === 'h' ? 'домашнє завдання' : 'картки'}`, txt: f === 'l' ? t[1] : f === 'h' ? t[2] : '', done: !!day(k)[l]?.[f] };
+    const [l, f] = id.split('.'); if (!TL.includes(l)) return null; const E = exam(l);
+    if (f === 'x') return E ? { id, l, f, u: unitFor(l, k) || unit(E.u.at(-1)), m: XM[E.k], n: `${LN[l]}: ${low(exName(E))}`, done: !!E.done, E } : null;
+    if (f === 'l' && E && !E.man) return null;
+    const u = unitFor(l, k) || (f === 'h' && E && !E.man ? unit(E.u.at(-1)) : null), m = pt(l)[f]; if (!u || !m) return null; const t = tasks(u, k);
+    return { id, l, f, u, m, n: `${LN[l]}: ${f === 'l' ? low(t[0]) : f === 'h' ? E && !E.man ? 'робота над помилками' : 'домашнє завдання' : 'картки'}`, txt: f === 'l' ? t[1] : f === 'h' ? t[2] : '', done: !!day(k)[l]?.[f] };
   }).filter(Boolean);
   /* Обраний предмет іде першим: урок, картки, домашнє. Решта лишається у звичному порядку. */
-  const of = x => x.l || 'fit', first = S.settings?.first, by = 'lch';
+  const of = x => x.l || 'fit', first = S.settings?.first, by = 'xlch';
   if (first) all.sort((a, b) => (of(b) === first) - (of(a) === first) || (of(a) === first && a.l ? by.indexOf(a.f) - by.indexOf(b.f) : 0));
   const sk = V.skip.filter(x => x.startsWith(k)).map(x => x.slice(11)), left = all.filter(x => !x.done);
   return { all, left: [...left.filter(x => !sk.includes(x.id)), ...sk.map(i => left.find(x => x.id === i)).filter(Boolean)] };
@@ -1620,7 +1886,7 @@ function queue() {
 function nowBox() {
   const { all, left } = queue(), n = left[0]; if (!start()) return '';
   if (!n) return '<div class="now"><h3>На сьогодні все зроблено</h3><p>Відпочивай. Картки нагадають про себе, коли настане час.</p></div>';
-  return `<div class="now"><div><p>Зараз, справа ${all.length - left.length + 1} з ${all.length}</p><h3>${esc(n.n)}</h3>${n.u && n.f !== 'c' ? `<p>${esc(n.u.g)}</p>` : ''}</div><button class="go" id="fgo" data-a="fopen"${dis()}>Почати, ${n.m} хв</button>${pickFirst(left, n)}</div>`;
+  return `<div class="now"><div><p>Зараз, справа ${all.length - left.length + 1} з ${all.length}</p><h3>${esc(n.n)}</h3>${n.E ? `<p>${esc(exTopics(n.E))}</p>` : n.u && n.f !== 'c' ? `<p>${esc(n.u.g)}</p>` : ''}</div><button class="go" id="fgo" data-a="fopen"${dis()}>Почати, ${n.m} хв</button>${pickFirst(left, n)}</div>`;
 }
 function pickFirst(left, n) {
   const a = [...TL, 'fit'].filter(l => left.some(x => (x.l || 'fit') === l)); if (a.length < 2) return '';
@@ -1635,9 +1901,9 @@ function vFocus() {
   const k = today(), run = !!V.focus.end, st = x.u && x.f !== 'c' ? stepNow() : null, lastS = !st || st.i === st.a.length - 1;
   const body = x.id === 'fit' ? workout(k, fitDay(k))
     : x.f === 'c' ? `${dueCards(x.l).length ? reviewCard(x.l) : waiting(x.l) || `<div class="note"><b>Усі картки повторено.</b><p>Додай 5-10 нових слів з уроку.</p><div class="row" style="margin-top:10px">${autoSet(x.l) ? `<button id="fset" data-a="set" data-v="${autoSet(x.l).i}">Додати 10: ${esc(autoSet(x.l).n)}</button>` : ''}<button id="fadd" data-a="toreview" data-v="${x.l}">Додати свої слова</button></div></div>`}`
-    : `<ol class="dots" aria-hidden="true">${st.a.map((_, i) => `<li${i <= st.i ? ' class="on"' : ''}></li>`).join('')}</ol><div class="stepv"><p class="mut">Крок ${st.i + 1} з ${st.a.length}, ${st.s.m} хв</p><h3>${st.s.n}</h3>${st.s.h}</div>${x.f === 'h' ? workBox(x.l, k) : ''}<div class="row nxt">${st.i ? `<button id="fback" data-a="fstep" data-v="${st.i - 1}">Назад</button>` : ''}${lastS ? '<button class="go" id="fdone2" data-a="fdone">Готово, далі</button>' : `<button class="go" id="fnext" data-a="fstep" data-v="${st.i + 1}">Далі: ${low(st.a[st.i + 1].n)}</button>`}</div>`;
+    : `<ol class="dots" aria-hidden="true">${st.a.map((_, i) => `<li${i <= st.i ? ' class="on"' : ''}></li>`).join('')}</ol><div class="stepv"><p class="mut">Крок ${st.i + 1} з ${st.a.length}, ${st.s.m} хв</p><h3>${st.s.n}</h3>${st.s.h}</div>${x.f === 'h' && !st.s.nb ? workBox(x.l, k, st.s.goal) : ''}<div class="row nxt">${st.i ? `<button id="fback" data-a="fstep" data-v="${st.i - 1}">Назад</button>` : ''}${lastS ? `<button class="go" id="fdone2" data-a="fdone">${x.E && !x.E.done ? 'Здати контрольну' : 'Готово, далі'}</button>` : `<button class="go" id="fnext" data-a="fstep" data-v="${st.i + 1}">Далі: ${low(st.a[st.i + 1].n)}</button>`}</div>`;
   return `<div class="w fc"><div class="row sp"><p>Справа ${q.all.length - q.left.length + (x.done ? 0 : 1)} з ${q.all.length}</p><button id="fx" data-a="fclose">Вийти</button></div>
-  <div><h2>${esc(x.n)}</h2>${st ? `<p class="mut">Тема: ${esc(x.u.g)}</p>` : ''}</div><div class="row"><b class="clk" id="clk" role="timer">${clock()}</b><button id="fp" data-a="fpause">${run ? 'Пауза' : 'Старт'}</button>${st ? '' : '<button class="go" id="fdone" data-a="fdone">Готово, далі</button>'}<button class="lk" id="fsk" data-a="fskip">Відкласти</button></div>
+  <div><h2>${esc(x.n)}</h2>${st ? `<p class="mut">${x.E ? esc(exTopics(x.E)) : `Тема: ${esc(x.u.g)}`}</p>` : ''}</div><div class="row"><b class="clk" id="clk" role="timer">${clock()}</b><button id="fp" data-a="fpause">${run ? 'Пауза' : 'Старт'}</button>${st ? '' : '<button class="go" id="fdone" data-a="fdone">Готово, далі</button>'}<button class="lk" id="fsk" data-a="fskip">Відкласти</button></div>
   ${st?.i ? '' : '<p class="mut sm">Вимкни сповіщення і закрий інші вкладки. Після кожної справи 5 хвилин перерви без екрана.</p>'}${body}</div>`;
 }
 function openFocus(id) { const x = queue().all.find(i => i.id === id); if (!x) return V.focus = null; rang = false; V.show = false; V.focus = { id, end: null, left: x.m * 6e4, s: 0 }; }
@@ -1656,10 +1922,10 @@ function vToday() {
   <div class="row"><button id="dprev" data-a="day" data-v="${add(k, -1)}">Раніше</button>${k !== t ? `<button id="dnow" data-a="day" data-v="${t}">Сьогодні</button>` : ''}<button id="dnext" data-a="day" data-v="${add(k, 1)}">Пізніше</button></div></div>
   ${soon()}${k === t ? nowBox() + weakNote() : ''}<div class="two">${TL.map(l => {
     const u = unitFor(l, k), e = day(k)[l] || {}; if (!u) return `<div class="lang ${l}"><h3>${LN[l]}</h3><p>Усі теми пройдено. Підтримуй знання: повторюй картки й читай.</p></div>`;
-    const [name] = tasks(u, k), isDone = doneMap()[u.id], due = dueCards(l).length, fut = k > t ? ' disabled' : dis(), nx = cur(l);
+    const xt = xDay(l, k), [name] = tasks(u, k), isDone = doneMap()[u.id], due = dueCards(l).length, fut = k > t ? ' disabled' : dis(), nx = cur(l);
     const row = (f, h, m, txt) => !m ? '' : `<label class="tk"><input type="checkbox" id="t-${l}-${f}" data-a="tick" data-l="${l}" data-f="${f}"${e[f] ? ' checked' : ''}${fut}><span><b>${h}, ${m} хв</b><span>${txt}</span></span></label>`;
     return `<div class="lang ${l}"><div><h3>${LN[l]}</h3><p class="sm mut">${label(COURSE[l].levels[u.lv])}${l === 'ec' ? `, ${esc(u.sj)}` : u.i != null ? `, тема ${u.i + 1}: ${esc(u.t)}` : ''}</p></div>
-    <div>${row('l', 'Урок: ' + name[0].toLowerCase() + name.slice(1), pt(l).l, brief(u, k, 'l'))}${row('h', 'Домашнє завдання', pt(l).h, brief(u, k, 'h'))}${row('c', 'Повторення карток', pt(l).c, due ? `Чекають повторення: ${due}. <a href="#review" style="color:inherit">Відкрити картки</a>` : 'Зараз повторювати нічого. Додай нові слова з уроку.')}</div>
+    <div>${xt && !xt.man ? `<div class="tk xt"><i aria-hidden="true">${xt.done ? '✓' : ''}</i><span><b>${esc(exName(xt))}, ${XM[xt.k]} хв</b><span>${esc(exTopics(xt))}${xt.done ? `. Результат ${xt.sc}%` : ''}</span></span></div>` : row('l', 'Урок: ' + name[0].toLowerCase() + name.slice(1), pt(l).l, brief(u, k, 'l'))}${row('h', xt ? 'Робота над помилками' : 'Домашнє завдання', pt(l).h, brief(u, k, 'h'))}${row('c', 'Повторення карток', pt(l).c, due ? `Чекають повторення: ${due}. <a href="#review" style="color:inherit">Відкрити картки</a>` : 'Зараз повторювати нічого. Додай нові слова з уроку.')}</div>
     <details id="lv-mt-${l}" data-lv="mt-${l}"${V.open['mt-' + l] ? ' open' : ''}><summary><b>Урок повністю</b></summary>${V.open['mt-' + l] ? matPanel(u) : ''}</details>
     ${workBox(l, k)}
     <div class="row sp"><label class="row sm">Хвилин фактично <input type="number" min="0" max="600" inputmode="numeric" id="m-${l}" data-min="${l}" value="${mins(k, l)}" style="width:86px"${fut}></label>
@@ -1795,6 +2061,7 @@ function vTests() {
   const best = (l, k) => { const b = Math.max(-1, ...list.filter(t => t.l === l && t.lv === k).map(t => t.sc)); return b < 0 ? '<span class="mut">ще немає</span>' : b >= 75 ? `<b>${b}%, складено</b>` : `${b}%, повторити`; };
   const opts = tl === 'ec' ? subjects() : COURSE[tl].levels.map(v => v.id), lk = l => ({ ec: 'ec', en: 'en', pl: 'pl', jp: 'jp' }[l] || 'ec');
   return `<div><h2>Перевірки та іспити</h2><p class="mut">Іти далі можна, коли тест написано на 75% і вище. Якщо менше, повтори слабкі теми.</p></div>
+  ${examBox()}
   <div class="two"><form id="fevent"><h3>Іспити й терміни</h3><label class="f">Що складати<input id="vn" data-draft required value="${val('vn')}" placeholder="Іспит B2, подання документів"></label><div class="row" style="align-items:end"><label class="f" style="flex:1">Дата<input type="date" id="vd" data-draft required value="${val('vd')}"></label><button class="go" id="vadd"${dis()}>Додати</button></div></form>
   <div><h3 style="margin-bottom:12px">Найближчі</h3>${ev.map(e => `<div class="li"><label class="ck"><input type="checkbox" id="ev-${esc(e.id)}" data-a="evok" data-v="${esc(e.id)}"${e.ok ? ' checked' : ''}${dis()}><span>${esc(e.n)}<span class="sm mut"><br>${esc(fmt(e.dt, { day: 'numeric', month: 'long', year: 'numeric' }))}</span></span></label><button class="lk" id="vx-${esc(e.id)}" data-a="delev" data-v="${esc(e.id)}">Видалити</button></div>`).join('') || '<p class="mut">Термінів поки немає. Додай дату мовного тесту й подання документів.</p>'}</div></div>
   <div class="two"><form id="ftest"><h3>Записати результат тесту</h3><div class="g3">${langSel('tl', 'Напрям')}<label class="f">${tl === 'ec' ? 'Предмет' : 'Рівень'}<select id="tv" data-draft>${opts.map(v => `<option value="${esc(v)}"${V.draft.tv === v ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></label><label class="f">Результат, %<input type="number" id="ts" data-draft min="0" max="100" required value="${val('ts')}"></label><label class="f">Дата<input type="date" id="td" data-draft value="${val('td')}" aria-describedby="tdh"></label></div><p class="sm mut" id="tdh">Без дати запишеться сьогоднішній день.</p><label class="f">Слабкі місця<input id="tn" data-draft value="${val('tn')}" placeholder="${{ ec: 'Еластичність, відсотки', en: 'Артиклі, аудіювання', pl: 'Відмінки, вид дієслова', jp: 'Частки, кандзі' }[tl]}"></label><div><button class="go" id="tadd"${dis()}>Записати</button></div></form>
@@ -1893,9 +2160,18 @@ const ACT = {
   fopen: () => { try { actx ||= new AudioContext(); actx.resume(); } catch { } const n = queue().left[0]; if (n) { openFocus(n.id); V.focus.end = Date.now() + V.focus.left; keep(); $('focus').scrollTop = 0; } },
   first: v => { V.skip = V.skip.filter(x => !(x.slice(11) === v || x.slice(11).startsWith(v + '.'))); patch('settings', { first: v }); },
   fclose: () => { V.focus = null; keep(); }, fpause: () => { const f = V.focus; if (f.end) { f.left = Math.max(0, f.end - Date.now()); f.end = null; } else { try { actx ||= new AudioContext(); actx.resume(); } catch { } f.end = Date.now() + f.left; } keep(); },
-  fdone: () => { flushAll(); passStep(); const id = V.focus.id, k = today(); if (id === 'fit') setFit(k, { ok: true }); else { const [l, f] = id.split('.'); if (!day(k)[l]?.[f]) ACT.tick(null, { checked: true, dataset: { l, f } }); } nextFocus(); },
+  fdone: () => { flushAll(); passStep(); hush(); const id = V.focus.id, k = today(); if (id.endsWith('.x')) { const l = id.slice(0, 2), E = exam(l); if (E && !E.done) { handIn(l); V.focus.s = 0; keep(); $('focus').scrollTop = 0; return; } return nextFocus(); } if (id === 'fit') setFit(k, { ok: true }); else { const [l, f] = id.split('.'); if (!day(k)[l]?.[f]) ACT.tick(null, { checked: true, dataset: { l, f } }); } nextFocus(); },
   fstep: v => { flushAll(); if (+v > (V.focus.s || 0)) passStep(); hush(); recStop(); V.focus.s = +v; keep(); $('focus').scrollTop = 0; },
   rec: v => { if (V.rec) { const same = V.rec.id === v; recStop(); if (same) return; } recStart(v); },
+  key: v => { const e = $(V.lastIn); if (!e) return toast('Спочатку постав курсор у поле'); e.focus({ preventScroll: true }); e.setRangeText(v, e.selectionStart, e.selectionEnd, 'end'); e.dispatchEvent(new Event('input', { bubbles: true })); },
+  tshow: v => { V.ty[v] = { ...V.ty[v], show: true }; toEl = 'ti-' + v; }, nomic: () => { V.nosr = true; }, tok: v => { const it = item(v); V.ty[v] = { ...V.ty[v], r: 2 }; patch('marks', { m: { [it.id]: 1 }, d: { [it.id]: DN() } }); },
+  talk: (v, b) => { const x = b.dataset.e, id = v.slice(3); if (v.startsWith('fr|')) return hark(v, b.dataset.l, true, t => { V.fr[id] = t; delete FB['fr' + id]; });
+    const it = item(v); if (!x) return hark(v, it.l, false, a => heard(v, a)); const E = EX_[x], was = E.a[v]; if (was?.k >= 3 && !hr) return toast('Три спроби вже використано'); hark(v, it.l, false, a => { const p = spoken(a, it.say, it.l); E.a[v] = { ...(was && was.p > p.p ? was : { h: p.h, p: p.p }), k: (was?.k || 0) + 1 }; keepEx(); }); },
+  auto: (v, b) => { const u = unit(b.dataset.u); if (V.fr[v] != null) return void autoCheck('fr' + v, V.fr[v], u, ''); flushAll(); autoCheck(v, work(b.dataset.l, v.slice(2)), u, b.dataset.g); },
+  exa: (v, b) => { EX_[b.dataset.l].a[v] = +b.dataset.n; keepEx(); },
+  exgo: l => { let E = exam(l); if (E?.done) return toast('Сьогодні контрольну вже написано. Нова буде завтра: після сну перевірка точніша.');
+    if (!E) { const dm = doneMap(), a = COURSE[l].units.filter(u => LB[u.id] && dm[u.id]).sort((p, q) => dm[p.id] < dm[q.id] ? 1 : -1).slice(0, 4).map(u => u.id); E = EX_[l] = makeExam(l, { k: 't', u: a }, true); keepEx(); }
+    openFocus(l + '.x'); if (V.focus) { V.focus.end = Date.now() + V.focus.left; keep(); $('focus').scrollTop = 0; } },
   say: (v, b) => say(v, b.dataset.l, +b.dataset.r || 1, b),
   pick: (v, b) => {
     const n = +b.dataset.n, ok = n ? 0 : 1, k = b.dataset.k, id = k === 'c' ? `${b.dataset.u}-c${b.dataset.i}` : v; V.pick[v] = { n, k: today() };
@@ -1914,7 +2190,7 @@ const ACT = {
   fskip: () => { V.skip = [...V.skip.filter(x => x !== today() + ' ' + V.focus.id && x.startsWith(today())), today() + ' ' + V.focus.id]; nextFocus(); },
   toreview: v => { V.focus = null; keep(); V.draft.cl = v; nav('review'); },
   lesson: v => { makeLesson(v); }, lcards: v => { const u = unit(v), have = new Set(cards().filter(c => c.l === u.lang).map(c => c.f)), n = les(u).cards.filter(c => !have.has(c.f)); addCards(n.map(c => ({ l: u.lang, f: c.f, b: c.b }))); toast(`Додано карток: ${n.length}. Вони вже в розділі «Повторення»`); },
-  check: (v, b) => { checkWork(b.dataset.l); }, saveerr: (v, b) => { const l = b.dataset.l, f = FB[l + (V.focus ? today() : V.date || today())]; f.e.forEach(x => patch('e-' + today().slice(0, 4), { e: { [uid()]: { l, w: x.w, r: x.r, n: x.n, a: Date.now() } } })); addCards(f.e.map(x => ({ l, f: 'Виправ: ' + x.w, b: x.r + (x.n ? ` (${x.n})` : '') }))); f.ok = true; toast('Помилки записано й додано в картки'); },
+  check: (v, b) => { checkWork(b.dataset.l); }, saveerr: (v, b) => { const l = b.dataset.l, f = FB[b.dataset.k], ok = f.e.filter(x => x.r); ok.forEach(x => patch('e-' + today().slice(0, 4), { e: { [uid()]: { l, w: x.w, r: x.r, n: x.n, a: Date.now() } } })); addCards(ok.map(x => ({ l, f: 'Виправ: ' + x.w, b: x.r + (x.n ? ` (${x.n})` : '') }))); f.ok = true; toast('Помилки записано й додано в картки'); },
   uedit: v => { V.unit = v || null; clean('us', 'ug', 'ut', 'uw', 'ud', 'un'); if (v) { const u = unit(v); Object.assign(V.draft, { us: u.sj, ug: u.g, ut: u.t, uw: u.wr, ud: u.days === u.std ? '' : u.days, un: note(v) }); } },
   uadd: v => { const u = unit(v); V.unit = '+' + v; clean('ug', 'ut', 'uw', 'un'); Object.assign(V.draft, { us: u.sj, ud: '' }); },
   uhide: v => { V.unit = null; patch('edits', { u: { [v]: { x: true } } }); toast('Тему прибрано з плану', () => patch('edits', { u: { [v]: { x: false } } })); },
@@ -1936,18 +2212,24 @@ const ACT = {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
   if (!ready && !['day', 'goday', 'lang', 'elang', 'plang', 'week', 'more', 'copy', 'umat', 'fday'].includes(b.dataset.a)) return;
-  toEl = null; ACT[b.dataset.a](b.dataset.v, b); if (['backup', 'copy', 'say'].includes(b.dataset.a)) return; render(); if (toEl) $(toEl)?.focus({ preventScroll: true }); if (b.dataset.a === 'uadd') $('ug')?.focus();
+  toEl = null; ACT[b.dataset.a](b.dataset.v, b); if (['backup', 'copy', 'say', 'key'].includes(b.dataset.a)) return; render(); if (toEl) $(toEl)?.focus({ preventScroll: true }); if (b.dataset.a === 'uadd') $('ug')?.focus();
 });
 document.addEventListener('toggle', e => { const id = e.target.dataset?.lv; if (!id) return; const was = V.open[id]; V.open[id] = e.target.open; if (was !== e.target.open && e.target.children.length < 2) render(); }, true);
 document.addEventListener('input', e => {
   const t = e.target, k = V.date || today();
   if ('draft' in t.dataset) V.draft[t.id] = t.value;
+  else if (t.dataset.ti) { const r = t.dataset.ti; V.ty[r] = { ...V.ty[r], v: t.value }; }
+  else if (t.dataset.ex) { const E = EX_[t.dataset.l]; if (E) { E.a[t.dataset.ex] = t.value; keepEx(); } }
   else if (t.dataset.note) { const kk = V.focus ? today() : k; patch('t-' + monday(kk), { d: { [kk]: { [t.dataset.note]: t.value } } }, 800); }
   else if (t.dataset.fit) { setFit(today(), { x: { [t.dataset.fit]: { v: +t.dataset.v, r: { [t.dataset.i]: Math.max(0, Math.min(999, Math.round(+t.value || 0))) } } } }, 800); dirty = true; }
   else if (t.dataset.min) { const n = Math.max(0, Math.min(600, Math.round(+t.value || 0))), u = unitFor(t.dataset.min, k); setDay(k, { [t.dataset.min]: { m: n, ...(u ? { u: u.id } : {}) } }, 800); dirty = true; }
   else if (t.dataset.week) { const m = V.week || monday(today()); patch('w-' + m.slice(0, 4), { w: { [m]: { [t.dataset.week]: t.value } } }, 800); }
   else if (t.id === 'q') { V.q = t.value; V.limit = 40; const s = V.q.toLowerCase(); $('clist').innerHTML = cardList(cards().filter(x => inLang(V.lang)(x) && (front(x) + ' ' + x.b).toLowerCase().includes(s)).sort((a, b) => b.a - a.a)); }
 });
+/* Польські літери вставляються в останнє поле; кнопка не забирає фокус. */
+document.addEventListener('focusin', e => { if (e.target.dataset?.ti || e.target.dataset?.ex || e.target.dataset?.note) V.lastIn = e.target.id; });
+document.addEventListener('pointerdown', e => { if (e.target.closest?.('.keys')) e.preventDefault(); });
+document.addEventListener('submit', e => { const r = e.target.dataset?.ty; if (!r) return; e.preventDefault(); if ('vyz'.includes(r[0])) { const t = V.ty[r]?.v; t?.trim() ? heard(r, t) : toast('Спочатку продиктуй речення в поле'); } else checkTyped(r); render(); });
 document.addEventListener('change', async e => {
   const t = e.target;
   if (t.id === 'pst' && t.value) { patch('settings', { s: { [V.planL]: t.value }, ...(start() ? {} : { start: t.value }) }); dirty = true; }
