@@ -96,7 +96,7 @@ t: Nie zbudowano ___ (szkoła). | szkoły | szkołę | szkoła | szkołą #3
 t: ___ (przyjąć) dwustu studentów. | Przyjęto | Przyjęte | Przyjmiono | Przyjęli się #1
 t: Długo ___, że Ziemia jest płaska. | sądzono | sądzone | sądził się | osądzono #6
 t: ___ (znaleźć) stary list. | Znaleziono | Znajdziono | Znaleziony | Znalezło #1
-s: Де помилка? | Odkryto przez Curie rad | Rad odkryto w 1898 roku | Rad został odkryty przez Curie #4
+s: Де помилка? | Odkryto przez Curie rad | Rad odkryto w 1898 roku | Rad został odkryty przez Curie #4 ~ Правильно: Rad został odkryty przez Curie.
 s: Чому не можна сказати «Zalano ulicę» про дощ? | Форма на -no, -to лише про дії людей | Дощ чоловічого роду | Потрібен майбутній час #2
 s: Зараз (процес): «Будують дорогу». | Buduje się drogę | Zbudowano drogę | Droga została zbudowana #5
 s: Перетвори: «Naukowcy przeprowadzili doświadczenie». | Przeprowadzono doświadczenie | Przeprowadzone doświadczenie | Przeprowadzono doświadczeniem #3

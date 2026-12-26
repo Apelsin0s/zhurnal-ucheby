@@ -388,7 +388,7 @@ t: The hospital has too little money: it is ___. | underfunded | overfunded | mi
 t: Opposite of «reversible»: | irreversible | unreversible | disreversible | inreversible #4
 t: He understood it wrongly: he ___ it. | misinterpreted | overinterpreted | reinterpreted | outinterpreted #3
 t: Noun from «sustainable»: | sustainability | sustainment | sustainness | sustainance #5
-s: Where is the hyphen wrong? | a badly-designed house (after -ly) | a well-known actor | a tax-free shop #2
+s: Where is the hyphen wrong? | a badly-designed house (after -ly) | a well-known actor | a tax-free shop #2 ~ Correct: a badly designed house.
 s: She thinks about the future: she is ___. | far-sighted | short-sighted | long-looking | far-seen #1
 s: «Counterproductive» means: | with the opposite effect | very productive | without products #3
 s: Our fans ___ theirs three to one. | outnumbered | overnumbered | undernumbered | misnumbered #3

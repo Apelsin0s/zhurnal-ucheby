@@ -454,7 +454,7 @@ t: W dniu dzisiejszym = | dziś | wczoraj | codziennie
 t: ___ psa. (природно) | Mam | Posiadam | Dysponuję
 t: Dokonać zakupu = | kupić | sprzedać | oddać
 t: Правильно: | włączyć światło | włanczyć światło | włonczyć światło
-t: «okres czasu»: зайве слово | czasu | okres | обидва потрібні
+t: «okres czasu»: зайве слово | czasu | okres | обидва потрібні ~ Досить сказати: okres.
 @pl66.6
 D: Tożsamość: ідентичність. Język ojczysty: рідна мова, dwujęzyczność: двомовність, przełączać się między językami: перемикатися, mówić z akcentem: з акцентом (z + орудний).
 D: Акцент це біографія, не помилка. Говори про це спокійно: Mam ukraiński akcent, bo jestem z Ukrainy. Помилка заважає зрозуміти, акцент ні.

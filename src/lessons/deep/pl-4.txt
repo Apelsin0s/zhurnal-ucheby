@@ -457,7 +457,7 @@ B: Wykluczyć światło (вимкнути) | Wyłączyć światło | wykluczyć:
 t: ___ radio, jest za głośno! (вимкни) | Wyłącz | Włącz | Dołącz
 t: Протилежне до «włożyć»: | wyjąć | przełożyć | dołożyć
 t: Мені треба повернути книжку: Muszę ___ książkę. | oddać | dodać | wydać
-t: Префікс, що означає «заново, крізь»: | prze- | w- | przy-
+t: Префікс, що означає «заново, крізь»: | prze- | w- | przy- ~ Наприклад: przepisać, przebiec.
 t: ___ do zupy sól. | Dodaj | Oddaj | Wydaj
 t: ___ to słowo czerwonym kolorem. (підкресли) | Podkreśl | Przekreśl | Skreśl
 @pl29.3

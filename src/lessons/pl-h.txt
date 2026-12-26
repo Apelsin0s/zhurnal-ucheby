@@ -322,7 +322,7 @@ t: Перші 2-3 речення статті: | lead | pointa | przypis #5
 s: Zdałem ___ sprawę, że to koniec. | sobie | siebie | się | mi #3
 s: Interesuję się ___ (historia). | historią | historii | historię | historia #1
 s: Ona ___ (зробила), oni ___. | zrobiła, zrobili | zrobiła, zrobiły | zrobił, zrobili #2
-s: Знайди помилку: | Dziękuję pana za pomoc | Dziękuję panu za pomoc | Dziękuję za pomoc #1
+s: Знайди помилку: | Dziękuję pana za pomoc | Dziękuję panu za pomoc | Dziękuję za pomoc #1 ~ Правильно: Dziękuję panu za pomoc.
 s: W zależności ___ pogody | od | z | na | do #3
 s: Перше коло правки: | зміст і порядок | коми | діакритика #6
 s: 38 виправлень того самого типу. Що робити? | Скласти короткий особистий список | Вчити всю граматику | Кинути писати #6

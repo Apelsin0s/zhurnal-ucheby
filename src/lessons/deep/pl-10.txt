@@ -214,7 +214,7 @@ E: Był wykończony. | Замість bardzo zmęczony.
 E: Woda była lodowata. | Одне слово.
 B: Cofnij się do tyłu! | Cofnij się! | Зайве.
 B: autentyczny fakt | fakt | Факт завжди справжній.
-t: Зайве слово: «kontynuować dalej» | dalej | kontynuować | обидва потрібні
+t: Зайве слово: «kontynuować dalej» | dalej | kontynuować | обидва потрібні ~ Досить сказати: kontynuować.
 t: bardzo duży = | ogromny | większy | dużawy
 t: bardzo zimny (про воду): | lodowaty | chłodny | letni
 t: Де плеоназм? | cofnąć się do tyłu | cofnąć się o krok | pójść do tyłu

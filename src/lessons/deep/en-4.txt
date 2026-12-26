@@ -121,7 +121,7 @@ E: Reading from the last sentence to the first helps me see spelling. | The mean
 B: I read the text once quickly. | I read it four times, each time for one thing. | One quick look finds almost nothing.
 B: I change my first ideas in the last minute. | I only correct clear mistakes. | New sentences bring new mistakes.
 t: How many things do you look for in one round? | one | five | all
-t: Find the mistake: «She have two cats.» | have | two | cats
+t: Find the mistake: «She have two cats.» | have | two | cats ~ Correct: She has two cats.
 t: Find the mistake: «I went to shop.» | the is missing | went | to
 t: The best checklist is | your own | the longest one | your friend's
 t: In the last minute you do NOT | write a new paragraph | correct an -s | add a missing article

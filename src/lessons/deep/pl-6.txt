@@ -208,7 +208,7 @@ B: Kończę w ostatniej minucie. | Zostawiam 10 minut na sprawdzenie. | Пере
 t: Скільки хвилин на перевірку? | 10 | 1 | 25
 t: Що перевіряєш першим? | чи є всі пункти завдання | коми | почерк
 t: У плані | кілька слів | повний текст | лише назва
-t: У якому реченні є помилка? | Wczoraj Anna poszedł do kina. | Wczoraj Anna poszła do kina. | Wczoraj Marek poszedł do kina.
+t: У якому реченні є помилка? | Wczoraj Anna poszedł do kina. | Wczoraj Anna poszła do kina. | Wczoraj Marek poszedł do kina. ~ Правильно: Wczoraj Anna poszła do kina.
 t: Де бракує коми? | Wiem że masz rację. | Lubię kawę i herbatę. | Idę do domu.
 @pl39.5
 D: Опис картинки: від загального до деталей. Na zdjęciu widzę… (хто, де), Na pierwszym planie… (попереду), W tle… (на тлі), Po lewej stronie…, Po prawej stronie…. Далі, що люди роблять, у теперішньому часі.
@@ -341,7 +341,7 @@ B: Osoby, palące, proszę na balkon. | Osoby palące proszę na balkon. | Як�
 t: Зворот лише додає факт. Коми: | дві | одна | жодної
 t: Як перевірити? | викреслити зворот | порахувати слова | прочитати назад
 t: Де правильно? | Mój brat, zmęczony pracą, zasnął. | Mój brat zmęczony, pracą zasnął. | Mój brat zmęczony pracą, zasnął.
-t: Де коми зайві? | Bilety, kupione przez internet, są tańsze od tych z kasy. | Anna, zaskoczona pytaniem, milczała. | Kraków, dawna stolica Polski, zachwyca.
+t: Де коми зайві? | Bilety, kupione przez internet, są tańsze od tych z kasy. | Anna, zaskoczona pytaniem, milczała. | Kraków, dawna stolica Polski, zachwyca. ~ Правильно: Bilety kupione przez internet są tańsze od tych z kasy.
 t: Власна назва зі зворотом зазвичай має | коми | дужки | крапку
 @pl41.3
 D: У книжках зворот стоїть перед іменником: wydana w 1961 roku powieść (видана 1961 року повість), pochodzący z biednej rodziny chłopiec. Читай так: знайди іменник, а вже потім повертайся до того, що перед ним.

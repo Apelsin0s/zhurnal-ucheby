@@ -322,7 +322,7 @@ t: ___ wiesz, że nie jem mięsa! | Przecież | Oby | Niech
 t: Книжний варіант: | wszak | no | akurat
 t: «Przecież» нагадує про | те, що ви обоє знаєте | новину | майбутнє
 t: Тон «Przecież mówiłem!» | докір | подяка | прохання
-t: Де «przecież» зайве? | Przecież mam na imię Ola (знайомство) | To przecież ja! | Przecież pada!
+t: Де «przecież» зайве? | Przecież mam na imię Ola (знайомство) | To przecież ja! | Przecież pada! ~ Знайомлячись, кажуть просто: Mam na imię Ola.
 @pl89.2
 D: No робить багато: спонукання: No chodź! згода: No. No jasne. здогад: No tak, zapomniałem. здивування: No, no! байдужість: No i co? пошук підтримки: Fajne, no nie? Усе вирішує інтонація.
 D: Увага, українцю й англійцю: No = так! У листі не вживай.
@@ -591,7 +591,7 @@ E: Tylko dla pracowników | Без i wyłącznie.
 E: Zgadzam się. | Замість dokładnie!
 B: na dzień dzisiejszy nie wiem | na razie nie wiem | Просто.
 B: w miesiącu styczniu | w styczniu | Зайве.
-t: Зайве слово: «w miesiącu lipcu» | miesiącu | lipcu | w
+t: Зайве слово: «w miesiącu lipcu» | miesiącu | lipcu | w ~ Досить сказати: w lipcu.
 t: «Na dzień dzisiejszy» = | dziś, na razie | wczoraj | w południe
 t: Первісно «spolegliwy» це | надійний | поступливий | ледачий
 t: Модне «dokładnie!» замінює | tak | nie | dziękuję

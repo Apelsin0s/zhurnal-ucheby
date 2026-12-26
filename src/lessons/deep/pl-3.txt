@@ -39,7 +39,7 @@ B: Będę napisał list. | Napiszę list. | Доконаний без będę.
 B: Codziennie przeczytam gazetę. | Codziennie będę czytać gazetę. | Повторення: недоконаний.
 t: Jutro ___ zakupy (один раз, результат). | zrobię | będę zrobić | robiłem
 t: Cały wieczór ___ | będę sprzątać. | będę posprzątać. | posprzątać będę.
-t: Яке речення неможливе? | Będę powiedzieć. | Będę mówić. | Powiem.
+t: Яке речення неможливе? | Będę powiedzieć. | Będę mówić. | Powiem. ~ Можна сказати: Powiem. Będę mówić.
 t: «Прочитаю» польською: | przeczytam | będę przeczytać | czytam
 t: Codziennie ___ polskiego. | będę się uczyć | nauczę się | będę się nauczyć
 t: Za chwilę ___ (я). | wrócę | będę wrócić | wracałem
