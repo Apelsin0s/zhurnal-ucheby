@@ -1138,7 +1138,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 27;
+const BUILD = 28;
 const PACK = 2;
 const HOME = 'https:\/\/raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1388,13 +1388,20 @@ const allW = x => [...x.cards, ...(x.voc || [])];
 const wquiz = (u, list, p) => { const all = allW(les(u)); return `<div>${list.map((w, n) => { const i = all.indexOf(w), o = all.filter(y => y.f !== w.f && y.b !== w.b).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return choice(u, `${u.id}-${p}${i}`, `${n + 1}. ${esc(w.b)}`, { a: w.f, o: [w.f, ...o] }, 'w', i); }).join('')}</div>`; };
 /* Відео вчителів до правил про вимову: ключ «урок.правило» або «урок». Плеєр з'являється після натискання. */
 const VID = {
-  'pl1.1': [['4WlD8s4T0jc', 'Akcent: наголос у польській мові (A1)'], ['KdDCmBjLPCA', 'Наголос у польській мові']],
-  'pl11.5': [['4WlD8s4T0jc', 'Akcent: наголос і винятки'], ['CW8IDA8RedY', 'Mówiąc Inaczej: про наголос']],
-  pl1: [['DkIDut3Qefw', 'Як читати польською: алфавіт українською'], ['GSTGU04VlHc', 'Звуки S, Ś, SZ'], ['Zhbg7U2KFjE', 'Звуки Z, Ź, Ż'], ['cB50bb4qRPk', 'Звуки C, Ć, CZ'], ['LpNLM-UZ-f4', 'Звуки Ą, Ę']],
+  pl1: [['DkIDut3Qefw', 'Як читати польською: алфавіт українською']],
+  'pl1.1': [['fBYBo0Y0Kr0', 'Наголос у польських словах, 2 хвилини'], ['KdDCmBjLPCA', 'Наголос у польській мові'], ['mUcL54ZQ0k0', 'Accent in Polish']],
+  'pl1.2': [['CTxZb4sRk6U', 'Як вимовляти складні польські звуки'], ['cB50bb4qRPk', 'Звуки C, Ć, CZ'], ['wJIg_gyCu60', 'Літери cz, sz, dz, dż, ż/rz, h/ch, u/ó']],
+  'pl1.3': [['GSTGU04VlHc', 'Звуки S, Ś, SZ'], ['Zhbg7U2KFjE', 'Звуки Z, Ź, Ż']],
+  'pl1.4': [['LpNLM-UZ-f4', 'Звуки Ą, Ę']],
+  'pl11.5': [['iwlXADAou_M', 'Наголос у pisaliśmy, czytałyśmy'], ['CW8IDA8RedY', 'Mówiąc Inaczej: про наголос']],
+  en1: [['DHWtawyJjvo', 'LanguageCert B2 Communicator: exploring the speaking exam'], ['sWvTqkTkl2E', 'LanguageCert B2 Communicator: spoken exam, sample 2']],
+  'en40.3': [['_qtzOh2-vxY', 'Photo, photograph, photographer, photography, photographic']],
   'en51.1': [['KwDJnXt3ZVQ', 'BBC, Tim’s Pronunciation Workshop: The Schwa']],
   'en51.2': [['mV_CEIroJs8', 'BBC: consonant to vowel linking'], ['wLprxwzWtc4', 'BBC: the linking /r/'], ['cu-VK3JlgAk', 'BBC: linking /w/'], ['2Oi0NLl5Fdg', 'BBC: the linking /j/'], ['c1l4HRaCMdw', 'BBC: elision of /t/'], ['i_ohrkQmzdQ', 'BBC: assimilation of /t/ and /p/']],
-  en1: [['DHWtawyJjvo', 'LanguageCert B2 Communicator: exploring the speaking exam'], ['sWvTqkTkl2E', 'LanguageCert B2 Communicator: spoken exam, sample 2']],
-  jp1: [['w-WuEPC4vrk', 'Вимова кани: 50 звуків'], ['xXkO9ZBmiQM', 'Hiragana and Katakana: pronunciation and examples']]
+  'en51.3': [['G2ujuSvohJs', '8 word stress rules']],
+  'en51.6': [['x6Pdp8GBwTM', 'BBC: how to pronounce the th sounds'], ['xs92TR3ShJc', 'Sheep and ship: long and short vowels']],
+  jp1: [['w-WuEPC4vrk', 'Вимова кани: 50 звуків'], ['xXkO9ZBmiQM', 'Hiragana and Katakana: pronunciation and examples']],
+  'jp4.3': [['RIJgVgQhqgU', 'Katakana: foreign sounds']]
 };
 const vids = k => (VID[k] || []).map(([id, n]) => lazy(`${k.replace('.', '_')}-v${id}`, `Відео вчителя: ${esc(n)}`, () => `<iframe class="yt" src="https:\/\/www.youtube-nocookie.com/embed/${id}" title="${esc(n)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p><a href="https:\/\/www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Відкрити на YouTube</a></p>`)).join('');
 /* Мовлення: зразок фраз з опори, запис себе й порівняння. */
