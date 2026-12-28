@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ALL = ['ec', 'en', 'pl', 'jp'], LN = { ec: 'Економіка', en: 'Англійська', pl: 'Польська', jp: 'Японська' };
 /* Хвилини на день. Змінюється на сторінці в розділі «План». */
-const BASE = { ec: 120, en: 60, pl: 60, jp: 15 }, SPLIT = { 15: { l: 10, h: 0, c: 5 }, 30: { l: 20, h: 0, c: 10 }, 60: { l: 30, h: 15, c: 15 }, 90: { l: 50, h: 25, c: 15 }, 120: { l: 60, h: 45, c: 15 } };
+const BASE = { ec: 120, en: 60, pl: 60, jp: 60 }, SPLIT = { 15: { l: 10, h: 0, c: 5 }, 30: { l: 20, h: 0, c: 10 }, 60: { l: 30, h: 15, c: 15 }, 90: { l: 50, h: 25, c: 15 }, 120: { l: 60, h: 45, c: 15 } };
 /* TL: предмети, які видно зараз. Приховані лишаються в даних разом із прогресом; у settings.hide лежить дата приховування або false. */
 const HIDE = { ec: '2026-12-25', jp: '2026-12-25' }, offAt = l => S.settings?.hide?.[l] ?? HIDE[l] ?? false;
 let TL = ALL;
@@ -26,7 +26,8 @@ const hrs = m => (m / 60).toLocaleString('uk-UA', { maximumFractionDigits: 1 });
 /* ---------- сховище ----------
    Документи: settings, done, skills, tests, events (іспити і строки), edits (правки тем), custom (власні теми), n-0..n-9 (конспекти), m-РРРР-ММ (дні), e-РРРР (помилки), w-РРРР (підсумки тижнів), c-NNNN (картки, до 150 в одному), r-РРРР-ММ (скільки згадав).
    Видалений запис зберігається як null. */
-const GOAL = l => { const g = S.settings?.g?.[l]; return SPLIT[g] ? g : BASE[l]; }, pt = l => SPLIT[GOAL(l)], DAY = () => TL.reduce((x, l) => x + GOAL(l), 0);
+/* Японська колись мала 15 хвилин за замовчуванням: стара позначка не рахується, доки не вибрано заново. */
+const GOAL = l => { const g = S.settings?.g?.[l]; return SPLIT[g] && !(l === 'jp' && g === 15 && !S.settings.gj) ? g : BASE[l]; }, pt = l => SPLIT[GOAL(l)], DAY = () => TL.reduce((x, l) => x + GOAL(l), 0);
 let DBX = null, UIDX = null, S = {}, server = {}, col = null, ready = false, local = false;
 const pend = {}, flying = {}, timers = {};
 const LS = 'pl-jp-tracker-v1';
@@ -306,7 +307,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 34;
+const BUILD = 35;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -556,7 +557,7 @@ const wline = (u, c) => `<div class="wsn">${c.map(w => u.lang === 'ec' ? esc(w.f
 const wtest = (u, c, p) => `<div>${c.map((w, i) => rev(`${u.id}-${p}${i}`, esc(w.b), `<p><b>${esc(w.f)}</b></p>${snd(w.f, u.lang)}`)).join('')}</div>`;
 const allW = x => [...x.cards, ...(x.voc || [])];
 /* Перевірка слів: переклад і 4 слова цієї ж теми. Помилка кладе слово в картки. */
-const wquiz = (u, list, p) => { const all = allW(les(u)); return `<div>${list.map((w, n) => { const i = all.indexOf(w), o = all.filter(y => y.f !== w.f && y.b !== w.b).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return choice(u, `${u.id}-${p}${i}`, `${n + 1}. ${esc(w.b)}`, { a: w.f, o: [w.f, ...o] }, 'w', i); }).join('')}</div>`; };
+const wquiz = (u, list, p) => { const all = allW(les(u)); return `<div>${list.map((w, n) => { const i = all.indexOf(w), o = all.filter(y => y.f !== w.f && y.b !== w.b && (u.lang !== 'jp' || isSign(y.f) === isSign(w.f))).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return choice(u, `${u.id}-${p}${i}`, `${n + 1}. ${esc(w.b)}`, { a: w.f, o: [w.f, ...o] }, 'w', i); }).join('')}</div>`; };
 /* Відео вчителів до правил про вимову: ключ «урок.правило» або «урок». Плеєр з'являється після натискання. */
 const VID = {
   pl1: [['DkIDut3Qefw', 'Як читати польською: алфавіт українською']],
@@ -1040,6 +1041,12 @@ function fast(u, x, n, f) {
 }
 /* Контрольна дня: замість уроку, а домашнє стає роботою над помилками. */
 const xDay = (l, k) => { if (k === today()) return exAuto(l); const r = recOn(l, k); return r && !r.man ? { ...r, done: true } : null; };
+/* Уроки з новими знаками кани: день складається зі знаків, слів теми з перевіркою і домашнього з результатом. */
+function signDay(u, x, d, f) {
+  const a = [[0, 1], [3, 2], [4, 5], [6]][d].flatMap(i => langPart(u, x, i, null)[f]), v = x.voc || [], c = Math.ceil(v.length / 4), ws = v.slice(d * c, d * c + c);
+  if (f === 'h') { const w = [...hwT('Надрукуй слова', 4, ws.slice(0, 6).map(y => `w:${u.id}:${allW(x).indexOf(y)}`), 'jp'), ...hwV('Скажи слова вголос', 3, ws.slice(0, 5).map(y => `z:${u.id}:${allW(x).indexOf(y)}`), 'jp')], st = [...a, ...w]; return [...st, hwSum(u, st)]; }
+  return ws.length ? [...a, { n: 'Вивчи нові слова', w: 6, h: `${hint('Прочитай слово сам, послухай, повтори вголос. Після кнопки «Далі» слова самі потраплять у картки.')}${words(u, ws)}`, add: ws }, { n: 'Перевір нові слова', w: 4, h: `${hint('Обери слово за перекладом.')}${wquiz(u, ws, 'wq')}` }] : a;
+}
 function steps(u, k, f) {
   if (f === 'x') { const a = exSteps(u.lang), E = exam(u.lang), n = a.reduce((x, y) => x + y.w, 0); return a.map(y => ({ ...y, m: E && !E.done ? Math.max(1, Math.round(y.w * XM[E.k] / n)) : 5 })); }
   const l = u.lang, g = GOAL(l), x = les(u), sun = l === 'ec' && !pd(k).getDay(), total = pt(l)[f], xd = f === 'h' && xDay(l, k); let a;
@@ -1049,7 +1056,7 @@ function steps(u, k, f) {
   else if (!x) a = planSteps(u, k, f);
   else if (l === 'ec') a = ecSteps(u, x, n, f);
   else if (g < 45) a = langPart(u, x, (n >> (g < 30 ? 2 : 1)) % 7, g < 30 ? n >> 1 & 1 : null)[n % 2 ? 'h' : 'l'];
-  else if (l === 'jp') a = [[0, 1], [2, 3], [4, 5], [6]][n % 4].flatMap(i => langPart(u, x, i, null)[f]);
+  else if (l === 'jp' && x.cards.filter(c => c.f.length === 1).length > 9) a = signDay(u, x, n % 4, f);
   else a = fast(u, x, n, f);
   const sum = a.reduce((s, y) => s + y.w, 0);
   return a.map(y => ({ ...y, m: Math.max(1, Math.round(y.w * total / sum)) }));
@@ -1741,7 +1748,7 @@ document.addEventListener('submit', e => { const r = e.target.dataset?.ty; if (!
 document.addEventListener('change', async e => {
   const t = e.target;
   if (t.id === 'pst' && t.value) { patch('settings', { s: { [V.planL]: t.value }, ...(start() ? {} : { start: t.value }) }); dirty = true; }
-  else if (t.id === 'gm') { patch('settings', { g: { [V.planL]: +t.value } }); render(); }
+  else if (t.id === 'gm') { patch('settings', { g: { [V.planL]: +t.value }, ...(V.planL === 'jp' ? { gj: 1 } : {}) }); render(); }
   else if (t.id === 'uni' || t.id === 'exam') { patch('settings', { [t.id]: t.value || null }); dirty = true; }
   else if (t.id === 'setn') { V.set[V.draft.cl || TL[0]] = +t.value; render(); }
   else if (t.id === 'cl' || t.id === 'el') render(); else if (t.id === 'tl') { clean('tv'); render(); }

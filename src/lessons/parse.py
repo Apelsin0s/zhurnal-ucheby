@@ -72,7 +72,7 @@ for i in sorted(L,key=lambda i:(i[:2],int(i[2:]))):
         if k in seen or c['f'].lower() in own: dup+=1; continue
         seen[k]=i; v.append(c)
     if v: x['voc']=v
-print('повторов слов убрано',dup,'слов',{l:sum(a==l for a,_ in seen) for l in('en','pl')},'уроки, где мало слов',[(i,len(x.get('voc',[]))) for i,x in L.items() if i[:2] in('en','pl') and len(x.get('voc',[]))<21][:60])
+print('повторов слов убрано',dup,'слов',{l:sum(a==l for a,_ in seen) for l in('en','pl','jp')},'уроки, где мало слов',[(i,len(x.get('voc',[]))) for i,x in L.items() if i[:2] in('en','pl','jp') and len(x.get('voc',[]))<21][:60])
 for i,x in L.items():
     lang=i[:2]
     if not(x['goal'] and len(x['points'])>=3 and len(x['examples'])>=2 and len(x['tasks'])>=8 and len(x['mistakes'])>=2 and len(x['cards'])>=8 and x.get('write')): bad.append(f'{i} неполный: '+str({k:len(v) for k,v in x.items() if isinstance(v,(list,str))}))
