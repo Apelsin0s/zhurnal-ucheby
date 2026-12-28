@@ -306,22 +306,25 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 32;
+const BUILD = 33;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
 let fresh = null, busyUp = false, askedAt = 0;
 async function checkNew(loud) {
-  if (!ready || busyUp) return; askedAt = Date.now();
+  if (!ready || busyUp) return; /* Щойно відкрита сторінка стара: збережена нова не відкривається, пропонуємо її знову. */ if (!askedAt && oldPage()) patch('settings', { pv: 0 }); askedAt = Date.now();
   try {
     const m = await (await take('versiya.json')).json(), have = Math.max(PACK, S.settings?.pk || 0);
-    const packs = arr(m.packs, 99).filter(x => x.n > have && /^[\w-]+\.json$/.test(x.f)).sort((a, b) => a.n - b.n), page = GAS && m.page > BUILD ? m : null;
+    const packs = arr(m.packs, 99).filter(x => x.n > have && /^[\w-]+\.json$/.test(x.f)).sort((a, b) => a.n - b.n), page = GAS && m.page > Math.max(BUILD, S.settings?.pv || 0) ? m : null;
     fresh = packs.length || page ? { packs, page } : null;
     if (loud) toast(fresh ? 'Є оновлення' : 'У тебе остання версія'); later();
   } catch (e) { if (loud) toast(e?.code === 404 ? 'Нових уроків поки немає' : 'Не вдалося перевірити. Потрібен інтернет.'); }
 }
 const freshText = () => { const n = fresh.packs.reduce((a, x) => a + (+x.c || 0), 0); return [n && `${n} ${plural(n, 'новий урок', 'нові уроки', 'нових уроків')}`, fresh.page && 'нова версія журналу'].filter(Boolean).join(' і '); };
 const freshBox = () => fresh ? `<div class="note row sp"><p style="margin:0"><b>Є оновлення:</b> ${freshText()}. Позначки збережуться.</p><button class="go" id="upd" data-a="update"${busyUp ? ' disabled' : ''}>${busyUp ? 'Оновлюю…' : 'Оновити'}</button></div>` : '';
+/* Нова сторінка вже збережена, але відкрита ще стара: плашка стоїть, поки журнал не відкриють заново. */
+const oldPage = () => GAS && (S.settings?.pv || 0) > BUILD;
+const topBar = () => oldPage() ? `<div class="now upb" role="status"><div><b>Оновлення встановлено, але відкрита ще стара версія.</b><p style="margin:4px 0 0">На комп’ютері натисни F5. На телефоні потягни сторінку донизу або закрий вкладку й відкрий журнал знову. Прогрес збережено.</p></div></div>` : freshBox();
 async function update() {
   if (!fresh || busyUp) return; busyUp = true; render(); let page = false;
   try {
@@ -335,12 +338,12 @@ async function update() {
     if (fresh.page) {
       const t = await (await take('index.html')).text(), h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, '0')).join('');
       if (h !== fresh.page.sha) throw { code: 'sha' };
-      await savePage(t, fresh.page.page); page = true;
+      await savePage(t, fresh.page.page); page = true; patch('settings', { pv: fresh.page.page });
     }
-    fresh = null; busyUp = false; render(); toast(page ? 'Готово. Закрий журнал і відкрий його знову.' : 'Готово, нові уроки вже в плані');
+    fresh = null; busyUp = false; render(); toast(page ? 'Готово. Тепер онови сторінку: клавіша F5.' : 'Готово, нові уроки вже в плані');
   } catch (e) { busyUp = false; render(); toast(e?.code === 'sha' ? 'Оновлення ще викладається. Спробуй через 5 хвилин.' : 'Оновити не вдалося. Прогрес на місці, спробуй ще раз.'); }
 }
-if (GAS) addEventListener('focus', () => { if (Date.now() - askedAt > 108e5) checkNew(); });
+if (GAS) { const again = () => { if (!document.hidden && Date.now() - askedAt > 18e5) checkNew(); }; addEventListener('focus', again); setInterval(again, 6e5); }
 
 const lessonRef = id => col && !local ? DBX.collection('data/users/' + UIDX + '/lessons/items').doc(id) : null;
 async function loadLesson(id) {
@@ -1119,7 +1122,7 @@ function openFocus(id) { const x = queue().all.find(i => i.id === id); if (!x) r
 function soon() {
   const t = today(), uni = S.settings?.uni, ex = S.settings?.exam, ev = items('events', 'e').filter(e => !e.ok && e.dt >= t && diff(t, e.dt) <= 45).sort((a, b) => a.dt < b.dt ? -1 : 1).slice(0, 4), left = n => n ? `через ${num(n, 'день', 'дні', 'днів')}` : 'сьогодні';
   const p = [ex && ex >= t ? `<b>Іспит з англійської B2</b> ${left(diff(t, ex))}` : ex && GOAL('en') > 60 ? 'Дата іспиту B2 минула. У розділі «План» постав англійській 60 хвилин' + (TL.includes('jp') ? ', а японській 30.' : '.') : '', uni && uni >= t ? `<b>Навчання в університеті</b> ${left(diff(t, uni))}` : '', ...ev.map(e => `<b>${esc(e.n)}</b> ${left(diff(t, e.dt))}, ${fmt(e.dt)}`)].filter(Boolean), old = local && start() && diff(S.settings.bk || start(), t) >= 7;
-  return freshBox() + (p.length ? `<div class="note">${p.map(x => `<p>${x}</p>`).join('')}</div>` : '') + (old ? '<div class="note row sp"><p>Минув тиждень без резервної копії. Завантаж файл і поклади його на Google Диск.</p><button id="bk7" data-a="backup">Завантажити копію</button></div>' : '');
+  return (p.length ? `<div class="note">${p.map(x => `<p>${x}</p>`).join('')}</div>` : '') + (old ? '<div class="note row sp"><p>Минув тиждень без резервної копії. Завантаж файл і поклади його на Google Диск.</p><button id="bk7" data-a="backup">Завантажити копію</button></div>' : '');
 }
 const weakNote = () => { const n = weak().filter(g => (g.n || g.need) && TL.includes(g.l)).length; return n ? `<p class="note">Теми, де були помилки: ${n}. <a href="#errors" style="color:inherit">Повторити правила</a></p>` : ''; };
 function vToday() {
@@ -1255,7 +1258,7 @@ function vReport() {
   <div><div class="row sp" style="margin-bottom:12px"><h3>Підсумки тижня з ${fmt(wm)}</h3><div class="row"><button id="wprev" data-a="week" data-v="${add(wm, -7)}">Раніше</button><button id="wnext" data-a="week" data-v="${add(wm, 7)}"${wm >= mon ? ' disabled' : ''}>Пізніше</button></div></div>
   <div class="two t3">${[['g', 'Що вийшло'], ['b', 'Що було важко'], ['n', 'Мета на наступний тиждень']].map(([f, n]) => `<label class="f">${n}<textarea id="w-${f}" data-week="${f}"${dis()}>${esc(w[f])}</textarea></label>`).join('')}</div></div>
   <details id="lv-tbl" data-lv="tbl"${V.open.tbl ? ' open' : ''}><summary><b>Таблиця за тижнями</b></summary>${wk.map(o => `<div class="li"><span>${fmt(o.m)}</span><span>${names(o)}</span></div>`).join('')}</details>
-  ${freshBox() || `<div class="note row sp"><div><h3>Нові уроки</h3><p style="margin:6px 0 0">Готових уроків: ${Object.keys(LB).length + (S.settings?.pkc || 0)}. ${GAS ? 'Журнал сам перевіряє оновлення і покаже кнопку тут і на сторінці «Сьогодні».' : ''}</p></div><button id="chk" data-a="newcheck">Перевірити оновлення</button></div>`}
+  ${topBar() ? '' : `<div class="note row sp"><div><h3>Нові уроки</h3><p style="margin:6px 0 0">Готових уроків: ${Object.keys(LB).length + (S.settings?.pkc || 0)}. ${GAS ? 'Журнал сам перевіряє оновлення і покаже кнопку тут і на сторінці «Сьогодні».' : ''}</p></div><button id="chk" data-a="newcheck">Перевірити оновлення</button></div>`}
   <div class="note"><h3>Резервна копія</h3><p style="margin:6px 0 12px">${local ? 'Прогрес зберігається лише в цьому браузері й зникне, якщо очистити дані Chrome. ' : GAS ? 'Прогрес зберігається в Google Таблиці, яку журнал створив на твоєму Диску. ' : ''}Файл з усім прогресом можна зберігати на Google Диску і завантажити назад сюди.</p><div class="row" style="align-items:end">${saver ? `<button id="bk" data-a="backup"${dis()}>Завантажити копію</button>` : ''}<label class="f" style="flex:1 1 240px">Відновити з файлу<input type="file" id="rst" accept=".json,application/json"${dis()}></label></div></div>`;
 }
 function reportText() {
@@ -1591,7 +1594,7 @@ function badge() { const n = ready ? dueCards('all').length : 0; $('due').textCo
 function render() {
   const see = l => TL.includes(l); if (ready && !see(V.planL)) { V.planL = TL[0]; V.unit = V.mat = null; } if (V.lang !== 'all' && !see(V.lang)) V.lang = 'all'; if (V.ef && V.ef !== 'all' && !see(V.ef)) V.ef = 'all'; for (const i of ['cl', 'tl', 'el']) if (V.draft[i] && !see(V.draft[i])) { delete V.draft[i]; if (i === 'tl') delete V.draft.tv; }
   dirty = false; const id = document.activeElement?.id, el = document.activeElement, pos = el && 'selectionStart' in el ? (() => { try { return [el.selectionStart, el.selectionEnd]; } catch { } })() : null;
-  hero(); badge(); const fh = V.focus ? vFocus() : ''; $('focus').innerHTML = fh; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : VIEWS[tab()]();
+  hero(); badge(); const fv = V.focus ? vFocus() : '', bar = topBar(), fh = fv && (bar ? `<div class="w upw">${bar}</div>` : '') + fv; $('focus').innerHTML = fh; $('ver').textContent = 'версія ' + BUILD; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : (bar ? `<div class="upw">${bar}</div>` : '') + VIEWS[tab()]();
   document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab() ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   $('tip').hidden = true; cmSeek(); if (T_) { if (fh || tab() !== 'tutor') tstop(); else { $('t-log').scrollTop = 1e6; if (!mraf) mraf = requestAnimationFrame(lips); } }
   if (id && $(id) && $(id) !== document.activeElement) { $(id).focus({ preventScroll: true }); if (pos && pos[0] != null) try { $(id).setSelectionRange(...pos); } catch { } }
