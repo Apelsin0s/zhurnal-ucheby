@@ -128,7 +128,7 @@ function build() {
   }
 }
 build();
-const unit = id => UM[id];
+const unit = id => UM[id] || DU[id];
 const note = id => S['n-' + id.slice(-1)]?.n?.[id] || '';
 const doneDays = l => { const a = COURSE[l].units.filter(u => doneMap()[u.id]); return span(l, a.reduce((x, u) => x + u.days, 0) + Math.floor(a.length / 2)); };
 function unitFor(l, k) {
@@ -272,12 +272,12 @@ const dis = () => ready ? '' : ' disabled';
 const langSel = (id, name = 'Мова') => `<label class="f">${name}<select id="${id}" data-draft>${TL.map(l => `<option value="${l}"${V.draft[id] === l ? ' selected' : ''}>${LN[l]}</option>`).join('')}</select></label>`;
 
 function hero() {
-  $('hero').style.setProperty('--n', TL.length); $('hero').innerHTML = TL.map(l => {
+  $('hero').style.setProperty('--n', TL.length + 1); $('hero').innerHTML = TL.map(l => {
     const c = cur(l), C = COURSE[l], dm = doneMap(), n = C.units.filter(u => dm[u.id]).length;
     return `<div class="hf ${l}"><i aria-hidden="true">${{ ec: '%', en: '&amp;', pl: 'Ł', jp: 'あ' }[l]}</i><div class="big">${LN[l]}</div>
     <p>${c ? `${l === 'ec' || C.levels[c.lv].name ? '' : 'Рівень '}${label(C.levels[c.lv])}<br>Пройдено ${n} з ${num(C.units.length, 'теми', 'тем', 'тем')}` : 'Увесь курс пройдено'}</p>
     <div class="path">${C.levels.map(v => { const t = v.to - v.from || 1, x = C.units.slice(v.from, v.to).filter(u => dm[u.id]).length; return `<div style="flex:${Math.sqrt(v.end - v.start)}"><b><span style="width:${100 * x / t}%"></span></b>${v.sh || v.id}</div>`; }).join('')}</div></div>`;
-  }).join('');
+  }).join('') + `<a class="hf dic" href="#dict"><i aria-hidden="true">Aa</i><div class="big">Словник</div><p>${num(DL.reduce((n, l) => n + DW[l].cards.length, 0), 'слово', 'слова', 'слів')} з прикладами<br>Обери мову і вчи нові слова</p><div class="path">${DL.map(l => `<div style="flex:1"><b><span style="width:${100 * dknow(l) / DW[l].cards.length}%"></span></b>${LN[l]}</div>`).join('')}</div></a>`;
 }
 
 /* ---------- домашня робота (документи t-<понеділок>) ---------- */
@@ -307,7 +307,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 35;
+const BUILD = 36;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -388,7 +388,14 @@ const matPanel = u => `<div class="mats">${lessonHtml(u)}<div><b>Додатко�
 /* ---------- уроки по кроках ---------- */
 /* Урок: goal, points, examples, tasks (d: 2 = важке), mistakes, cards, write, text, quest, speak. Вбудовані лежать у lessons.js. */
 const LB = typeof LESSONS === 'undefined' ? {} : LESSONS;
-const les = u => LB[u.id] || (isO(LES[u.id]) ? LES[u.id] : null);
+/* Словник лежить поруч з уроками. Для вправ кожна мова виглядає як один великий урок «pl_d». */
+const DW = {}, DU = {}, RUB = /([\u4e00-\u9fff\u3005]+)\(([\u3040-\u309f]+)\)/g;
+for (const [l, T] of Object.entries(LB.$ || {})) {
+  const W = [], th = T.map(([n, a]) => { const from = W.length; for (const line of a) { const z = line.split('|'), ja = l === 'jp', k = t => t.replace(RUB, '$1'), y = t => t.replace(RUB, '$2'), f = k(z[0]), ex = []; for (let i = 2; i < z.length; i += 2) ex.push({ s: k(z[i]), t: z[i + 1], ...(ja ? { r: z[i], y: y(z[i]) } : {}) }); W.push({ f, b: ja && y(z[0]) !== f ? `${y(z[0])}, ${z[1]}` : z[1], tr: z[1], ex, th: 0, ...(ja ? { r: z[0], y: y(z[0]) } : {}) }); } return { n, from, to: W.length }; });
+  th.forEach((t, i) => { for (let j = t.from; j < t.to; j++) W[j].th = i; }); DU[l + '_d'] = { id: l + '_d', lang: l, lv: 0, i: 0, g: 'Словник', t: '' }; DW[l] = { id: l + '_d', cards: W, points: [], examples: [], tasks: [], mistakes: [], th };
+}
+delete LB.$;
+const les = u => LB[u.id] || (DU[u.id] ? DW[u.lang] : null) || (isO(LES[u.id]) ? LES[u.id] : null);
 const fx = (t, l) => { const s = esc(t); return l !== 'ec' ? s : s.replace(/(^|\s)=\S+|\^\(([^()]+)\)|\^(-?\w+(?:\.\d+)?)|([A-Za-z])_(\w+)/g, (m, a, b, c, d, e) => b || c ? `<sup>${b || c}</sup>` : d ? `${d}<sub>${e}</sub>` : m); };
 const VOICE = { ec: 'en-GB', en: 'en-GB', pl: 'pl-PL', jp: 'ja-JP' };
 /* Живі записи: AUDIO[мова][ключ] = адреса файлу або [адреса, автор]. Немає запису: читає голос пристрою, і кнопка про це каже. */
@@ -653,7 +660,7 @@ function weak() {
    Посилання на завдання: «вид:урок:номер». Номер правила і рядка в ньому: n * 100 + j.
    w слово за перекладом (друк), m слово з варіантів, c завдання уроку, C завдання теми, q запитання до тексту, g пропуск (друк), f виправ речення (друк),
    d і s диктант (приклад правила, речення тексту), v, y, z вимова (приклад правила, речення тексту, слово). */
-const PRE = { w: 'tw', m: 'wm', c: 'ex', C: 'g', q: 'lq', g: 'gp', f: 'tf', d: 'td', s: 'ts', v: 'tv', y: 'ty', z: 'tz' };
+const PRE = { w: 'tw', m: 'wm', c: 'ex', C: 'g', q: 'lq', e: 'de', g: 'gp', f: 'tf', d: 'td', s: 'ts', v: 'tv', y: 'ty', z: 'tz' };
 const cyr = /[\u0400-\u04ff]/, uncy = t => t.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
 const strip = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
 const canon = t => String(t || '').toLowerCase().normalize('NFC').replace(/[’`ʼ]/g, "'").replace(/\([^)]*\)/g, ' ').replace(/[.,!?;:…«»"“”„()–—\-。、？！]/g, ' ').replace(/(^|\s)'|'(?=\s|$)/g, ' ').replace(/\s+/g, ' ').trim();
@@ -667,6 +674,9 @@ const RK = (() => { const m = {}, put = (r, k) => r.split(' ').forEach((x, i) =>
 const toKana = t => { let s = t.toLowerCase().replace(/ō/g, 'ou').replace(/ū/g, 'uu').replace(/-/g, 'ー'), o = ''; while (s) { if (/^([bcdfghjkmpqrstvwyz])\1/.test(s) || /^tch/.test(s)) { o += 'っ'; s = s.slice(1); continue; } const n = [3, 2, 1].find(i => RK[s.slice(0, i)]); if (n) { o += RK[s.slice(0, n)]; s = s.slice(n); continue; } if (/^n/.test(s)) { o += 'ん'; s = s.slice(s[1] === "'" || s[1] === 'n' && !/^nn[aiueoy]/.test(s) ? 2 : 1); continue; } o += s[0]; s = s.slice(1); } return o; };
 const VOW = { 'あ': 'あかさたなはまやらわがざだばぱゃぁ', 'い': 'いきしちにひみりぎじぢびぴぃ', 'う': 'うくすつぬふむゆるぐずづぶぷゅぅゔ', 'え': 'えけせてねへめれげぜでべぺぇ', 'お': 'おこそとのほもよろをごぞどぼぽょぉ' };
 const JPK = '私わたし学生がくせい先生せんせい大学だいがく大学生だいがくせい日本にほん日本人にほんじん日本語にほんご人じん英語えいご経済けいざい専攻せんこう趣味しゅみ音楽おんがく仕事しごと会社員かいしゃいん会社かいしゃ学校がっこう水みず友達ともだち名前なまえ何なん何時なんじ映画えいが円えん鞄かばん昨日きのう今日きょう明日あした一昨日おととい去年きょねん先月せんげつ先週せんしゅう今年ことし今週こんしゅう今月こんげつ来週らいしゅう来年らいねん毎日まいにち毎朝まいあさ午前ごぜん午後ごご店みせ休やす誕生日たんじょうび土曜日どようび日曜日にちようび月曜日げつようび火曜日かようび水曜日すいようび木曜日もくようび金曜日きんようび百ひゃく千せん万まん半はん時じ分ふん月がつ日にち食た飲の行い来き帰かえ見み聞き書か読よ寝ね起お働はたら勉強べんきょう買か話はな住す国くに方かた本ほん朝あさ昼ひる夜よる晩ばん飯はん御ご初はじ最後さいご次つぎ一緒いっしょ家いえ電車でんしゃ駅えき田中たなか幾いく下くだ願ねが宜よろ一いち二に三さん四よん五ご六ろく七なな八はち九きゅう十じゅう'.match(/[\u4e00-\u9fff]+[\u3040-\u309f]+/g).map(x => { const i = x.search(/[\u3040-\u309f]/); return [x.slice(0, i), x.slice(i)]; }).sort((a, b) => b[0].length - a[0].length);
+/* Слова словника з ієрогліфами теж розпізнаються за читанням. */
+for (const w of DW.jp?.cards || []) if (w.y !== w.f && !JPK.some(x => x[0] === w.f)) JPK.push([w.f, w.y]);
+JPK.sort((a, b) => b[0].length - a[0].length);
 const kanaOf = t => { let s = String(t || '').normalize('NFKC').replace(/\s+/g, ''); if (/[a-z]/i.test(s)) s = toKana(s); for (const [k, r] of JPK) s = s.split(k).join(r); s = s.replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt() - 96)).replace(/[^\u3040-\u309fー\u4e00-\u9fff0-9]/g, ''); return [...s].map((c, i, a) => c === 'ー' ? Object.keys(VOW).find(v => VOW[v].includes(a[i - 1])) || '' : c).join('').replace(/は/g, 'わ').replace(/を/g, 'お').replace(/へ/g, 'え').replace(/ぢ/g, 'じ').replace(/づ/g, 'ず'); };
 const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
 /* Найдовша спільна послідовність: які слова кожного рядка збіглися. */
@@ -700,14 +710,17 @@ const isSign = f => /^[\u3040-\u30ff]$/.test(f);
 const wopts = (u, w) => { const all = allW(les(u)); return [w.f, ...all.filter(y => y.f !== w.f && y.b !== w.b).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1])]; };
 function item(ref) {
   const [k, id, n] = ref.split(':'), i = +n, u = unit(id) || { id, lang: id.slice(0, 2), g: '', lv: 0 }, x = les(u), l = u.lang; if (!x) return null;
-  const pn = Math.floor(i / 100), j = i % 100, M = x.points[pn - 1]?.more, z = { ref, k, u, l, i, id: `${id}-${PRE[k]}${i}` };
+  const pn = Math.floor(i / 100), j = i % 100, M = x.points[pn - 1]?.more, z = { ref, k, u, l, i, id: `${id}-${PRE[k]}${i}` }, dw = DU[id];
   if ('wmz'.includes(k)) {
     const w = allW(x)[i]; if (!w) return null; z.w = w; z.say = w.f;
+    if (dw) { z.id = `${id}-${PRE[k]}x${hash(w.f).toString(36)}`; if (w.r) { z.y = w.y; z.r = w.r; }
+      if (k === 'm') { const T = x.th[w.th], sh = y => y.y || y.f, o = x.cards.slice(T.from, T.to).filter((y, j, a) => sh(y) !== sh(w) && y.tr !== w.tr && a.findIndex(q => sh(q) === sh(y)) === j).map(y => [mix(sh(y) + w.f), sh(y)]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return { ...z, q: esc(w.tr), t: { q: '', a: sh(w), o: [sh(w), ...o] }, pk: 'w' }; } }
     if (k === 'm') return { ...z, q: esc(w.b), t: { q: '', a: w.f, o: wopts(u, w) }, pk: 'w' }; if (k === 'z') return z;
     if (l === 'jp' && isSign(w.f)) { const hi = w.f.replace(/[\u30a1-\u30f6]/, c => String.fromCharCode(c.charCodeAt() - 96)); return { ...z, q: `Як читається <b>${w.f}</b>?`, a: [w.b, Object.keys(RK).find(r => RK[r] === hi) || w.b].map(y => y.replace('・', ' ')), sign: true }; }
     if (l === 'jp' && /[\u4e00-\u9fff]/.test(w.f)) return { ...z, q: `Як читається <b>${esc(w.f)}</b>? <span class="mut">${esc(w.b.replace(/^[^,]+,\s*/, ''))}</span>`, a: [w.b.split(',')[0].trim()], say: w.b.split(',')[0].trim() };
     const c = uncy(w.f), nw = c.split(' ').length; return { ...z, q: `${esc(w.b)}${l === 'jp' ? '' : ` <span class="mut">(${esc(c[0])}…${nw > 1 ? `, ${num(nw, 'слово', 'слова', 'слів')}` : ''})</span>`}`, a: [w.f, ...(/ \/ |, /.test(c) && !/^\S+ .*,/.test(c) ? c.split(/ \/ |, /) : [])] };
   }
+  if (k === 'e') { const e = x.cards[Math.floor(i / 10)]?.ex[i % 10]; return e ? { ...z, say: e.s, tr: e.t, r: e.r, y: e.y, nm: 1 } : null; }
   if ('cg'.includes(k)) { const t = x.tasks[i]; return t?.o ? { ...z, q: fx(t.q, l), t, a: [t.o[0]], say: filled(t, l), pk: 't', rule: t.p, why: expA(t, u) } : null; }
   if (k === 'C') { const t = M?.q[j]; return t ? { ...z, q: fx(t.q, l), t, say: filled(t, l), pk: 'g', rule: pn, why: expA(t, u) } : null; }
   if (k === 'q') { const t = x.quest?.[i]; return t?.o ? { ...z, q: fx(t.q, l), t, say: filled(t, l), pk: 'q', why: expA(t, u) } : null; }
@@ -813,16 +826,20 @@ const micBtn = (id, attr, name = 'Сказати') => `<button class="mic${V.hr 
 const canSay = () => !!SR() && !V.nosr;
 const NOMIC = () => (micOff() ? 'Мікрофон зараз вимкнено. ' : 'Розпізнавання тут недоступне. ') + 'Постав курсор у поле і продиктуй: на телефоні це мікрофон на клавіатурі, на Windows клавіші Win + H. <button class="lk" data-a="micre">Спробувати мікрофон ще раз</button>';
 const marked = (it, B) => it.l === 'jp' ? esc(it.say) : it.say.split(/\s+/).map((w, i, a) => { const at = a.slice(0, i).reduce((n, y) => n + wordsOf(y, it.l).length, 0), k = wordsOf(w, it.l).length, ok = !k || B.slice(at, at + k).every(Boolean); return ok ? `<span class="ok">${esc(w)}</span>` : `<button class="vx no" data-a="say" data-v="${esc(uncy(w))}" data-l="${it.l}" data-r=".7">${esc(w)}</button>`; }).join(' ');
+const ruby = t => esc(t).replace(RUB, '<ruby>$1<rt>$2</rt></ruby>');
 function voiceItem(ref, n) {
   const it = item(ref); if (!it) return ''; const s = V.ty[ref] || {}, r = s.h != null ? voiceR(s.p) : null, m = markedNow(it.id) ? SC[it.id] : null;
-  return `<div class="qz"><p id="qz-${ref}" class="big2">${n}. ${s.B ? marked(it, s.B) : esc(it.say)}</p>${it.w || it.tr ? `<p class="sm mut">${esc(it.w?.b || it.tr)}</p>` : ''}
-  <div class="row">${sayBtn(it.say, it.l, 'Слухати зразок', .9)}${canSay() ? micBtn(ref, '', s.h != null ? 'Сказати ще раз' : 'Сказати') : ''}</div>
+  return `<div class="qz"><p id="qz-${ref}" class="big2"${it.l === 'jp' ? ' lang="ja"' : ''}>${n ? n + '. ' : ''}${it.r ? ruby(it.r) : s.B ? marked(it, s.B) : esc(it.say)}</p>${it.w || it.tr ? `<p class="${n ? 'sm ' : ''}mut">${esc(it.r && it.w ? it.w.tr : it.w?.b || it.tr)}</p>` : ''}
+  <div class="row">${sayBtn(it.w && it.y || it.say, it.l, n ? 'Слухати зразок' : 'Слухати', .9)}${n ? '' : sayBtn(it.w && it.y || it.say, it.l, 'Повільно', .6)}${canSay() ? micBtn(ref, '', s.h != null ? 'Сказати ще раз' : 'Сказати') : ''}</div>
   ${canSay() ? '' : `<form class="tyf" data-ty="${ref}">${field(it, `data-ti="${ref}"`, s.v || '')}<button>Перевірити</button></form>`}
   <div class="fb" role="status">${r == null ? m == null ? '' : `<b class="${m ? 'ok' : 'no'}">${m ? 'Сьогодні вже вийшло' : 'Сьогодні ще не вийшло'}</b>` : `<b class="${r === 2 ? 'ok' : 'no'}">${r === 2 ? 'Зрозуміло' : r ? 'Майже зрозуміло' : 'Поки незрозуміло'}: ${Math.round(s.p * 100)}%</b><p>Почуто: ${esc(s.h)}</p>${r === 2 ? '' : `<p class="sm mut">${it.l === 'jp' ? 'Послухай зразок і повтори повільніше.' : 'Натисни на червоне слово, послухай і повтори речення.'}</p>`}`}</div></div>`;
 }
 function heard(ref, alts) {
-  const it = item(ref), b = spoken(alts, it.say, it.l), s = V.ty[ref] || {}; V.ty[ref] = { ...s, h: b.h, p: b.p, B: b.B, k: (s.k || 0) + 1 };
+  const it = item(ref), s = V.ty[ref] || {}; let b = spoken(alts, it.say, it.l);
+  if (it.r) { const P = [...it.r.matchAll(RUB)].map(m => [m[1], m[2]]).sort((p, q) => q[0].length - p[0].length), c = spoken(alts.map(a => P.reduce((t, [k, y]) => t.split(k).join(y), a)), it.y, it.l); if (c.p > b.p) b = { ...b, p: c.p, h: alts.find(a => a.includes(b.h)) || b.h }; }
+  V.ty[ref] = { ...s, h: b.h, p: b.p, B: b.B, k: (s.k || 0) + 1 };
   /* На вимову дається три спроби: зараховується, щойно вийшло. */
+  if (it.nm) return;
   if (voiceR(b.p) === 2) patch('marks', { m: { [it.id]: 1 }, d: { [it.id]: DN() } }); else if (V.ty[ref].k > 2) setMark(it.id, 0);
 }
 const one = (ref, n) => { const k = ref[0]; if ('vyz'.includes(k)) return voiceItem(ref, n); if ('wgfds'.includes(k)) return typed(ref, n); const it = item(ref); return it ? choice(it.u, it.id, `${n}. ${it.q}`, it.t, it.pk, it.i) : ''; };
@@ -1595,8 +1612,43 @@ document.addEventListener('input', e => { if (e.target.id === 'tq' && T_?.st ===
 addEventListener('visibilitychange', () => { if (document.hidden && T_ && !(te && mrq)) { tstop(); tdraw(); } });
 window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (!T_ && tab() === 'tutor') later(); });
 
+/* ---------- словник ---------- */
+const DL = ['en', 'pl', 'jp'].filter(l => DW[l]), DN8 = 8;
+const dref = (k, l, i) => `${k}:${l}_d:${i}`, dst = (l, i) => ['m', 'w', 'z'].map(k => SC[`${l}_d-${PRE[k]}x${hash(DW[l].cards[i].f).toString(36)}`]);
+/* Слово вивчене, коли його правильно впізнано і правильно надруковано. */
+const dok = (l, i) => { const [m, w] = dst(l, i); return m === 1 && w === 1; }, dknow = l => DW[l].cards.filter((_, i) => dok(l, i)).length;
+const dgr = (l, t) => { const T = DW[l].th[t], n = Math.max(1, Math.round((T.to - T.from) / DN8)), a = []; for (let g = 0; g < n; g++) { const s = T.from + Math.round(g * (T.to - T.from) / n), e = T.from + Math.round((g + 1) * (T.to - T.from) / n); a.push(Array.from({ length: e - s }, (_, i) => s + i)); } return a; };
+const dnext = (l, t = 0, g = 0) => { const A = DW[l].th.flatMap((_, i) => dgr(l, i).map((w, j) => ({ t: i, g: j, w }))), at = A.findIndex(x => x.t === t && x.g === g), o = [...A.slice(at), ...A.slice(0, at)]; return o.find(x => x.w.some(i => !dok(l, i))) || A[0]; };
+const dlang = () => { const l = V.dl || S.settings?.dl; return DW[l] ? l : null; };
+const dshow = (l, i) => { const w = DW[l].cards[i]; return `<div class="dwd ${l}"><div class="dwh">${voiceItem(dref('z', l, i), 0)}</div><h4>Приклади</h4>${w.ex.map((_, j) => voiceItem(dref('e', l, i * 10 + j), 0)).join('')}</div>`; };
+const dtop = () => setTimeout(() => { const n = document.querySelector('nav'), y = $('hero').offsetTop + $('hero').offsetHeight; if (scrollY > y) n.scrollIntoView(); });
+function dstudy(l) {
+  const d = V.dg, G = dgr(l, d.t), W = G[d.g], n = W.length, T = DW[l].th[d.t], s = d.s, nm = ['Обери слово за перекладом', 'Надрукуй слово', 'Скажи слово вголос', 'Результат'], tot = n + 4, refs = k => W.map(i => dref(k, l, i));
+  let h;
+  if (s < n) h = (canSay() ? '' : NOMIC()) + dshow(l, W[s]);
+  else if (s < n + 3) h = `<h3>${nm[s - n]}</h3>${s === n + 2 ? micNote() : ''}${listOf(refs('mwz'[s - n]), l)}`;
+  else { const bad = W.filter(i => !dok(l, i)), ok = n - bad.length, z = W.filter(i => dst(l, i)[2] === 1).length; h = `<h3>Результат</h3><div class="note"><b>Вивчено ${ok} з ${n}</b><p>Вимову зараховано: ${z} з ${n}. ${!TL.includes(l) ? `${LN[l]} зараз прихована в розділі «План», тому картки цих слів з’являться в «Повторенні», коли ти її ввімкнеш.` : bad.length ? 'Слова з помилками вже в «Повторенні», а сюди можна повернутися завтра.' : 'Слова вже в «Повторенні»: журнал нагадає їх, перш ніж ти забудеш.'}</p></div>${bad.length ? `<h4>Подивись ще раз</h4><div class="wl">${bad.map(i => `<div><b>${esc(DW[l].cards[i].f)}</b><span>${esc(DW[l].cards[i].b)}</span>${snd(DW[l].cards[i].y || DW[l].cards[i].f, l)}</div>`).join('')}</div>` : ''}`; }
+  return `<div class="row sp"><div><h2>${esc(T.n)}</h2><p class="mut">${LN[l]}, частина ${d.g + 1} з ${G.length}. ${s < n ? `Слово ${s + 1} з ${n}` : nm[s - n]}</p></div><button data-a="dback">До тем</button></div>
+  <div class="dpr" role="img" aria-label="Крок ${s + 1} з ${tot}">${Array.from({ length: tot }, (_, i) => `<i${i <= s ? ' class="on"' : ''}></i>`).join('')}</div>${h}
+  <div class="row">${s ? '<button data-a="dstep" data-v="-1">Назад</button>' : ''}${s < tot - 1 ? `<button class="go" id="dgo" data-a="dstep" data-v="1">${s === n - 1 ? 'Перевірити себе' : s === tot - 2 ? 'Результат' : s < n ? 'Далі' : 'Наступна вправа'}</button>` : '<button class="go" id="dgo" data-a="dgonext">Наступні слова</button>'}</div>`;
+}
+const micNote = () => canSay() ? hint('Натисни «Сказати» і вимов слово. Журнал покаже, чи зрозумів він твою вимову.') : NOMIC();
+function vDict() {
+  const l = dlang(), pickl = `<div class="dls">${DL.map(x => `<button class="dlb ${x}" id="dl-${x}" data-a="dl" data-v="${x}"${l === x ? ' aria-pressed="true"' : ' aria-pressed="false"'}><b class="big">${LN[x]}</b><span>${num(DW[x].cards.length, 'слово', 'слова', 'слів')}, вивчено ${dknow(x)}</span></button>`).join('')}</div>`;
+  if (!l) return `<div><h2>Словник</h2><p class="mut">Обери мову. До кожного слова є переклад, приклади в реченнях, звук і перевірка вимови.</p></div>${pickl}`;
+  if (V.dg) return dstudy(l);
+  const D = DW[l], q = (V.draft.dq || '').trim().toLowerCase(), nx = dnext(l), W = nx.w, st = D.cards.some((_, i) => dst(l, i).some(x => x != null));
+  if (V.dw != null) return `<div class="row sp"><h2>${esc(D.th[D.cards[V.dw].th].n)}</h2><button data-a="dback">До тем</button></div>${canSay() ? '' : NOMIC()}${dshow(l, V.dw)}`;
+  const row = i => { const w = D.cards[i], k = dok(l, i); return `<div class="dr"><button class="lk" id="dw-${i}" data-a="dw" data-v="${i}"${l === 'jp' ? ' lang="ja"' : ''}>${w.r ? ruby(w.r) : esc(w.f)}</button><span>${esc(w.tr)}${k ? ' <b class="ok">вивчено</b>' : ''}</span>${sayBtn(w.y || w.f, l, 'Звук')}</div>`; };
+  const bare = t => strip(t.toLowerCase()), hit = q ? D.cards.map((w, i) => i).filter(i => { const w = D.cards[i]; return [w.f, w.y || '', w.tr].some(t => bare(t).includes(bare(q))); }).slice(0, 40) : [];
+  return `<div><h2>Словник</h2><p class="mut">Натисни на слово, щоб почути його, побачити приклади і перевірити вимову.</p></div>${pickl}
+  <div class="note row sp"><div><h3>${esc(D.th[nx.t].n)}</h3><p style="margin:6px 0 0">${num(W.length, 'слово', 'слова', 'слів')}: ${W.slice(0, 4).map(i => esc(D.cards[i].f)).join(', ')}…</p></div><button class="go" id="dgo" data-a="dgo" data-v="${nx.t}|${nx.g}">${st ? 'Вчити далі' : 'Почати вчити'}</button></div>
+  <label class="f">Знайти слово<input id="dq" value="${val('dq')}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Мовою, яку вчиш, або українською"></label>
+  ${q ? `<div>${hit.length ? hit.map(row).join('') : '<p class="mut">Такого слова тут немає.</p>'}</div>` : `<div>${D.th.map((t, i) => { const n = t.to - t.from, k = Array.from({ length: n }, (_, j) => t.from + j).filter(j => dok(l, j)).length, op = V.dop === l + i; return `<details id="dt-${l}${i}" data-dt="${l}${i}"${op ? ' open' : ''}><summary><b class="big" style="font-size:18px">${esc(t.n)}</b><span>${k} з ${num(n, 'слова', 'слів', 'слів')}</span></summary>${op ? `<div class="row" style="margin-bottom:10px">${dgr(l, i).map((w, g) => `<button data-a="dgo" data-v="${i}|${g}" id="dg-${i}-${g}">Частина ${g + 1}${w.every(j => dok(l, j)) ? ', вивчено' : ''}</button>`).join('')}</div>${Array.from({ length: n }, (_, j) => row(t.from + j)).join('')}` : ''}</details>`; }).join('')}</div>`}`;
+}
+
 /* ---------- малювання ---------- */
-const VIEWS = { today: vToday, review: vReview, fit: vFit, plan: vPlan, report: vReport, tests: vTests, errors: vErrors, tutor: vTutor };
+const VIEWS = { today: vToday, review: vReview, fit: vFit, plan: vPlan, report: vReport, tests: vTests, errors: vErrors, tutor: vTutor, dict: vDict };
 let here = location.hash.slice(1);
 const tab = () => VIEWS[here] ? here : 'today';
 const nav = t => { here = t; if (GAS) opened(); else location.hash = t; };
@@ -1687,6 +1739,11 @@ const ACT = {
     if (!E) { const dm = doneMap(), a = COURSE[l].units.filter(u => LB[u.id] && dm[u.id]).sort((p, q) => dm[p.id] < dm[q.id] ? 1 : -1).slice(0, 4).map(u => u.id); E = EX_[l] = makeExam(l, { k: 't', u: a }, true); keepEx(); }
     openFocus(l + '.x'); if (V.focus) { V.focus.end = Date.now() + V.focus.left; keep(); $('focus').scrollTop = 0; } },
   say: (v, b) => { if (T_) { tstop(); tdraw(); } say(v, b.dataset.l, +b.dataset.r || 1, b); },
+  dl: v => { V.dl = v; V.dg = V.dw = V.dop = null; V.draft.dq = ''; patch('settings', { dl: v }); },
+  dgo: v => { const [t, g] = v.split('|').map(Number); V.dg = { t, g, s: 0 }; V.dw = null; dtop(); },
+  dgonext: () => { const l = dlang(), d = V.dg, G = dgr(l, d.t), n = d.g + 1 < G.length ? { t: d.t, g: d.g + 1 } : { t: (d.t + 1) % DW[l].th.length, g: 0 }, x = dnext(l, n.t, n.g); V.dg = { t: x.t, g: x.g, s: 0 }; dtop(); },
+  dstep: v => { const l = dlang(), d = V.dg, W = dgr(l, d.t)[d.g], n = d.s + +v; if (+v > 0 && d.s < W.length) { const w = DW[l].cards[W[d.s]]; toCard(l, w.f, w.b); } V.dg = { ...d, s: Math.max(0, Math.min(W.length + 3, n)) }; dtop(); },
+  dback: () => { V.dg = V.dw = null; dtop(); }, dw: v => { V.dw = +v; dtop(); },
   pick: (v, b) => {
     const n = +b.dataset.n, ok = n ? 0 : 1, k = b.dataset.k, id = k === 'c' ? `${b.dataset.u}-c${b.dataset.i}` : v; V.pick[v] = { n, k: today() };
     if (!markedNow(id)) { const r = !ok && k === 't' && ruleOf(unit(b.dataset.u), les(unit(b.dataset.u))?.tasks[+b.dataset.i]?.p); patch('marks', { m: { [id]: ok }, d: { [id]: DN() }, ...(r ? { r: { [r.k + '-' + r.n]: DN() } } : {}) }); }
@@ -1729,10 +1786,11 @@ document.addEventListener('click', e => {
   if (!ready && !['day', 'goday', 'lang', 'elang', 'plang', 'week', 'more', 'copy', 'umat', 'fday'].includes(b.dataset.a)) return;
   toEl = null; ACT[b.dataset.a](b.dataset.v, b); if (['backup', 'copy', 'say', 'key'].includes(b.dataset.a)) return; render(); if (toEl) $(toEl)?.focus({ preventScroll: true }); if (b.dataset.a === 'uadd') $('ug')?.focus();
 });
-document.addEventListener('toggle', e => { const id = e.target.dataset?.lv; if (!id) return; const was = V.open[id]; V.open[id] = e.target.open; if (was !== e.target.open && e.target.children.length < 2) render(); }, true);
+document.addEventListener('toggle', e => { const dt = e.target.dataset?.dt; if (dt) { if (e.target.open && V.dop !== dt) { V.dop = dt; render(); } else if (!e.target.open && V.dop === dt) { V.dop = null; render(); } return; } const id = e.target.dataset?.lv; if (!id) return; const was = V.open[id]; V.open[id] = e.target.open; if (was !== e.target.open && e.target.children.length < 2) render(); }, true);
 document.addEventListener('input', e => {
   const t = e.target, k = V.date || today();
-  if ('draft' in t.dataset) V.draft[t.id] = t.value;
+  if (t.id === 'dq') { V.draft.dq = t.value; render(); }
+  else if ('draft' in t.dataset) V.draft[t.id] = t.value;
   else if (t.dataset.ti) { const r = t.dataset.ti; V.ty[r] = { ...V.ty[r], v: t.value }; }
   else if (t.dataset.ex) { const E = EX_[t.dataset.l]; if (E) { E.a[t.dataset.ex] = t.value; keepEx(); } }
   else if (t.dataset.note) { const kk = V.focus ? today() : k; patch('t-' + monday(kk), { d: { [kk]: { [t.dataset.note]: t.value } } }, 800); }

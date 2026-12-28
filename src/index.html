@@ -23,7 +23,10 @@ p{margin:0}.mut{color:var(--mut)}.sm{font-size:14px}
 .hf{position:relative;overflow:hidden;padding:22px clamp(14px,2vw,28px) 20px;min-height:clamp(180px,20vw,270px);display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
 .hf.ec{background:var(--ecf)}.hf.en{background:var(--enf)}.hf.pl{background:var(--plf)}.hf.jp{background:var(--jpf)}
 .hf>i{position:absolute;right:0;top:50%;transform:translateY(-52%);font:400 clamp(130px,16vw,230px)/1 "Dela Gothic One",sans-serif;color:#ffffff1f;pointer-events:none;user-select:none}
-.hf>*:not(i){position:relative}
+.hf>*:not(i){position:relative}.hf.dic{background:#2d2738;color:#fff;text-decoration:none}.hf.dic:hover .big{text-decoration:underline}
+.dls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.dlb{display:grid;gap:6px;text-align:left;color:#fff;border:0;padding:16px;align-content:start}.dlb .big{font-size:clamp(16px,2.2vw,22px)}.dlb span{font-size:14px;font-weight:400}.dlb.en{background:var(--enf)}.dlb.pl{background:var(--plf)}.dlb.jp{background:var(--jpf)}.dlb[aria-pressed=true]{outline:4px solid var(--sun);outline-offset:-1px}
+.dwd{display:grid;gap:4px;max-width:70ch}.dwd h4{margin:18px 0 4px;font-size:18px}.dwh{border-radius:14px;padding:4px 22px;background:var(--soft)}.dwd.en .dwh{background:var(--ens)}.dwd.pl .dwh{background:var(--pls)}.dwd.jp .dwh{background:var(--jps)}.dwh .qz{border:0}.dwh .big2{font-size:clamp(28px,5vw,42px);line-height:1.25;overflow-wrap:anywhere}.dpr{display:flex;gap:4px}.dpr i{flex:1;height:6px;border-radius:3px;background:var(--line)}.dpr .on{background:var(--ink)}
+.dr{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);min-height:52px;padding:4px 0}.dr .lk{justify-self:start;text-align:left;color:var(--ink);font-weight:600;font-size:17px;overflow-wrap:anywhere}ruby rt{font-size:.5em;font-weight:400}
 .hf .big{font-size:clamp(20px,2.3vw,31px)}.hf p{font-size:15px;line-height:1.35}
 .path{display:flex;gap:2px}.path div{font-size:13px;line-height:1.7}.path b{display:block;height:10px;background:#ffffff40;border-radius:3px;overflow:hidden}.path b span{display:block;height:100%;background:var(--sun)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -78,7 +81,7 @@ form{display:grid;gap:14px}.g3{display:grid;grid-template-columns:repeat(auto-fi
 .sj{padding:24px 0 8px}.sj h3{font-size:18px}.nt{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}.un button.lk{min-height:32px;padding:4px 8px 4px 0;font-size:14px}
 [hidden]{display:none!important}
 @media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.hf:last-child:nth-child(odd){grid-column:1/-1}.hf .big{font-size:clamp(20px,4.6vw,34px)}.hf{min-height:150px}}
-@media(max-width:600px){.ex{grid-template-columns:1fr}.steps{grid-template-columns:repeat(5,1fr)}.hf{padding-block:14px}.lang{padding:16px;margin-inline:-6px}.hf p{font-size:14px}.card{padding:20px}.un{grid-template-columns:28px 1fr}.un time{grid-column:2}.bars,.bx{gap:3px}.bx{font-size:13px}.bx span:nth-child(even){visibility:hidden}}
+@media(max-width:600px){.dls{gap:8px}.dlb{padding:12px 10px}.dwh{padding:2px 14px}.ex{grid-template-columns:1fr}.steps{grid-template-columns:repeat(5,1fr)}.hf{padding-block:14px}.lang{padding:16px;margin-inline:-6px}.hf p{font-size:14px}.card{padding:20px}.un{grid-template-columns:28px 1fr}.un time{grid-column:2}.bars,.bx{gap:3px}.bx{font-size:13px}.bx span:nth-child(even){visibility:hidden}}
 @media(max-width:600px){.hf{min-height:0;padding:10px 14px 8px;gap:8px}.hf p{display:none}.hf>i{font-size:88px}.hf .big{font-size:18px}.stp{order:3}}
 @media(hover:none){.kb{display:none}}
 .stepv summary{flex-wrap:nowrap}#toast{pointer-events:none;box-shadow:0 4px 18px #0004}.upw{padding-top:16px}#toast button{pointer-events:auto}.hint{color:var(--mut)}.big2{font-size:19px;font-weight:600}.brf{margin:4px 0 0;padding-left:20px;font-size:15px}.stepv{display:grid;gap:14px;max-width:70ch}.stepv h3{font-size:26px;margin:0}.stepv h4,.les h4{margin:0 0 4px;font-size:18px}.stepv section,.les section{display:block;padding:0;margin:0}#focus:not([hidden])~#toast{bottom:92px}.stepv details p,.les details p{margin-bottom:10px}.ans{padding:0 0 14px 30px}.ans .row button{min-height:44px;font-size:15px}.exm{border-left:0;background:var(--soft);border-radius:8px;padding:12px 14px}.txt{font-size:18px;line-height:1.7;background:var(--soft);border-radius:8px;padding:16px}.mis{display:grid;gap:10px}.lnk{margin:6px 0 0;padding-left:20px;display:grid;gap:8px}.lnk a{color:inherit}
@@ -100,7 +103,7 @@ form{display:grid;gap:14px}.g3{display:grid;grid-template-columns:repeat(auto-fi
 <div class="hero" id="hero"></div>
 </header>
 <nav aria-label="Розділи"><div class="w">
-<a href="#today">Сьогодні</a><a href="#review">Повторення<span class="n" id="due"></span></a><a href="#tutor">Учитель</a><a href="#plan">План</a><a href="#fit">Тренування</a><a href="#report">Звіт</a><a href="#tests">Перевірки</a><a href="#errors">Помилки</a>
+<a href="#today">Сьогодні</a><a href="#review">Повторення<span class="n" id="due"></span></a><a href="#dict">Словник</a><a href="#tutor">Учитель</a><a href="#plan">План</a><a href="#fit">Тренування</a><a href="#report">Звіт</a><a href="#tests">Перевірки</a><a href="#errors">Помилки</a>
 </div></nav>
 <main class="w"><section id="view"></section></main>
 <div id="focus" role="dialog" aria-modal="true" aria-label="Поточна справа" hidden></div>
