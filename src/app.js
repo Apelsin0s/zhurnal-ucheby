@@ -307,7 +307,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 40;
+const BUILD = 41;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -503,7 +503,7 @@ const filled = (t, l) => {
 /* Завдання до відповіді: пропуск звучить як пауза. */
 const asked = (t, l) => { const q = t.q || ''; if (l === 'ec' || !q || !BLANK.test(q) && (BADQ.test(q) || /^translate\b/i.test(q))) return ''; NAT.jp.lastIndex = 0; const v = hasV(BLANK.test(q) ? fillIn(q, null, l) : own1(q, l), l); NAT.jp.lastIndex = 0; return v; };
 /* Суцільний текст: кожне речення окремою кнопкою. */
-const stext = (t, l) => l === 'ec' ? esc(t) : t.split(/(?<=[.!?。])(\s*)/).map(x => /\S/.test(x) ? spb(x.trim(), l, l === 'jp' ? furi(x) : esc(x), 1) : esc(x)).join('');
+const stext = (t, l) => l === 'ec' ? esc(t) : t.split(/(?<=[.!?。]」?)(?!」)(\s*)/).map(x => /\S/.test(x) ? spb(x.trim(), l, l === 'jp' ? furi(x) : esc(x), 1) : esc(x)).join('');
 const hearA = (t, l) => { const v = filled(t, l); return v ? `<div class="row">${sayBtn(v, l, 'Слухати правильно')}</div>` : ''; };
 const hearQ = (t, l) => { const v = asked(t, l); return v ? `<div class="row">${sayBtn(v, l, 'Слухати завдання')}</div>` : ''; };
 /* YouGlish: відео, де цю фразу кажуть люди. */
@@ -511,7 +511,7 @@ const YG = { en: ['english', '/uk'], ec: ['english', '/uk'], pl: ['polish', ''],
 const ygq = t => t.replace(/\([^)]*\)/g, ' ').split(/[…/=→]/)[0].replace(/[.!?。,:;«»"„”]/g, ' ').replace(/\s+/g, ' ').trim();
 const ygl = (t, l, name = 'У відео') => { const q = ygq(t); return q && q.split(' ').length < 5 && (l !== 'jp' || q.length < 9) ? `<a class="yg" href="https://youglish.com/pronounce/${encodeURIComponent(q)}/${YG[l].join('')}" target="_blank" rel="noopener" aria-label="Люди кажуть у відео: ${esc(q)}">${name}</a>` : ''; };
 const snd = (t0, l) => { const t = l === 'ec' ? '' : pure(t0, l); return !t ? '' : `<span class="snd">${sayBtn(t, l, 'Звук')}${ygl(t, l)}</span>`; };
-const sents = t => t.split(/(?<=[.!?。])\s*/).filter(Boolean);
+const sents = t => t.split(/(?<=[.!?。]」?)(?!」)\s*/).filter(Boolean);
 const lit = b => { document.querySelectorAll('.vx.on,.say.on').forEach(x => x.classList.remove('on')); b?.classList.add('on'); };
 let aud = null, turn = 0;
 const hush = () => { turn++; V.say = null; window.speechSynthesis?.cancel(); if (aud) { aud.pause(); aud = null; } lit(); };
