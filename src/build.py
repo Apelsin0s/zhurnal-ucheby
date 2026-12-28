@@ -20,7 +20,14 @@ def lessons_js():
     assert d==json.load(open('uroki.json',encoding='utf8'))['lessons']
     r=json.dumps(d,ensure_ascii=False,separators=(',',':')).encode(); c=zlib.compressobj(9,zlib.DEFLATED,-15,9); z=c.compress(r)+c.flush()
     return open('zip.js',encoding='utf8').read().replace('ZLEN',str(len(r))).replace('ZDATA',base64.urlsafe_b64encode(z).decode())
-SRC=lambda n: lessons_js() if n=='lessons.js' else open(n,encoding='utf8').read()
+def SRC(n):
+    if n=='lessons.js': return lessons_js()
+    t=open(n,encoding='utf8').read()
+    if n=='app.js':
+        # Окно микрофона: его страница лежит внутри журнала строкой.
+        import json
+        t=t.replace("'/*MICPAGE*/'",json.dumps(open('google/mic.html',encoding='utf8').read(),ensure_ascii=False).replace('</','<\\/').replace('<!DOCTYPE','<\\x21DOCTYPE'))
+    return t
 def js(m):
     t=SRC(m[1]); assert '</script' not in t and '<!--' not in t
     return '<script>\n'+t+'\n</script>'

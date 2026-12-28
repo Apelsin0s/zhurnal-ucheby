@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Мікрофон журналу</title>
-<!-- Google не пускає мікрофон у свою рамку, тому слухає це окреме вікно. Текст іде лише у вікно журналу, яке його відкрило. Нічого не зберігається. -->
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#15131c);--ink:light-dark(#17141f,#f3f0f7);--mut:light-dark(#5d5869,#aaa4b8);--soft:light-dark(#f4f2f7,#201d29)}*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;align-content:center;gap:16px;padding:24px;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}h1{font-size:26px;line-height:1.2;margin:0}p{margin:0}p:empty{display:none}#s{color:var(--mut)}#l{background:var(--soft);border-radius:10px;padding:14px 16px;font-size:20px;min-height:58px;overflow-wrap:anywhere}button{font:600 19px/1.2 system-ui,sans-serif;min-height:60px;border:0;border-radius:10px;background:#ffc917;color:#17141f;padding:12px 20px;cursor:pointer}button.on{background:#b3152f;color:#fff}[hidden]{display:none}</style></head>
 <body><h1 id="h" role="status">Мікрофон журналу</h1><p id="s"></p><div id="l" hidden></div><button id="b">Увімкнути мікрофон</button>
 <script>
+{
 const $ = i => document.getElementById(i), op = window.opener, good = /^https:\/\/[a-z0-9-]+\.googleusercontent\.com$/, SR = window.SpeechRecognition || window.webkitSpeechRecognition, phone = matchMedia('(pointer:coarse)').matches;
 let to = null, armed = false, rq = null, R = null, M = null, why = '';
 const send = d => { if (op && to) op.postMessage({ ...d, id: rq?.id }, to); };
@@ -20,7 +20,7 @@ function speech() {
   const r = R = new SR(), q = rq; r.lang = q.lang; r.maxAlternatives = 5; r.interimResults = true; r.continuous = !!q.cont; $('l').textContent = '…'; let bad = false;
   r.onstart = () => R === r && send({ zh: 'start' });
   r.onresult = e => { if (R !== r) return; const a = [...e.results]; $('l').textContent = a.map(x => x[0].transcript).join(' '); const s = q.inter ? a : a.filter(x => x.isFinal); if (s.length) send({ zh: 'res', r: s.map(x => ({ f: x.isFinal, a: [...x].map(y => y.transcript) })) }); };
-  r.onerror = e => { if (R !== r) return; if (/not-allowed|service|audio-capture/.test(e.error)) { bad = true; deny(e.error); } else send({ zh: 'err', e: e.error }); };
+  r.onerror = e => { if (R !== r) return; if (e.error === 'audio-capture') { bad = true; deny(e.error); } else if (/not-allowed|service/.test(e.error)) { bad = true; send({ zh: 'err', e: 'speech' }); send({ zh: 'end' }); rq = null; deny(e.error); } else send({ zh: 'err', e: e.error }); };
   r.onend = () => { if (R === r && !bad) end(); };
   try { r.start(); } catch { deny(''); } show();
 }
@@ -46,4 +46,5 @@ addEventListener('message', e => {
 });
 addEventListener('pagehide', () => { if (op && to) op.postMessage({ zh: 'bye' }, to); });
 if (op) op.postMessage({ zh: 'hello' }, '*'); show();
+}
 </script></body></html>
