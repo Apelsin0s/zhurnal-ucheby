@@ -1,6 +1,12 @@
 # Разбирает уроки из lessons/*.txt, проверяет вычисления (строки K:) и собирает файл для загрузки в журнал.
 import re, json, glob, sys, math, statistics as st
 L={};bad=[]
+# Японське слово 料理（りょうり） у картці: спереду лише ієрогліфи, читання стає першим у перекладі.
+FURI=re.compile(r'([\u4e00-\u9fff々]+[\u3040-\u309f]*)（([\u3040-\u30ff]+)）')
+def wd(f,l,x,y):
+    x,y=x.strip(),y.strip()
+    if FURI.search(x): return dict(f=FURI.sub(r'\1',x),b=FURI.sub(r'\2',x)+', '+y)
+    return dict(f=x,b=y)
 for f in sorted(glob.glob('lessons/*.txt')):
     cur=None
     for n,line in enumerate(open(f,encoding='utf8').read().split('\n'),1):
@@ -27,13 +33,13 @@ for f in sorted(glob.glob('lessons/*.txt')):
             for c in v.split('; '):
                 x,e,y=c.partition(' = ')
                 if not e: bad.append(f'{f}:{n} слово {c}')
-                cur.setdefault('voc',[]).append(dict(f=x.strip(),b=y.strip()))
+                cur.setdefault('voc',[]).append(wd(f,n,x,y))
         elif k=='M': cur['mistakes'].append(v)
         elif k=='C':
             for c in v.split('; '):
                 x,e,y=c.partition(' = ')
                 if not e: bad.append(f'{f}:{n} карточка {c}')
-                cur['cards'].append(dict(f=x.strip(),b=y.strip()))
+                cur['cards'].append(wd(f,n,x,y))
         elif k=='K':
             try: ok=eval(v)
             except Exception as e: ok=False; v+=f' ({e})'
