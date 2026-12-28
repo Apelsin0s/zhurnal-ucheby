@@ -306,7 +306,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 31;
+const BUILD = 32;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -579,7 +579,13 @@ const recBtn = id => `<div class="rec" id="rec-${id}"><button data-a="rec" data-
 let rcd = null;
 const recStop = () => { if (rcd && rcd.state !== 'inactive') rcd.stop(); };
 async function recStart(id) {
-  hush(); if (!canRec()) return toast('Тут браузер не дає записувати звук. Запиши себе на диктофон телефона.');
+  hush();
+  if (micOff() && farMic()) {
+    V.rec = { id }; rcd = { state: 'recording', stop: mstop }; const me = rcd;
+    mask({ k: 'rec' }, { blob: b => { V.tape ||= {}; if (V.tape[id]) URL.revokeObjectURL(V.tape[id]); V.tape[id] = URL.createObjectURL(b); }, err: e => { if (e !== 'aborted') toast(micErr(e)); }, end: () => { if (rcd === me) { V.rec = null; rcd = null; } render(); } });
+    return render();
+  }
+  if (!canRec()) return toast('Тут браузер не дає записувати звук. Запиши себе на диктофон телефона.');
   try {
     const st = await navigator.mediaDevices.getUserMedia({ audio: true }), m = rcd = new MediaRecorder(st), c = [];
     m.ondataavailable = e => c.push(e.data);
@@ -745,7 +751,43 @@ function checkTyped(ref) {
   if (first && !markedNow(it.id)) { setMark(it.id, j.r === 2 ? 1 : 0, j.r === 0 && it.rule ? ruleOf(it.u, it.rule) : null); if (j.r === 0) { if (it.k === 'w') toCard(it.l, it.w.f, it.w.b); if (it.k === 'g') toCard(it.l, it.t.q, it.t.a); } }
 }
 /* Розпізнавання мовлення вбудоване в Chrome: звук обробляє браузер, у журнал приходить лише текст. */
-const SR = () => window.SpeechRecognition || window.webkitSpeechRecognition;
+/* Google не пускає мікрофон у рамку своєї сторінки, дозвіл у Chrome цього не змінює. Тому там слухає окреме вікно mic.html, а журнал отримує від нього текст. */
+const MWO = 'https://apelsin0s.github.io', MWU = MWO + '/zhurnal-ucheby/mic.html', MPH = () => matchMedia('(pointer:coarse)').matches;
+let mwin = null, mon = false, mar = false, mrq = null, mpg = null, mid = 0, mtm = 0;
+const micOff = () => { if (!window.GAS) return false; if (V.far) return true; try { const p = document.permissionsPolicy || document.featurePolicy; return !!p && !p.allowsFeature('microphone'); } catch { return false; } };
+const mlive = () => !!mwin && !mwin.closed && mon;
+const mprobe = () => { mpg = null; return fetch(MWU, { cache: 'no-store' }).then(x => { mpg = x.ok; }, () => { mpg = false; }).then(() => { if (!mpg && !hr && !te) T_ ? tdraw() : render(); }); };
+const mfail = e => { const q = mrq; mrq = null; clearTimeout(mtm); if (!q) return; if (e) q.h.err?.(e); q.h.end?.(); };
+const mpost = d => { if (mlive()) mwin.postMessage(d, MWO); };
+function mopen() { mon = mar = false; clearTimeout(mtm); mwin = window.open(MWU, 'zhmic', 'popup,width=400,height=440'); if (!mwin) return mfail('popup'); const w = mwin; mtm = setTimeout(() => { if (mwin === w && !mon) { try { w.close(); } catch { } mpg = false; mfail('nopage'); } }, 15000); }
+function mask(q, h) { if (mrq) { mpost({ zh: 'abort' }); mfail('aborted'); } mrq = { h, m: { ...q, zh: 'do', id: ++mid } }; mlive() ? (mpost(mrq.m), mar || mwin.focus()) : mopen(); }
+const mstop = () => { if (mlive() && mar) mpost({ zh: 'stop' }); else { mpost({ zh: 'abort' }); mfail('aborted'); } };
+class FarSR {
+  start() { mask({ k: 'sr', lang: this.lang, cont: this.continuous, inter: this.interimResults }, this.me = { start: () => this.onstart?.(), res: a => this.onresult?.({ results: a.map(x => Object.assign(x.a.map(transcript => ({ transcript })), { isFinal: x.f })) }), err: error => this.onerror?.({ error }), end: () => this.onend?.() }); }
+  stop() { if (mrq?.h === this.me) mstop(); }
+  abort() { if (mrq?.h === this.me) { mpost({ zh: 'abort' }); mfail('aborted'); } }
+}
+addEventListener('message', e => {
+  if (e.origin !== MWO || e.source !== mwin) return; const d = e.data || {};
+  if (d.zh === 'hello') { mon = true; mar = false; clearTimeout(mtm); mpost(mrq ? mrq.m : { zh: 'hi' }); return; }
+  if (d.zh === 'armed') { mar = true; if (!mrq && T_?.st === 'wait' && T_.hands && T_.wait !== 'next') tlisten(); return; }
+  if (d.zh === 'bye') { mon = mar = false; setTimeout(() => { if (!mon) mfail('closed'); }, 800); return; }
+  if (!mrq || d.id !== mrq.m.id) return; const h = mrq.h;
+  if (d.zh === 'start') h.start?.(); else if (d.zh === 'res') h.res?.(d.r); else if (d.zh === 'err') h.err?.(d.e); else if (d.zh === 'blob') h.blob?.(new Blob([d.buf], { type: d.type })); else if (d.zh === 'end') mfail();
+});
+const farMic = () => micOff() && mpg !== false && !!(window.SpeechRecognition || window.webkitSpeechRecognition);
+const SR = () => micOff() ? farMic() ? FarSR : null : window.SpeechRecognition || window.webkitSpeechRecognition;
+/* Кожна відмова має свою причину й свою пораду. */
+function micErr(e) {
+  if (e === 'popup') return 'Браузер заблокував вікно мікрофона. Дозволь спливні вікна для цієї сторінки (значок в адресному рядку праворуч) і натисни ще раз.';
+  if (e === 'closed') return 'Вікно мікрофона закрито. Натисни ще раз, щоб відкрити його.';
+  if (e === 'nopage') return 'Вікно мікрофона не відповіло. Поки що друкуй або диктуй у поле.';
+  if (e === 'audio-capture') return 'Комп’ютер не бачить мікрофона. Під’єднай його або вибери в налаштуваннях системи й натисни ще раз.';
+  if (e === 'network') return 'Розпізнавання потребує інтернету. Спробуй ще раз.';
+  if (/not-allowed|service/.test(e) && window.GAS && !micOff()) { V.far = true; mprobe(); return 'Google не пустив мікрофон на свою сторінку. Натисни ще раз: відкриється маленьке вікно, яке слухає замість неї.'; }
+  if (/not-allowed|service|language|nosr/.test(e)) { V.nosr = true; return `Браузер не дав мікрофон (${e}). Дозволь його: значок ліворуч від адреси, «Мікрофон». Потім натисни «Спробувати мікрофон ще раз».`; }
+  return 'Нічого не чути. Скажи ще раз, ближче до мікрофона.';
+}
 let hr = null;
 function hark(id, l, free, done) {
   if (hr) { const same = hr.id === id; hr.r.stop(); if (same) return; }
@@ -754,13 +796,12 @@ function hark(id, l, free, done) {
   r.onresult = e => { if (!free) { got = [...e.results[0]].map(a => a.transcript); return; } const p = []; for (const x of e.results) if (x.isFinal) { const t = x[0].transcript.trim(); p.length && t.startsWith(p.at(-1)) ? p[p.length - 1] = t : p.push(t); } txt = p.join(' '); };
   r.onerror = e => { err = e.error; };
   r.onend = () => { if (hr?.r === r) hr = null; if (V.hr === id) V.hr = null; if (got || txt) done(got || txt);
-    else if (/not-allowed|service|audio-capture|language/.test(err)) { V.nosr = true; toast('Мікрофон недоступний. Дозволь його в налаштуваннях сайту або продиктуй у поле з клавіатури.'); }
-    else if (err !== 'aborted') toast(err === 'network' ? 'Розпізнавання потребує інтернету. Спробуй ще раз.' : 'Нічого не почув. Скажи ще раз, ближче до мікрофона.'); render(); };
+    else if (err !== 'aborted') toast(micErr(err)); render(); };
   hr = { id, r }; V.hr = id; try { r.start(); } catch { hr = null; V.hr = null; V.nosr = true; }
 }
 const micBtn = (id, attr, name = 'Сказати') => `<button class="mic${V.hr === id ? ' on' : ''}" data-a="talk" data-v="${id}" ${attr}${dis()}>${V.hr === id ? 'Слухаю… Натисни, щоб зупинити' : name}</button>`;
 const canSay = () => !!SR() && !V.nosr;
-const NOMIC = 'Розпізнавання тут недоступне. Постав курсор у поле і продиктуй: на телефоні це мікрофон на клавіатурі, на Windows клавіші Win + H.';
+const NOMIC = () => (micOff() ? 'Google не пускає мікрофон на свою сторінку, а вікно мікрофона зараз не відкривається. ' : 'Розпізнавання тут недоступне. ') + 'Постав курсор у поле і продиктуй: на телефоні це мікрофон на клавіатурі, на Windows клавіші Win + H. <button class="lk" data-a="micre">Спробувати мікрофон ще раз</button>';
 const marked = (it, B) => it.l === 'jp' ? esc(it.say) : it.say.split(/\s+/).map((w, i, a) => { const at = a.slice(0, i).reduce((n, y) => n + wordsOf(y, it.l).length, 0), k = wordsOf(w, it.l).length, ok = !k || B.slice(at, at + k).every(Boolean); return ok ? `<span class="ok">${esc(w)}</span>` : `<button class="vx no" data-a="say" data-v="${esc(uncy(w))}" data-l="${it.l}" data-r=".7">${esc(w)}</button>`; }).join(' ');
 function voiceItem(ref, n) {
   const it = item(ref); if (!it) return ''; const s = V.ty[ref] || {}, r = s.h != null ? voiceR(s.p) : null, m = markedNow(it.id) ? SC[it.id] : null;
@@ -777,7 +818,7 @@ function heard(ref, alts) {
 const one = (ref, n) => { const k = ref[0]; if ('vyz'.includes(k)) return voiceItem(ref, n); if ('wgfds'.includes(k)) return typed(ref, n); const it = item(ref); return it ? choice(it.u, it.id, `${n}. ${it.q}`, it.t, it.pk, it.i) : ''; };
 const listOf = (refs, l) => `${refs.some(r => 'wgfds'.includes(r[0]) && !item(r)?.sign) ? keys(l) : ''}<div>${refs.map((r, i) => one(r, i + 1)).join('')}</div>`;
 const TYH = 'Друкуй відповідь і натискай Enter. У рахунок іде перша спроба, потім можна виправити.';
-const MICH = () => canSay() ? 'Послухай зразок, натисни «Сказати» і прочитай уголос. Chrome покаже, які слова розпізнав. Він перевіряє, чи тебе розуміють, а не акцент. <button class="lk" data-a="nomic">Мікрофон не працює</button>' : NOMIC;
+const MICH = () => canSay() ? `Послухай зразок, натисни «Сказати» і прочитай уголос. ${farMic() && !mlive() ? 'Google не пускає мікрофон на свою сторінку, тому відкриється маленьке вікно: дозволь у ньому мікрофон один раз і не закривай. ' : ''}Chrome покаже, які слова розпізнав. Він перевіряє, чи тебе розуміють, а не акцент. <button class="lk" data-a="nomic">Мікрофон не працює</button>` : NOMIC();
 const hwT = (n, w, refs, l, t = TYH) => refs.length ? [{ n, w, nb: 1, ref: refs, h: hint(t) + listOf(refs, l) }] : [];
 const hwV = (n, w, refs, l) => refs.length ? [{ n, w, nb: 1, ref: refs, h: hint(MICH()) + listOf(refs, l) }] : [];
 /* Вільне мовлення: журнал записує текстом, далі перевірка граматики. */
@@ -854,7 +895,7 @@ function exItem(E, r, n) {
 }
 function exSteps(l) {
   const E = exam(l); if (!E) return [{ n: 'Контрольних зараз немає', w: 1, h: '' }]; if (E.done) return [{ n: 'Результат контрольної', w: 1, h: exRes(E) }];
-  const by = {}; E.r.forEach(r => (by[secOf(r)] ||= []).push(r)); const W = { w: 5, g: 8, f: 5, a: 7, v: 3 }, HT = { w: 'Надрукуй слово за перекладом. Перша літера підказує, яке саме слово потрібне.', g: 'Обери відповідь. Правильні варіанти побачиш після здачі.', f: 'Надрукуй речення або слово правильно.', a: 'Послухай текст двічі, дай відповіді, потім запиши диктант.', v: canSay() ? 'Прочитай уголос. Є три спроби, рахується найкраща. Якщо зараз не можеш говорити, пропусти: розділ не вплине на оцінку.' : NOMIC };
+  const by = {}; E.r.forEach(r => (by[secOf(r)] ||= []).push(r)); const W = { w: 5, g: 8, f: 5, a: 7, v: 3 }, HT = { w: 'Надрукуй слово за перекладом. Перша літера підказує, яке саме слово потрібне.', g: 'Обери відповідь. Правильні варіанти побачиш після здачі.', f: 'Надрукуй речення або слово правильно.', a: 'Послухай текст двічі, дай відповіді, потім запиши диктант.', v: canSay() ? 'Прочитай уголос. Є три спроби, рахується найкраща. Якщо зараз не можеш говорити, пропусти: розділ не вплине на оцінку.' : NOMIC() };
   const out = Object.keys(SEC).filter(s => by[s]).map(s => { const rs = by[s], q = rs.filter(r => r[0] === 'q'), rest = rs.filter(r => r[0] !== 'q'), T = [...new Set(q.map(r => r.split(':')[1]))]; let n = 0;
     return { n: SEC[s][0], w: W[s], h: `${hint(HT[s])}${'wfa'.includes(s) ? keys(l) : ''}${T.map(i => `${listen(unit(i), les(unit(i)))}<div>${q.filter(r => r.split(':')[1] === i).map(r => exItem(E, r, ++n)).join('')}</div>`).join('')}<div>${rest.map(r => exItem(E, r, ++n)).join('')}</div>` }; });
   const miss = E.r.filter(r => secOf(r) !== 'v' && !answered(E, r)).length;
@@ -1320,8 +1361,10 @@ function tear(done) {
   r.onresult = e => { const p = []; live = ''; for (const x of e.results) { const t = x[0].transcript.trim(); if (!x.isFinal) { live += ' ' + t; continue; } p.length && t.startsWith(p.at(-1)) ? p[p.length - 1] = t : p.push(t); } fin = p.join(' '); if (e.results.length === 1) alts = [...e.results[0]].map(a => a.transcript); if (te === me) { const q = $('t-live'); if (q) q.textContent = (fin + live).trim(); arm(live || T_.live ? 1800 : 700); } };
   r.onerror = e => { err = e.error; };
   r.onend = () => { if (te !== me) return; te = null; clearTimeout(me.w); const t = (fin || live).trim(); if (t) return done(t, alts.length ? alts : [t]);
-    if (/not-allowed|service|audio-capture|language/.test(err)) { V.nosr = true; T_.er = 'Мікрофон тут недоступний. Дозволь його в налаштуваннях сайту (значок ліворуч від адреси) або друкуй відповіді.'; } else T_.er = err === 'network' ? 'Розпізнавання потребує інтернету.' : 'Не почула тебе. Натисни «Говорити» і спробуй ще раз.'; tset('wait'); };
-  try { r.start(); arm(9000); tset('hear'); } catch { te = null; tset('wait'); }
+    if (err !== 'aborted') T_.er = !err || err === 'no-speech' ? 'Не почула тебе. Натисни «Говорити» і спробуй ще раз.' : micErr(err); tset('wait'); };
+  /* Поки вікно мікрофона чекає на дозвіл, відлік тиші не починається. */
+  r.onstart = () => { if (te !== me) return; arm(9000); if (T_.er) { T_.er = ''; tdraw(); } };
+  try { r.start(); arm(R === FarSR ? 120000 : 9000); if (R === FarSR && !(mlive() && mar)) T_.er = 'Увімкни мікрофон у маленькому вікні, що відкрилося.'; tset('hear'); } catch { te = null; tset('wait'); }
 }
 /* ---------- перебіг уроку ---------- */
 let T_ = null;
@@ -1340,12 +1383,13 @@ function tspeak(m, then) {
   if (m.board) T_.board = m.board; T_.last = m; T_.er = ''; tset('say');
   tsay(m.say, () => { if (then) return then(); const k = tk; setTimeout(() => k === tk && tlisten(), 200); });
 }
-const tlisten = () => { if (!T_ || T_.st === 'end') return; if (T_.hands && !V.nosr && SR()) tear(tanswer); else tset('wait'); };
+const tlisten = () => { if (!T_ || T_.st === 'end') return; if (SR() === FarSR && !(mlive() && mar)) { T_.er ||= mlive() ? 'Увімкни мікрофон у маленькому вікні.' : 'Натисни «Говорити»: відкриється вікно мікрофона.'; return tset('wait'); } if (T_.hands && !V.nosr && SR()) tear(tanswer); else tset('wait'); };
 function tanswer(t, alts) { tdeaf(); tmute(); T_.er = ''; tnote('me', `<p>${esc(t)}</p>`); T_.brain(t, alts || [t]); }
 function tstop() { tmute(); tdeaf(); if (T_ && ['say', 'hear'].includes(T_.st)) T_.st = 'wait'; }
 function tbegin(l, live) {
   const u = tunit(l); if (!les(u)) return toast('До цієї теми ще немає готового уроку'); hush(); recStop();
   T_ = { l, u, live, at: Date.now(), of: +(V.draft.tmin || 15), st: 'think', log: [], board: null, hl: TS[l], hands: true, fix: [], words: [], cost: 0, n: 0, ok: 0, er: '' };
+  if (SR() === FarSR && !V.nosr && !mlive() && !MPH()) mopen();
   if (live) { T_.sys = tsys(l, u, T_.of); T_.hist = []; T_.brain = tclaude; tclaude(null); } else { T_.brain = tcheck; T_.plan = tplan(l, u); T_.i = -1; const T = T_; setTimeout(() => T_ === T && T.i < 0 && tnext(), 300); }
   setTimeout(() => { const n = document.querySelector('nav'), t = $('t-face'); if (t) scrollTo({ top: n.offsetTop, behavior: 'smooth' }); }, 60);
 }
@@ -1486,7 +1530,7 @@ function tctl() {
   const mic = SR() && !V.nosr, op = T.opts ? `<div class="op">${T.opts.map(i => `<button id="to-${i}" data-a="topt" data-v="${i}">${fx(item(T.plan[T.i].r).t.o[i], T.l)}</button>`).join('')}</div>` : '';
   return `${er}${op}${T.retry ? '<div class="row"><button class="go" id="tre" data-a="tretry">Спробувати ще раз</button></div>' : `
   ${T.st === 'hear' ? '<p id="t-live" class="txt" aria-live="polite">…</p>' : ''}
-  <div class="row">${mic ? `<button class="mic big3${T.st === 'hear' ? ' on' : ' go'}" id="tmic" data-a="tmic">${T.st === 'hear' ? 'Я все сказав' : 'Говорити'}</button><div class="row" role="group" aria-label="Мова відповіді">${[...new Set([c, ...(T.live ? ['uk'] : [])])].length > 1 ? [c, 'uk'].map(v => `<button id="th-${v}" data-a="thl" data-v="${v}" aria-pressed="${T.hl === v}">${TW[v]}</button>`).join('') : ''}</div>` : `<p class="sm mut">${NOMIC}</p>`}</div>
+  <div class="row">${mic ? `<button class="mic big3${T.st === 'hear' ? ' on' : ' go'}" id="tmic" data-a="tmic">${T.st === 'hear' ? 'Я все сказав' : 'Говорити'}</button><div class="row" role="group" aria-label="Мова відповіді">${[...new Set([c, ...(T.live ? ['uk'] : [])])].length > 1 ? [c, 'uk'].map(v => `<button id="th-${v}" data-a="thl" data-v="${v}" aria-pressed="${T.hl === v}">${TW[v]}</button>`).join('') : ''}</div>` : `<p class="sm mut">${NOMIC()}</p>`}</div>
   <form class="tyf" id="ftut"><input id="tq" data-draft value="${val('tq')}" lang="${c}" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="600" aria-label="Відповідь текстом" placeholder="або надрукуй відповідь"><button>Надіслати</button></form>${T.l === 'pl' ? `<div class="kk">${[...KEYS.pl].map(k => `<button data-a="tkey" data-v="${k}">${k}</button>`).join('')}</div>` : ''}`}
   <div class="row"><button id="trp" data-a="trep">Повторити</button><button id="tslo" data-a="tslow" aria-pressed="${!!T.slow}">Говорити повільніше</button>${T.live && T.hint ? T.showH ? `<span>${esc(T.hint)}</span>` : '<button id="thn" data-a="thint">Підказка</button>' : ''}${T.live ? '<button id="tdk" data-a="tdunno">Не розумію</button>' : '<button id="tnx" data-a="tnext">Пропустити</button>'}${mic ? `<button id="thf" data-a="thands" aria-pressed="${T.hands}">Автомікрофон</button>` : ''}<button id="tx" data-a="tfin">Закінчити</button></div>`;
 }
@@ -1532,7 +1576,8 @@ document.addEventListener('submit', async e => {
 });
 document.addEventListener('change', e => { if (e.target.id === 'ttx') { patch('settings', { tx: e.target.value }); render(); } });
 document.addEventListener('input', e => { if (e.target.id === 'tq' && T_?.st === 'hear') { V.draft.tq = e.target.value; tdeaf(); tset('wait'); } });
-addEventListener('visibilitychange', () => { if (document.hidden && T_) { tstop(); tdraw(); } });
+setTimeout(() => { if (micOff()) mprobe(); });
+addEventListener('visibilitychange', () => { if (document.hidden && T_ && !(te && mrq)) { tstop(); tdraw(); } });
 window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (!T_ && tab() === 'tutor') later(); });
 
 /* ---------- малювання ---------- */
@@ -1618,7 +1663,7 @@ const ACT = {
   fstep: v => { flushAll(); if (+v > (V.focus.s || 0)) passStep(); hush(); recStop(); V.focus.s = +v; keep(); $('focus').scrollTop = 0; },
   rec: v => { if (V.rec) { const same = V.rec.id === v; recStop(); if (same) return; } recStart(v); },
   key: v => { const e = $(V.lastIn); if (!e) return toast('Спочатку постав курсор у поле'); e.focus({ preventScroll: true }); e.setRangeText(v, e.selectionStart, e.selectionEnd, 'end'); e.dispatchEvent(new Event('input', { bubbles: true })); },
-  tshow: v => { V.ty[v] = { ...V.ty[v], show: true }; toEl = 'ti-' + v; }, nomic: () => { V.nosr = true; }, tok: v => { const it = item(v); V.ty[v] = { ...V.ty[v], r: 2 }; patch('marks', { m: { [it.id]: 1 }, d: { [it.id]: DN() } }); },
+  tshow: v => { V.ty[v] = { ...V.ty[v], show: true }; toEl = 'ti-' + v; }, nomic: () => { V.nosr = true; }, micre: () => { V.nosr = false; if (micOff()) mprobe(); }, tok: v => { const it = item(v); V.ty[v] = { ...V.ty[v], r: 2 }; patch('marks', { m: { [it.id]: 1 }, d: { [it.id]: DN() } }); },
   talk: (v, b) => { const x = b.dataset.e, id = v.slice(3); if (v.startsWith('fr|')) return hark(v, b.dataset.l, true, t => { V.fr[id] = t; delete FB['fr' + id]; });
     const it = item(v); if (!x) return hark(v, it.l, false, a => heard(v, a)); const E = EX_[x], was = E.a[v]; if (was?.k >= 3 && !hr) return toast('Три спроби вже використано'); hark(v, it.l, false, a => { const p = spoken(a, it.say, it.l); E.a[v] = { ...(was && was.p > p.p ? was : { h: p.h, p: p.p }), k: (was?.k || 0) + 1 }; keepEx(); }); },
   auto: (v, b) => { const u = unit(b.dataset.u); if (V.fr[v] != null) return void autoCheck('fr' + v, V.fr[v], u, ''); flushAll(); autoCheck(v, work(b.dataset.l, v.slice(2)), u, b.dataset.g); },
