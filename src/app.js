@@ -307,7 +307,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 36;
+const BUILD = 37;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1612,40 +1612,171 @@ document.addEventListener('input', e => { if (e.target.id === 'tq' && T_?.st ===
 addEventListener('visibilitychange', () => { if (document.hidden && T_ && !(te && mrq)) { tstop(); tdraw(); } });
 window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (!T_ && tab() === 'tutor') later(); });
 
-/* ---------- словник ---------- */
-const DL = ['en', 'pl', 'jp'].filter(l => DW[l]), DN8 = 8;
-const dref = (k, l, i) => `${k}:${l}_d:${i}`, dst = (l, i) => ['m', 'w', 'z'].map(k => SC[`${l}_d-${PRE[k]}x${hash(DW[l].cards[i].f).toString(36)}`]);
-/* Слово вивчене, коли його правильно впізнано і правильно надруковано. */
-const dok = (l, i) => { const [m, w] = dst(l, i); return m === 1 && w === 1; }, dknow = l => DW[l].cards.filter((_, i) => dok(l, i)).length;
-const dgr = (l, t) => { const T = DW[l].th[t], n = Math.max(1, Math.round((T.to - T.from) / DN8)), a = []; for (let g = 0; g < n; g++) { const s = T.from + Math.round(g * (T.to - T.from) / n), e = T.from + Math.round((g + 1) * (T.to - T.from) / n); a.push(Array.from({ length: e - s }, (_, i) => s + i)); } return a; };
-const dnext = (l, t = 0, g = 0) => { const A = DW[l].th.flatMap((_, i) => dgr(l, i).map((w, j) => ({ t: i, g: j, w }))), at = A.findIndex(x => x.t === t && x.g === g), o = [...A.slice(at), ...A.slice(0, at)]; return o.find(x => x.w.some(i => !dok(l, i))) || A[0]; };
+/* ---------- словник: картки ---------- */
+/* Стан слова лежить у записах dw-NN: s = скільки рівнів пройдено (0-5), a = коли показано вперше, f = коли вивчено, e = помилки, n = повторення, v: 0 = вимову ще не перевірено, k: 1 = знав раніше, далі поля FSRS (st, df, lr, q, d). */
+const DL = ['en', 'pl', 'jp'].filter(l => DW[l]), LVN = ['Нове слово', 'Обери переклад', 'Обери слово', 'Встав у речення', 'Напиши слово', 'Скажи вголос'], POOL = 5;
+for (const l of DL) DW[l].cards.forEach(w => { w.h = l + hash(w.f).toString(36); w.d = 'dw-' + pad(hash(w.f) % 24); });
+const dref = (k, l, i) => `${k}:${l}_d:${i}`;
+const wst = (l, i) => { const w = DW[l].cards[i], x = S[w.d]?.w?.[w.h]; if (x) return x.a == null ? null : x; const old = k => SC[`${l}_d-${PRE[k]}x${w.h.slice(2)}`] === 1; return old('m') && old('w') ? { s: 4, a: 1 } : null; };
+const wset = (l, i, x) => { const w = DW[l].cards[i]; patch(w.d, { w: { [w.h]: x } }); };
+const dknow = l => DW[l].cards.filter((_, i) => wst(l, i)?.s >= 5).length;
+function dstat(l) {
+  const now = Date.now(), t = today(), o = { fresh: 0, learn: [], known: 0, due: [], next: null, added: 0, got: 0, lv: [0, 0, 0, 0, 0, 0] };
+  DW[l].cards.forEach((_, i) => { const x = wst(l, i); if (!x) return o.fresh++; if (x.a > 1 && key(new Date(x.a)) === t) o.added++; if (x.f && key(new Date(x.f)) === t) o.got++; o.lv[Math.min(5, x.s)]++;
+    if (x.s < 5) o.learn.push(i); else { o.known++; if (x.d <= now) o.due.push(i); else if (!o.next || x.d < o.next) o.next = x.d; } });
+  o.due.sort((a, b) => wst(l, a).d - wst(l, b).d); return o;
+}
+const ddue = () => DL.reduce((n, l) => n + dstat(l).due.length, 0);
 const dlang = () => { const l = V.dl || S.settings?.dl; return DW[l] ? l : null; };
-const dshow = (l, i) => { const w = DW[l].cards[i]; return `<div class="dwd ${l}"><div class="dwh">${voiceItem(dref('z', l, i), 0)}</div><h4>Приклади</h4>${w.ex.map((_, j) => voiceItem(dref('e', l, i * 10 + j), 0)).join('')}</div>`; };
-const dtop = () => setTimeout(() => { const n = document.querySelector('nav'), y = $('hero').offsetTop + $('hero').offsetHeight; if (scrollY > y) n.scrollIntoView(); });
-function dstudy(l) {
-  const d = V.dg, G = dgr(l, d.t), W = G[d.g], n = W.length, T = DW[l].th[d.t], s = d.s, nm = ['Обери слово за перекладом', 'Надрукуй слово', 'Скажи слово вголос', 'Результат'], tot = n + 4, refs = k => W.map(i => dref(k, l, i));
-  let h;
-  if (s < n) h = (canSay() ? '' : NOMIC()) + dshow(l, W[s]);
-  else if (s < n + 3) h = `<h3>${nm[s - n]}</h3>${s === n + 2 ? micNote() : ''}${listOf(refs('mwz'[s - n]), l)}`;
-  else { const bad = W.filter(i => !dok(l, i)), ok = n - bad.length, z = W.filter(i => dst(l, i)[2] === 1).length; h = `<h3>Результат</h3><div class="note"><b>Вивчено ${ok} з ${n}</b><p>Вимову зараховано: ${z} з ${n}. ${!TL.includes(l) ? `${LN[l]} зараз прихована в розділі «План», тому картки цих слів з’являться в «Повторенні», коли ти її ввімкнеш.` : bad.length ? 'Слова з помилками вже в «Повторенні», а сюди можна повернутися завтра.' : 'Слова вже в «Повторенні»: журнал нагадає їх, перш ніж ти забудеш.'}</p></div>${bad.length ? `<h4>Подивись ще раз</h4><div class="wl">${bad.map(i => `<div><b>${esc(DW[l].cards[i].f)}</b><span>${esc(DW[l].cards[i].b)}</span>${snd(DW[l].cards[i].y || DW[l].cards[i].f, l)}</div>`).join('')}</div>` : ''}`; }
-  return `<div class="row sp"><div><h2>${esc(T.n)}</h2><p class="mut">${LN[l]}, частина ${d.g + 1} з ${G.length}. ${s < n ? `Слово ${s + 1} з ${n}` : nm[s - n]}</p></div><button data-a="dback">До тем</button></div>
-  <div class="dpr" role="img" aria-label="Крок ${s + 1} з ${tot}">${Array.from({ length: tot }, (_, i) => `<i${i <= s ? ' class="on"' : ''}></i>`).join('')}</div>${h}
-  <div class="row">${s ? '<button data-a="dstep" data-v="-1">Назад</button>' : ''}${s < tot - 1 ? `<button class="go" id="dgo" data-a="dstep" data-v="1">${s === n - 1 ? 'Перевірити себе' : s === tot - 2 ? 'Результат' : s < n ? 'Далі' : 'Наступна вправа'}</button>` : '<button class="go" id="dgo" data-a="dgonext">Наступні слова</button>'}</div>`;
+const dtheme = l => { const t = S.settings?.dt?.[l]; return DW[l].th[t] ? +t : -1; };
+/* Нові слова йдуть з обраної теми, а коли вона закінчиться, з наступних. */
+const dfresh = l => { const W = DW[l].cards, t = dtheme(l), from = t < 0 ? 0 : DW[l].th[t].from; for (let n = 0; n < W.length; n++) { const i = (from + n) % W.length; if (!wst(l, i)) return i; } return null; };
+const dmix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const wface = w => w.r ? ruby(w.r) : esc(w.f), wsay = w => w.y || w.f;
+/* Японський рядок ділимо на шматки: ієрогліфи з читанням або одна кана. */
+const jseg = r => [...r.matchAll(/([\u4e00-\u9fff\u3005]+)\(([\u3040-\u309f]+)\)|[^]/gu)].map(m => m[1] ? { t: m[1], r: m[0] } : { t: m[0], r: m[0] });
+/* Де в прикладі стоїть слово: точна форма або та сама основа з іншим закінченням. */
+function gapOf(l, w) {
+  if (w.gap !== undefined) return w.gap; w.gap = null;
+  if (l === 'jp') {
+    const A = jseg(w.r);
+    for (let n = A.length; n > 0 && !w.gap; n--) { const p = A.slice(0, n); if (n < A.length && !p.some(x => x.r !== x.t) && n < 3) break;
+      w.ex.forEach((e, j) => { if (w.gap) return; const B = jseg(e.r); for (let i = 0; i + n <= B.length; i++) if (p.every((x, k) => B[i + k].t === x.t)) { w.gap = { j, a: B.slice(i, i + n).map(x => x.r).join(''), pre: B.slice(0, i).map(x => x.r).join(''), post: B.slice(i + n).map(x => x.r).join('') }; break; } }); }
+    if (w.gap && !w.gap.pre && !w.gap.post.replace(/[。？！?!]/g, '')) w.gap = null; return w.gap;
+  }
+  const f = w.f.replace(/^(to|a|an|the) (?=\S)/, '').replace(/\s*\([^)]*\)/g, ''), P = f.split(' '), H = P.length > 1 ? [f, ...P.filter(x => x.length > 3).sort((a, b) => b.length - a.length)] : [f];
+  for (const h of H) for (let near = 0; near < 2 && !w.gap; near++) w.ex.forEach((e, j) => {
+    if (w.gap) return;
+    if (h.includes(' ')) { const at = near ? -1 : e.s.toLowerCase().indexOf(h.toLowerCase()); if (at >= 0 && !/\p{L}/u.test(e.s[at - 1] || '') && !/\p{L}/u.test(e.s[at + h.length] || '')) w.gap = { j, a: e.s.slice(at, at + h.length), pre: e.s.slice(0, at), post: e.s.slice(at + h.length) }; return; }
+    for (const m of e.s.matchAll(/[\p{L}’'-]+/gu)) { const x = strip(m[0].toLowerCase()), y = strip(h.toLowerCase()); let k = 0; while (k < x.length && x[k] === y[k]) k++;
+      if (near ? k >= Math.max(3, Math.ceil(y.length * .6)) && x.length <= y.length + 4 : m[0].toLowerCase() === h.toLowerCase()) { w.gap = { j, a: m[0], pre: e.s.slice(0, m.index), post: e.s.slice(m.index + m[0].length) }; return; } }
+  });
+  if (w.gap && !w.gap.pre.trim() && !w.gap.post.replace(/[.?!]/g, '').trim()) w.gap = null;
+  if (w.gap && w.f[0] === w.f[0].toLowerCase()) w.gap.a = w.gap.a[0].toLowerCase() + w.gap.a.slice(1);
+  return w.gap;
 }
-const micNote = () => canSay() ? hint('Натисни «Сказати» і вимов слово. Журнал покаже, чи зрозумів він твою вимову.') : NOMIC();
+const dmates = (l, i) => { const W = DW[l].cards, T = DW[l].th[W[i].th]; return dmix(Array.from({ length: T.to - T.from }, (_, j) => T.from + j).filter(j => j !== i)).concat(dmix(W.map((_, j) => j)).slice(0, 40)).map(j => W[j]); };
+function dopts(l, i, f) { const w = DW[l].cards[i], a = f(w), seen = new Set([a]), o = []; for (const y of dmates(l, i)) { if (o.length > 2) break; const b = f(y); if (!b || seen.has(b) || y.tr === w.tr || wsay(y) === wsay(w)) continue; seen.add(b); o.push(b); } o.push(a); const z = dmix(o); return { o: z, a: z.indexOf(a) }; }
+const KANA = 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわん';
+/* Завдання рівня: go = показ, m = переклад, w і h = слово за перекладом і на слух, g = пропуск, b = скласти речення, t = друк, d = на слух, k = плитки кани, z = вимова. */
+function dtask(l, i, s) {
+  const w = DW[l].cards[i], quiet = V.ds.quiet || !canSay(), x = wst(l, i) || {};
+  if (s >= 5) s = quiet || x.v !== 0 && (x.n || 0) % 2 ? 3 : 4;
+  if (s === 4 && quiet) return l === 'jp' ? dtile(w, 1) : { t: 'd' };
+  if (s === 4) { delete V.ty[dref('z', l, i)]; w.ex.forEach((_, j) => delete V.ty[dref('e', l, i * 10 + j)]); return { t: 'z', j: Math.floor(Math.random() * w.ex.length) }; }
+  if (s === 3) return l === 'jp' ? dtile(w) : { t: 't' };
+  if (s === 0) return { t: 'm', ...dopts(l, i, y => y.tr) };
+  if (s === 2) { const g = gapOf(l, w); if (g) return { t: 'g', ...dopts(l, i, y => gapOf(l, y)?.a) };
+    if (l !== 'jp') { const e = w.ex.map((q, j) => [q.s.split(' ').length, j]).sort((a, b) => a[0] - b[0])[0]; return { t: 'b', j: e[1], p: [], c: dmix(w.ex[e[1]].s.replace(/[.?!]$/, '').split(' ')) }; } }
+  return { t: s === 2 || Math.random() < .5 ? 'w' : 'h', ...dopts(l, i, y => y.r || y.f) };
+}
+const dtile = (w, au) => { const y = [...w.y], ex = dmix([...KANA].filter(c => !y.includes(c))).slice(0, Math.max(2, 8 - y.length)); return { t: 'k', au, p: [], c: dmix([...y, ...ex]) }; };
+function dnext() {
+  const D = V.ds, l = D.l, n = ++D.n, st = dstat(l), rep = D.mode === 'rep', pool = st.learn.filter(i => !rep || D.log[i]), ago = i => n - (D.at[i] ?? -9), old = pool.filter(i => ago(i) > 1).sort((a, b) => ago(b) - ago(a) || wst(l, a).s - wst(l, b).s), due = st.due.filter(i => ago(i) > 1);
+  let i = null, intro = false;
+  if (due.length && (rep && !old.some(j => ago(j) > 3) || !rep && n % 2)) i = due[0];
+  const fresh = rep || D.stop ? null : dfresh(l);
+  if (i == null && fresh != null && pool.length < POOL && (!D.intro || !old.length)) { i = fresh; intro = true; }
+  if (i == null) i = old[0] ?? due[0] ?? (fresh != null && !pool.length ? fresh : pool[0]) ?? null;
+  if (i != null && !wst(l, i)) intro = true;
+  if (i == null) { D.end = true; D.cur = null; return; }
+  D.at[i] = n; D.intro = intro; const s = wst(l, i)?.s ?? 0; D.log[i] ??= { s: intro ? -1 : s, e: 0 };
+  D.cur = { i, s, ...(intro ? { t: 'go' } : dtask(l, i, s)) }; delete V.draft.dti;
+  const w = DW[l].cards[i], c = D.cur; if (c.t === 'go' || c.t === 'h' || c.t === 'd' || c.au) dsound(w);
+}
+const dsound = (w, s) => { const l = V.ds.l; hush(); say(s || wsay(w), l, .9); };
+function dstart(mode) { V.ds = { l: dlang(), mode, n: 0, at: {}, log: {}, stop: false, quiet: false, cur: null, end: false }; V.dw = null; V.dall = false; dnext(); $('focus').scrollTop = 0; toEl = 'dcgo'; }
+/* Відповідь: змінюємо рівень слова і показуємо правильний варіант. */
+function dans(ok, near) {
+  const D = V.ds, c = D.cur, l = D.l, i = c.i, w = DW[l].cards[i], x = { s: 0, a: Date.now(), ...wst(l, i) }, now = Date.now(); if (c.r != null) return; c.r = ok ? 1 : 0; c.near = near;
+  const p = g => { const { n, ...z } = plan1({ q: 0, ...x, l, id: w.h }, g); c.day = n; return z; };
+  if (x.s >= 5) {
+    const k = today(), rd = 'r-' + k.slice(0, 7), dd = k.slice(8), was = S[rd]?.d?.[dd] || {}; if (x.lr && key(new Date(x.lr)) < k) patch(rd, { d: { [dd]: { n: (was.n || 0) + 1, ok: (was.ok || 0) + (ok ? 1 : 0) } } });
+    if (ok) wset(l, i, { ...x, ...p(near ? 2 : 3), n: (x.n || 0) + 1, ...(c.t === 'z' ? { v: 1 } : {}) }); else { wset(l, i, { ...x, ...p(1), q: 0, s: 3, e: (x.e || 0) + 1 }); D.log[i].e++; }
+  } else if (ok) { const s = x.s + 1; wset(l, i, s < 5 ? { ...x, s } : { ...x, s, ...p((x.e || 0) > 2 ? 2 : 3), f: now, v: c.t === 'z' ? 1 : 0 }); }
+  else { wset(l, i, { ...x, s: Math.max(0, x.s - 1), e: (x.e || 0) + 1 }); D.log[i].e++; }
+  const g = c.t === 'g' ? w.ex[gapOf(l, w).j].s : c.t === 'b' ? w.ex[c.j].s : ''; if (c.t !== 'z') dsound(w, g);
+  if (ok && !near && c.t !== 'z') { const n = D.n; setTimeout(() => { if (V.ds?.n === n && V.ds.cur && tab() === 'dict') { dnext(); toEl = 'dcgo'; render(); dfocus(); } }, g ? 2600 : 1300); }
+  toEl = 'dcgo';
+}
+const dfocus = () => { const e = $('dti') || $(toEl); e?.focus({ preventScroll: true }); };
+const dbar = s => `<div class="dlv" role="img" aria-label="Рівень ${Math.min(5, s)} з 5">${[1, 2, 3, 4, 5].map(k => `<i${k <= s ? ' class="on"' : ''}></i>`).join('')}</div>`;
+const dwhen = t => { const n = diff(today(), key(new Date(t))); return n < 1 ? 'сьогодні' : n === 1 ? 'завтра' : 'через ' + num(n, 'день', 'дні', 'днів'); };
+const dex = (l, w) => w.ex.map((e, j) => `<div class="dxe"><p${l === 'jp' ? ' lang="ja"' : ''}><b>${e.r ? ruby(e.r) : esc(e.s)}</b></p><p class="mut">${esc(e.t)}</p>${sayBtn(e.s, l, 'Слухати', .9)}</div>`).join('');
+function dcardv() {
+  const D = V.ds, l = D.l;
+  if (D.end) return dend();
+  const c = D.cur, i = c.i, w = DW[l].cards[i], x = wst(l, i), ja = l === 'jp' ? ' lang="ja"' : '', lg = l === 'jp' ? ' lang="ja"' : ` lang="${l}"`, done = c.r != null;
+  if (c.t === 'z' && !canSay() && !done) { D.quiet = true; Object.assign(c, dtask(l, i, 4)); }
+  const st = dstat(l), lv = x ? x.s : 0, name = c.t === 'go' ? LVN[0] : c.s >= 5 ? 'Повторення' : LVN[c.s + 1];
+  const opts = (f, cls = '') => `<div class="dop ${cls}">${c.o.map((o, n) => `<button id="do-${n}" data-a="dpick" data-v="${n}"${done ? ' aria-disabled="true"' : ''} class="${done ? n === c.a ? 'r' : n === c.n ? 'x' : '' : ''}"${cls ? ja : ''}>${f(o)}</button>`).join('')}</div>`, rb = o => l === 'jp' ? ruby(o) : esc(o);
+  const face = `<p class="dfr"${lg}>${wface(w)}</p>`, au = (t, n = 'Слухати') => `<div class="row dau">${sayBtn(t, l, n, .9)}${sayBtn(t, l, 'Повільно', .6)}</div>`;
+  let top, body, foot = '';
+  if (c.t === 'go') { top = `${face}<p class="dtr">${esc(w.tr)}</p>${au(wsay(w))}`; body = dex(l, w); foot = `<button class="go" id="dcgo" data-a="dseen">Запам’ятав, далі</button><button id="dkn" data-a="dknown">Вже знаю</button>`; }
+  else if (c.t === 'm') { top = `<p class="dq">Що означає це слово?</p>${face}${au(wsay(w))}`; body = opts(esc); }
+  else if (c.t === 'w') { top = `<p class="dq">Обери слово</p><p class="dtr big1">${esc(w.tr)}</p>`; body = opts(rb, 'dw2'); }
+  else if (c.t === 'h') { top = `<p class="dq">Послухай і обери слово</p>${done ? `<p class="dtr big1">${esc(w.tr)}</p>` : ''}${au(wsay(w), 'Слухати ще раз')}`; body = opts(rb, 'dw2'); }
+  else if (c.t === 'g') { const g = gapOf(l, w), e = w.ex[g.j]; top = `<p class="dq">Яке слово пропущено?</p><p class="dst"${lg}>${rb(g.pre)}${done ? `<b class="dgp">${rb(g.pre ? g.a : g.a[0].toUpperCase() + g.a.slice(1))}</b>` : '<b class="dgp">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b>'}${rb(g.post)}</p><p class="dtr">${esc(e.t)}</p>`; body = opts(rb, 'dw2'); }
+  else if (c.t === 'b' || c.t === 'k') { const b = c.t === 'b', full1 = c.p.map(n => c.c[n]); top = `<p class="dq">${b ? 'Склади речення' : c.au ? 'Послухай і склади слово' : 'Склади слово каною'}</p><p class="dtr big1">${esc(b ? w.ex[c.j].t : w.tr)}</p>${c.au && !done ? au(wsay(w), 'Слухати ще раз') : ''}<p class="dln"${lg} aria-live="polite">${full1.length ? esc(full1.join(b ? ' ' : '')) : '&nbsp;'}</p>`;
+    body = `<div class="dch${b ? '' : ' kn'}">${c.c.map((q, n) => `<button id="dt-${n}" data-a="dtile" data-v="${n}"${done || c.p.includes(n) ? ' aria-disabled="true"' : ''}${c.p.includes(n) ? ' class="us"' : ''}${lg}>${esc(q)}</button>`).join('')}</div>`; if (!done) foot = `<button id="dun" data-a="dundo"${c.p.length ? '' : ' disabled'}>Прибрати останнє</button>`; }
+  else if (c.t === 't' || c.t === 'd') { const nw = w.f.split(' ').length; top = `<p class="dq">${c.t === 'd' ? 'Послухай і напиши слово' : 'Напиши слово'}</p>${c.t === 't' || done ? `<p class="dtr big1">${esc(w.tr)}</p>` : ''}${c.t === 'd' && !done ? au(wsay(w), 'Слухати ще раз') : ''}`;
+    body = done ? '' : `${keys(l)}<form id="fdt" class="dty"><input id="dti" data-draft value="${val('dti')}"${lg} aria-label="Твоя відповідь" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="120" placeholder="${esc(w.f[0])}…${nw > 1 ? ' ' + num(nw, 'слово', 'слова', 'слів') : ''}"><button class="go" id="dchk">Перевірити</button></form>`; foot = done ? '' : '<button id="dno" data-a="dno">Не пам’ятаю</button>'; }
+  else { const r = V.ty[dref('z', l, i)], er = dref('e', l, i * 10 + c.j), q = V.ty[er], ok = r && voiceR(r.p) === 2; top = `<p class="dq">Скажи слово вголос</p>${face}<p class="dtr">${esc(w.tr)}</p>${au(wsay(w))}<div class="row dau">${micBtn(dref('z', l, i), '', r?.h != null ? 'Сказати ще раз' : 'Сказати')}</div>${dheard(r)}`;
+    const e = w.ex[c.j]; body = `<div class="dxe${ok || q ? '' : ' dim'}"><p class="mut sm">Тепер у реченні</p><p${ja}><b>${e.r ? ruby(e.r) : esc(e.s)}</b></p><p class="mut">${esc(e.t)}</p><div class="row">${sayBtn(e.s, l, 'Слухати', .9)}${micBtn(er, '', q?.h != null ? 'Сказати ще раз' : 'Сказати речення')}</div>${dheard(q)}</div>`;
+    foot = `${r?.h != null ? `<button class="go" id="dcgo" data-a="dspoke">${ok ? 'Далі' : r.k > 2 ? 'Далі, вимову повторю пізніше' : 'Пропустити, скажу пізніше'}</button>` : ''}<button id="dqt" data-a="dquiet">Зараз не можу говорити</button>`; }
+  const fb = !done || c.t === 'z' ? '' : `<div class="dfb ${c.r ? 'ok' : 'no'}" role="status"><b>${c.r ? c.near ? 'Майже правильно' : 'Правильно' : 'Неправильно'}</b>${c.r && !c.near && 'mwhg'.includes(c.t) ? '' : `<p><b${lg}>${c.t === 'b' ? esc(w.ex[c.j].s) : wface(w)}</b>, ${esc(c.t === 'b' ? w.ex[c.j].t : w.tr)}</p>`}${c.you && (!c.r || c.near) ? `<p class="mut">Твоя відповідь: ${esc(c.you)}</p>` : ''}<p class="mut sm">${c.r ? c.day ? `Слово вивчено. Повторення ${dwhen(nextDue(c.day))}.` : `Рівень ${lv} з 5.` : 'Слово ще повернеться в цьому занятті.'}</p></div>`;
+  if (done && c.t !== 'z') foot = '<button class="go" id="dcgo" data-a="dnx">Далі</button>';
+  const an = V.dan !== D.n; V.dan = D.n;
+  return `<div class="dcw"><div class="row sp dct"><button id="dcx" data-a="dend">Закінчити</button><p class="sm">Сьогодні: ${num(st.added, 'нове слово', 'нові слова', 'нових слів')}, вивчено ${st.got}${st.due.length ? `, повторити ще ${st.due.length}` : ''}</p>${D.mode === 'rep' ? '' : `<button id="dst" data-a="dstop" aria-pressed="${D.stop}">${D.stop ? 'Нові слова вимкнено' : 'Без нових слів'}</button>`}</div>
+  <div class="dcd ${l}${an ? ' an' : ''}"><div class="dcf"><div class="row sp"><b class="sm">${name}</b>${dbar(lv)}</div>${top}</div><div class="dcb">${body}${fb}</div></div><div class="row dcn">${foot}</div></div>`;
+}
+const dheard = r => r?.h == null ? '' : `<p class="dhr" role="status"><b>${['Поки незрозуміло', 'Майже зрозуміло', 'Правильно'][voiceR(r.p)]}: ${Math.round(r.p * 100)}%</b> Почуто: ${esc(r.h)}</p>`;
+function dend() {
+  const D = V.ds, l = D.l, L = Object.entries(D.log).map(([i, g]) => ({ i: +i, w: DW[l].cards[i], x: wst(l, +i), ...g })).filter(y => y.x), st = dstat(l), got = L.filter(y => y.s < 5 && y.x.s >= 5), bad = L.filter(y => y.e), fr = L.filter(y => y.s < 0);
+  return `<div class="dcw"><h2>${L.length ? 'Заняття закінчено' : 'Зараз повторювати нічого'}</h2>
+  <div class="kpi"><div><b>${fr.length}</b><span>нових слів</span></div><div><b>${got.length}</b><span>дійшли до 5 рівня</span></div><div><b>${bad.length}</b><span>з помилками</span></div><div><b>${st.due.length}</b><span>ще повторити зараз</span></div></div>
+  <div class="row">${dfresh(l) != null ? `<button class="go" id="dcgo" data-a="dgo" data-v="mix">Вчити далі</button>` : ''}${st.due.length ? `<button data-a="dgo" data-v="rep">Повторити: ${st.due.length}</button>` : ''}<button data-a="dexit">До словника</button></div>
+  ${L.length ? `<div class="drs">${L.sort((a, b) => b.e - a.e).map(y => `<div class="dr"><span${l === 'jp' ? ' lang="ja"' : ''}><b>${wface(y.w)}</b><br><span class="mut sm">${esc(y.w.tr)}</span></span><span>${dbar(y.x.s)}<span class="mut sm">${y.x.s >= 5 ? `Повторення ${dwhen(y.x.d)}` : `Рівень ${y.x.s} з 5`}${y.e ? `, ${num(y.e, 'помилка', 'помилки', 'помилок')}` : ''}</span></span>${sayBtn(wsay(y.w), l, 'Звук')}</div>`).join('')}</div>` : ''}</div>`;
+}
+const DF = [['', 'Усі слова', () => true], ['new', 'Нові', x => !x], ['learn', 'Вчу зараз', x => x && x.s < 5], ['due', 'Повторити', x => x?.s >= 5 && x.d <= Date.now()], ['known', 'Вивчені', x => x?.s >= 5], ['hard', 'Важкі', x => x?.e > 2]];
 function vDict() {
-  const l = dlang(), pickl = `<div class="dls">${DL.map(x => `<button class="dlb ${x}" id="dl-${x}" data-a="dl" data-v="${x}"${l === x ? ' aria-pressed="true"' : ' aria-pressed="false"'}><b class="big">${LN[x]}</b><span>${num(DW[x].cards.length, 'слово', 'слова', 'слів')}, вивчено ${dknow(x)}</span></button>`).join('')}</div>`;
-  if (!l) return `<div><h2>Словник</h2><p class="mut">Обери мову. До кожного слова є переклад, приклади в реченнях, звук і перевірка вимови.</p></div>${pickl}`;
-  if (V.dg) return dstudy(l);
-  const D = DW[l], q = (V.draft.dq || '').trim().toLowerCase(), nx = dnext(l), W = nx.w, st = D.cards.some((_, i) => dst(l, i).some(x => x != null));
-  if (V.dw != null) return `<div class="row sp"><h2>${esc(D.th[D.cards[V.dw].th].n)}</h2><button data-a="dback">До тем</button></div>${canSay() ? '' : NOMIC()}${dshow(l, V.dw)}`;
-  const row = i => { const w = D.cards[i], k = dok(l, i); return `<div class="dr"><button class="lk" id="dw-${i}" data-a="dw" data-v="${i}"${l === 'jp' ? ' lang="ja"' : ''}>${w.r ? ruby(w.r) : esc(w.f)}</button><span>${esc(w.tr)}${k ? ' <b class="ok">вивчено</b>' : ''}</span>${sayBtn(w.y || w.f, l, 'Звук')}</div>`; };
-  const bare = t => strip(t.toLowerCase()), hit = q ? D.cards.map((w, i) => i).filter(i => { const w = D.cards[i]; return [w.f, w.y || '', w.tr].some(t => bare(t).includes(bare(q))); }).slice(0, 40) : [];
-  return `<div><h2>Словник</h2><p class="mut">Натисни на слово, щоб почути його, побачити приклади і перевірити вимову.</p></div>${pickl}
-  <div class="note row sp"><div><h3>${esc(D.th[nx.t].n)}</h3><p style="margin:6px 0 0">${num(W.length, 'слово', 'слова', 'слів')}: ${W.slice(0, 4).map(i => esc(D.cards[i].f)).join(', ')}…</p></div><button class="go" id="dgo" data-a="dgo" data-v="${nx.t}|${nx.g}">${st ? 'Вчити далі' : 'Почати вчити'}</button></div>
-  <label class="f">Знайти слово<input id="dq" value="${val('dq')}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Мовою, яку вчиш, або українською"></label>
-  ${q ? `<div>${hit.length ? hit.map(row).join('') : '<p class="mut">Такого слова тут немає.</p>'}</div>` : `<div>${D.th.map((t, i) => { const n = t.to - t.from, k = Array.from({ length: n }, (_, j) => t.from + j).filter(j => dok(l, j)).length, op = V.dop === l + i; return `<details id="dt-${l}${i}" data-dt="${l}${i}"${op ? ' open' : ''}><summary><b class="big" style="font-size:18px">${esc(t.n)}</b><span>${k} з ${num(n, 'слова', 'слів', 'слів')}</span></summary>${op ? `<div class="row" style="margin-bottom:10px">${dgr(l, i).map((w, g) => `<button data-a="dgo" data-v="${i}|${g}" id="dg-${i}-${g}">Частина ${g + 1}${w.every(j => dok(l, j)) ? ', вивчено' : ''}</button>`).join('')}</div>${Array.from({ length: n }, (_, j) => row(t.from + j)).join('')}` : ''}</details>`; }).join('')}</div>`}`;
+  const l = dlang(), pickl = `<div class="dls">${DL.map(x => `<button class="dlb ${x}" id="dl-${x}" data-a="dl" data-v="${x}" aria-pressed="${l === x}"><b class="big">${LN[x]}</b><span>${num(DW[x].cards.length, 'слово', 'слова', 'слів')}, вивчено ${dknow(x)}</span></button>`).join('')}</div>`;
+  if (!l) return `<div><h2>Словник</h2><p class="mut">Обери мову. Слова приходять картками: спершу слухаєш і запам’ятовуєш, далі завдання стають складнішими.</p></div>${pickl}`;
+  const D = DW[l], st = dstat(l), T = dtheme(l), N = D.cards.length;
+  if (V.dw != null) { const w = D.cards[V.dw], x = wst(l, V.dw); return `<div class="row sp"><h2>${esc(D.th[w.th].n)}</h2><button data-a="dback">Назад до слів</button></div>${canSay() ? '' : NOMIC()}<div class="dwd ${l}"><div class="dwh">${voiceItem(dref('z', l, V.dw), 0)}</div><div class="row" style="margin-top:12px">${dbar(x ? x.s : 0)}<span class="mut">${!x ? 'Нове слово' : x.s < 5 ? `Рівень ${x.s} з 5` : `Вивчено, повторення ${dwhen(x.d)}`}</span>${x ? `<button data-a="dreset" data-v="${V.dw}">Вчити з початку</button>` : ''}${x?.s >= 5 ? '' : `<button data-a="dknown" data-v="${V.dw}">Вже знаю</button>`}</div><h4>Приклади</h4>${w.ex.map((_, j) => voiceItem(dref('e', l, V.dw * 10 + j), 0)).join('')}</div>`; }
+  if (V.dall) {
+    const q = (V.draft.dq || '').trim().toLowerCase(), bare = t => strip(t.toLowerCase()), f = DF.find(z => z[0] === (V.dfl || '')), a = D.cards.map((_, i) => i).filter(i => { const w = D.cards[i]; return (T < 0 || q || w.th === T) && f[2](wst(l, i)) && (!q || [w.f, w.y || '', w.tr].some(t => bare(t).includes(bare(q)))); }), lim = V.dlim || 60;
+    return `<div class="row sp"><h2>Усі слова</h2><button id="dbk" data-a="dback">До карток</button></div><div class="two"><label class="f">Знайти слово<input id="dq" value="${val('dq')}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Мовою, яку вчиш, або українською"></label>${dthsel(l, T)}</div>
+    <div class="row">${DF.map(z => `<button id="df-${z[0]}" data-a="dfl" data-v="${z[0]}" aria-pressed="${f === z}">${z[1]}</button>`).join('')}</div><p class="mut">${num(a.length, 'слово', 'слова', 'слів')}</p>
+    <div>${a.slice(0, lim).map(i => { const w = D.cards[i], x = wst(l, i); return `<div class="dr"><button class="lk" id="dw-${i}" data-a="dw" data-v="${i}"${l === 'jp' ? ' lang="ja"' : ''}>${wface(w)}</button><span>${esc(w.tr)}${x ? dbar(x.s) : ''}</span>${sayBtn(wsay(w), l, 'Звук')}</div>`; }).join('')}</div>${a.length > lim ? '<button id="dmr" data-a="dmore">Показати ще</button>' : ''}`;
+  }
+  const seg = [['known', 'Вивчено', st.known - st.due.length], ['due', 'Повторити', st.due.length], ['learn', 'Вчу зараз', st.learn.length], ['new', 'Нові', st.fresh]], any = N - st.fresh;
+  return `<div><h2>Словник</h2><p class="mut">Нових слів можна брати скільки хочеш: заняття триває, поки ти його не закінчиш. Кожна відповідь одразу зберігається.</p></div>${pickl}
+  <div class="dhm ${l}"><div class="dhp" role="img" aria-label="Вивчено ${st.known} з ${N}">${seg.map(z => z[2] ? `<i class="${z[0]}" style="flex:${z[2]}"></i>` : '').join('')}</div>
+  <div class="dhk">${seg.map(z => `<button id="ds-${z[0]}" data-a="dseg" data-v="${z[0]}"><b>${z[0] === 'known' ? st.known : z[2]}</b><span><i class="${z[0]}"></i>${z[1]}</span></button>`).join('')}</div>
+  <div class="row">${any || st.fresh ? `<button class="go dgo" id="dgo" data-a="dgo" data-v="mix">${any ? 'Продовжити' : 'Почати'}</button>` : ''}${st.due.length ? `<button id="drp" data-a="dgo" data-v="rep">Лише повторити: ${st.due.length}</button>` : ''}<button id="dal" data-a="dall">Усі слова</button></div>
+  <p>${st.added || st.got ? `Сьогодні: ${num(st.added, 'нове слово', 'нові слова', 'нових слів')}, вивчено ${st.got}.` : 'Сьогодні нових слів ще не було.'}${!st.due.length && st.next ? ` Наступне повторення ${dwhen(st.next)}.` : ''}</p></div>
+  ${dthsel(l, T)}
+  <div><h3>Як росте слово</h3><ol class="dhl">${['Знайомство: слово, звук, приклади', 'Обираєш переклад', 'Обираєш слово за перекладом або на слух', 'Вставляєш слово в речення', l === 'jp' ? 'Складаєш слово з кани' : 'Пишеш слово сам', 'Кажеш слово і речення в мікрофон'].map((t, i) => `<li>${dbar(i)}<span>${t}</span></li>`).join('')}</ol><p class="mut">Помилка опускає слово на рівень. Після п’ятого рівня журнал сам повертає його на повторення: завтра, потім через дедалі довші проміжки.</p></div>`;
 }
+const dthsel = (l, T) => `<label class="f">Тема нових слів<select id="dth"><option value="-1">Усі теми по черзі</option>${DW[l].th.map((t, i) => { let k = 0; for (let j = t.from; j < t.to; j++) if (wst(l, j)?.s >= 5) k++; return `<option value="${i}"${T === i ? ' selected' : ''}>${esc(t.n)}, ${k} з ${t.to - t.from}</option>`; }).join('')}</select></label>`;
+const DACT = {
+  dl: v => { V.dl = v; V.dw = V.ds = null; V.dall = false; V.draft.dq = ''; patch('settings', { dl: v }); }, dgo: v => dstart(v),
+  dseg: v => { V.dall = true; V.dfl = v; V.dlim = 60; patch('settings', { dt: { [dlang()]: -1 } }); }, dall: () => { V.dall = true; V.dfl = ''; V.dlim = 60; }, dfl: v => { V.dfl = v; V.dlim = 60; }, dmore: () => { V.dlim = (V.dlim || 60) + 100; },
+  dback: () => { if (V.dw != null) V.dw = null; else { V.dall = false; V.draft.dq = ''; } hush(); }, dw: v => { V.dw = +v; scrollTo(0, Math.min(scrollY, document.querySelector('nav').offsetTop)); },
+  dreset: v => { const l = dlang(), w = DW[l].cards[v]; patch(w.d, { w: { [w.h]: { s: 0, a: Date.now(), f: null, e: 0, n: 0, v: null, k: null, st: null, df: null, lr: null, q: 0, d: null } } }); toast('Слово піде з першого рівня'); },
+  dseen: () => { const D = V.ds; wset(D.l, D.cur.i, { s: 0, a: Date.now() }); dnext(); toEl = 'dcgo'; setTimeout(dfocus); },
+  dknown: v => { const l = dlang(), i = v ? +v : V.ds.cur.i, w = DW[l].cards[i], { n, ...z } = plan1({ q: 0, a: 1, l, id: w.h }, 4); wset(l, i, { s: 5, a: 1, k: 1, ...z }); if (!v) { delete V.ds.log[i]; dnext(); toEl = 'dcgo'; } else toast(`Записано як знайоме. Перевіримо ${dwhen(z.d)}`); },
+  dpick: v => { const c = V.ds.cur; if (c.r != null) return; c.n = +v; dans(+v === c.a); },
+  dtile: v => { const D = V.ds, c = D.cur, w = DW[D.l].cards[c.i], b = c.t === 'b'; if (c.r != null || c.p.includes(+v)) return; c.p.push(+v); const t = c.p.map(n => c.c[n]).join(b ? ' ' : ''), goal = b ? w.ex[c.j].s.replace(/[.?!]$/, '') : w.y; if (b ? c.p.length === c.c.length : [...t].length >= [...goal].length) { c.you = t; dans(t.toLowerCase() === goal.toLowerCase()); } else toEl = 'dt-' + c.c.findIndex((_, n) => !c.p.includes(n)); },
+  dundo: () => V.ds.cur.p.pop(), dno: () => dans(false), dnx: () => { dnext(); toEl = 'dcgo'; setTimeout(dfocus); $('focus').scrollTop = 0; },
+  dspoke: () => { const D = V.ds, c = D.cur, r = V.ty[dref('z', D.l, c.i)], x = wst(D.l, c.i); if (voiceR(r.p) === 2) dans(true); else if (x.v === 0 || r.k > 2) { c.t = 'd'; dans(true); } else wset(D.l, c.i, { ...x, v: 0 }); dnext(); hush(); toEl = 'dcgo'; setTimeout(dfocus); },
+  dquiet: () => { const D = V.ds, c = D.cur; D.quiet = true; Object.assign(c, dtask(D.l, c.i, 4)); hush(); dsound(DW[D.l].cards[c.i]); setTimeout(dfocus); },
+  dstop: () => { V.ds.stop = !V.ds.stop; if (V.ds.stop && V.ds.cur.t === 'go') { delete V.ds.log[V.ds.cur.i]; dnext(); } }, dend: () => { const c = V.ds.cur; if (c?.t === 'go') delete V.ds.log[c.i]; hush(); V.ds.end = true; $('focus').scrollTop = 0; }, dexit: () => { V.ds = null; hush(); }
+};
+document.addEventListener('submit', e => { if (e.target.id !== 'fdt') return; const D = V.ds, c = D?.cur, t = $('dti').value.trim(); if (!c || c.r != null) return; if (!t) return toast('Спочатку напиши відповідь'); const j = judge(t, item(dref('w', D.l, c.i))); c.you = t; dans(j.r > 0, j.r === 1); render(); dfocus(); });
+document.addEventListener('change', e => { if (e.target.id === 'dth') { V.dlim = 60; patch('settings', { dt: { [dlang()]: +e.target.value } }); render(); } });
+addEventListener('keydown', e => { const c = V.ds?.cur; if (!c || tab() !== 'dict' || V.focus || typing() || e.ctrlKey || e.metaKey || e.altKey) return; const b = $('do-' + (+e.key - 1)); if (b && c.r == null) { e.preventDefault(); b.click(); } else if (e.key === 'Enter' && !document.activeElement?.matches('button,a')) $('dcgo')?.click(); });
 
 /* ---------- малювання ---------- */
 const VIEWS = { today: vToday, review: vReview, fit: vFit, plan: vPlan, report: vReport, tests: vTests, errors: vErrors, tutor: vTutor, dict: vDict };
@@ -1654,11 +1785,11 @@ const tab = () => VIEWS[here] ? here : 'today';
 const nav = t => { here = t; if (GAS) opened(); else location.hash = t; };
 const opened = () => { V.show = false; render(); if (scrollY > $('hero').offsetTop + $('hero').offsetHeight) document.querySelector('nav').scrollIntoView(); };
 if (GAS) addEventListener('click', e => { const a = e.target.closest?.('a[href^="#"]'); if (a) { e.preventDefault(); nav(a.getAttribute('href').slice(1)); } });
-function badge() { const n = ready ? dueCards('all').length : 0; $('due').textContent = n || ''; document.title = (n ? `(${n}) ` : '') + 'Економіка і мови'; }
+function badge() { const n = ready ? dueCards('all').length : 0; $('due').textContent = n || ''; $('ddue').textContent = ready && ddue() || ''; document.title = (n ? `(${n}) ` : '') + 'Економіка і мови'; }
 function render() {
   const see = l => TL.includes(l); if (ready && !see(V.planL)) { V.planL = TL[0]; V.unit = V.mat = null; } if (V.lang !== 'all' && !see(V.lang)) V.lang = 'all'; if (V.ef && V.ef !== 'all' && !see(V.ef)) V.ef = 'all'; for (const i of ['cl', 'tl', 'el']) if (V.draft[i] && !see(V.draft[i])) { delete V.draft[i]; if (i === 'tl') delete V.draft.tv; }
   dirty = false; const id = document.activeElement?.id, el = document.activeElement, pos = el && 'selectionStart' in el ? (() => { try { return [el.selectionStart, el.selectionEnd]; } catch { } })() : null;
-  hero(); badge(); const fv = V.focus ? vFocus() : '', bar = topBar(), fh = fv && (bar ? `<div class="w upw">${bar}</div>` : '') + fv; $('focus').innerHTML = fh; $('ver').textContent = 'версія ' + BUILD; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : (bar ? `<div class="upw">${bar}</div>` : '') + VIEWS[tab()]();
+  hero(); badge(); const fv = V.focus ? vFocus() : V.ds && tab() === 'dict' ? dcardv() : '', bar = topBar(), fh = fv && (bar && !V.ds ? `<div class="w upw">${bar}</div>` : '') + fv; $('focus').innerHTML = fh; $('ver').textContent = 'версія ' + BUILD; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : (bar ? `<div class="upw">${bar}</div>` : '') + VIEWS[tab()]();
   document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab() ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   $('tip').hidden = true; cmSeek(); if (T_) { if (fh || tab() !== 'tutor') tstop(); else { $('t-log').scrollTop = 1e6; if (!mraf) mraf = requestAnimationFrame(lips); } }
   if (id && $(id) && $(id) !== document.activeElement) { $(id).focus({ preventScroll: true }); if (pos && pos[0] != null) try { $(id).setSelectionRange(...pos); } catch { } }
@@ -1739,11 +1870,6 @@ const ACT = {
     if (!E) { const dm = doneMap(), a = COURSE[l].units.filter(u => LB[u.id] && dm[u.id]).sort((p, q) => dm[p.id] < dm[q.id] ? 1 : -1).slice(0, 4).map(u => u.id); E = EX_[l] = makeExam(l, { k: 't', u: a }, true); keepEx(); }
     openFocus(l + '.x'); if (V.focus) { V.focus.end = Date.now() + V.focus.left; keep(); $('focus').scrollTop = 0; } },
   say: (v, b) => { if (T_) { tstop(); tdraw(); } say(v, b.dataset.l, +b.dataset.r || 1, b); },
-  dl: v => { V.dl = v; V.dg = V.dw = V.dop = null; V.draft.dq = ''; patch('settings', { dl: v }); },
-  dgo: v => { const [t, g] = v.split('|').map(Number); V.dg = { t, g, s: 0 }; V.dw = null; dtop(); },
-  dgonext: () => { const l = dlang(), d = V.dg, G = dgr(l, d.t), n = d.g + 1 < G.length ? { t: d.t, g: d.g + 1 } : { t: (d.t + 1) % DW[l].th.length, g: 0 }, x = dnext(l, n.t, n.g); V.dg = { t: x.t, g: x.g, s: 0 }; dtop(); },
-  dstep: v => { const l = dlang(), d = V.dg, W = dgr(l, d.t)[d.g], n = d.s + +v; if (+v > 0 && d.s < W.length) { const w = DW[l].cards[W[d.s]]; toCard(l, w.f, w.b); } V.dg = { ...d, s: Math.max(0, Math.min(W.length + 3, n)) }; dtop(); },
-  dback: () => { V.dg = V.dw = null; dtop(); }, dw: v => { V.dw = +v; dtop(); },
   pick: (v, b) => {
     const n = +b.dataset.n, ok = n ? 0 : 1, k = b.dataset.k, id = k === 'c' ? `${b.dataset.u}-c${b.dataset.i}` : v; V.pick[v] = { n, k: today() };
     if (!markedNow(id)) { const r = !ok && k === 't' && ruleOf(unit(b.dataset.u), les(unit(b.dataset.u))?.tasks[+b.dataset.i]?.p); patch('marks', { m: { [id]: ok }, d: { [id]: DN() }, ...(r ? { r: { [r.k + '-' + r.n]: DN() } } : {}) }); }
@@ -1780,16 +1906,16 @@ const ACT = {
   undo: () => { undo?.(); undo = null; $('toast').hidden = true; },
   copy: async () => toast(await copyText(reportText()) ? 'Звіт скопійовано' : 'Браузер не дозволив копіювання')
 };
-Object.assign(ACT, TACT);
+Object.assign(ACT, TACT, DACT);
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
   if (!ready && !['day', 'goday', 'lang', 'elang', 'plang', 'week', 'more', 'copy', 'umat', 'fday'].includes(b.dataset.a)) return;
   toEl = null; ACT[b.dataset.a](b.dataset.v, b); if (['backup', 'copy', 'say', 'key'].includes(b.dataset.a)) return; render(); if (toEl) $(toEl)?.focus({ preventScroll: true }); if (b.dataset.a === 'uadd') $('ug')?.focus();
 });
-document.addEventListener('toggle', e => { const dt = e.target.dataset?.dt; if (dt) { if (e.target.open && V.dop !== dt) { V.dop = dt; render(); } else if (!e.target.open && V.dop === dt) { V.dop = null; render(); } return; } const id = e.target.dataset?.lv; if (!id) return; const was = V.open[id]; V.open[id] = e.target.open; if (was !== e.target.open && e.target.children.length < 2) render(); }, true);
+document.addEventListener('toggle', e => { const id = e.target.dataset?.lv; if (!id) return; const was = V.open[id]; V.open[id] = e.target.open; if (was !== e.target.open && e.target.children.length < 2) render(); }, true);
 document.addEventListener('input', e => {
   const t = e.target, k = V.date || today();
-  if (t.id === 'dq') { V.draft.dq = t.value; render(); }
+  if (t.id === 'dq') { V.draft.dq = t.value; V.dlim = 60; render(); }
   else if ('draft' in t.dataset) V.draft[t.id] = t.value;
   else if (t.dataset.ti) { const r = t.dataset.ti; V.ty[r] = { ...V.ty[r], v: t.value }; }
   else if (t.dataset.ex) { const E = EX_[t.dataset.l]; if (E) { E.a[t.dataset.ex] = t.value; keepEx(); } }
@@ -1800,7 +1926,7 @@ document.addEventListener('input', e => {
   else if (t.id === 'q') { V.q = t.value; V.limit = 40; const s = V.q.toLowerCase(); $('clist').innerHTML = cardList(cards().filter(x => inLang(V.lang)(x) && (front(x) + ' ' + x.b).toLowerCase().includes(s)).sort((a, b) => b.a - a.a)); }
 });
 /* Польські літери вставляються в останнє поле; кнопка не забирає фокус. */
-document.addEventListener('focusin', e => { if (e.target.dataset?.ti || e.target.dataset?.ex || e.target.dataset?.note) V.lastIn = e.target.id; });
+document.addEventListener('focusin', e => { if (e.target.id === 'dti' || e.target.dataset?.ti || e.target.dataset?.ex || e.target.dataset?.note) V.lastIn = e.target.id; });
 document.addEventListener('pointerdown', e => { if (e.target.closest?.('.keys')) e.preventDefault(); });
 document.addEventListener('submit', e => { const r = e.target.dataset?.ty; if (!r) return; e.preventDefault(); if ('vyz'.includes(r[0])) { const t = V.ty[r]?.v; t?.trim() ? heard(r, t) : toast('Спочатку продиктуй речення в поле'); } else checkTyped(r); render(); });
 document.addEventListener('change', async e => {
