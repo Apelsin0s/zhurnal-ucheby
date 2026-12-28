@@ -307,7 +307,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 37;
+const BUILD = 38;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -713,7 +713,7 @@ function item(ref) {
   const pn = Math.floor(i / 100), j = i % 100, M = x.points[pn - 1]?.more, z = { ref, k, u, l, i, id: `${id}-${PRE[k]}${i}` }, dw = DU[id];
   if ('wmz'.includes(k)) {
     const w = allW(x)[i]; if (!w) return null; z.w = w; z.say = w.f;
-    if (dw) { z.id = `${id}-${PRE[k]}x${hash(w.f).toString(36)}`; if (w.r) { z.y = w.y; z.r = w.r; }
+    if (dw) { z.id = `${id}-${PRE[k]}x${w.h.slice(2)}`; if (w.r) { z.y = w.y; z.r = w.r; }
       if (k === 'm') { const T = x.th[w.th], sh = y => y.y || y.f, o = x.cards.slice(T.from, T.to).filter((y, j, a) => sh(y) !== sh(w) && y.tr !== w.tr && a.findIndex(q => sh(q) === sh(y)) === j).map(y => [mix(sh(y) + w.f), sh(y)]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return { ...z, q: esc(w.tr), t: { q: '', a: sh(w), o: [sh(w), ...o] }, pk: 'w' }; } }
     if (k === 'm') return { ...z, q: esc(w.b), t: { q: '', a: w.f, o: wopts(u, w) }, pk: 'w' }; if (k === 'z') return z;
     if (l === 'jp' && isSign(w.f)) { const hi = w.f.replace(/[\u30a1-\u30f6]/, c => String.fromCharCode(c.charCodeAt() - 96)); return { ...z, q: `Як читається <b>${w.f}</b>?`, a: [w.b, Object.keys(RK).find(r => RK[r] === hi) || w.b].map(y => y.replace('・', ' ')), sign: true }; }
@@ -1615,7 +1615,7 @@ window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (!T_ && t
 /* ---------- словник: картки ---------- */
 /* Стан слова лежить у записах dw-NN: s = скільки рівнів пройдено (0-5), a = коли показано вперше, f = коли вивчено, e = помилки, n = повторення, v: 0 = вимову ще не перевірено, k: 1 = знав раніше, далі поля FSRS (st, df, lr, q, d). */
 const DL = ['en', 'pl', 'jp'].filter(l => DW[l]), LVN = ['Нове слово', 'Обери переклад', 'Обери слово', 'Встав у речення', 'Напиши слово', 'Скажи вголос'], POOL = 5;
-for (const l of DL) DW[l].cards.forEach(w => { w.h = l + hash(w.f).toString(36); w.d = 'dw-' + pad(hash(w.f) % 24); });
+for (const l of DL) { const used = new Set; DW[l].cards.forEach(w => { let k = hash(w.f); if (used.has(k)) k = hash(w.f + '|' + (w.y || w.tr)); used.add(k); w.h = l + k.toString(36); w.d = 'dw-' + pad(k % 24); }); }
 const dref = (k, l, i) => `${k}:${l}_d:${i}`;
 const wst = (l, i) => { const w = DW[l].cards[i], x = S[w.d]?.w?.[w.h]; if (x) return x.a == null ? null : x; const old = k => SC[`${l}_d-${PRE[k]}x${w.h.slice(2)}`] === 1; return old('m') && old('w') ? { s: 4, a: 1 } : null; };
 const wset = (l, i, x) => { const w = DW[l].cards[i]; patch(w.d, { w: { [w.h]: x } }); };
