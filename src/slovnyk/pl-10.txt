@@ -1,0 +1,210 @@
+# Природа й світ
+gwiazda|зірка|Ta gwiazda świeci najjaśniej.|Ця зірка світить найяскравіше.|W nocy widać gwiazdy.|Уночі видно зірки.
+księżyc|місяць (на небі)|Księżyc jest dziś pełny.|Сьогодні повний місяць.|Człowiek był na Księżycu.|Людина була на Місяці.
+świat|світ|Chcę zobaczyć świat.|Хочу побачити світ.|Świat się zmienia.|Світ змінюється.
+przyroda|природа|Lubię polską przyrodę.|Я люблю польську природу.|Przyroda budzi się wiosną.|Природа прокидається навесні.
+wieś|село|Babcia mieszka na wsi.|Бабуся живе в селі.|To mała wieś pod lasem.|Це мале село під лісом.
+pole|поле|Za wsią jest pole.|За селом поле.|Rolnik pracuje w polu.|Фермер працює в полі.
+wyspa|острів|Ta wyspa jest bezludna.|Цей острів безлюдний.|Mieszkają na wyspie.|Вони живуть на острові.
+brzeg|берег|Siedzimy na brzegu rzeki.|Ми сидимо на березі річки.|Brzeg jest kamienisty.|Берег кам’янистий.
+fala|хвиля|Fala była ogromna.|Хвиля була величезна.|Fale uderzają o brzeg.|Хвилі б’ються об берег.
+piasek|пісок|Piasek jest gorący.|Пісок гарячий.|Dzieci bawią się w piasku.|Діти граються в піску.
+kamień|камінь|Kamień wpadł do wody.|Камінь упав у воду.|Potknąłem się o kamień.|Я спіткнувся об камінь.
+liść|лист (на дереві)|Liść spadł z drzewa.|Лист упав з дерева.|Jesienią liście są żółte.|Восени листя жовте.
+korzeń|корінь|Korzeń jest głęboko.|Корінь глибоко.|To drzewo ma długie korzenie.|Це дерево має довге коріння.
+róża|троянда|Róża ma kolce.|Троянда має колючки.|Dostała czerwoną różę.|Вона отримала червону троянду.
+lód|лід|Lód jest za cienki.|Лід затонкий.|Woda z lodem, proszę.|Вода з льодом, будь ласка.
+mróz|мороз|Mróz trzyma od tygodnia.|Мороз тримається вже тиждень.|W nocy będzie mróz.|Уночі буде мороз.
+upał|спека|Nie znoszę upału.|Терпіти не можу спеки.|Upał ma trwać do piątku.|Спека має тривати до п’ятниці.
+tęcza|веселка|Po deszczu była tęcza.|Після дощу була веселка.|Tęcza ma siedem kolorów.|Веселка має сім кольорів.
+stopień|градус, ступінь|Jest jeden stopień mrozu.|Один градус морозу.|Obronił stopień magistra.|Він захистив ступінь магістра.
+prognoza pogody|прогноз погоди|Prognoza pogody jest dobra.|Прогноз погоди добрий.|Sprawdź prognozę pogody.|Перевір прогноз погоди.
+zwierzę|тварина|Jakie zwierzę lubisz?|Яку тварину ти любиш?|To zwierzę jest dzikie.|Ця тварина дика.
+wilk|вовк|Wilk wyje w nocy.|Вовк виє вночі.|Widziałem wilka w lesie.|Я бачив вовка в лісі.
+lis|лис|Lis ukradł kurę.|Лис украв курку.|Rudy lis biegnie przez pole.|Рудий лис біжить полем.
+zając|заєць|Zając szybko biega.|Заєць швидко бігає.|Spłoszyliśmy zająca.|Ми сполохали зайця.
+królik|кролик|Królik je marchewkę.|Кролик їсть моркву.|Mamy białego królika.|У нас білий кролик.
+kaczka|качка|Kaczka pływa po stawie.|Качка плаває ставком.|Karmimy kaczki.|Ми годуємо качок.
+kura|курка|Kura zniosła jajko.|Курка знесла яйце.|Babcia hoduje kury.|Бабуся розводить курей.
+owca|вівця|Owca daje wełnę.|Вівця дає вовну.|Owce pasą się na łące.|Вівці пасуться на луці.
+koza|коза|Koza je trawę.|Коза їсть траву.|Dziadek doi kozę.|Дідусь доїть козу.
+słoń|слон|Słoń ma dobrą pamięć.|Слон має добру пам’ять.|W zoo jest jeden słoń.|У зоопарку один слон.
+małpa|мавпа|Małpa je banana.|Мавпа їсть банан.|Małpy skaczą po drzewach.|Мавпи стрибають по деревах.
+żaba|жаба|Żaba siedzi na liściu.|Жаба сидить на листку.|Słychać żaby.|Чути жаб.
+wąż|змія|Wąż schował się w trawie.|Змія сховалася в траві.|Boję się węży.|Я боюся змій.
+pszczoła|бджола|Pszczoła robi miód.|Бджола робить мед.|Użądliła mnie pszczoła.|Мене вжалила бджола.
+mucha|муха|Mucha lata po kuchni.|Муха літає по кухні.|Zabij tę muchę.|Убий цю муху.
+komar|комар|Komar nie daje mi spać.|Комар не дає мені спати.|Nad jeziorem są komary.|Над озером комарі.
+pająk|павук|Pająk siedzi na suficie.|Павук сидить на стелі.|Boi się pająków.|Вона боїться павуків.
+# Зв'язок, медіа, інтернет
+gazeta|газета|Tata czyta gazetę.|Тато читає газету.|Gazeta leży na stole.|Газета лежить на столі.
+telewizor|телевізор|Wyłącz telewizor.|Вимкни телевізор.|Telewizor jest za głośny.|Телевізор занадто гучний.
+radio|радіо|W samochodzie gra radio.|У машині грає радіо.|Słucham radia rano.|Вранці я слухаю радіо.
+aktualności|новини|Czytam aktualności w telefonie.|Я читаю новини в телефоні.|Aktualności są o ósmej.|Новини о восьмій.
+dziennikarz|журналіст|Dziennikarz zadaje pytania.|Журналіст ставить запитання.|Chcę być dziennikarzem.|Я хочу бути журналістом.
+artykuł|стаття|Napisał ciekawy artykuł.|Він написав цікаву статтю.|Artykuł ma pięć stron.|Стаття має п’ять сторінок.
+reklama|реклама|Ta reklama jest wszędzie.|Ця реклама всюди.|Nie wierz reklamom.|Не вір рекламі.
+strona internetowa|вебсторінка|Strona internetowa nie działa.|Вебсторінка не працює.|Firma ma nową stronę internetową.|Фірма має нову вебсторінку.
+wyszukać|знайти (в пошуку)|Możesz to wyszukać w sieci.|Можеш знайти це в мережі.|Muszę wyszukać adres.|Мушу знайти адресу.
+ściągnąć|завантажити, стягнути|Chcę ściągnąć tę aplikację.|Хочу завантажити цей застосунок.|Muszę ściągnąć plik.|Мушу завантажити файл.
+aplikacja|застосунок|Aplikacja jest darmowa.|Застосунок безкоштовний.|Zainstaluj tę aplikację.|Встанови цей застосунок.
+ekran|екран|Ekran jest pęknięty.|Екран тріснутий.|Za długo patrzę w ekran.|Я задовго дивлюся в екран.
+klawiatura|клавіатура|Klawiatura jest brudna.|Клавіатура брудна.|Potrzebuję polskiej klawiatury.|Мені потрібна польська клавіатура.
+słuchawki|навушники|Załóż słuchawki.|Вдягни навушники.|Zgubiłem słuchawki.|Я загубив навушники.
+bateria|батарея|Bateria się rozładowała.|Батарея розрядилася.|Ta bateria działa krótko.|Ця батарея працює недовго.
+naładować|зарядити|Muszę naładować telefon.|Мушу зарядити телефон.|Gdzie mogę naładować laptop?|Де я можу зарядити ноутбук?
+zasięg|зв’язок, покриття|Nie mam zasięgu.|У мене немає зв’язку.|W piwnicy zasięg jest słaby.|У підвалі зв’язок слабкий.
+połączenie|з’єднання|Połączenie zostało przerwane.|З’єднання перервано.|Masz nieodebrane połączenie.|У тебе пропущений дзвінок.
+udostępnić|поділитися (в мережі), надати|Mogę udostępnić ci plik.|Можу надати тобі файл.|Chcę udostępnić zdjęcia.|Хочу поділитися фото.
+dane osobowe|персональні дані|Nie podawaj danych osobowych.|Не повідомляй персональних даних.|Dane osobowe są chronione.|Персональні дані захищені.
+oprogramowanie|програмне забезпечення|Oprogramowanie wymaga aktualizacji.|Програмне забезпечення потребує оновлення.|To darmowe oprogramowanie.|Це безкоштовне програмне забезпечення.
+znaczek|марка (поштова)|Potrzebuję jednego znaczka.|Мені потрібна одна марка.|Znaczek kosztuje cztery złote.|Марка коштує чотири злоті.
+koperta|конверт|Koperta jest zaklejona.|Конверт заклеєний.|Włóż list do koperty.|Поклади лист у конверт.
+nadawca|відправник|Nadawca nie podał adresu.|Відправник не вказав адреси.|Kto jest nadawcą paczki?|Хто відправник посилки?
+odbiorca|одержувач|Odbiorca musi podpisać.|Одержувач має підписати.|Wpisz dane odbiorcy.|Впиши дані одержувача.
+# Мистецтво, свята, дозвілля
+film|фільм|To świetny film.|Це чудовий фільм.|Oglądamy film wieczorem.|Увечері ми дивимося фільм.
+kino|кінотеатр|Kino jest w galerii.|Кінотеатр у торговому центрі.|Idziemy do kina.|Ми йдемо в кіно.
+teatr|театр|Teatr jest zamknięty latem.|Театр улітку зачинений.|Lubię chodzić do teatru.|Я люблю ходити до театру.
+sztuka|мистецтво, вистава|Interesuje mnie sztuka.|Мене цікавить мистецтво.|Ta sztuka trwa dwie godziny.|Ця вистава триває дві години.
+aktor|актор|Aktor zapomniał tekstu.|Актор забув текст.|To mój ulubiony aktor.|Це мій улюблений актор.
+muzyka|музика|Muzyka jest za głośna.|Музика занадто гучна.|Uczę się przy muzyce.|Я вчуся під музику.
+piosenka|пісня|Ta piosenka jest stara.|Ця пісня стара.|Śpiewa polskie piosenki.|Вона співає польські пісні.
+zespół|гурт, команда|Mój zespół wygrał.|Моя команда виграла.|Ten zespół gra rock.|Цей гурт грає рок.
+koncert|концерт|Koncert zaczyna się o ósmej.|Концерт починається о восьмій.|Byliśmy na koncercie.|Ми були на концерті.
+wystawa|виставка|Wystawa jest bezpłatna.|Виставка безкоштовна.|Idę na wystawę zdjęć.|Я йду на виставку фото.
+powieść|роман|Czytam długą powieść.|Я читаю довгий роман.|Ta powieść zdobyła nagrodę.|Цей роман здобув нагороду.
+wiersz|вірш|Napisał wiersz o miłości.|Він написав вірш про кохання.|Uczę się wiersza na pamięć.|Я вчу вірш напам’ять.
+bajka|казка|Opowiedz dziecku bajkę.|Розкажи дитині казку.|To tylko bajka.|Це лише казка.
+Boże Narodzenie|Різдво|Boże Narodzenie jest w grudniu.|Різдво у грудні.|Na Boże Narodzenie jadę do domu.|На Різдво я їду додому.
+Wielkanoc|Великдень|Wielkanoc jest wiosną.|Великдень навесні.|Na Wielkanoc malujemy jajka.|На Великдень ми фарбуємо яйця.
+Wigilia|Святвечір|Wigilia jest przed Bożym Narodzeniem.|Святвечір перед Різдвом.|Na Wigilii jest dwanaście potraw.|На Святвечір дванадцять страв.
+choinka|ялинка|Choinka stoi w salonie.|Ялинка стоїть у вітальні.|Ubieramy choinkę razem.|Ми разом прикрашаємо ялинку.
+prezent|подарунок|Mam dla ciebie prezent.|У мене для тебе подарунок.|To najlepszy prezent.|Це найкращий подарунок.
+życzyć|бажати|Życzę ci szczęścia.|Бажаю тобі щастя.|Chcę życzyć wam zdrowia.|Хочу побажати вам здоров’я.
+gratulacje|вітання|Gratulacje, zdałeś!|Вітаю, ти склав!|Przyjmij moje gratulacje.|Прийми мої вітання.
+impreza|вечірка|Impreza zaczyna się o ósmej.|Вечірка починається о восьмій.|To była udana impreza.|Це була вдала вечірка.
+świętować|святкувати|Lubimy świętować razem.|Ми любимо святкувати разом.|Jest co świętować!|Є що святкувати!
+sport|спорт|Sport pomaga mi się uczyć.|Спорт допомагає мені вчитися.|Jaki sport uprawiasz?|Яким спортом займаєшся?
+piłka nożna|футбол|Piłka nożna jest popularna.|Футбол популярний.|Gram w piłkę nożną.|Я граю у футбол.
+siłownia|тренажерний зал|Siłownia jest otwarta całą dobę.|Тренажерний зал відкритий цілодобово.|Chodzę na siłownię.|Я ходжу в тренажерний зал.
+basen|басейн|Basen jest zamknięty.|Басейн зачинений.|Pływam na basenie.|Я плаваю в басейні.
+zawody|змагання|Zawody odbędą się w maju.|Змагання відбудуться в травні.|Wygrał zawody.|Він виграв змагання.
+trener|тренер|Trener jest wymagający.|Тренер вимогливий.|Słuchaj trenera.|Слухай тренера.
+wynik|результат|Wynik jest lepszy niż rok temu.|Результат кращий, ніж рік тому.|Czekam na wyniki badań.|Чекаю на результати аналізів.
+zwycięstwo|перемога|To ważne zwycięstwo.|Це важлива перемога.|Cieszą się ze zwycięstwa.|Вони радіють перемозі.
+jazda na nartach|катання на лижах|Jazda na nartach jest droga.|Катання на лижах дороге.|Lubię jazdę na nartach.|Я люблю кататися на лижах.
+kolekcja|колекція|To kolekcja starych monet.|Це колекція старих монет.|Pokazał nam swoją kolekcję.|Він показав нам свою колекцію.
+# Навчання й робота B1-B2
+wykształcenie|освіта|Ma wyższe wykształcenie.|Він має вищу освіту.|Wykształcenie pomaga w pracy.|Освіта допомагає в роботі.
+kierunek studiów|спеціальність|Jaki kierunek studiów wybrałeś?|Яку спеціальність ти обрав?|To popularny kierunek studiów.|Це популярна спеціальність.
+stypendium|стипендія|Dostałem stypendium.|Я отримав стипендію.|Stypendium wynosi tysiąc złotych.|Стипендія становить тисячу злотих.
+akademik|гуртожиток|Mieszkam w akademiku.|Я живу в гуртожитку.|Akademik jest blisko uczelni.|Гуртожиток близько до вишу.
+praca magisterska|магістерська робота|Praca magisterska ma sto stron.|Магістерська робота має сто сторінок.|Piszę pracę magisterską.|Я пишу магістерську роботу.
+licencjat|бакалаврат|Skończyłem licencjat.|Я закінчив бакалаврат.|Licencjat trwa trzy lata.|Бакалаврат триває три роки.
+semestr|семестр|Nowy semestr zaczyna się w lutym.|Новий семестр починається в лютому.|To był trudny semestr.|Це був важкий семестр.
+sesja egzaminacyjna|сесія|Sesja egzaminacyjna trwa dwa tygodnie.|Сесія триває два тижні.|Zbliża się sesja egzaminacyjna.|Наближається сесія.
+notatka|нотатка, конспект|Pożycz mi swoje notatki.|Позич мені свої конспекти.|Ta notatka jest ważna.|Ця нотатка важлива.
+skupić się|зосередитися|Nie mogę się skupić.|Не можу зосередитися.|Musisz skupić się na celu.|Ти мусиш зосередитися на меті.
+zrozumiały|зрозумілий|Wykład był zrozumiały.|Лекція була зрозуміла.|To zrozumiały powód.|Це зрозуміла причина.
+podkreślić|підкреслити|Chcę podkreślić jedną rzecz.|Хочу підкреслити одну річ.|Proszę podkreślić czasownik.|Підкресліть дієслово.
+streszczenie|короткий виклад|Napisz streszczenie tekstu.|Напиши короткий виклад тексту.|Streszczenie ma jedną stronę.|Короткий виклад має одну сторінку.
+kariera|кар’єра|Kariera to nie wszystko.|Кар’єра це не все.|Myślę o karierze w banku.|Я думаю про кар’єру в банку.
+stanowisko|посада|Dostał nowe stanowisko.|Він отримав нову посаду.|To stanowisko wymaga angielskiego.|Ця посада вимагає англійської.
+ogłoszenie|оголошення|Znalazłem ogłoszenie o pracy.|Я знайшов оголошення про роботу.|Ogłoszenie wisi na drzwiach.|Оголошення висить на дверях.
+kandydat|кандидат|Kandydat czeka na korytarzu.|Кандидат чекає в коридорі.|Szukamy dobrego kandydata.|Ми шукаємо доброго кандидата.
+wymagania|вимоги|Jakie są wymagania?|Які вимоги?|Spełniam wszystkie wymagania.|Я відповідаю всім вимогам.
+zmiana nocna|нічна зміна|Zmiana nocna jest męcząca.|Нічна зміна виснажлива.|Pracuję na zmianę nocną.|Я працюю в нічну зміну.
+pełny etat|повна ставка|Szukam pracy na pełny etat.|Шукаю роботу на повну ставку.|Pełny etat to czterdzieści godzin.|Повна ставка це сорок годин.
+zlecenie|замовлення, підряд|Dostałem duże zlecenie.|Я отримав велике замовлення.|Pracuję na zlecenie.|Я працюю за договором підряду.
+klucz do sukcesu|ключ до успіху|Praca to klucz do sukcesu.|Праця це ключ до успіху.|Każdy zna swój klucz do sukcesu.|Кожен знає свій ключ до успіху.
+współpraca|співпраця|Dziękuję za współpracę.|Дякую за співпрацю.|Współpraca trwa od roku.|Співпраця триває рік.
+negocjować|вести переговори|Trzeba negocjować cenę.|Про ціну треба домовлятися.|Umie dobrze negocjować.|Він уміє добре вести переговори.
+wydajny|продуктивний|Nowa maszyna jest wydajna.|Нова машина продуктивна.|To bardzo wydajny zespół.|Це дуже продуктивна команда.
+odpowiedzialność|відповідальність|Biorę za to odpowiedzialność.|Я беру за це відповідальність.|To duża odpowiedzialność.|Це велика відповідальність.
+strajk|страйк|Strajk zaczyna się jutro.|Страйк починається завтра.|Kolejarze ogłosili strajk.|Залізничники оголосили страйк.
+emerytura|пенсія|Dziadek jest na emeryturze.|Дідусь на пенсії.|Emerytura jest niska.|Пенсія низька.
+szkolenie|навчання, тренінг|Mam jutro szkolenie.|Завтра в мене тренінг.|Szkolenie trwa trzy dni.|Тренінг триває три дні.
+narzędzie|інструмент|To przydatne narzędzie.|Це корисний інструмент.|Każde narzędzie ma swoje miejsce.|Кожен інструмент має своє місце.
+budowa|будівництво, будова|Pracuje na budowie.|Він працює на будівництві.|Budowa domu trwa rok.|Будівництво дому триває рік.
+magazyn|склад|Magazyn jest pełny.|Склад повний.|Pracuję w magazynie.|Я працюю на складі.
+fabryka|фабрика|Fabryka zatrudnia tysiąc osób.|Фабрика наймає тисячу людей.|Zamknęli starą fabrykę.|Закрили стару фабрику.
+# Економіка й аналіз B2
+bank centralny|центральний банк|Bank centralny podniósł stopy.|Центральний банк підняв ставки.|Decyzję podejmuje bank centralny.|Рішення ухвалює центральний банк.
+podaż pieniądza|пропозиція грошей|Podaż pieniądza szybko rośnie.|Пропозиція грошей швидко зростає.|Bank kontroluje podaż pieniądza.|Банк контролює пропозицію грошей.
+cena rynkowa|ринкова ціна|Cena rynkowa spadła.|Ринкова ціна впала.|To cena rynkowa mieszkania.|Це ринкова ціна квартири.
+siła robocza|робоча сила|Siła robocza jest tu tania.|Робоча сила тут дешева.|Brakuje siły roboczej.|Бракує робочої сили.
+koszty stałe|постійні витрати|Czynsz to koszty stałe.|Оренда це постійні витрати.|Koszty stałe są wysokie.|Постійні витрати високі.
+kapitał|капітал|Firma potrzebuje kapitału.|Фірма потребує капіталу.|Kapitał płynie za granicę.|Капітал тече за кордон.
+akcja|акція (цінний папір), дія|Akcja firmy jest droga.|Акція фірми дорога.|Akcja filmu toczy się w Łodzi.|Дія фільму відбувається в Лодзі.
+giełda|біржа|Giełda zareagowała spadkiem.|Біржа відреагувала падінням.|Inwestuje na giełdzie.|Він інвестує на біржі.
+ryzyko|ризик|Ryzyko jest duże.|Ризик великий.|Nie boję się ryzyka.|Я не боюся ризику.
+dochód|дохід|Dochód rodziny wzrósł.|Дохід родини зріс.|Płacimy podatek od dochodu.|Ми платимо податок з доходу.
+dochód narodowy|національний дохід|Dochód narodowy rośnie powoli.|Національний дохід зростає повільно.|Jak liczyć dochód narodowy?|Як рахувати національний дохід?
+eksport|експорт|Eksport żywności wzrósł.|Експорт продовольства зріс.|Kraj żyje z eksportu.|Країна живе з експорту.
+import|імпорт|Import gazu spadł.|Імпорт газу впав.|Import jest większy niż eksport.|Імпорт більший за експорт.
+cło|мито|Cło podnosi cenę towaru.|Мито піднімає ціну товару.|Trzeba zapłacić cło.|Треба сплатити мито.
+kryzys|криза|Kryzys zaczął się w bankach.|Криза почалася в банках.|Kraj wychodzi z kryzysu.|Країна виходить із кризи.
+bankructwo|банкрутство|Firmie grozi bankructwo.|Фірмі загрожує банкрутство.|Ogłosili bankructwo.|Вони оголосили банкрутство.
+oszczędności|заощадження|Mam małe oszczędności.|У мене невеликі заощадження.|Stracił wszystkie oszczędności.|Він втратив усі заощадження.
+nierówność|нерівність|Nierówność rośnie.|Нерівність зростає.|Podatki zmniejszają nierówność.|Податки зменшують нерівність.
+ubóstwo|бідність|Ubóstwo dotyka wielu ludzi.|Бідність зачіпає багатьох людей.|Walczymy z ubóstwem.|Ми боремося з бідністю.
+bogactwo|багатство|Bogactwo nie daje szczęścia.|Багатство не дає щастя.|Skąd bierze się bogactwo narodów?|Звідки береться багатство народів?
+wydatki publiczne|державні видатки|Wydatki publiczne wzrosły.|Державні видатки зросли.|Rząd obniża wydatki publiczne.|Уряд скорочує державні видатки.
+prywatyzacja|приватизація|Prywatyzacja budzi spory.|Приватизація викликає суперечки.|Po prywatyzacji firma urosła.|Після приватизації фірма виросла.
+dane|дані|Dane są nieaktualne.|Дані неактуальні.|Zbieramy dane o cenach.|Ми збираємо дані про ціни.
+średnia|середнє значення|Średnia wynosi pięć.|Середнє значення п’ять.|To powyżej średniej.|Це вище середнього.
+wskaźnik|показник|Wskaźnik inflacji spadł.|Показник інфляції впав.|To ważny wskaźnik.|Це важливий показник.
+założenie|припущення|To założenie jest błędne.|Це припущення хибне.|Model opiera się na założeniach.|Модель спирається на припущення.
+wniosek końcowy|кінцевий висновок|Jaki jest wniosek końcowy?|Який кінцевий висновок?|Wniosek końcowy jest prosty.|Кінцевий висновок простий.
+przyczyna|причина|Przyczyna kryzysu jest znana.|Причина кризи відома.|Szukamy przyczyny awarii.|Шукаємо причину аварії.
+zjawisko|явище|To nowe zjawisko.|Це нове явище.|Jak wyjaśnić to zjawisko?|Як пояснити це явище?
+wzrost gospodarczy|економічне зростання|Wzrost gospodarczy zwolnił.|Економічне зростання сповільнилося.|Eksport napędza wzrost gospodarczy.|Експорт рухає економічне зростання.
+polityka pieniężna|грошова політика|Polityka pieniężna jest ostrożna.|Грошова політика обережна.|Bank zmienia politykę pieniężną.|Банк змінює грошову політику.
+nabywca|покупець|Nabywca płaci przelewem.|Покупець платить переказом.|Mieszkanie ma już nabywcę.|Квартира вже має покупця.
+przelew|переказ|Przelew dotrze jutro.|Переказ надійде завтра.|Zrobiłem przelew.|Я зробив переказ.
+umowa najmu|договір оренди|Umowa najmu jest na rok.|Договір оренди на рік.|Podpisałem umowę najmu.|Я підписав договір оренди.
+reklamacja|скарга на товар|Chcę złożyć reklamację.|Хочу подати скаргу на товар.|Reklamacja została przyjęta.|Скаргу прийнято.
+gwarancja|гарантія|Gwarancja trwa dwa lata.|Гарантія триває два роки.|Telefon jest na gwarancji.|Телефон на гарантії.
+dostawa|доставка|Dostawa jest bezpłatna.|Доставка безкоштовна.|Czekam na dostawę.|Чекаю на доставку.
+# Абстрактне B2
+istotny|істотний|To istotny argument.|Це істотний аргумент.|Różnica jest istotna.|Різниця істотна.
+konieczny|необхідний|Podpis jest konieczny.|Підпис необхідний.|Sen jest konieczny do nauki.|Сон необхідний для навчання.
+niezbędny|вкрай потрібний|Paszport jest niezbędny.|Паспорт вкрай потрібний.|To niezbędny dokument.|Це вкрай потрібний документ.
+skuteczny|ефективний|Ten lek jest skuteczny.|Ці ліки ефективні.|Szukam skutecznej metody.|Шукаю ефективний метод.
+wspólny|спільний|Mamy wspólny cel.|У нас спільна мета.|To nasz wspólny pokój.|Це наша спільна кімната.
+odpowiedni|відповідний|To odpowiedni moment.|Це відповідний момент.|Szukam odpowiedniego słowa.|Шукаю відповідне слово.
+dostępny|доступний|Produkt jest już dostępny.|Продукт уже доступний.|Lekarz nie jest dziś dostępny.|Лікар сьогодні недоступний.
+powszechny|загальний, поширений|To powszechny błąd.|Це поширена помилка.|Powszechny dostęp do sieci pomaga.|Загальний доступ до мережі допомагає.
+wątpliwość|сумнів|Mam jedną wątpliwość.|У мене один сумнів.|Rozwiał moje wątpliwości.|Він розвіяв мої сумніви.
+podejście|підхід|To dobre podejście.|Це добрий підхід.|Zmień swoje podejście.|Зміни свій підхід.
+punkt widzenia|точка зору|Rozumiem twój punkt widzenia.|Я розумію твою точку зору.|To ciekawy punkt widzenia.|Це цікава точка зору.
+rzeczywistość|дійсність|Rzeczywistość jest inna.|Дійсність інша.|W rzeczywistości było trudniej.|Насправді було важче.
+okoliczność|обставина|To szczególna okoliczność.|Це особлива обставина.|Okoliczności się zmieniły.|Обставини змінилися.
+korzyść|користь, вигода|Każdy ma z tego korzyść.|Кожен має з цього користь.|To działa na twoją korzyść.|Це працює на твою користь.
+trudność|складність|Największa trudność to czas.|Найбільша складність це час.|Mam trudności z wymową.|У мене складнощі з вимовою.
+wysiłek|зусилля|To wymaga wysiłku.|Це потребує зусиль.|Wysiłek się opłacił.|Зусилля окупилося.
+wyzwanie|виклик|Lubię wyzwania.|Я люблю виклики.|To duże wyzwanie.|Це великий виклик.
+zagrożenie|загроза|To zagrożenie dla zdrowia.|Це загроза для здоров’я.|Zagrożenie minęło.|Загроза минула.
+postęp|прогрес|Widzę duży postęp.|Я бачу великий прогрес.|Postęp zależy od pracy.|Прогрес залежить від праці.
+znaczący|значний|To znaczący wzrost.|Це значне зростання.|Różnica nie jest znacząca.|Різниця незначна.
+wpływać|впливати|Pogoda może wpływać na nastrój.|Погода може впливати на настрій.|Ceny wpływają na popyt.|Ціни впливають на попит.
+wynikać|випливати|Z tego może wynikać problem.|З цього може випливати проблема.|Co z tego wynika?|Що з цього випливає?
+rozważyć|розглянути, обміркувати|Musimy rozważyć tę opcję.|Мусимо розглянути цей варіант.|Warto rozważyć studia za granicą.|Варто обміркувати навчання за кордоном.
+podkreślać|наголошувати|Chcę podkreślać wagę snu.|Хочу наголошувати на важливості сну.|Autor podkreśla rolę banków.|Автор наголошує на ролі банків.
+przewidywać|передбачати|Trudno przewidywać przyszłość.|Важко передбачати майбутнє.|Plan przewiduje dwa etapy.|План передбачає два етапи.
+dotyczyć|стосуватися|Pytanie może dotyczyć historii.|Запитання може стосуватися історії.|To mnie nie dotyczy.|Це мене не стосується.
+przyczynić się|сприяти|To może przyczynić się do sukcesu.|Це може сприяти успіху.|Chcę przyczynić się do zmiany.|Хочу сприяти зміні.
+uniknąć|уникнути|Chcę uniknąć błędów.|Хочу уникнути помилок.|Udało się uniknąć wypadku.|Вдалося уникнути аварії.
+zapobiegać|запобігати|Łatwiej zapobiegać niż leczyć.|Легше запобігати, ніж лікувати.|Szczepienia pomagają zapobiegać chorobom.|Щеплення допомагають запобігати хворобам.
+ograniczyć|обмежити|Muszę ograniczyć cukier.|Мушу обмежити цукор.|Chcą ograniczyć ruch w centrum.|Хочуть обмежити рух у центрі.
+zwiększyć|збільшити|Chcemy zwiększyć sprzedaż.|Хочемо збільшити продаж.|Trzeba zwiększyć tempo.|Треба збільшити темп.
+zmniejszyć|зменшити|Musimy zmniejszyć koszty.|Мусимо зменшити витрати.|To może zmniejszyć ból.|Це може зменшити біль.
+spełnić|виконати, здійснити|Chcę spełnić swoje marzenie.|Хочу здійснити свою мрію.|Musisz spełnić warunki.|Ти мусиш виконати умови.
+warunek|умова|Jest jeden warunek.|Є одна умова.|Warunki pracy są dobre.|Умови праці добрі.
+w porównaniu z|порівняно з|W porównaniu z rokiem ubiegłym jest taniej.|Порівняно з минулим роком дешевше.|To mało w porównaniu z Warszawą.|Це мало порівняно з Варшавою.
+z jednej strony|з одного боку|Z jednej strony to tanie.|З одного боку, це дешево.|Z jednej strony masz rację.|З одного боку, ти маєш рацію.
+z drugiej strony|з іншого боку|Z drugiej strony to ryzyko.|З іншого боку, це ризик.|Z drugiej strony mamy czas.|З іншого боку, в нас є час.
+poza tym|крім того|Poza tym wszystko w porządku.|Крім того, усе гаразд.|Poza tym jest drogo.|Крім того, дорого.
+w związku z tym|у зв’язку з цим|W związku z tym mam pytanie.|У зв’язку з цим маю запитання.|W związku z tym lot odwołano.|У зв’язку з цим рейс скасовано.
+podsumowując|підсумовуючи|Podsumowując, plan jest dobry.|Підсумовуючи, план добрий.|Podsumowując, potrzebujemy czasu.|Підсумовуючи, нам потрібен час.

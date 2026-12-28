@@ -1,0 +1,101 @@
+# Спілкування і техніка
+telefon|телефон|Mój telefon się rozładował.|Мій телефон розрядився.|Odbierz telefon, dzwoni mama.|Візьми слухавку, дзвонить мама.
+komputer|комп'ютер|Komputer działa bardzo wolno.|Комп'ютер працює дуже повільно.|Cały dzień pracuję przy komputerze.|Я цілий день працюю за комп'ютером.
+hasło|пароль|Podaj hasło do wifi.|Скажи пароль від вайфаю.|Zmień hasło na trudniejsze.|Зміни пароль на складніший.
+wiadomość|повідомлення, новина|Wysłałem ci wiadomość.|Я надіслав тобі повідомлення.|To dobra wiadomość.|Це добра новина.
+list|лист|Dostałam list z urzędu.|Я отримала лист з установи.|Napisz list do redakcji.|Напиши листа до редакції.
+paczka|посилка|Kurier przywiózł paczkę.|Кур'єр привіз посилку.|Odbiorę paczkę jutro.|Я заберу посилку завтра.
+rozmowa|розмова|To była długa rozmowa.|Це була довга розмова.|Dziękuję za rozmowę.|Дякую за розмову.
+język|мова; язик|Jakie języki znasz?|Які мови ти знаєш?|Ugryzłem się w język.|Я прикусив язика.
+słowo|слово|Nie znam tego słowa.|Я не знаю цього слова.|Daję ci słowo.|Даю тобі слово.
+zdjęcie|фотографія|Zróbmy sobie zdjęcie.|Зфотографуймося.|To zdjęcie jest z wakacji.|Це фото з відпустки.
+sieć|мережа|Nie ma dostępu do sieci.|Немає доступу до мережі.|To największa sieć sklepów.|Це найбільша мережа магазинів.
+plik|файл|Otwórz ten plik.|Відкрий цей файл.|Wyślij mi plik mailem.|Надішли мені файл поштою.
+drukarka|принтер|Drukarka nie ma papieru.|У принтері немає паперу.|Kupiliśmy nową drukarkę.|Ми купили новий принтер.
+ładowarka|зарядний пристрій|Pożyczysz mi ładowarkę?|Позичиш мені зарядку?|Zostawiłam ładowarkę w hotelu.|Я залишила зарядку в готелі.
+mówić|говорити|Mówię po ukraińsku i po angielsku.|Я говорю українською та англійською.|Proszę mówić wolniej.|Говоріть, будь ласка, повільніше.
+rozmawiać|розмовляти|Rozmawiamy o pracy.|Ми розмовляємо про роботу.|Z kim rozmawiasz?|З ким ти розмовляєш?
+dzwonić|дзвонити|Dzwonię do lekarza.|Я дзвоню лікареві.|Telefon dzwoni.|Телефон дзвонить.
+pytać|питати|Pytam o drogę.|Я питаю дорогу.|Dlaczego pytasz?|Чому ти питаєш?
+odpowiadać|відповідати|Nie odpowiada na moje wiadomości.|Він не відповідає на мої повідомлення.|Kto odpowiada za projekt?|Хто відповідає за проєкт?
+opowiadać|розповідати|Opowiadaj, jak było.|Розповідай, як було.|Dziadek opowiada o młodości.|Дідусь розповідає про молодість.
+powiedzieć|сказати|Powiedz mi prawdę.|Скажи мені правду.|Co powiedział lekarz?|Що сказав лікар?
+prosić|просити|Proszę cię o pomoc.|Я прошу тебе про допомогу.|Prosili o ciszę.|Вони просили тиші.
+dziękować|дякувати|Dziękuję za prezent.|Дякую за подарунок.|Nie musisz dziękować.|Не треба дякувати.
+przepraszać|вибачатися|Przepraszam za spóźnienie.|Перепрошую за запізнення.|Przepraszam, gdzie jest dworzec?|Вибачте, де вокзал?
+obiecać|пообіцяти|Obiecałem, że zadzwonię.|Я пообіцяв, що подзвоню.|Obiecaj, że wrócisz.|Пообіцяй, що повернешся.
+wyjaśnić|пояснити|Czy może pani to wyjaśnić?|Чи можете ви це пояснити?|Wyjaśnij mi tę regułę.|Поясни мені це правило.
+kłócić się|сваритися|Sąsiedzi znowu się kłócą.|Сусіди знову сваряться.|Nie kłóćmy się o drobiazgi.|Не сварімося через дрібниці.
+umówić się|домовитися про зустріч|Umówmy się na piątek.|Домовмося на п'ятницю.|Umówiłam się z dentystą.|Я записалася до стоматолога.
+zaprosić|запросити|Zaprosili nas na wesele.|Нас запросили на весілля.|Chcę cię zaprosić na kawę.|Я хочу запросити тебе на каву.
+wysłać|надіслати|Wyślij mi adres.|Надішли мені адресу.|Wysłałem dokumenty wczoraj.|Я надіслав документи вчора.
+włączyć|увімкнути|Włącz światło.|Увімкни світло.|Nie mogę włączyć laptopa.|Не можу ввімкнути ноутбук.
+wyłączyć|вимкнути|Wyłącz telefon w kinie.|Вимкни телефон у кіно.|Zapomniałam wyłączyć żelazko.|Я забула вимкнути праску.
+# Подорожі і відпочинок
+podróż|подорож|Podróż trwała sześć godzin.|Подорож тривала шість годин.|Szczęśliwej podróży!|Щасливої дороги!
+wakacje|канікули, відпустка|Gdzie jedziesz na wakacje?|Куди ти їдеш на канікули?|Wakacje minęły szybko.|Канікули минули швидко.
+walizka|валіза|Moja walizka waży dwadzieścia kilo.|Моя валіза важить двадцять кілограмів.|Spakuj walizkę dziś wieczorem.|Спакуй валізу сьогодні ввечері.
+plecak|рюкзак|Noszę laptopa w plecaku.|Я ношу ноутбук у рюкзаку.|Plecak jest za ciężki.|Рюкзак заважкий.
+bagaż|багаж|Gdzie mogę odebrać bagaż?|Де я можу забрати багаж?|Mam tylko bagaż podręczny.|У мене лише ручна поклажа.
+granica|кордон; межа|Czekaliśmy na granicy trzy godziny.|Ми чекали на кордоні три години.|Wszystko ma swoje granice.|Усе має свої межі.
+paszport|паспорт|Pokaż paszport przy kontroli.|Покажи паспорт на контролі.|Mój paszport jest ważny do maja.|Мій паспорт дійсний до травня.
+rezerwacja|бронювання|Mam rezerwację na nazwisko Bondar.|У мене бронювання на прізвище Бондар.|Rezerwację można odwołać.|Бронювання можна скасувати.
+nocleg|ночівля|Szukamy taniego noclegu.|Ми шукаємо дешеву ночівлю.|Nocleg ze śniadaniem kosztuje sto złotych.|Ночівля зі сніданком коштує сто злотих.
+zabytek|пам'ятка|W Krakowie jest wiele zabytków.|У Кракові багато пам'яток.|Ten zamek to ważny zabytek.|Цей замок важлива пам'ятка.
+wycieczka|екскурсія, поїздка|Wycieczka po mieście trwa dwie godziny.|Екскурсія містом триває дві години.|Jedziemy na wycieczkę w góry.|Ми їдемо на екскурсію в гори.
+plaża|пляж|Leżymy na plaży.|Ми лежимо на пляжі.|Plaża była pełna ludzi.|Пляж був повний людей.
+pamiątka|сувенір|Kupiłem pamiątkę dla siostry.|Я купив сувенір для сестри.|Zatrzymaj to na pamiątkę.|Залиш це на згадку.
+zwiedzać|оглядати|Zwiedzamy stare miasto.|Ми оглядаємо старе місто.|Chcę zwiedzić Gdańsk.|Я хочу оглянути Гданськ.
+wolny czas|вільний час|Co robisz w wolnym czasie?|Що ти робиш у вільний час?|Mam mało wolnego czasu.|У мене мало вільного часу.
+zainteresowanie|захоплення, інтерес|Moje zainteresowania to muzyka i sport.|Мої захоплення це музика і спорт.|Słuchali z zainteresowaniem.|Вони слухали з цікавістю.
+gra|гра|To gra dla całej rodziny.|Це гра для всієї родини.|Jego gra na scenie jest świetna.|Його гра на сцені чудова.
+grać|грати|Gram w szachy.|Я граю в шахи.|Ona gra na pianinie.|Вона грає на піаніно.
+śpiewać|співати|Śpiewam pod prysznicem.|Я співаю в душі.|Chór śpiewa kolędy.|Хор співає колядки.
+tańczyć|танцювати|Tańczyliśmy do rana.|Ми танцювали до ранку.|Umiesz tańczyć walca?|Ти вмієш танцювати вальс?
+pływać|плавати|Pływam dwa razy w tygodniu.|Я плаваю двічі на тиждень.|Dziecko uczy się pływać.|Дитина вчиться плавати.
+biegać|бігати|Biegam w parku.|Я бігаю в парку.|Psy biegają po łące.|Собаки бігають лукою.
+ćwiczyć|тренуватися|Ćwiczę w domu bez sprzętu.|Я тренуюся вдома без обладнання.|Ćwicz wymowę codziennie.|Тренуй вимову щодня.
+rysować|малювати|Córka lubi rysować konie.|Донька любить малювати коней.|Narysuj mapę.|Намалюй карту.
+wygrać|виграти|Wygraliśmy mecz.|Ми виграли матч.|Wygrał sto złotych.|Він виграв сто злотих.
+przegrać|програти|Przegrali dwa do zera.|Вони програли два нуль.|Nie lubię przegrywać.|Я не люблю програвати.
+drużyna|команда|Nasza drużyna gra w sobotę.|Наша команда грає в суботу.|Która drużyna wygrała?|Яка команда виграла?
+mecz|матч|Oglądamy mecz w telewizji.|Ми дивимося матч по телевізору.|Bilety na mecz się skończyły.|Квитки на матч закінчилися.
+# Якості й кількість
+duży|великий|To duży problem.|Це велика проблема.|Mieszkam w dużym mieście.|Я живу у великому місті.
+mały|малий|Mały pies głośno szczeka.|Маленький собака голосно гавкає.|Ten pokój jest za mały.|Ця кімната замала.
+wysoki|високий|Jesteś wyższy ode mnie.|Ти вищий за мене.|To najwyższy budynek w mieście.|Це найвища будівля в місті.
+niski|низький|Niskie ceny przyciągają klientów.|Низькі ціни приваблюють клієнтів.|On jest niski, ale silny.|Він невисокий, але сильний.
+długi|довгий|To długa droga.|Це довга дорога.|Masz bardzo długie włosy.|У тебе дуже довге волосся.
+krótki|короткий|Lubię krótkie filmy.|Я люблю короткі фільми.|Mamy krótką przerwę.|У нас коротка перерва.
+nowy|новий|Mam nowy adres.|У мене нова адреса.|Szczęśliwego Nowego Roku!|Щасливого Нового року!
+dobry|добрий, хороший|To dobry pomysł.|Це гарна ідея.|Dobrej nocy.|Доброї ночі.
+ładny|гарний|Masz ładny uśmiech.|У тебе гарна усмішка.|Z okna jest ładny widok.|З вікна гарний краєвид.
+brzydki|негарний|To brzydki budynek.|Це негарна будівля.|Mamy brzydką pogodę.|У нас погана погода.
+silny|сильний|Jesteś silny jak koń.|Ти сильний як кінь.|Poczułem silny ból w kolanie.|Я відчув сильний біль у коліні.
+słaby|слабкий|Po chorobie jestem słaby.|Після хвороби я слабкий.|Mam tu słaby zasięg.|У мене тут слабкий зв'язок.
+ciężki|важкий|Ta walizka jest ciężka.|Ця валіза важка.|Miałem ciężki dzień.|У мене був важкий день.
+lekki|легкий (за вагою)|Lekka kurtka wystarczy.|Легкої куртки вистачить.|Zjadłam lekką kolację.|Я з'їла легку вечерю.
+szybki|швидкий|To szybki pociąg.|Це швидкий поїзд.|Potrzebuję szybkiej odpowiedzi.|Мені потрібна швидка відповідь.
+wolno|повільно; можна|Jedź wolno.|Їдь повільно.|Tu nie wolno palić.|Тут не можна курити.
+czysty|чистий|Pokój jest czysty.|Кімната чиста.|Masz czystą koszulę?|У тебе є чиста сорочка?
+brudny|брудний|Buty są brudne od błota.|Взуття брудне від багна.|Brudne naczynia stoją w zlewie.|Брудний посуд стоїть у раковині.
+cichy|тихий|To cicha okolica.|Це тиха околиця.|Bądź cicho, dziecko śpi.|Тихіше, дитина спить.
+głośny|гучний|Muzyka jest za głośna.|Музика надто гучна.|Mamy głośnych sąsiadów.|У нас гучні сусіди.
+pusty|порожній|Butelka jest pusta.|Пляшка порожня.|Rano ulice są puste.|Зранку вулиці порожні.
+pełny|повний|Szklanka jest pełna wody.|Склянка повна води.|Podaj pełny adres.|Вкажи повну адресу.
+gorący|гарячий|Uwaga, talerz jest gorący.|Обережно, тарілка гаряча.|Marzę o gorącej kąpieli.|Мрію про гарячу ванну.
+zimny|холодний|Woda w morzu jest zimna.|Вода в морі холодна.|Zimna zupa mi nie smakuje.|Холодний суп мені не смакує.
+słodki|солодкий|Ta herbata jest za słodka.|Цей чай засолодкий.|Lubię słodkie jabłka.|Я люблю солодкі яблука.
+gorzki|гіркий|Lek jest gorzki.|Ліки гіркі.|Wolę gorzką czekoladę.|Мені більше подобається чорний шоколад.
+kwaśny|кислий|Cytryna jest kwaśna.|Лимон кислий.|Mleko jest już kwaśne.|Молоко вже кисле.
+ważny|важливий; дійсний|To bardzo ważny egzamin.|Це дуже важливий іспит.|Bilet jest ważny godzinę.|Квиток дійсний годину.
+ciekawy|цікавий|Czytam ciekawy artykuł.|Я читаю цікаву статтю.|Jestem ciekawy, co powie.|Мені цікаво, що він скаже.
+nudny|нудний|Wykład był nudny.|Лекція була нудна.|To nudna praca.|Це нудна робота.
+bezpieczny|безпечний|Czy ta dzielnica jest bezpieczna?|Цей район безпечний?|Tu jesteś bezpieczny.|Тут ти в безпеці.
+niebezpieczny|небезпечний|Ta droga jest niebezpieczna zimą.|Ця дорога небезпечна взимку.|To niebezpieczny sport.|Це небезпечний спорт.
+dużo|багато|Mam dużo pracy.|У мене багато роботи.|Dużo podróżuję.|Я багато подорожую.
+mało|мало|Mamy mało czasu.|У нас мало часу.|Mało śpię w tym tygodniu.|Цього тижня я мало сплю.
+trochę|трохи|Mówię trochę po polsku.|Я трохи говорю польською.|Poczekaj trochę.|Почекай трохи.
+kilka|кілька|Mam kilka pytań.|У мене кілька запитань.|Wrócę za kilka dni.|Я повернуся за кілька днів.
+wszystko|усе|Wszystko w porządku.|Усе гаразд.|Zjadłem wszystko.|Я з'їв усе.
+nic|нічого|Nic nie słyszę.|Я нічого не чую.|Nic się nie stało.|Нічого не сталося.

@@ -1,0 +1,113 @@
+# Economics and money
+revenue|дохід, виторг|The company's revenue grew by ten percent.|Виторг компанії зріс на десять відсотків.|Tax revenue pays for schools.|Податкові надходження оплачують школи.
+profit|прибуток|The shop made a small profit.|Магазин отримав невеликий прибуток.|Profits fell last quarter.|Минулого кварталу прибутки впали.
+loss|збиток|The airline reported a loss.|Авіакомпанія повідомила про збитки.|They sold the house at a loss.|Вони продали будинок собі на збиток.
+expenditure|видатки|Government expenditure rose sharply.|Державні видатки різко зросли.|We must control our expenditure.|Ми маємо контролювати свої видатки.
+demand|попит; вимагати|Demand for electric cars is rising.|Попит на електромобілі зростає.|Workers demand better pay.|Робітники вимагають кращої оплати.
+supply|пропозиція, постачання|Supply does not meet demand.|Пропозиція не відповідає попиту.|The storm cut the water supply.|Буря перервала водопостачання.
+scarcity|обмеженість, дефіцит|Scarcity forces us to choose.|Обмеженість змушує нас вибирати.|The scarcity of land raises prices.|Нестача землі підвищує ціни.
+opportunity cost|альтернативна вартість|The opportunity cost of study is lost income.|Альтернативна вартість навчання це втрачений дохід.|Every choice has an opportunity cost.|Кожен вибір має альтернативну вартість.
+interest rate|відсоткова ставка|The bank raised the interest rate.|Банк підвищив відсоткову ставку.|Low interest rates help borrowers.|Низькі ставки допомагають позичальникам.
+loan|позика|He took out a loan to buy a car.|Він узяв позику на машину.|The loan must be repaid in five years.|Позику треба повернути за п'ять років.
+debt|борг|She paid off her debt.|Вона виплатила борг.|The country is deep in debt.|Країна в глибоких боргах.
+savings|заощадження|I keep my savings in a bank.|Я тримаю заощадження в банку.|They spent all their savings.|Вони витратили всі заощадження.
+afford|дозволити собі|We can't afford a new car.|Ми не можемо дозволити собі нову машину.|Can you afford to wait?|Ти можеш дозволити собі зачекати?
+bargain|вигідна покупка; торгуватися|This coat was a real bargain.|Це пальто було справді вигідною покупкою.|You can bargain at the market.|На ринку можна торгуватися.
+recession|спад, рецесія|Many firms closed during the recession.|Багато фірм закрилося під час рецесії.|The country is entering a recession.|Країна входить у рецесію.
+growth|зростання|Economic growth slowed down.|Економічне зростання сповільнилося.|The plan supports growth in rural areas.|План підтримує розвиток сільських районів.
+unemployment|безробіття|Unemployment is at its lowest level.|Безробіття на найнижчому рівні.|Youth unemployment is a serious issue.|Безробіття серед молоді це серйозна проблема.
+consumer|споживач|Consumers want lower prices.|Споживачі хочуть нижчих цін.|The law protects the consumer.|Закон захищає споживача.
+goods|товари|The goods arrived damaged.|Товари прибули пошкодженими.|Taxes on imported goods went up.|Податки на імпортні товари зросли.
+competitor|конкурент|Our main competitor cut its prices.|Наш головний конкурент знизив ціни.|There are few competitors in this market.|На цьому ринку мало конкурентів.
+market share|частка ринку|The brand lost market share.|Бренд втратив частку ринку.|They want a bigger market share.|Вони хочуть більшої частки ринку.
+trade|торгівля|Trade between the two countries grew.|Торгівля між двома країнами зросла.|He works in the tourist trade.|Він працює у сфері туризму.
+wealth|багатство|Wealth is not shared equally.|Багатство розподілене нерівно.|Health is better than wealth.|Здоров'я краще за багатство.
+poverty|бідність|Millions live in poverty.|Мільйони живуть у бідності.|Education helps to fight poverty.|Освіта допомагає боротися з бідністю.
+inequality|нерівність|Income inequality has increased.|Нерівність доходів зросла.|The policy reduces inequality.|Ця політика зменшує нерівність.
+incentive|стимул|Lower taxes are an incentive to invest.|Нижчі податки це стимул інвестувати.|Bonuses give staff an incentive.|Премії дають працівникам стимул.
+entrepreneur|підприємець|She is a young entrepreneur.|Вона молода підприємиця.|Entrepreneurs take risks.|Підприємці ризикують.
+go bankrupt|збанкрутувати|The airline went bankrupt.|Авіакомпанія збанкрутувала.|He almost went bankrupt last year.|Торік він майже збанкрутував.
+rise|зростати; зростання|Prices rise every year.|Ціни зростають щороку.|There was a sharp rise in sales.|Було різке зростання продажів.
+decline|спадати; спад|Sales declined in winter.|Узимку продажі впали.|The decline of the industry was slow.|Занепад галузі був повільним.
+estimate|оцінювати, приблизна оцінка|Experts estimate the cost at two million.|Експерти оцінюють вартість у два мільйони.|This is only a rough estimate.|Це лише приблизна оцінка.
+average|середній|The average price is forty pounds.|Середня ціна сорок фунтів.|On average, I sleep seven hours.|У середньому я сплю сім годин.
+# Society
+citizen|громадянин|Every citizen has the right to vote.|Кожен громадянин має право голосу.|She became a British citizen.|Вона стала громадянкою Британії.
+government|уряд|The government raised taxes.|Уряд підвищив податки.|People trust the local government.|Люди довіряють місцевій владі.
+law|закон|It is against the law to park here.|Паркуватися тут заборонено законом.|She studies law at university.|Вона вивчає право в університеті.
+crime|злочин|Crime has fallen in our city.|Злочинність у нашому місті знизилася.|He was accused of a serious crime.|Його звинуватили в тяжкому злочині.
+witness|свідок|The witness described the car.|Свідок описав машину.|Did anyone witness the accident?|Хтось був свідком аварії?
+punishment|покарання|The punishment must fit the crime.|Покарання має відповідати злочину.|He got away without punishment.|Він уникнув покарання.
+volunteer|волонтер; зголоситися|She volunteers at an animal shelter.|Вона волонтерить у притулку для тварин.|We need ten volunteers.|Нам потрібно десять волонтерів.
+charity|благодійність|The concert raised money for charity.|Концерт зібрав гроші на благодійність.|He works for a children's charity.|Він працює в дитячому благодійному фонді.
+community|спільнота|The library is the heart of the community.|Бібліотека це серце громади.|There is a large Polish community here.|Тут велика польська спільнота.
+diversity|різноманіття|Diversity makes teams stronger.|Різноманіття робить команди сильнішими.|The city is proud of its diversity.|Місто пишається своїм різноманіттям.
+equal|рівний|All people are equal.|Усі люди рівні.|Cut the cake into equal pieces.|Розріж торт на рівні частини.
+rights|права|Know your rights as a tenant.|Знай свої права орендаря.|They fought for equal rights.|Вони боролися за рівні права.
+issue|питання, проблема|Housing is a serious issue.|Житло це серйозна проблема.|We discussed the issue yesterday.|Ми обговорили це питання вчора.
+generation|покоління|My generation grew up with computers.|Моє покоління виросло з комп'ютерами.|The recipe passed from generation to generation.|Рецепт передавався з покоління в покоління.
+custom|звичай|It is a custom to take off your shoes.|Тут заведено знімати взуття.|Local customs vary.|Місцеві звичаї різняться.
+celebrate|святкувати|How do you celebrate New Year?|Як ви святкуєте Новий рік?|We celebrated her birthday at home.|Ми відсвяткували її день народження вдома.
+heritage|спадщина|The castle is part of our heritage.|Замок це частина нашої спадщини.|The town protects its cultural heritage.|Місто береже свою культурну спадщину.
+refugee|біженець|The town welcomed refugees.|Місто прийняло біженців.|Refugees need safe housing.|Біженцям потрібне безпечне житло.
+ban|заборонити; заборона|Smoking is banned in restaurants.|Куріння в ресторанах заборонене.|There is a ban on plastic bags.|Діє заборона на пластикові пакети.
+crack down on|жорстко взятися за|Police are cracking down on speeding.|Поліція жорстко взялася за перевищення швидкості.|The city cracked down on illegal parking.|Місто взялося за незаконне паркування.
+# Opinions and arguments
+argue|сперечатися; доводити|Some argue that exams are unfair.|Дехто доводить, що іспити несправедливі.|They argue about money.|Вони сперечаються через гроші.
+claim|стверджувати|He claims he saw a ghost.|Він стверджує, що бачив привида.|The claim is not supported by facts.|Це твердження не підкріплене фактами.
+suggest|пропонувати; свідчити|I suggest taking the train.|Пропоную їхати поїздом.|The results suggest a link.|Результати свідчать про зв'язок.
+convince|переконати|I convinced him to stay.|Я переконав його залишитися.|I am not convinced by this argument.|Мене цей аргумент не переконує.
+agree|погоджуватися|I completely agree with you.|Я повністю з тобою згоден.|We agreed to meet at six.|Ми домовилися зустрітися о шостій.
+point of view|точка зору|From my point of view, it is worth it.|На мою думку, це того варте.|Try to see her point of view.|Спробуй зрозуміти її точку зору.
+evidence|доказ, докази|There is no evidence for this.|Цьому немає доказів.|New evidence was found.|Знайшли нові докази.
+advantage|перевага|The main advantage is the price.|Головна перевага це ціна.|Speaking Polish is an advantage.|Знання польської це перевага.
+drawback|недолік|The only drawback is the noise.|Єдиний недолік це шум.|Every plan has its drawbacks.|Кожен план має недоліки.
+consequence|наслідок|Think about the consequences.|Подумай про наслідки.|He lost his job as a consequence.|Унаслідок цього він утратив роботу.
+solution|розв'язання|There is no easy solution.|Простого рішення немає.|We found a solution together.|Ми разом знайшли рішення.
+compromise|компроміс|We reached a compromise.|Ми дійшли компромісу.|Marriage needs compromise.|Шлюб потребує компромісів.
+however|однак|It is expensive. However, it lasts for years.|Це дорого. Однак служить роками.|I tried; however, I failed.|Я спробував, однак не вдалося.
+although|хоча|Although it was late, we stayed.|Хоча було пізно, ми залишилися.|Although small, the flat is cosy.|Хоча квартира мала, вона затишна.
+despite|попри|Despite the rain, we had fun.|Попри дощ, нам було весело.|She finished despite her injury.|Вона дійшла до кінця попри травму.
+whereas|тоді як|I like tea, whereas he prefers coffee.|Я люблю чай, тоді як він віддає перевагу каві.|Prices rose, whereas wages did not.|Ціни зросли, а зарплати ні.
+therefore|отже, тому|It was late; therefore, we left.|Було пізно, тому ми пішли.|He is ill and therefore cannot come.|Він хворий, тому не може прийти.
+furthermore|до того ж|The flat is cheap. Furthermore, it is central.|Квартира дешева. До того ж вона в центрі.|Furthermore, the plan saves time.|До того ж план заощаджує час.
+in the long run|у довгостроковій перспективі|It will be cheaper in the long run.|У довгостроковій перспективі це буде дешевше.|In the long run, practice pays off.|Зрештою практика окупається.
+on the other hand|з іншого боку|On the other hand, it takes more time.|З іншого боку, це потребує більше часу.|He is strict; on the other hand, he is fair.|Він суворий, але, з іншого боку, справедливий.
+to some extent|певною мірою|I agree with you to some extent.|Певною мірою я з тобою згоден.|To some extent, luck matters.|Певною мірою важить удача.
+controversial|суперечливий|It is a controversial topic.|Це суперечлива тема.|The controversial law was changed.|Суперечливий закон змінили.
+essential|необхідний|Water is essential for life.|Вода необхідна для життя.|It is essential to read the instructions.|Необхідно прочитати інструкцію.
+# Useful verbs
+achieve|досягти|You can achieve your goals.|Ти можеш досягти своїх цілей.|She achieved a high score.|Вона отримала високий результат.
+avoid|уникати|Avoid driving at night.|Уникай їзди вночі.|I avoid sugar.|Я уникаю цукру.
+improve|покращувати|I want to improve my pronunciation.|Я хочу покращити вимову.|The weather is improving.|Погода поліпшується.
+increase|збільшувати|They increased the price.|Вони підвищили ціну.|The number of students has increased.|Кількість студентів зросла.
+reduce|зменшувати|Exercise reduces stress.|Вправи зменшують стрес.|Reduce the heat and cook slowly.|Зменш вогонь і готуй повільно.
+prevent|запобігти|Vaccines prevent disease.|Вакцини запобігають хворобам.|Rain prevented us from going out.|Дощ завадив нам вийти.
+allow|дозволяти|Dogs are not allowed here.|Собакам сюди не можна.|My boss allowed me to leave early.|Начальник дозволив мені піти раніше.
+encourage|заохочувати|My teacher encouraged me to write.|Учитель заохотив мене писати.|Low prices encourage spending.|Низькі ціни заохочують витрачати.
+persuade|умовити|She persuaded me to join the club.|Вона вмовила мене вступити до клубу.|He is easy to persuade.|Його легко вмовити.
+manage|зуміти; керувати|I managed to finish on time.|Я зумів закінчити вчасно.|She manages a team of ten.|Вона керує командою з десяти осіб.
+struggle|насилу справлятися|I struggle with spelling.|Мені важко дається правопис.|Many families struggle to pay bills.|Багато родин насилу платять за рахунками.
+require|вимагати, потребувати|The job requires good English.|Робота вимагає гарної англійської.|This plant requires little water.|Ця рослина потребує мало води.
+provide|надавати|The school provides free lunches.|Школа надає безкоштовні обіди.|Please provide your address.|Вкажіть, будь ласка, адресу.
+contribute|робити внесок|Everyone contributed to the project.|Кожен зробив внесок у проєкт.|Stress contributes to poor sleep.|Стрес сприяє поганому сну.
+affect|впливати|Noise affects my work.|Шум впливає на мою роботу.|How will the change affect us?|Як ця зміна на нас вплине?
+rely on|покладатися на|You can rely on me.|Ти можеш на мене покластися.|We rely on public transport.|Ми залежимо від громадського транспорту.
+realise|усвідомити|I realised I had left my keys.|Я усвідомив, що залишив ключі.|She didn't realise how late it was.|Вона не усвідомлювала, як пізно.
+recognise|упізнати; визнати|I didn't recognise you with short hair.|Я не впізнав тебе з коротким волоссям.|The degree is recognised in Europe.|Диплом визнають у Європі.
+expect|очікувати|I expect him to call today.|Я очікую, що він сьогодні подзвонить.|The trip was better than expected.|Поїздка була кращою, ніж очікували.
+complain|скаржитися|He complained about the food.|Він поскаржився на їжу.|Stop complaining and help me.|Годі скаржитися, допоможи мені.
+apologise|вибачитися|You should apologise to her.|Тобі варто перед нею вибачитися.|I apologise for the delay.|Перепрошую за затримку.
+appreciate|цінувати|I really appreciate your help.|Я справді ціную твою допомогу.|We appreciate good service.|Ми цінуємо гарне обслуговування.
+look forward to|чекати з нетерпінням|I look forward to hearing from you.|Чекаю на вашу відповідь.|We are looking forward to the holidays.|Ми з нетерпінням чекаємо на канікули.
+get used to|звикнути до|I got used to waking up early.|Я звик рано прокидатися.|You will get used to the noise.|Ти звикнеш до шуму.
+find out|дізнатися|I found out the truth.|Я дізнався правду.|Can you find out when it starts?|Можеш дізнатися, коли починається?
+point out|зазначити|He pointed out a mistake.|Він указав на помилку.|She pointed out that it was late.|Вона зауважила, що вже пізно.
+turn down|відхилити; зменшити|She turned down the offer.|Вона відхилила пропозицію.|Turn down the radio, please.|Зроби радіо тихіше, будь ласка.
+take up|почати займатися|I took up swimming last year.|Торік я почав плавати.|The sofa takes up too much space.|Диван займає забагато місця.
+let down|підвести|Don't let me down.|Не підведи мене.|I feel I let the team down.|Мені здається, я підвів команду.
+make sure|переконатися|Make sure the door is locked.|Переконайся, що двері замкнені.|I called to make sure you were fine.|Я подзвонив, щоб переконатися, що з тобою все гаразд.
+take part in|брати участь|She took part in a marathon.|Вона взяла участь у марафоні.|Students take part in research.|Студенти беруть участь у дослідженні.
+pay attention to|звертати увагу на|Pay attention to the word order.|Звертай увагу на порядок слів.|He paid no attention to the signs.|Він не звернув уваги на знаки.
+take advantage of|скористатися|Take advantage of the free lessons.|Скористайся безкоштовними уроками.|He took advantage of her kindness.|Він скористався її добротою.
+make an effort|докласти зусиль|You need to make an effort.|Тобі треба докласти зусиль.|She made an effort to be friendly.|Вона постаралася бути привітною.

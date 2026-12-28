@@ -17,3 +17,9 @@
 1. Дописати уроки в `lessons/*.txt`, перевірити: `python3 lessons/parse.py`. У `parse.py` для нової партії змінити `FIRST` та ім'я файлу на `uroki-N.json`.
 2. Зібрати: `python3 build.py`. Якщо змінювався код, спершу збільшити `BUILD` в `app.js`. `PACK` збільшувати лише разом із `BUILD`, коли партія вбудована в сторінку.
 3. Скопіювати вміст `src/site/` і `src/ustanovka.html` у корінь і надіслати в `main`.
+
+## Японські знаки
+
+Порядок і форма рисок у `src/znaky.json` і в самій сторінці взяті з [KanjiVG](https://kanjivg.tagaini.net), © Ulrich Apel, ліцензія [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Координати округлено, інші дані (значення, підказки, слова) додано. `src/znaky.json` поширюється на тих самих умовах.
+
+Дані збирає `python3 znaky/zbir.py`: значення й підказки лежать у `znaky/znaky.txt`, відео до правил у `znaky/video.txt`, вимову українськими літерами робить `znaky/vymova.py` (потрібні `sudachipy` і `sudachidict_core`).

@@ -1,0 +1,114 @@
+# Academic nouns
+analysis|аналіз|The analysis shows a clear trend.|Аналіз показує чітку тенденцію.|Your analysis is too short.|Твій аналіз закороткий.
+argument|аргумент, суперечка|This is a strong argument.|Це сильний аргумент.|We had an argument about money.|У нас була суперечка через гроші.
+assumption|припущення|The model rests on one assumption.|Модель спирається на одне припущення.|That is a false assumption.|Це хибне припущення.
+aspect|аспект|Cost is only one aspect.|Вартість це лише один аспект.|Consider every aspect of the plan.|Розглянь кожен аспект плану.
+bias|упередженість|The survey shows a clear bias.|В опитуванні видно явну упередженість.|We all have some bias.|Усі ми трохи упереджені.
+concept|поняття, концепція|Scarcity is a basic concept.|Обмеженість це базове поняття.|I like the concept of the film.|Мені подобається концепція фільму.
+conclusion|висновок|What is your conclusion?|Який твій висновок?|Don't jump to conclusions.|Не роби поспішних висновків.
+context|контекст|Guess the word from the context.|Здогадайся про слово з контексту.|The quote was taken out of context.|Цитату вирвали з контексту.
+criterion|критерій|Price is the main criterion.|Ціна це головний критерій.|This criterion is not fair.|Цей критерій несправедливий.
+data|дані|The data are not reliable.|Дані ненадійні.|We collected data for a year.|Ми збирали дані рік.
+debate|дебати, дискусія|There is a debate about taxes.|Точиться дискусія про податки.|The debate lasted two hours.|Дебати тривали дві години.
+definition|визначення|Give a clear definition.|Дай чітке визначення.|There is no single definition of poverty.|Єдиного визначення бідності немає.
+draft|чернетка|This is only a first draft.|Це лише перша чернетка.|Send me the draft by Monday.|Надішли мені чернетку до понеділка.
+factor|чинник|Price is an important factor.|Ціна важливий чинник.|Many factors affect growth.|На зростання впливає багато чинників.
+feature|особливість, функція|The best feature is the camera.|Найкраща функція це камера.|This is a key feature of markets.|Це ключова особливість ринків.
+figure|цифра, постать|The figure is higher than expected.|Цифра вища, ніж очікували.|He is a key figure in politics.|Він ключова постать у політиці.
+finding|результат дослідження|The main finding is surprising.|Головний результат дивує.|The findings were published in May.|Результати опублікували в травні.
+framework|рамкова структура, система|We need a legal framework.|Нам потрібна правова база.|The theory offers a useful framework.|Теорія пропонує корисну систему.
+gap|розрив, прогалина|The gap between rich and poor is growing.|Розрив між багатими й бідними зростає.|Mind the gap.|Обережно, проміжок.
+hypothesis|гіпотеза|The data support our hypothesis.|Дані підтримують нашу гіпотезу.|We tested the hypothesis.|Ми перевірили гіпотезу.
+impact|вплив|The impact was immediate.|Вплив був миттєвий.|Tourism has an impact on nature.|Туризм впливає на природу.
+insight|глибоке розуміння|The book gives an insight into history.|Книжка дає глибоке розуміння історії.|Thanks for your insights.|Дякую за твої думки.
+link|зв’язок|There is a link between sleep and memory.|Є зв’язок між сном і пам’яттю.|They found no link.|Вони не знайшли зв’язку.
+method|метод|This method saves time.|Цей метод заощаджує час.|Which method did you use?|Який метод ти використав?
+objective|мета, завдання|Our main objective is growth.|Наша головна мета це зростання.|Set a clear objective.|Постав чітку мету.
+outcome|підсумок, наслідок|Nobody knows the outcome.|Ніхто не знає підсумку.|The outcome was positive.|Підсумок був позитивний.
+pattern|закономірність, візерунок|I see a pattern in these numbers.|Я бачу закономірність у цих числах.|The dress has a flower pattern.|На сукні квітковий візерунок.
+perspective|погляд, перспектива|Try to see it from her perspective.|Спробуй поглянути на це з її боку.|Travel gives you a new perspective.|Подорожі дають новий погляд.
+phenomenon|явище|Inflation is a global phenomenon.|Інфляція це світове явище.|This phenomenon has no explanation.|Це явище не має пояснення.
+reference|посилання, рекомендація|Add a reference at the end.|Додай посилання в кінці.|My boss wrote me a reference.|Начальник написав мені рекомендацію.
+research|дослідження|Research takes time.|Дослідження потребують часу.|She does research on ageing.|Вона досліджує старіння.
+sample|вибірка, зразок|The sample was too small.|Вибірка була замала.|They took a blood sample.|Вони взяли зразок крові.
+scope|обсяг, межі|This is beyond the scope of the essay.|Це поза межами есе.|The scope of the project has grown.|Обсяг проєкту виріс.
+source|джерело|Always check your source.|Завжди перевіряй джерело.|The river is a source of energy.|Річка це джерело енергії.
+statement|твердження, заява|Is this statement true?|Це твердження правдиве?|The minister made a statement.|Міністр зробив заяву.
+survey|опитування|The survey included a thousand people.|Опитування охопило тисячу людей.|We carried out a survey.|Ми провели опитування.
+theory|теорія|In theory it works.|У теорії це працює.|The theory explains prices.|Теорія пояснює ціни.
+trend|тенденція|The trend is clear.|Тенденція очевидна.|This trend will not last.|Ця тенденція не триватиме.
+variable|змінна|Price is the key variable.|Ціна це ключова змінна.|We changed only one variable.|Ми змінили лише одну змінну.
+viewpoint|погляд|I respect your viewpoint.|Я поважаю твій погляд.|Present both viewpoints.|Подай обидва погляди.
+# Microeconomics
+microeconomics|мікроекономіка|Microeconomics studies single markets.|Мікроекономіка вивчає окремі ринки.|I passed microeconomics.|Я склав мікроекономіку.
+resource|ресурс|Water is a limited resource.|Вода це обмежений ресурс.|We must share resources.|Ми мусимо ділитися ресурсами.
+trade-off|компроміс (вибір між двома)|There is a trade-off between cost and quality.|Доводиться обирати між ціною і якістю.|Every choice involves a trade-off.|Кожен вибір це певний компроміс.
+equilibrium|рівновага|The market is in equilibrium.|Ринок у рівновазі.|A new equilibrium was reached.|Досягнуто нової рівноваги.
+elasticity|еластичність|Elasticity measures sensitivity to price.|Еластичність вимірює чутливість до ціни.|The elasticity of demand is low.|Еластичність попиту низька.
+surplus|надлишок|There is a surplus of wheat.|Є надлишок пшениці.|A surplus pushes prices down.|Надлишок штовхає ціни вниз.
+price ceiling|максимальна ціна|A price ceiling can cause shortages.|Максимальна ціна може спричинити дефіцит.|Rent has a price ceiling here.|Тут є верхня межа орендної плати.
+price floor|мінімальна ціна|The minimum wage is a price floor.|Мінімальна зарплата це нижня межа ціни.|A price floor creates a surplus.|Мінімальна ціна створює надлишок.
+substitute|замінник|Tea is a substitute for coffee.|Чай це замінник кави.|There is no substitute for practice.|Ніщо не замінить практики.
+complement|доповнювальний товар|Printers and ink are complements.|Принтери й чорнило доповнюють одне одного.|Sugar is a complement to tea.|Цукор доповнює чай.
+utility|корисність|Consumers maximise utility.|Споживачі максимізують корисність.|The second ice cream gives less utility.|Друге морозиво дає меншу корисність.
+marginal cost|граничні витрати|Marginal cost rises with output.|Граничні витрати зростають з обсягом виробництва.|The marginal cost of a copy is zero.|Граничні витрати на копію нульові.
+marginal revenue|граничний дохід|Compare marginal revenue with cost.|Порівняй граничний дохід із витратами.|Marginal revenue falls for a monopoly.|У монополії граничний дохід спадає.
+fixed cost|постійні витрати|Rent is a fixed cost.|Оренда це постійні витрати.|A fixed cost does not change with output.|Постійні витрати не залежать від обсягу.
+variable cost|змінні витрати|Fuel is a variable cost.|Пальне це змінні витрати.|Every variable cost went up.|Усі змінні витрати зросли.
+output|обсяг виробництва|Output grew by a third.|Обсяг виробництва зріс на третину.|The factory doubled its output.|Фабрика подвоїла виробництво.
+input|вхідний ресурс|Labour is an important input.|Праця це важливий ресурс.|Input prices are rising.|Ціни на ресурси зростають.
+economies of scale|економія на масштабі|Large firms enjoy economies of scale.|Великі фірми мають економію на масштабі.|Economies of scale lower the average cost.|Економія на масштабі знижує середні витрати.
+monopoly|монополія|The company has a monopoly.|Компанія має монополію.|A monopoly can set high prices.|Монополія може встановлювати високі ціни.
+oligopoly|олігополія|A few firms form an oligopoly.|Кілька фірм утворюють олігополію.|The oil market is an oligopoly.|Ринок нафти це олігополія.
+perfect competition|досконала конкуренція|Perfect competition is rare.|Досконала конкуренція рідкісна.|In perfect competition firms take the price.|За досконалої конкуренції фірми приймають ціну.
+barrier to entry|бар’єр входу|High cost is a barrier to entry.|Високі витрати це бар’єр входу.|Patents create a barrier to entry.|Патенти створюють бар’єр входу.
+externality|зовнішній ефект|Pollution is a negative externality.|Забруднення це негативний зовнішній ефект.|A vaccine creates a positive externality.|Вакцина створює позитивний зовнішній ефект.
+public good|суспільне благо|Street lighting is a public good.|Вуличне освітлення це суспільне благо.|A public good is hard to sell.|Суспільне благо важко продавати.
+market failure|провал ринку|Pollution is a case of market failure.|Забруднення це випадок провалу ринку.|Market failure may require a tax.|Провал ринку може вимагати податку.
+subsidy|субсидія|Farmers receive a subsidy.|Фермери отримують субсидію.|The subsidy was cut.|Субсидію скоротили.
+tax burden|податковий тягар|The tax burden falls on buyers.|Податковий тягар лягає на покупців.|They want to reduce the tax burden.|Хочуть зменшити податковий тягар.
+efficiency|ефективність|Competition improves efficiency.|Конкуренція підвищує ефективність.|Energy efficiency saves money.|Енергоефективність заощаджує гроші.
+household|домогосподарство|Each household pays the same.|Кожне домогосподарство платить однаково.|The average household has two cars.|Середнє домогосподарство має дві машини.
+allocate|розподіляти|Prices allocate resources.|Ціни розподіляють ресурси.|We allocated the money to research.|Ми виділили гроші на дослідження.
+# Macroeconomics and finance
+macroeconomics|макроекономіка|Macroeconomics looks at the whole economy.|Макроекономіка розглядає всю економіку.|Macroeconomics is my next course.|Макроекономіка мій наступний курс.
+gross domestic product|валовий внутрішній продукт|Gross domestic product fell last year.|Торік валовий внутрішній продукт упав.|How is gross domestic product measured?|Як вимірюють валовий внутрішній продукт?
+inflation|інфляція|Inflation reduces buying power.|Інфляція зменшує купівельну спроможність.|Inflation is slowing down.|Інфляція сповільнюється.
+deflation|дефляція|Deflation can hurt the economy.|Дефляція може зашкодити економіці.|Japan had years of deflation.|У Японії роками тривала дефляція.
+fiscal policy|фіскальна політика|Fiscal policy uses taxes and spending.|Фіскальна політика використовує податки й видатки.|The government changed its fiscal policy.|Уряд змінив фіскальну політику.
+monetary policy|монетарна політика|Monetary policy affects interest rates.|Монетарна політика впливає на відсоткові ставки.|The bank tightened monetary policy.|Банк посилив монетарну політику.
+central bank|центральний банк|The central bank raised rates.|Центральний банк підвищив ставки.|A central bank must be independent.|Центральний банк має бути незалежним.
+exchange rate|валютний курс|The exchange rate changes every day.|Валютний курс змінюється щодня.|A weak exchange rate helps exporters.|Слабкий курс допомагає експортерам.
+currency|валюта|What is the local currency?|Яка місцева валюта?|The currency lost its value.|Валюта втратила вартість.
+budget deficit|дефіцит бюджету|The budget deficit is growing.|Дефіцит бюджету зростає.|They cut spending to reduce the budget deficit.|Видатки скоротили, щоб зменшити дефіцит бюджету.
+national debt|державний борг|The national debt is huge.|Державний борг величезний.|Interest on the national debt is rising.|Відсотки за державним боргом зростають.
+labour force|робоча сила|The labour force is shrinking.|Робоча сила скорочується.|More women joined the labour force.|Більше жінок вийшло на ринок праці.
+business cycle|діловий цикл|Every business cycle has a peak.|Кожен діловий цикл має пік.|Investment follows the business cycle.|Інвестиції йдуть за діловим циклом.
+boom|піднесення, бум|There was a housing boom.|Був бум на житло.|The boom ended suddenly.|Піднесення раптово закінчилося.
+downturn|спад|The downturn hit small firms.|Спад ударив по малих фірмах.|We survived the downturn.|Ми пережили спад.
+recovery|відновлення, одужання|The recovery was slow.|Відновлення було повільним.|I wish you a quick recovery.|Бажаю тобі швидкого одужання.
+aggregate demand|сукупний попит|Aggregate demand fell sharply.|Сукупний попит різко впав.|Tax cuts raise aggregate demand.|Зниження податків підвищує сукупний попит.
+trade balance|торговельний баланс|The trade balance is negative.|Торговельний баланс від’ємний.|Exports improve the trade balance.|Експорт покращує торговельний баланс.
+tariff|мито|The tariff protects local farmers.|Мито захищає місцевих фермерів.|They removed the tariff on steel.|Вони скасували мито на сталь.
+quota|квота|There is a quota on sugar imports.|Є квота на імпорт цукру.|The quota was filled in June.|Квоту вичерпали в червні.
+free trade|вільна торгівля|Free trade lowers prices.|Вільна торгівля знижує ціни.|Not everyone benefits from free trade.|Не всі виграють від вільної торгівлі.
+comparative advantage|порівняльна перевага|Countries trade because of comparative advantage.|Країни торгують через порівняльну перевагу.|What is our comparative advantage?|Яка наша порівняльна перевага?
+investment|інвестиція|Education is a good investment.|Освіта це добра інвестиція.|Investment fell last quarter.|Минулого кварталу інвестиції впали.
+shareholder|акціонер|Each shareholder has a vote.|Кожен акціонер має голос.|The shareholders want higher profits.|Акціонери хочуть вищих прибутків.
+stock market|фондовий ринок|The stock market crashed.|Фондовий ринок обвалився.|He lost money on the stock market.|Він втратив гроші на фондовому ринку.
+bond|облігація|The government issued a new bond.|Уряд випустив нову облігацію.|Bonds are safer than shares.|Облігації безпечніші за акції.
+asset|актив|The house is their main asset.|Будинок це їхній головний актив.|Knowledge is a valuable asset.|Знання це цінний актив.
+liability|зобов’язання, відповідальність|A loan is a liability.|Позика це зобов’язання.|The company accepted liability.|Компанія визнала відповідальність.
+balance sheet|баланс (звіт)|The balance sheet looks healthy.|Баланс виглядає здоровим.|Read the balance sheet first.|Спочатку прочитай баланс.
+cash flow|грошовий потік|Poor cash flow kills small firms.|Поганий грошовий потік губить малі фірми.|Our cash flow is positive.|Наш грошовий потік додатний.
+mortgage|іпотека|They have a mortgage for thirty years.|У них іпотека на тридцять років.|Mortgage rates went up.|Ставки за іпотекою зросли.
+creditor|кредитор|The creditor wants his money.|Кредитор хоче свої гроші.|They owe money to several creditors.|Вони винні гроші кільком кредиторам.
+collateral|застава|The bank asked for collateral.|Банк попросив заставу.|He used his house as collateral.|Він використав будинок як заставу.
+diversify|диверсифікувати|Investors should diversify.|Інвесторам варто диверсифікувати вкладення.|The firm diversified into food.|Фірма вийшла на ринок продуктів.
+invoice|рахунок-фактура|Please send me the invoice.|Надішліть мені рахунок, будь ласка.|The invoice is due on Friday.|Рахунок треба оплатити до п’ятниці.
+turnover|оборот, плинність кадрів|Annual turnover reached a million.|Річний оборот сягнув мільйона.|Staff turnover is high.|Плинність кадрів висока.
+stakeholder|зацікавлена сторона|Every stakeholder was consulted.|Порадилися з кожною зацікавленою стороною.|Workers are stakeholders too.|Працівники теж зацікавлена сторона.
+merger|злиття (компаній)|The merger created a giant.|Злиття створило гіганта.|The merger was blocked.|Злиття заблокували.
+overheads|накладні витрати|We need to cut our overheads.|Нам треба скоротити накладні витрати.|Overheads are too high.|Накладні витрати зависокі.
+standard of living|рівень життя|The standard of living has improved.|Рівень життя покращився.|They want a higher standard of living.|Вони хочуть вищого рівня життя.
+welfare|добробут, соціальна допомога|The policy improves social welfare.|Ця політика покращує суспільний добробут.|Some families live on welfare.|Деякі родини живуть на соціальну допомогу.

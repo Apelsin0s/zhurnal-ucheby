@@ -1,0 +1,164 @@
+# Числа і порядок
+zero|нуль|Na dworze jest zero stopni.|Надворі нуль градусів.|Wynik to zero do zera.|Рахунок нуль на нуль.
+jeden|один|Mam jeden bilet.|У мене один квиток.|Został jeden dzień do egzaminu.|До іспиту залишився один день.
+dwa|два|Kupiłem dwa bilety.|Я купив два квитки.|Mamy dwa koty.|У нас два коти.
+trzy|три|Mieszkam tu trzy lata.|Я живу тут три роки.|Proszę trzy bułki.|Три булочки, будь ласка.
+cztery|чотири|Stół ma cztery nogi.|У стола чотири ніжки.|Pracuję cztery dni w tygodniu.|Я працюю чотири дні на тиждень.
+pięć|п’ять|Czekam już pięć minut.|Я чекаю вже п’ять хвилин.|Mam pięć pytań.|У мене п’ять запитань.
+sześć|шість|Śpię sześć godzin.|Я сплю шість годин.|Kup sześć jajek.|Купи шість яєць.
+siedem|сім|Tydzień ma siedem dni.|У тижні сім днів.|Syn ma siedem lat.|Синові сім років.
+osiem|вісім|Pracuję osiem godzin dziennie.|Я працюю вісім годин на день.|Autobus przyjedzie za osiem minut.|Автобус приїде за вісім хвилин.
+dziewięć|дев’ять|Lekcja trwa dziewięć minut.|Урок триває дев’ять хвилин.|Mam dziewięć książek.|У мене дев’ять книжок.
+dziesięć|десять|To kosztuje dziesięć złotych.|Це коштує десять злотих.|Przyjdę za dziesięć minut.|Я прийду за десять хвилин.
+dwadzieścia|двадцять|Mam dwadzieścia lat.|Мені двадцять років.|W klasie jest dwadzieścia osób.|У класі двадцять людей.
+sto|сто|Bilet kosztuje sto złotych.|Квиток коштує сто злотих.|Babcia ma sto lat.|Бабусі сто років.
+tysiąc|тисяча|Zarobiłem tysiąc złotych.|Я заробив тисячу злотих.|Miasto ma tysiąc lat.|Місту тисяча років.
+milion|мільйон|W mieście mieszka milion ludzi.|У місті живе мільйон людей.|Dom kosztuje milion złotych.|Будинок коштує мільйон злотих.
+pierwszy|перший|To mój pierwszy dzień w pracy.|Це мій перший день на роботі.|Pierwszy autobus jedzie o piątej.|Перший автобус їде о п’ятій.
+drugi|другий|Mieszkam na drugim piętrze, to drugi dom po lewej.|Я живу на другому поверсі, це другий будинок ліворуч.|Drugi raz oglądam ten film.|Я вдруге дивлюся цей фільм.
+trzeci|третій|Dziś jest trzeci maja.|Сьогодні третє травня.|Trzeci uczeń nie przyszedł.|Третій учень не прийшов.
+ostatni|останній|To ostatni pociąg.|Це останній поїзд.|Ostatni raz widziałem go w maju.|Востаннє я бачив його в травні.
+następny|наступний|Następny proszę!|Наступний, будь ласка!|Następny przystanek jest mój.|Наступна зупинка моя.
+poprzedni|попередній|Poprzedni szef był miły.|Попередній начальник був приємний.|Poprzedni pociąg już odjechał.|Попередній поїзд уже поїхав.
+połowa|половина|Połowa klasy jest chora.|Половина класу хвора.|Zjadłem połowę pizzy.|Я з’їв половину піци.
+pół|пів|Kup pół kilo sera.|Купи пів кіла сиру.|Czekam pół godziny.|Я чекаю пів години.
+ćwierć|чверть|Ćwierć ludzi nie głosowała.|Чверть людей не голосувала.|Zjadł ćwierć arbuza.|Він з’їв чверть кавуна.
+para|пара|Kupiłem parę butów, ta para jest wygodna.|Я купив пару взуття, ця пара зручна.|To ładna para.|Це гарна пара.
+raz|раз|Byłem tam tylko raz.|Я був там лише раз.|Raz w tygodniu gram w piłkę.|Раз на тиждень я граю у футбол.
+numer|номер|Jaki jest twój numer telefonu?|Який у тебе номер телефону?|Podaj numer mieszkania.|Назви номер квартири.
+liczba|число, кількість|Liczba studentów rośnie.|Кількість студентів зростає.|Siedem to moja ulubiona liczba.|Сім це моє улюблене число.
+suma|сума|Suma na rachunku jest zła.|Сума в рахунку неправильна.|To duża suma pieniędzy.|Це велика сума грошей.
+procent|відсоток|Sto procent racji!|Правда на сто відсотків!|Dziesięć procent klientów wraca.|Десять відсотків клієнтів повертаються.
+liczyć|рахувати|Dziecko umie liczyć do dziesięciu.|Дитина вміє рахувати до десяти.|Możesz na mnie liczyć.|Можеш на мене розраховувати.
+# Дні й місяці
+poniedziałek|понеділок|Poniedziałek jest najtrudniejszy.|Понеділок найважчий.|W poniedziałek mam egzamin.|У понеділок у мене іспит.
+wtorek|вівторок|We wtorek idę do lekarza.|У вівторок я йду до лікаря.|Wtorek mi pasuje.|Вівторок мені підходить.
+środa|середа|Dzisiaj jest środa.|Сьогодні середа.|W środę jest zniżka.|У середу знижка.
+czwartek|четвер|W czwartek pracuję do ósmej.|У четвер я працюю до восьмої.|Czwartek jest wolny.|Четвер вільний.
+piątek|п’ятниця|Nareszcie piątek!|Нарешті п’ятниця!|W piątek wracam do domu.|У п’ятницю я повертаюся додому.
+sobota|субота|Sobota to dzień na zakupy.|Субота це день для покупок.|W sobotę śpię długo.|У суботу я довго сплю.
+niedziela|неділя|Niedziela jest bez handlu.|У неділю магазини не працюють.|W niedzielę jemy obiad u babci.|У неділю ми обідаємо в бабусі.
+weekend|вихідні|Miłego weekendu!|Гарних вихідних!|Jaki był twój weekend?|Як минули твої вихідні?
+styczeń|січень|Styczeń jest bardzo zimny.|Січень дуже холодний.|W styczniu mamy sesję.|У січні в нас сесія.
+luty|лютий|Luty ma dwadzieścia osiem dni.|У лютому двадцять вісім днів.|W lutym jadę w góry.|У лютому я їду в гори.
+marzec|березень|Marzec jest zmienny.|Березень мінливий.|W marcu topnieje śnieg.|У березні тане сніг.
+kwiecień|квітень|Kwiecień jest deszczowy.|Квітень дощовий.|W kwietniu mam urodziny.|У квітні в мене день народження.
+maj|травень|Maj to piękny miesiąc.|Травень це гарний місяць.|W maju kwitną kwiaty.|У травні цвітуть квіти.
+czerwiec|червень|Czerwiec kończy rok szkolny.|Червень завершує навчальний рік.|W czerwcu zdaję egzamin.|У червні я складаю іспит.
+lipiec|липень|Lipiec był upalny.|Липень був спекотний.|W lipcu jedziemy nad morze.|У липні ми їдемо на море.
+sierpień|серпень|Sierpień to czas wakacji.|Серпень це час відпусток.|W sierpniu miasto jest puste.|У серпні місто порожнє.
+wrzesień|вересень|Wrzesień to początek szkoły.|Вересень це початок школи.|We wrześniu wracam na studia.|У вересні я повертаюся на навчання.
+październik|жовтень|Październik jest kolorowy.|Жовтень барвистий.|W październiku zaczynają się zajęcia.|У жовтні починаються заняття.
+listopad|листопад|Listopad jest ciemny.|Листопад темний.|W listopadzie często pada.|У листопаді часто дощить.
+grudzień|грудень|Grudzień to miesiąc świąt.|Грудень це місяць свят.|W grudniu kupuję prezenty.|У грудні я купую подарунки.
+data|дата|Jaka jest data spotkania?|Яка дата зустрічі?|Wpisz datę urodzenia, to ważna data.|Впиши дату народження, це важлива дата.
+południe|полудень, південь|Spotkajmy się w południe.|Зустріньмося опівдні.|Jedziemy na południe Polski.|Ми їдемо на південь Польщі.
+północ|північ|Wróciłem o północy.|Я повернувся опівночі.|Gdańsk leży na północ od Warszawy.|Гданськ лежить на північ від Варшави.
+wschód|схід|Słońce wstaje na wschodzie, tam jest wschód.|Сонце встає на сході, там схід.|Wschód słońca był piękny.|Схід сонця був гарний.
+zachód|захід|Lubię zachód słońca.|Я люблю захід сонця.|Pociąg jedzie na zachód.|Поїзд їде на захід.
+wkrótce|незабаром|Wkrótce będą święta.|Незабаром будуть свята.|Do zobaczenia wkrótce!|До скорої зустрічі!
+niedawno|нещодавно|Niedawno zmieniłem pracę.|Нещодавно я змінив роботу.|Byłem tu niedawno.|Я був тут нещодавно.
+dawno|давно|Dawno się nie widzieliśmy.|Ми давно не бачилися.|To było dawno temu.|Це було давно.
+od razu|одразу|Odpisałem od razu.|Я відповів одразу.|Od razu go poznałem.|Я одразу його впізнав.
+codziennie|щодня|Codziennie uczę się polskiego.|Я щодня вчу польську.|Biegam codziennie rano.|Я щодня бігаю вранці.
+pojutrze|післязавтра|Wyjeżdżamy pojutrze.|Ми виїжджаємо післязавтра.|Pojutrze jest egzamin.|Післязавтра іспит.
+przedwczoraj|позавчора|Przyjechał przedwczoraj.|Він приїхав позавчора.|Przedwczoraj padał śnieg.|Позавчора йшов сніг.
+# Займенники й питання
+ja|я|To tylko ja.|Це лише я.|Ja też tak myślę.|Я теж так думаю.
+ty|ти|A ty co robisz?|А ти що робиш?|Ty masz rację.|Ти маєш рацію.
+on|він|On mieszka w Krakowie.|Він живе в Кракові.|Kim on jest?|Хто він?
+ona|вона|Ona dobrze gotuje.|Вона добре готує.|Czy ona wie?|Вона знає?
+my|ми|My zostajemy w domu.|Ми залишаємося вдома.|My też idziemy.|Ми теж ідемо.
+wy|ви (кілька людей)|Skąd wy jesteście?|Звідки ви?|Wy zawsze się spóźniacie.|Ви завжди запізнюєтеся.
+pan|пан, ви (до чоловіка)|Czy pan mówi po angielsku?|Ви говорите англійською?|Ten pan czeka na panią.|Цей пан чекає на вас.
+pani|пані, ви (до жінки)|Jak pani się nazywa?|Як вас звати?|Ta pani jest lekarką.|Ця пані лікарка.
+kto|хто|Kto to jest?|Хто це?|Nie wiem, kto dzwonił.|Не знаю, хто телефонував.
+co|що|Co robisz wieczorem?|Що ти робиш увечері?|Co to znaczy?|Що це означає?
+gdzie|де|Gdzie jest toaleta?|Де туалет?|Wiesz, gdzie on pracuje?|Знаєш, де він працює?
+dokąd|куди|Dokąd idziesz?|Куди ти йдеш?|Dokąd jedzie ten autobus?|Куди їде цей автобус?
+skąd|звідки|Skąd jesteś?|Звідки ти?|Skąd to wiesz?|Звідки ти це знаєш?
+dlaczego|чому|Dlaczego płaczesz?|Чому ти плачеш?|Nie rozumiem dlaczego.|Не розумію чому.
+jak|як|Jak się masz?|Як справи?|Jak to zrobić?|Як це зробити?
+jaki|який|Jaki jest ten film?|Який цей фільм?|Jaki masz rozmiar?|Який у тебе розмір?
+który|котрий, який|Który autobus jedzie do centrum?|Який автобус їде в центр?|Który dzisiaj jest?|Яке сьогодні число?
+czyj|чий|Czyj to telefon?|Чий це телефон?|Nie wiem, czyj jest ten płaszcz.|Не знаю, чиє це пальто.
+ile|скільки|Ile to kosztuje?|Скільки це коштує?|Ile masz lat?|Скільки тобі років?
+mój|мій|To mój brat.|Це мій брат.|Mój telefon nie działa.|Мій телефон не працює.
+twój|твій|Gdzie jest twój paszport?|Де твій паспорт?|Twój pomysł jest dobry.|Твоя ідея гарна.
+nasz|наш|To nasz dom.|Це наш дім.|Nasz pociąg już jedzie.|Наш поїзд уже їде.
+swój|свій|Każdy ma swój pokój.|У кожного своя кімната.|Lubię swój zawód.|Я люблю свій фах.
+ten|цей|Ten sklep jest zamknięty.|Цей магазин зачинений.|Znasz ten film?|Знаєш цей фільм?
+tamten|той|Tamten dom jest stary.|Той будинок старий.|Wolę tamten płaszcz.|Мені більше подобається те пальто.
+taki|такий|Nie jestem taki głupi.|Я не такий дурний.|Taki jest plan.|Такий план.
+każdy|кожен|Każdy może się pomylić.|Кожен може помилитися.|Biegam w każdy piątek.|Я бігаю кожної п’ятниці.
+żaden|жоден|Żaden sklep nie był otwarty.|Жоден магазин не був відчинений.|Żaden z nas nie wiedział.|Ніхто з нас не знав.
+ktoś|хтось|Ktoś puka do drzwi.|Хтось стукає у двері.|Czy ktoś mówi po ukraińsku?|Хтось говорить українською?
+coś|щось|Coś się stało?|Щось сталося?|Zjedz coś ciepłego.|З’їж щось тепле.
+nikt|ніхто|Nikt nie odpowiada.|Ніхто не відповідає.|Nikt o tym nie wie.|Ніхто про це не знає.
+sam|сам|Zrobiłem to sam.|Я зробив це сам.|Mieszkam sam.|Я живу сам.
+wszyscy|усі|Wszyscy już przyszli.|Усі вже прийшли.|Wszyscy to lubią.|Усім це подобається.
+tutaj|тут|Usiądź tutaj.|Сядь тут.|Tutaj nie wolno palić.|Тут не можна курити.
+tam|там|Kto tam jest?|Хто там?|Tam jest wolne miejsce.|Там є вільне місце.
+wszędzie|усюди|Szukałem wszędzie.|Я шукав усюди.|Wszędzie leży śnieg.|Усюди лежить сніг.
+gdzieś|десь|Gdzieś zgubiłem klucze.|Я десь загубив ключі.|Widziałem to już gdzieś.|Я це вже десь бачив.
+nigdzie|ніде|Nigdzie nie ma miejsca.|Ніде немає місця.|Nigdzie nie idę.|Я нікуди не йду.
+# Прийменники і сполучники
+bez|без|Kawa bez cukru, proszę.|Каву без цукру, будь ласка.|Nie wychodź bez czapki.|Не виходь без шапки.
+dla|для|To prezent dla mamy.|Це подарунок для мами.|Mam coś dla ciebie.|У мене є дещо для тебе.
+obok|поруч, біля|Usiądź obok mnie.|Сядь поруч зі мною.|Bank jest obok poczty.|Банк біля пошти.
+za|за, через (час)|Kot siedzi za szafą.|Кіт сидить за шафою.|Wracam za godzinę.|Я повернуся за годину.
+nad|над|Lampa wisi nad stołem.|Лампа висить над столом.|Mieszkam nad sklepem.|Я живу над магазином.
+pod|під|Buty są pod łóżkiem.|Взуття під ліжком.|Czekam pod kinem.|Я чекаю біля кінотеатру.
+przez|через|Idziemy przez park.|Ми йдемо через парк.|Rozmawiam przez telefon.|Я говорю по телефону.
+około|близько, приблизно|Będę około piątej.|Я буду близько п’ятої.|To około dwóch kilometrów.|Це близько двох кілометрів.
+oprócz|крім|Przyszli wszyscy oprócz Tomka.|Прийшли всі, крім Томека.|Oprócz pracy mam studia.|Крім роботи, в мене навчання.
+zamiast|замість|Zamiast kawy piję herbatę.|Замість кави я п’ю чай.|Idź ty zamiast mnie.|Іди ти замість мене.
+według|на думку, згідно з|Według mnie to błąd.|На мою думку, це помилка.|Według planu kończymy jutro.|За планом ми закінчуємо завтра.
+wokół|навколо|Wokół domu rosną drzewa.|Навколо будинку ростуть дерева.|Rozejrzyj się wokół.|Озирнися навколо.
+naprzeciwko|навпроти|Apteka jest naprzeciwko szkoły.|Аптека навпроти школи.|Mieszkamy naprzeciwko.|Ми живемо навпроти.
+wzdłuż|уздовж|Idź wzdłuż rzeki.|Іди вздовж річки.|Wzdłuż drogi rosną drzewa.|Уздовж дороги ростуть дерева.
+dzięki|завдяки|Dzięki tobie zdałem.|Завдяки тобі я склав.|Dzięki za pomoc!|Дякую за допомогу!
+mimo|попри|Mimo deszczu poszliśmy.|Попри дощ ми пішли.|Mimo wszystko go lubię.|Попри все він мені подобається.
+z powodu|через (причина)|Lot odwołano z powodu burzy.|Рейс скасували через бурю.|Z powodu choroby nie przyszedł.|Через хворобу він не прийшов.
+oraz|та, а також|Kupiłem chleb oraz masło.|Я купив хліб та масло.|Dziękuję mamie oraz tacie.|Дякую мамі й татові.
+albo|або|Kawa albo herbata?|Кава чи чай?|Zadzwoń albo napisz.|Подзвони або напиши.
+ale|але|Lubię go, ale jest leniwy.|Він мені подобається, але він лінивий.|Mały, ale silny.|Малий, але сильний.
+więc|тож, отже|Padało, więc zostałem w domu.|Дощило, тож я залишився вдома.|Więc co robimy?|То що робимо?
+żeby|щоб|Uczę się, żeby zdać.|Я вчуся, щоб скласти.|Dzwonię, żeby zapytać o cenę.|Я телефоную, щоб запитати про ціну.
+czy|чи|Czy to daleko?|Чи це далеко?|Nie wiem, czy przyjdę.|Не знаю, чи прийду.
+gdyby|якби|Gdyby nie deszcz, poszlibyśmy.|Якби не дощ, ми б пішли.|Co by było, gdyby wygrał?|Що було б, якби він виграв?
+zanim|перш ніж|Zjedz, zanim wyjdziesz.|Поїж, перш ніж вийдеш.|Zanim zapłacisz, sprawdź rachunek.|Перш ніж платити, перевір рахунок.
+dopóki|доки|Dopóki pada, zostańmy tutaj.|Доки дощить, залишмося тут.|Czekaj, dopóki nie wrócę.|Чекай, доки я не повернуся.
+czyli|тобто|Pojutrze, czyli w środę.|Післязавтра, тобто в середу.|Czyli nie idziesz?|Тобто ти не йдеш?
+na przykład|наприклад|Lubię sport, na przykład tenis.|Я люблю спорт, наприклад теніс.|Możemy na przykład iść do kina.|Можемо, наприклад, піти в кіно.
+# Корисні прислівники
+bardzo|дуже|Bardzo mi się podoba.|Мені дуже подобається.|Jestem bardzo zmęczony.|Я дуже втомлений.
+zbyt|занадто|To zbyt drogie.|Це занадто дорого.|Jest zbyt późno.|Занадто пізно.
+dosyć|досить|Mam tego dosyć.|З мене досить.|To dosyć łatwe.|Це досить легко.
+wystarczy|вистачить|Dziękuję, wystarczy.|Дякую, вистачить.|Wystarczy jeden telefon.|Вистачить одного дзвінка.
+raczej|радше, скоріше|Raczej nie przyjdę.|Скоріше за все, я не прийду.|To raczej trudne.|Це радше складно.
+szybko|швидко|Mówisz za szybko.|Ти говориш зашвидко.|Szybko wróciłem.|Я швидко повернувся.
+powoli|повільно|Proszę mówić powoli.|Говоріть повільно, будь ласка.|Jedz powoli.|Їж повільно.
+dobrze|добре|Dobrze się czuję.|Я добре почуваюся.|Mówisz dobrze po polsku.|Ти добре говориш польською.
+źle|погано|Źle spałem.|Я погано спав.|Źle się czuję.|Я погано почуваюся.
+lepiej|краще|Dziś czuję się lepiej.|Сьогодні мені краще.|Lepiej zostań w domu.|Краще залишся вдома.
+gorzej|гірше|Jest coraz gorzej.|Дедалі гірше.|On gotuje gorzej ode mnie.|Він готує гірше за мене.
+bardziej|більше, дужче|Lubię to bardziej.|Мені це подобається більше.|Boję się coraz bardziej.|Я боюся дедалі дужче.
+najbardziej|найбільше|Najbardziej lubię zimę.|Найбільше я люблю зиму.|Tego boję się najbardziej.|Цього я боюся найбільше.
+więcej|більше|Chcę zarabiać więcej.|Я хочу заробляти більше.|Nie mam więcej pytań.|У мене більше немає запитань.
+mniej|менше|Jem mniej cukru.|Я їм менше цукру.|Mniej więcej tyle.|Приблизно стільки.
+zwykle|зазвичай|Zwykle wstaję o szóstej.|Зазвичай я встаю о шостій.|Zwykle jem w domu.|Зазвичай я їм удома.
+nagle|раптом|Nagle zgasło światło.|Раптом згасло світло.|On nagle wyszedł.|Він раптом вийшов.
+wreszcie|нарешті|Wreszcie jesteś!|Нарешті ти тут!|Wreszcie skończyłem.|Я нарешті закінчив.
+chyba|мабуть|Chyba masz rację.|Мабуть, ти маєш рацію.|On chyba śpi.|Він, мабуть, спить.
+prawdopodobnie|імовірно|Prawdopodobnie będzie padać.|Імовірно, буде дощ.|Spóźnię się, prawdopodobnie godzinę.|Я запізнюся, імовірно на годину.
+oczywiście|звісно|Oczywiście, że pomogę.|Звісно, я допоможу.|Oczywiście to żart.|Звісно, це жарт.
+właśnie|саме, щойно|Właśnie wróciłem.|Я щойно повернувся.|O to właśnie pytam.|Саме про це я й питаю.
+zupełnie|зовсім|Zupełnie zapomniałem.|Я зовсім забув.|To zupełnie inny film.|Це зовсім інший фільм.
+głównie|переважно|Jem głównie warzywa.|Я їм переважно овочі.|Pracuję głównie w domu.|Я працюю переважно вдома.
+przynajmniej|принаймні|Zadzwoń przynajmniej raz.|Подзвони принаймні раз.|Śpij przynajmniej siedem godzin.|Спи принаймні сім годин.
+osobno|окремо|Płacimy osobno.|Ми платимо окремо.|Mieszkają osobno.|Вони живуть окремо.
+znowu|знову|Znowu pada.|Знову дощить.|Znowu się spóźniłeś.|Ти знову запізнився.
+nadal|досі, далі|Nadal mieszkam w Lublinie.|Я досі живу в Любліні.|On nadal nie rozumie.|Він досі не розуміє.
+ledwo|ледве|Ledwo zdążyłem na pociąg.|Я ледве встиг на поїзд.|Ledwo cię słyszę.|Я ледве тебе чую.
+przypadkiem|випадково|Spotkałem go przypadkiem.|Я зустрів його випадково.|Przypadkiem usunąłem plik.|Я випадково видалив файл.

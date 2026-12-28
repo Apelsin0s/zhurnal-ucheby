@@ -41,7 +41,8 @@ def lessons_js():
     import json,zlib
     t=open('lessons.js',encoding='utf8').read(); d=json.loads(re.sub(r'^(\w+):(?=\{)',r'"\1":',t[t.index('{'):t.rindex('}')+1],flags=re.M).replace(',\n}','\n}'))
     assert d==json.load(open('uroki.json',encoding='utf8'))['lessons']
-    d={**d,'$':slovnyk()}
+    rd=lambda f: json.load(open(f,encoding='utf8'))
+    d={**d,'$':slovnyk(),'$z':rd('znaky.json'),'$v':rd('video.json'),'$r':rd('vymova.json')}
     r=json.dumps(d,ensure_ascii=False,separators=(',',':')).encode(); c=zlib.compressobj(9,zlib.DEFLATED,-15,9); z=c.compress(r)+c.flush()
     return open('zip.js',encoding='utf8').read().replace('ZLEN',str(len(r))).replace('ZDATA',base64.urlsafe_b64encode(z).decode())
 def SRC(n):

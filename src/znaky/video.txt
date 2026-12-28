@@ -1,0 +1,435 @@
+# Відео вчителів: «урок.пункт ID мова назва». u українською, e англійською, j японською.
+jp172.1 lcTk2bFtaVw u Що це за мова: перший урок з нуля
+jp172.2 gUWR0ya0Ey0 u Як влаштоване японське письмо
+jp172.3 LfLvxCUJeEA u Дві абетки: хірагана і катакана
+jp172.4 nGNY2q9IVYY u Привітання японською
+jp172.4 iuKAGyv9ikY u Прощання японською
+jp172.5 YVVpdopgdpI e Чому «десу» звучить як «дес»
+jp1.1 gjh2TgM5irA u Що таке знак кани
+jp1.2 DJvMu9gQ4wY u Ряди あ і か: як звучать і як пишуться
+jp1.3 DJvMu9gQ4wY u Ряди あ і か ще раз: зупини відео і пиши разом
+jp1.4 VPJIwff3w0I e Як вимовляти японські голосні
+jp173.1 FaS5RhSMHGA u Ряди さ і た: як звучать і як пишуться
+jp173.2 FaS5RhSMHGA u Ряди さ і た: друга половина відео про た
+jp174.1 VN-kfAeqF28 u Ряди な і は: як звучать і як пишуться
+jp174.2 VN-kfAeqF28 u Ряди な і は: друга половина відео про は
+jp175.1 bGvp-WD4m0c u Ряди ま і や: як звучать і як пишуться
+jp2.1 bGvp-WD4m0c u Ряди ら, わ і ん: друга половина відео
+jp2.4 wD3FJgij79c e Уся хірагана рукою каліграфа за 7 хвилин
+jp176.1 E-xbgf9H0Lc u Дві риски і кружечок: як міняється звук
+jp177.1 Si3fJjEhy24 u М’які звуки: き + ゃ = きゃ
+jp177.2 ej_W82YvKDM u Подвоєння і довгі звуки
+jp3.1 ZHYFQ3Pbh-k u Навіщо друга абетка і які в неї хитрощі
+jp3.2 rf-n_qI2occ e Уся катакана рукою каліграфа
+jp178.1 fXmhAR1rIJk e Катакана: читаємо і пишемо разом з учителькою
+jp178.3 xXkO9ZBmiQM e Катакана: вимова і приклади слів
+jp4.1 fXmhAR1rIJk e Катакана: друга половина відео
+jp4.3 ej_W82YvKDM u Довга риска ー і подвоєння ッ
+jp179.1 RIJgVgQhqgU e Звуки, яких у японській не було
+jp180.1 QppYJMosCmI u Будова речення і що таке частки
+jp180.2 FPTE2vvuR6c u Іменник і закінчення です
+jp180.3 dtRgixgFVRo u Частки は і が
+jp181.1 088-arW1Ov4 u Що таке ієрогліфи і як їх учити
+jp181.2 KZUqtPDX_Gk e Чому в ієрогліфа кілька читань
+jp181.3 ybk5DK1M128 e Шість правил: у якому порядку писати риски
+jp181.4 mPppVDX_GiY e Як читати й писати перші ієрогліфи
+jp5.1 tILSVlxMCWA u Як представитися японською
+jp5.1 4X2mAJnROy0 e X це Y: найпростіше речення
+jp5.2 FPTE2vvuR6c u です і じゃない: «є» і «не є»
+jp5.3 aUK9UkVhR7E e Як відповісти «так» і «ні»
+jp5.4 O6Yn1b9pbZw u Частки も, と, の, を
+jp5.5 JEW5AUG7LpU u Як звертатися до людей: さん та інші
+jp6.1 mYbkJVYyWpg e これ, それ, あれ: що це?
+jp6.2 3zWPDFpHnwM u Вказівні слова: これ, この, こんな
+jp6.2 XZCsilye1d0 e Різниця між これ і この
+jp6.3 2LjgkZC5uFE u Як рахувати японською
+jp6.4 PtyrXhNaXNU u Числа від нуля до мільярда
+jp6.5 YDZFMCT0ORU e У магазині: скільки це коштує?
+jp7.1 2LjgkZC5uFE u Числа ще раз: згадай, як вони звучать
+jp7.2 Tix-GMEhTug e Ієрогліфи 一, 二, 三, 口, 四
+jp7.3 1jO3PJ_hr7A u Дні, тижні, місяці, роки
+jp8.1 CHf-o-i4S_w u ます-форма і як її робити
+jp8.1 YSn6eskOBdo u ます-форма: докладний урок
+jp8.2 IFQVarDHwwE u Частки を, の, か, と
+jp8.3 80PKEBBzqkM u Частка で та її робота
+jp8.4 QppYJMosCmI u Порядок слів у реченні
+jp8.5 pbhX0kkhVzs e П’ятнадцять перших дієслів
+jp9.1 7ii9j-YNEcg u Секунди, хвилини, години
+jp9.2 SAOKksVOSJA e Котра година?
+jp9.3 -ciEJEQOx0g e Дні тижня
+jp9.4 Niv20Z487ro u Частки に, へ та も
+jp9.5 Q6V33wyxTyk u Частки へ, に, で: куди і де
+jp10.1 4aKYaZGwtU8 u Минулий час дієслова
+jp10.2 2ihynvRTGps e でした: «був, була»
+jp10.3 1jO3PJ_hr7A u Учора, торік, минулого тижня
+jp10.5 RtFKK7N74lQ u Слова まだ і もう
+jp11.1 4cp2Oabtr8M u いる і ある: «є» живе і неживе
+jp11.2 f7bd_7HDd0A e Що є в цьому місці
+jp11.4 rxYyoygqZV4 e Слова місця: на, під, поруч
+jp12.1 GLBop6xrGgo u Прикметники い та な
+jp12.1 TFuQ5sJk7p0 u Прикметник: докладний урок
+jp12.3 sPtonzSZzPE e Прикметник перед іменником
+jp13.1 tnbyfg9pA04 e Прикметники: так і ні
+jp13.2 RiXd1exyZq8 e Прикметники в минулому
+jp13.3 YVcrWuAPi2I e «Не був»: じゃなかったです
+jp13.4 9YuE__1y0Aw u Як говорити про погоду
+jp14.1 SQBGdDrHIgk u Як сказати «подобається»
+jp14.1 13TKZ4krJWs e すきです: приклади
+jp14.3 dtRgixgFVRo u Частки は і が: різниця
+jp14.4 TEqquwMz0h0 u «Чому» японською
+jp15.1 gFmJXJAyStY e ませんか і ましょうか
+jp15.2 r_tqkusvcFQ u ましょう: «давай»
+jp15.3 IDPCbUM7IjA e Запрошуємо в кафе
+jp16.1 xiccIqAslRM e Як рахувати речі: ひとつ, ふたつ
+jp16.2 kEF0LZhQvqo u Лічильні слова, частина 1
+jp16.2 f4RUOSSdWTc u Лічильні слова, частина 2
+jp16.4 LXJCcjtaVLg e Сімдесят фраз для ресторану
+jp17.1 vcVQN3Ind1A e は і が
+jp17.2 Q6V33wyxTyk u Частки へ, に, で
+jp17.3 O6Yn1b9pbZw u Частки も, と, の, を
+jp17.3 uZ3U7NRbBfs u から і まで: «від» і «до»
+jp17.4 ufxBFUb4-7g e Усі головні частки разом
+jp18.1 8Gvq1c1nORM u Дієслово, його типи та основи
+jp18.2 7DTy-0Lf-rs u て-форма
+jp18.3 T5m6FyChgiM e て-форма: як її робити
+jp18.4 HAdmKhVjVs8 e て-форма: шпаргалка
+jp19.1 wWdKRS9jBiU e て + ください: чемне прохання
+jp19.2 ZskrDL0LtFc e Можна? Як просити дозволу
+jp19.3 fLAo0Vkv3sA e Прохання, дозвіл і заборона
+jp19.4 iuUoJQb5VoA e ないでください: будь ласка, не треба
+jp20.1 SFZWlX-09nw e Зроблю це, а потім те
+jp20.2 SKaZSSzGmXc e Прикметники в ланцюжку: くて, で
+jp20.3 cuDenUWU9Jw e てから: «після того як»
+jp20.4 cP5Sau2_PYA e て як причина
+jp21.1 7DTy-0Lf-rs u ている: що відбувається зараз
+jp21.2 qvjrRiBgp3I e ている: дія і стан
+jp21.4 3Yk2XGC6PPs u Слова про одяг: слухай і повторюй
+jp22.1 eAB5oghKrxo u Як описати людину
+jp22.2 r6m6reItI7g e Частини тіла і зовнішність
+jp22.3 IlqVDLkwb7M e Прикметники про характер
+jp23.1 C9Pz3qC3v1M e Розмовний і ввічливий стиль
+jp23.2 ooQV-qsIc1Y e Словникова форма і ます
+jp23.3 qCLzIePNZy4 u Заперечення: форма ない
+jp23.4 10JESdjdyM4 e Іменники й прикметники просто
+jp24.1 P8HNH4uWBDU u Розмовна минула форма
+jp24.1 UOvOZ-Hruzo e た-форма: як її робити
+jp24.2 V1hLz0qomaM e なかった: «не робив»
+jp24.3 caHzZP8hdEE e Прикметники в розмовному минулому
+jp25.1 MuCmzyXvaIE u と思う і と言う
+jp25.1 e6-nTWx-A1Q e «Я думаю, що»
+jp25.3 iCXMhB4Xi3o e «Він сказав, що»
+jp25.4 r_tqkusvcFQ u でしょう: «напевно»
+jp26.1 6jM7EXR6XZo e Дієслово як іменник: のが好き
+jp26.2 2WBh1vkx0HU e «Люблю щось робити»
+jp26.4 5uTJppryHsk e ことができる: «умію»
+jp27.1 QgeNP5NlsIM e Речення перед іменником
+jp27.3 INiz8_jPkC0 e Пиріг, який спекла Сіро
+jp28.1 RtFKK7N74lQ u Слова また, まだ, もう
+jp28.2 3ujHnk6YSg0 e もう «уже» і まだ «ще»
+jp28.3 RDKsXt6xcJc e まだ…ていない: «ще не»
+jp29.1 m82A7x0LbJQ u から і ので: «тому що»
+jp29.2 7V4BFQw__Ig e ので: причина чемно
+jp29.3 jr28URN5Tv4 e から чи ので?
+jp29.4 Ncq3deUd1xU u Як вибачатися
+jp30.1 uZ3U7NRbBfs u より і のほうが: порівняння
+jp30.2 Bp929CUm_kM e Порівняй дві речі
+jp30.3 A4efCNncuiY e Найкращий із трьох і більше
+jp30.4 wS1K5_bz3ho j «Не такий, як»
+jp31.1 0v31vQgHdnE e つもり: намір
+jp31.2 WouhR73H-K8 e 予定: план
+jp31.3 i0AxjVrHWPk u 前に, 時に, 後で
+jp31.4 lavXoy8QQxA e «Думаю зробити»
+jp32.1 4AGovZBdYc4 e なる: «ставати»
+jp32.2 ZkK0HdsEd3g e になる і くなる: приклади
+jp33.1 cMr0GD2Osq4 u Хтось, щось, ніхто, нічого, десь
+jp33.2 2n8HxFdLrTU e Щось і нічого
+jp33.3 QnWqhmgrDEE e Десь і ніде
+jp33.4 nutgaPDIoP8 e Хтось і ніхто
+jp34.1 knsehDnChzM u たい: «хочу зробити»
+jp34.1 FScxgW7yt8g e たいです: приклади
+jp34.3 nP-PzOHTx5M e たがる: хоче хтось інший
+jp34.4 6cgH_WQW8E4 u 欲しい, たい, てほしい
+jp35.1 COwCYl8gnm4 e たり…たり: наприклад, те й те
+jp35.4 TxTTv3qhGM8 u とか, など, か
+jp35.4 AOqvK_QlQ6A e や: перелік прикладів
+jp36.1 m82A7x0LbJQ u ことがある: «мав досвід»
+jp36.1 RsVEZCA05Bs e «Я колись робив»
+jp36.3 2QhvkNb2Otw e ことがある: інше значення, «буває»
+jp37.1 NDg2L6ie_QQ e んです: пояснюю
+jp37.2 n70Zl2vmAo8 e すぎる: «занадто»
+jp37.3 exPDFQIJ4jA e ほうがいい: порада
+jp37.4 xnOMqpRXpZ4 j Слова для лікарні
+jp38.1 pVS4lSs4Hik e Як влаштовані всі форми дієслова
+jp38.2 cGA6Tj9_lSg e Шпаргалка: всі форми дієслів
+jp38.5 QdmR6B5EoII e Два читання ієрогліфа
+jp39.1 2aqVJS6QOoY j Зразок аудіювання N5 з відповідями
+jp39.2 i9yqJggtYzo e Повторення часток
+jp40.1 bSvU5zMDd-0 e «Можу»: потенційна форма
+jp40.2 IOm9l9dH-IA e П’ятдесят дієслів: словникова форма і «можу»
+jp40.4 4YdQSr9Box8 u «Я можу» і інші конструкції
+jp41.1 le6az23sDuY e し…し: кілька причин
+jp41.3 XIpRgfQEevQ e し: приклади з життя
+jp42.1 LoFVrRlgSc4 e そうです: «здається на вигляд»
+jp42.4 mzvxmLU19Ms e そうな перед іменником
+jp43.1 U8cnpv8MCGQ e てみる: «спробувати»
+jp43.3 bYc-ikqRSUM e ようとする: «намагаюся»
+jp44.1 LeDTWlmzZPs e なら: «якщо йдеться про»
+jp44.4 uWmQEW9leQs e Чотири «якщо» коротко
+jp45.1 6cgH_WQW8E4 u 欲しい, たい, てほしい
+jp45.2 s3Zkqi-0NaM e ほしい: «хочу»
+jp46.1 8DPpC0jrF1E u かもしれない і でしょう
+jp46.1 ONaL69N5YPc e かもしれません: «можливо»
+jp46.3 fnHyvphXDNY e Обирай за впевненістю
+jp47.1 RDbuceKgorc e あげる і くれる: «давати»
+jp47.3 RBwgM6NNwb0 e もらう: «отримувати»
+jp48.1 NLturWGrRdc e たらどうですか: «а якщо?»
+jp48.2 F-GhG2dYIZI j Як радити: приклади
+jp49.1 XmvkfuQLlFE e Число + も
+jp49.2 RUVYc5rGjv4 u だけ і しかない
+jp49.2 mEe1NZrLlkg e しか…ない: «лише»
+jp50.1 t0g_xdT2EzE e Вольова форма: «ходімо!»
+jp50.3 lavXoy8QQxA e ようと思っています
+jp51.1 RrWvrkhUPCY e ておく: зробити заздалегідь
+jp51.2 0Z2YJjFiVGs e ておく: лишити як є
+jp52.1 INiz8_jPkC0 e Речення, що описує іменник
+jp52.2 1O75KOlMyg8 e Означення: як читати довгі речення
+jp53.1 6TDxyfsJ2II e てあげる, てくれる, てもらう
+jp53.2 n_tjj5l_twI e Послуга: хто кому
+jp54.1 k7bGrN0rGmI e ていただけませんか: чемне прохання
+jp54.2 O8wrvWj7oDA e Чемні прохання наживо
+jp55.1 PstcSL8aftE e といいですね: «сподіваюся»
+jp55.2 FITE8QppjMY u ために: мета і причина
+jp55.3 f8qBKP8C2P0 e ようにする
+jp55.4 Upr3GwWE0pU j ますように: побажання
+jp56.1 i0AxjVrHWPk u 前に, 時に, 後で
+jp56.1 HSyujke4QCE e とき: «коли»
+jp56.2 IqYpBdQaf3s e るとき проти たとき
+jp57.1 cP5Sau2_PYA e て як причина
+jp57.3 BotMLvPifgo e てくれてありがとう
+jp57.4 Ncq3deUd1xU u Як вибачатися японською
+jp58.1 9i1lFrsIu0s e そうです: «кажуть, що»
+jp58.2 n4uM85B4mtk e そうだ і らしい
+jp58.4 r8AgqXHmOK4 e と言っていました і って
+jp59.1 Wd0DXFftcFE e たら: «якщо, коли»
+jp59.3 QvF6bvN-8jk e とき і たら
+jp60.1 OULmBPxIBMY u «Повинен» і «варто»
+jp60.1 ogxZndW0RqE e なければいけない, なきゃ
+jp60.3 dOI4TqSi-b4 e なくてもいい: «можна не»
+jp61.1 I1J3ZOYF6Nc e みたいです: «схоже»
+jp61.3 sCUODrrmbhY e ようだ: «здається»
+jp61.4 DZnO58AGbAM e みたい, よう, そう, らしい, っぽい
+jp62.1 i0AxjVrHWPk u 前に, 時に, 後で
+jp62.2 3nAtE6LKwmk e てから і あとで
+jp63.1 ocZfV_3gAM0 e と, たら, ば, なら
+jp63.2 6EmwBNxXFf4 e Чотири «якщо»: різниця
+jp64.1 uBcVEhvqCYU e Перехідні й неперехідні дієслова
+jp64.2 anvTCCKEw_o e Двадцять п’ять пар дієслів
+jp65.1 fU1DM3f-P0U e てしまう: до кінця і на жаль
+jp65.3 R4oEfXeqamQ e ちゃう і じゃう в розмові
+jp66.1 KUFZKSnkAGw e ばよかった: «треба було»
+jp66.3 L-mvYUoDmZs e のに: подив і розчарування
+jp66.4 qLNxX_keolI u でも, けど, が, のに
+jp67.1 mJNsOVYjqjQ e Кейґо: шаноблива мова
+jp67.2 dV6xTqr3T5w e Особливі шанобливі слова
+jp68.1 a7C8VIfJtCo e お…ください
+jp68.3 vFaz6TN73k4 j Слова на станції і в потязі
+jp69.1 fkiXhRxnmh4 e てよかった: «добре, що»
+jp69.3 a2XeZexCuco e はず: «має бути»
+jp70.1 CuKYKKU6NG8 e Скромна мова
+jp70.2 l8V5i7piB7U e お…する
+jp71.1 NaHQTCwixGg e ないで: «не роблячи»
+jp71.2 fHc9r5go7ms e ずに: те саме, книжно
+jp72.1 ct31v0RoD80 e Запитання всередині речення
+jp72.2 WPTpaU39k3U e かどうか: «чи»
+jp73.1 9K2eLXXO-_8 e «Річ, яка називається»
+jp73.2 gR0PJuq4SrQ e という意味だ: «означає»
+jp73.4 JhBx2ml6eKw j Вісім японських страв
+jp74.1 QF34gbqroTw e やすい і にくい
+jp75.1 Ogc627RbHYM e Пасив
+jp75.2 30P6EUaNYbo e Пасив: докладний урок
+jp76.1 pRSZ8_rCiAY e てある
+jp76.4 xrr6lz-uPXs e ておく і てある: різниця
+jp77.1 TNxZW2pu65s e 間 і 間に
+jp77.2 dqgvYCifWRY e まで і までに
+jp78.1 qE9KXGF6-jA e Каузатив: «змусити, дозволити»
+jp78.2 mGiRMoQTF4g e Каузатив: речення
+jp79.1 e9lyRqCRld4 e Каузатив-пасив: «мене змусили»
+jp79.4 hbNTTN9uwqo e Пасив і каузатив поруч
+jp80.1 RS3IS368zVc j たとえ…ても: «навіть якщо»
+jp80.2 s2SMhuPhFAw e いくら…ても, どんなに…ても
+jp80.3 dRkcZhQHrg0 e ことになる і ことにする
+jp81.1 DRbVBwzc6Ww e З чого складається ієрогліф
+jp81.2 W54ZfY0NMNw e Ключі: як вони допомагають
+jp81.3 QdmR6B5EoII e Два читання ієрогліфа
+jp82.1 shMezSrVfig j Зразок аудіювання N4 з відповідями
+jp83.1 lu301BrUPg4 e ために і ように
+jp83.3 4rQ4Ef3udc8 e に і のに для мети
+jp84.1 WvlY-BoTyPI e ようになる: «став»
+jp84.3 ZYlyGkrcvno e ことにする і ようにする
+jp85.1 3w7U3LqCmmA e こと і の: іменник з дієслова
+jp85.3 pj3LZOfJRcg j こと і の: чим відрізняються
+jp86.1 KdACFKzV6OM j わけだ: «ось чому»
+jp86.2 mKCGJN4VHyc j わけではない: «не те щоб»
+jp86.3 kQnwiDzbaUA e わけにはいかない: «не можна»
+jp86.4 SzMxPh6YCfA j わけがない: «бути не може»
+jp87.1 a2XeZexCuco e はず
+jp87.2 x3OPYAddjtc j に違いない: «без сумніву»
+jp88.1 PItL33iXog4 e らしい і みたい
+jp88.3 kVzvevSKVsU e っぽい, らしい, がち
+jp89.1 vwSgwcyD0z0 e ばかり
+jp89.2 8E800mZ-g9w e ばかり, だらけ, だけ
+jp89.4 bvOcl_byW5Q j さえ…ば: «якби тільки»
+jp90.1 gUEFivl0qVk e たばかり: «щойно»
+jp90.2 3hsux1wEazc j Три значення ところ
+jp90.3 RhwSzdm4gp8 j 最中に: «саме під час»
+jp91.1 _OScmtwt3sk e うちに
+jp91.3 TNxZW2pu65s e 間 і 間に
+jp91.4 po50ef6mAv8 j たびに: «щоразу»
+jp92.1 p62BlRTkOs4 j として: «як, у ролі»
+jp92.2 tA6lI94mM3U j にとって: «для»
+jp92.3 T1BWvei95ts j に対して: «щодо, до»
+jp93.1 6gkOImTFos4 e によって
+jp93.2 VnZAlzzWfE4 j によって: причина
+jp93.4 n_3UyEoPu3Y j によると: «за словами»
+jp94.1 -BSZffiT7Ag e について і に関して
+jp94.3 C9D1T88gy8s j をめぐって: «навколо»
+jp95.1 xy69Ug0p8mI e くせに
+jp95.2 L-mvYUoDmZs e のに
+jp96.1 CW95rkDFphA e せいで і おかげで
+jp96.3 i5KxU8XbUGI j ために: причина
+jp177.3 EpjrNfs1LBU e Маленьке っ і довгі голосні: читаємо разом
+jp177.4 ieTjbASktDw e Маленьке っ: як почути паузу
+jp179.2 xXkO9ZBmiQM e Як звучать слова катаканою
+jp179.3 58vcXcVrGfI e Як записати своє ім’я крок за кроком
+jp179.4 xYJtpHG_bYs e Назви країн
+jp180.4 UYEmfdcvRko u Японське речення: де помиляються початківці
+jp7.4 JnoZE51WZg4 e Дні тижня і числа місяця
+jp7.5 LUfezJD1t8Q e Перші ієрогліфи: як запам’ятати вигляд
+jp10.4 lnPi9Rs0Tu0 e そして і それから: «і» та «потім»
+jp11.3 gQMqFixIiwE e あります і います: де річ, а де людина
+jp12.2 1VwyXw1gUwA e Прикметники い та な: великий урок
+jp12.4 Xn9ubAOG39Y e Сполучники でも, だから та інші
+jp14.2 Tf2q36mOCxw e Умію і не вмію: 上手, 下手
+jp15.4 MuvZ5RoCmSI j Послухай, як домовляються про зустріч
+jp16.3 RhCFGaFcE8w e Як рахувати речі: приклади
+jp21.3 rgQnYq5jQ2w e Три значення ている
+jp22.4 Qxgc7F0Pjnk e Запитання どんな та схожі слова
+jp24.4 OeQzO5g4Y1o j Повільна розповідь про звичайний день
+jp25.2 lkvuXNqwii4 e «Думаю, що» і «думаю, що не»
+jp26.3 SqfpAJeVaFk e Як зробити з дієслова іменник
+jp27.2 5eHdHwj-qD4 e Речення перед іменником: ще приклади
+jp27.4 1O75KOlMyg8 e Означення в різних часах
+jp28.4 sBhD_Z5_pHw e もう і まだ: докладний урок
+jp32.3 3fnb6KvQ1_g e くします і にします: «зробити яким»
+jp32.4 PU5SVmdy9eo e Слова だんだん, もっと та інші прислівники
+jp34.2 vk3aKqMQwhM e たい: を чи が
+jp35.2 DZuGSZSNX2o e たり…たり і て: приклади
+jp35.3 zC8QLIbZetQ e たり…たり: перелік дій
+jp36.2 S_bnuZfyfHY e «Ти колись…?»: запитання і відповідь
+jp36.4 AJWC2OGxrqQ e たことがある: короткі приклади
+jp38.3 uyinov4m0vs e Три групи дієслів і винятки
+jp38.4 kUNIM0mxAfE e Ієрогліфи і слова N5: перевір себе
+jp39.3 7334YPmg5G0 e Усі форми дієслова: довідник на півтори години
+jp39.4 6wA_VFsA4NA e Читання N5 з поясненням
+jp39.5 sY6FB-TvfwU j П’ятдесят запитань на ієрогліфи N5
+jp40.3 gX4vkzZqPl8 e Потенційна форма: приклади з ігор
+jp41.2 tP79F30YXCk e Яка форма стоїть перед し
+jp41.4 Xn9ubAOG39Y e Сполучники: それに та інші
+jp42.2 kD_3Lb_MXdg e そう і заперечення なさそう
+jp42.3 yzbCZkrzUhk e Дієслово + そうです: ось-ось станеться
+jp43.2 f0MuHL9HuqQ e てみる: приклади і прохання
+jp43.4 U8cnpv8MCGQ e てみる: послухай ще раз
+jp44.2 SGb49FUBKZo e なら у розмові
+jp44.3 -A0jr21n4ZU e たら і なら: різниця
+jp45.3 fNKjLbL57Js j てほしい: «хочу, щоб ти»
+jp45.4 O8wrvWj7oDA e Наскільки чемно просити
+jp46.2 vaAruf7B0ho e だろう і でしょう: здогад
+jp46.4 SJW_PcY2wGY e かもしれない: приклади
+jp47.2 OdKQHZDO1IY e あげる, くれる, もらう на схемі
+jp47.4 lp-2PNSANJ8 e Хто кому дає: «свої» і «чужі»
+jp48.3 MTROL4aJupo j Діалог: прошу поради
+jp48.4 drFMCrlUepg e たらどうですか: відповіді на поради
+jp49.3 j3vhRDjDGB4 e Різниця між だけ і しか
+jp49.4 hTMTFGAhuJ0 j Японські гроші: монети й банкноти
+jp50.2 9U8XI3RnBGc e Форма «давай»: よう і おう
+jp50.4 CB3dB1tZBYw e ことにする: «я вирішив»
+jp51.3 WdIjD9-uOcE e Розмовні скорочення: とく та інші
+jp51.4 cYrqFjPvwSI e ておく і てある: у чому думка
+jp52.3 QaExGOtWbac j Розповідь простими словами
+jp52.4 vW-o-1Tn5c4 e Означення: багато прикладів
+jp53.3 lp-2PNSANJ8 e てあげる, てくれる, てもらう у житті
+jp53.4 V-l9sTzKqwA e Хто для кого робить: коротка схема
+jp54.3 LPcz3v9e8Fs e Як почати чемне прохання
+jp54.4 KKVjQjYb9nk e Лист викладачеві
+jp56.3 v0UiBFgim-0 e とき з дієсловами і прикметниками
+jp56.4 O9SChDbbXV8 e とき: багато прикладів
+jp57.2 ZATIeachFjs e て すみませんでした: як вибачитися за вчинок
+jp58.3 1tSih4QvTKA e そうです: звідки ти це знаєш
+jp59.2 h7OlfrUoNcs e たら: «якщо»
+jp59.4 DFX0AaNhlEw e たら, と, とき: різниця
+jp60.2 jAxWQY5dkFo e Як сказати «треба»
+jp60.4 9no4B8OaqGA e Обов’язок: приклади
+jp61.2 URhlhZkJl08 j みたい, ようだ, らしい, っぽい
+jp62.3 bGCkI6Rig8U e 前 і 後: «до» і «після»
+jp62.4 F9jYHgBHGXc e 前に і てから: ланцюжок дій
+jp63.3 mBzDLbjQsQY e Умовні форми: вступ
+jp63.4 8JXwdRw2a0Q e Як спитати і показати дорогу
+jp64.3 isnR2kGolgk e Пари дієслів: дія і стан
+jp64.4 KVRyd_i7vkY e Хто це зробив: пари дієслів
+jp65.2 hKM1LzN0afI e てしまう: «зробити до кінця»
+jp65.4 sJoxoWvAKJ8 e てしまう: що відчуває мовець
+jp66.2 pg7lbSiLKB0 e なければよかった: «краще б не»
+jp67.3 EwlNlWrN5jE e お…になる: як утворити
+jp67.4 ZIacE0F92c4 e Вісім фраз із японських кафе
+jp68.2 B3C54H9sNIY e いらっしゃる та інші чемні дієслова
+jp68.4 v2OANzsvTn4 e Десять табличок, які треба впізнавати
+jp69.2 RWA1l4pRs4s j «Я рада, що вибрала це»: сценка
+jp69.4 1SQDZw34pqM j わけがない: майже те саме, що はずがない
+jp70.3 eMN6-WStyGY e Самопрезентація
+jp70.4 l8V5i7piB7U e Скромна мова: коли про себе, а коли про гостя
+jp71.3 L7OhjK83wDw e ないで і なくて: різниця
+jp71.4 -BhTPgT9f0c e なしで: «без»
+jp72.3 4Hr64tQkrPQ e Запитання всередині речення: дієслова
+jp72.4 KHDS0nlW0sM e でしょうか: чемне запитання
+jp73.3 hvtCiKBAHbU e Як спитати, що це і як називається
+jp74.2 L3gOcKXcpts j にくい: «важко»
+jp74.3 c2mRd3IKha8 e にくい і づらい: різниця
+jp74.4 vWj2iurjkSk e やすい і にくい: описуємо річ
+jp75.3 gKNGbZvxgzM e Пасив, коли тобі завдали прикрощів
+jp75.4 eIoyAZwPqz0 e Пасив: простий секрет
+jp76.2 HGdVeYrbqD0 e てある і ている: різниця
+jp76.3 RrWvrkhUPCY e ておく: зробити заздалегідь
+jp77.3 qbWjAVDUauE e までに: «до, не пізніше ніж»
+jp77.4 RE7e6fmNsgM j Тридцять три фрази для роботи
+jp78.3 Ud5f2VX00zc e Каузатив: «дозволити»
+jp78.4 kOFxdTs_Q9w e させてください: «дозвольте мені»
+jp79.2 kStHLmoK5Ho e Каузатив-пасив: як утворити
+jp79.3 aA-Fo-xjdRg e される, させる, させられる
+jp80.4 gRlF9cPbhqA j ことになる: «вирішено»
+jp81.4 O-vDOo83VUU e Читання N4: розбираємо текст
+jp81.5 zj-FaADSv9I e Ієрогліфи, які легко сплутати
+jp82.2 seObDzewm6U j Десять граматичних питань N4
+jp82.3 HOCgOTbCzFI e Поради, як складати іспит
+jp82.4 HpDZNPm5694 e Читання N4: короткі тексти з перекладом
+jp82.5 KfKjPi0BCPA e Усі ієрогліфи N4 за сім хвилин
+jp83.2 unndmTiOC4E e ために і ように: дві цілі
+jp83.4 An6sKwhUH48 j Мета: ために і ように в розмові
+jp84.2 vPD0vIpYJi8 j ようになる: як говорити про зміни
+jp84.4 v-ovhlvECIU e ことにする і ことになる
+jp85.2 Ygjh5UWKPqI e こと: коли потрібне саме воно
+jp85.4 eDt7xTYSY8Q j ということだ: «тобто, виходить»
+jp87.3 3_dBbiQfGc8 j はず, に違いない: наскільки ти певен
+jp87.4 33K22G7cYWQ j に違いない: приклади
+jp88.2 yNIOPeayulA j Чутка: って
+jp88.4 DZnO58AGbAM e みたい, よう, そう, らしい, っぽい
+jp89.3 OoJLexUR_o0 e だけ, しか, ばかり: як не сплутати
+jp90.4 PxEk5n4BqHY j ところ: повний путівник
+jp91.2 VgXDhDfHFTk j うちに: непомітна зміна
+jp92.4 kKQ6opSv738 e について, にとって, に対して: різниця
+jp93.3 ZTkPG07hUEs e による: «залежить від»
+jp94.2 1PYWSiRcLOA e に関する: «стосовно»
+jp94.4 b6Rx8g7FVgw e Двадцять дієслів для новин
+jp95.3 MCXj_ARXos0 e にかかわらず: схожий вираз, не сплутай
+jp95.4 Dr__NS6kAKw e Діловий лист: вибачення і скарга
+jp96.2 5Jk3opHm9sQ j せいで: «через це» (погане)
+jp96.4 Y4ax3olf3k8 j ことから: «виходячи з того, що»

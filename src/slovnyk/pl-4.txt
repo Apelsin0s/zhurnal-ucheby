@@ -1,0 +1,101 @@
+# Робота
+praca|робота|Szukam nowej pracy.|Я шукаю нову роботу.|Po pracy idę na siłownię.|Після роботи я йду в спортзал.
+zawód|професія|Jaki jest pani zawód?|Яка ваша професія?|To niebezpieczny zawód.|Це небезпечна професія.
+firma|фірма, компанія|Ta firma zatrudnia sto osób.|Ця фірма наймає сто осіб.|Założyli własną firmę.|Вони заснували власну компанію.
+biuro|офіс|Biuro jest na piątym piętrze.|Офіс на п'ятому поверсі.|Pracuję w biurze.|Я працюю в офісі.
+szef|начальник|Szef jest dziś zajęty.|Начальник сьогодні зайнятий.|Muszę porozmawiać z szefem.|Мені треба поговорити з начальником.
+pracownik|працівник|Szukamy nowego pracownika.|Ми шукаємо нового працівника.|Pracownicy mają długą przerwę.|У працівників довга перерва.
+pracodawca|роботодавець|Pracodawca płaci składki.|Роботодавець платить внески.|Mój pracodawca oferuje kurs.|Мій роботодавець пропонує курс.
+umowa|договір|Podpisałem umowę o pracę.|Я підписав трудовий договір.|Umowa kończy się w maju.|Договір закінчується у травні.
+wynagrodzenie|оплата праці|Jakie wynagrodzenie pan proponuje?|Яку оплату ви пропонуєте?|Wynagrodzenie zależy od doświadczenia.|Оплата залежить від досвіду.
+pensja|зарплата|Pensja przychodzi pod koniec miesiąca.|Зарплата приходить наприкінці місяця.|Dostał wyższą pensję.|Він отримав вищу зарплату.
+doświadczenie|досвід|Mam dwa lata doświadczenia.|У мене два роки досвіду.|To było ważne doświadczenie.|Це був важливий досвід.
+rozmowa kwalifikacyjna|співбесіда|Jutro mam rozmowę kwalifikacyjną.|Завтра в мене співбесіда.|Przygotuj się do rozmowy kwalifikacyjnej.|Підготуйся до співбесіди.
+życiorys|резюме|Wyślij życiorys mailem.|Надішли резюме електронною поштою.|W życiorysie podaj znajomość języków.|У резюме вкажи знання мов.
+spotkanie|зустріч, нарада|Spotkanie zaczyna się o dziewiątej.|Нарада починається о дев'ятій.|Umówiliśmy się na spotkanie.|Ми домовилися про зустріч.
+przerwa|перерва|Mamy przerwę o dwunastej.|У нас перерва о дванадцятій.|Zróbmy krótką przerwę.|Зробімо коротку перерву.
+urlop|відпустка|Biorę urlop w sierpniu.|Я беру відпустку в серпні.|Szefowa jest na urlopie.|Начальниця у відпустці.
+zwolnienie lekarskie|лікарняний|Jestem na zwolnieniu lekarskim.|Я на лікарняному.|Lekarz wystawił zwolnienie lekarskie.|Лікар виписав лікарняний.
+awans|підвищення|Dostała awans po roku.|Вона отримала підвищення за рік.|Awans oznacza więcej obowiązków.|Підвищення означає більше обов'язків.
+obowiązek|обов'язок|Jakie są moje obowiązki?|Які мої обов'язки?|To twój obowiązek.|Це твій обов'язок.
+termin|термін|Termin mija w piątek.|Термін спливає в п'ятницю.|Zdążymy przed terminem.|Ми встигнемо до строку.
+zatrudnić|найняти|Firma zatrudniła dwóch inżynierów.|Фірма найняла двох інженерів.|Chcemy zatrudnić kierowcę.|Ми хочемо найняти водія.
+zwolnić|звільнити; сповільнити|Zwolnili go z pracy.|Його звільнили з роботи.|Zwolnij, tu jest szkoła.|Зменш швидкість, тут школа.
+zarabiać|заробляти|Ile tu się zarabia?|Скільки тут заробляють?|Zarabiam więcej niż rok temu.|Я заробляю більше, ніж рік тому.
+bezrobotny|безробітний|Od marca jest bezrobotny.|Від березня він безробітний.|Urząd pomaga bezrobotnym.|Установа допомагає безробітним.
+bezrobocie|безробіття|Bezrobocie spadło do pięciu procent.|Безробіття знизилося до п'яти відсотків.|W regionie jest wysokie bezrobocie.|У регіоні високе безробіття.
+podpisać|підписати|Proszę podpisać dokument.|Підпишіть, будь ласка, документ.|Nie podpisuj umowy bez czytania.|Не підписуй договору, не прочитавши.
+zajęty|зайнятий|Jestem teraz zajęty.|Я зараз зайнятий.|To miejsce jest zajęte.|Це місце зайняте.
+wolny|вільний|Jutro mam wolny dzień.|Завтра в мене вихідний.|Czy ten stolik jest wolny?|Цей столик вільний?
+nadgodziny|понаднормові години|W tym tygodniu mam nadgodziny.|Цього тижня я працюю понаднормово.|Firma płaci za nadgodziny.|Фірма платить за понаднормові.
+prawnik|юрист|Potrzebuję rady prawnika.|Мені потрібна порада юриста.|Jej brat jest prawnikiem.|Її брат юрист.
+kucharz|кухар|Kucharz poleca zupę dnia.|Кухар радить суп дня.|Pracuję jako kucharz.|Я працюю кухарем.
+kelner|офіціант|Kelner przyniósł menu.|Офіціант приніс меню.|Poproś kelnera o rachunek.|Попроси в офіціанта рахунок.
+urzędnik|службовець|Urzędnik sprawdził dokumenty.|Службовець перевірив документи.|Urzędnik poprosił o podpis.|Службовець попросив підпис.
+# Природа, погода, тварини
+pogoda|погода|Jaka jest dziś pogoda?|Яка сьогодні погода?|Przy ładnej pogodzie idziemy do parku.|За гарної погоди ми йдемо в парк.
+słońce|сонце|Słońce świeci cały dzień.|Сонце світить цілий день.|Nie siedź długo na słońcu.|Не сиди довго на сонці.
+deszcz|дощ|Pada deszcz.|Іде дощ.|Zmokłem na deszczu.|Я змок під дощем.
+śnieg|сніг|W nocy spadł śnieg.|Уночі випав сніг.|Dzieci bawią się na śniegu.|Діти граються на снігу.
+wiatr|вітер|Wieje silny wiatr.|Дме сильний вітер.|Wiatr zerwał mi czapkę.|Вітер зірвав з мене шапку.
+burza|гроза|Zbliża się burza.|Наближається гроза.|Podczas burzy nie stój pod drzewem.|Під час грози не стій під деревом.
+mgła|туман|Rano była gęsta mgła.|Зранку був густий туман.|We mgle jedź wolno.|У тумані їдь повільно.
+chmura|хмара|Na niebie nie ma ani jednej chmury.|На небі немає жодної хмари.|Zapisałem pliki w chmurze.|Я зберіг файли у хмарі.
+niebo|небо|Niebo jest niebieskie.|Небо блакитне.|W nocy patrzymy w niebo.|Уночі ми дивимося в небо.
+ciepło|тепло|Dziś jest bardzo ciepło.|Сьогодні дуже тепло.|W domu jest ciepło.|У домі тепло.
+zimno|холодно|Zimno mi.|Мені холодно.|Na dworze jest zimno.|Надворі холодно.
+gorąco|спекотно, гаряче|W biurze jest za gorąco.|В офісі надто жарко.|Latem jest tu bardzo gorąco.|Улітку тут дуже спекотно.
+morze|море|Morze jest dziś spokojne.|Море сьогодні спокійне.|Jedziemy nad morze.|Ми їдемо на море.
+rzeka|річка|Wisła to najdłuższa rzeka w Polsce.|Вісла це найдовша річка в Польщі.|Kąpaliśmy się w rzece.|Ми купалися в річці.
+jezioro|озеро|Na Mazurach jest dużo jezior.|На Мазурах багато озер.|Dom stoi nad jeziorem.|Будинок стоїть біля озера.
+góra|гора|Wchodzimy na górę od rana.|Ми піднімаємося на гору від ранку.|Zimą jeździmy w góry.|Узимку ми їздимо в гори.
+las|ліс|W lesie rosną grzyby.|У лісі ростуть гриби.|Lubię spacery po lesie.|Я люблю прогулянки лісом.
+drzewo|дерево|To drzewo ma sto lat.|Цьому дереву сто років.|Ptak siedzi na drzewie.|Птах сидить на дереві.
+kwiat|квітка|Kupiłem kwiaty dla mamy.|Я купив квіти для мами.|Ten kwiat pięknie pachnie.|Ця квітка чудово пахне.
+trawa|трава|Trawa jest mokra.|Трава мокра.|Siedzimy na trawie.|Ми сидимо на траві.
+ziemia|земля|Ziemia krąży wokół Słońca.|Земля обертається навколо Сонця.|Usiadł na ziemi.|Він сів на землю.
+pies|собака|Pies szczeka na obcych.|Собака гавкає на чужих.|Wychodzę z psem dwa razy dziennie.|Я гуляю із собакою двічі на день.
+kot|кіт|Kot śpi na kanapie.|Кіт спить на дивані.|Karmię kota rano.|Я годую кота зранку.
+ptak|птах|Ptaki śpiewają o świcie.|Птахи співають на світанку.|Widziałem rzadkiego ptaka.|Я бачив рідкісного птаха.
+koń|кінь|Koń je siano.|Кінь їсть сіно.|Ona jeździ na koniu.|Вона їздить верхи.
+krowa|корова|Krowy są na łące.|Корови на луці.|Krowa daje mleko.|Корова дає молоко.
+świnia|свиня|Rolnik hoduje świnie.|Фермер розводить свиней.|Świnia leży w błocie.|Свиня лежить у багні.
+mysz|миша|Kot złapał mysz.|Кіт спіймав мишу.|Mysz komputerowa przestała działać.|Комп'ютерна миша перестала працювати.
+niedźwiedź|ведмідь|W Tatrach żyją niedźwiedzie.|У Татрах живуть ведмеді.|Niedźwiedź śpi zimą.|Ведмідь спить узимку.
+owad|комаха|Pszczoła to pożyteczny owad.|Бджола це корисна комаха.|Boję się owadów.|Я боюся комах.
+środowisko|довкілля, середовище|Dbajmy o środowisko.|Дбаймо про довкілля.|Smog szkodzi środowisku.|Смог шкодить довкіллю.
+powietrze|повітря|W górach jest czyste powietrze.|У горах чисте повітря.|Wyjdźmy na świeże powietrze.|Вийдімо на свіже повітря.
+# Почуття і характер
+szczęśliwy|щасливий|Jestem szczęśliwy, że tu jesteś.|Я щасливий, що ти тут.|To szczęśliwa rodzina.|Це щаслива родина.
+smutny|сумний|Dlaczego jesteś smutny?|Чому ти сумний?|To smutna historia.|Це сумна історія.
+zły|злий; поганий|Jestem na ciebie zły.|Я на тебе сердитий.|To zły pomysł.|Це погана ідея.
+wesoły|веселий|Marek jest zawsze wesoły.|Марек завжди веселий.|To była wesoła impreza.|Це була весела вечірка.
+spokojny|спокійний|Bądź spokojny, zdążymy.|Будь спокійний, встигнемо.|To spokojne miasteczko.|Це спокійне містечко.
+nerwowy|нервовий|Przed egzaminem jestem nerwowy.|Перед іспитом я нервую.|Ma nerwową pracę.|У нього нервова робота.
+zdziwiony|здивований|Był bardzo zdziwiony wynikiem.|Він був дуже здивований результатом.|Dlaczego jesteś taka zdziwiona?|Чому ти така здивована?
+zadowolony|задоволений|Jestem zadowolony z nowej pracy.|Я задоволений новою роботою.|Klient był zadowolony.|Клієнт був задоволений.
+dumny|гордий|Jestem z ciebie dumna.|Я тобою пишаюся.|Rodzice są dumni z syna.|Батьки пишаються сином.
+strach|страх|Strach ma wielkie oczy.|У страху великі очі.|Nie czuję strachu.|Я не відчуваю страху.
+bać się|боятися|Boję się ciemności.|Я боюся темряви.|Nie bój się pytać.|Не бійся питати.
+miłość|любов|To była miłość od pierwszego wejrzenia.|Це було кохання з першого погляду.|Napisał piosenkę o miłości.|Він написав пісню про кохання.
+kochać|кохати, любити|Kocham cię.|Я тебе кохаю.|Kochają swoje dzieci.|Вони люблять своїх дітей.
+lubić|подобатися, любити|Lubię polskie filmy.|Мені подобаються польські фільми.|Nie lubię wstawać wcześnie.|Я не люблю рано вставати.
+nienawidzić|ненавидіти|Nienawidzę kłamstwa.|Я ненавиджу брехню.|Nienawidzi czekać.|Він ненавидить чекати.
+tęsknić|сумувати (за кимось)|Tęsknię za domem.|Я сумую за домом.|Tęsknisz za rodziną?|Ти сумуєш за родиною?
+cieszyć się|радіти|Cieszę się, że cię widzę.|Я радий тебе бачити.|Cieszymy się z prezentu.|Ми радіємо подарунку.
+martwić się|хвилюватися|Nie martw się, wszystko będzie dobrze.|Не хвилюйся, все буде добре.|Martwię się o babcię.|Я хвилююся за бабусю.
+śmiać się|сміятися|Śmiejemy się z żartu.|Ми сміємося з жарту.|Dlaczego się śmiejesz?|Чому ти смієшся?
+płakać|плакати|Dziecko płacze, bo jest głodne.|Дитина плаче, бо голодна.|Płakała na filmie.|Вона плакала на фільмі.
+nudzić się|нудитися|Nudzę się w domu.|Мені нудно вдома.|Dzieci nudzą się w podróży.|Діти нудяться в дорозі.
+miły|милий, приємний|Pani w sklepie jest bardzo miła.|Жінка в магазині дуже мила.|To miłe słowa.|Це приємні слова.
+uprzejmy|ввічливий|Bądź uprzejmy dla gości.|Будь ввічливий до гостей.|Dostałem uprzejmą odpowiedź.|Я отримав ввічливу відповідь.
+leniwy|лінивий|Mój kot jest leniwy.|Мій кіт лінивий.|W niedzielę jestem leniwy.|У неділю я лінивий.
+pracowity|працьовитий|To pracowita studentka.|Це працьовита студентка.|Mieliśmy pracowity tydzień.|У нас був робочий тиждень.
+mądry|розумний|Dziadek jest bardzo mądry.|Дідусь дуже мудрий.|To mądra decyzja.|Це розумне рішення.
+głupi|дурний|To było głupie pytanie.|Це було дурне запитання.|Zrobiłem głupi błąd.|Я зробив дурну помилку.
+szczery|щирий|Bądź ze mną szczery.|Будь зі мною щирим.|Dziękuję za szczerą opinię.|Дякую за щиру думку.
+nieśmiały|сором'язливий|Jako dziecko byłem nieśmiały.|У дитинстві я був сором'язливий.|Nieśmiała dziewczyna milczała.|Сором'язлива дівчина мовчала.
+odważny|сміливий|To odważny człowiek.|Це смілива людина.|Bądź odważny i zapytaj.|Будь сміливий і спитай.
+cierpliwy|терплячий|Nauczyciel musi być cierpliwy.|Учитель має бути терплячим.|Bądź cierpliwa, to potrwa.|Будь терпляча, це потриває.
+nadzieja|надія|Mam nadzieję, że zdasz.|Сподіваюся, що ти складеш.|Nie trać nadziei.|Не втрачай надії.
+marzenie|мрія|Moim marzeniem jest własny dom.|Моя мрія це власний дім.|Marzenia się spełniają.|Мрії здійснюються.
