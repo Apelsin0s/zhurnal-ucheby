@@ -307,7 +307,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 38;
+const BUILD = 39;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -396,7 +396,7 @@ for (const [l, T] of Object.entries(LB.$ || {})) {
 }
 delete LB.$;
 const les = u => LB[u.id] || (DU[u.id] ? DW[u.lang] : null) || (isO(LES[u.id]) ? LES[u.id] : null);
-const fx = (t, l) => { const s = esc(t); return l !== 'ec' ? s : s.replace(/(^|\s)=\S+|\^\(([^()]+)\)|\^(-?\w+(?:\.\d+)?)|([A-Za-z])_(\w+)/g, (m, a, b, c, d, e) => b || c ? `<sup>${b || c}</sup>` : d ? `${d}<sub>${e}</sub>` : m); };
+const fx = (t, l) => { if (l === 'jp') return furi(t); const s = esc(t); return l !== 'ec' ? s : s.replace(/(^|\s)=\S+|\^\(([^()]+)\)|\^(-?\w+(?:\.\d+)?)|([A-Za-z])_(\w+)/g, (m, a, b, c, d, e) => b || c ? `<sup>${b || c}</sup>` : d ? `${d}<sub>${e}</sub>` : m); };
 const VOICE = { ec: 'en-GB', en: 'en-GB', pl: 'pl-PL', jp: 'ja-JP' };
 /* Живі записи: AUDIO[мова][ключ] = адреса файлу або [адреса, автор]. Немає запису: читає голос пристрою, і кнопка про це каже. */
 const AU = typeof AUDIO === 'undefined' ? {} : AUDIO;
@@ -433,14 +433,18 @@ const sayBtn = (t, l, name = 'Слухати', r = 1) => { const x = live(t, l);
 /* Голос усередині пояснень: польські та японські шматки тексту стають кнопками, англійське речення можна натиснути цілком. */
 const LET = { a: 'kot, kawa', ą: 'są, mąż', b: 'dobry', c: 'co, praca', ć: 'ćma, być', ci: 'ciocia', cz: 'czas, czy', ch: 'chleb', d: 'dom', dz: 'dzwon', dź: 'dźwięk', dzi: 'dzień', dż: 'dżem', e: 'ten', ę: 'się, ręka', f: 'fala', g: 'góra', h: 'herbata', i: 'imię', j: 'ja', k: 'kot', l: 'lato', ł: 'ławka, mały', m: 'mama', n: 'noc', ń: 'koń, dzień', ni: 'nie', o: 'okno', ó: 'góra', p: 'pan', r: 'rok', rz: 'rzeka, morze', s: 'sok', ś: 'śnieg, coś', si: 'siostra', sz: 'szkoła', szcz: 'szczęście', ść: 'gość', t: 'ten', u: 'ulica', w: 'woda', y: 'syn', z: 'zupa', ź: 'źle', zi: 'zima', ż: 'żona, już' };
 const LETT = /звук|звуч|літер|букв|рисочк|вимов|шипляч|чита(?:й|ють|єть|ти)|(?:^|\s)як «?[а-яіїєґ]{1,3}[»:.,;\s]/i;
-const NAT = { pl: /[A-Za-zÀ-ž][A-Za-zÀ-ž’'-]*(?:[ ,]+[A-Za-zÀ-ž][A-Za-zÀ-ž’'-]*)*[?!]?/g, jp: /[\u3040-\u30ff\u4e00-\u9fff][\u3040-\u30ff\u4e00-\u9fffー、]*/g };
+const NAT = { pl: /[A-Za-zÀ-ž][A-Za-zÀ-ž’'-]*(?:[ ,]+[A-Za-zÀ-ž][A-Za-zÀ-ž’'-]*)*[?!]?/g, jp: /(?:[\u4e00-\u9fff々]+[\u3040-\u309f]*（[\u3040-\u30ff]+）|[\u3040-\u30ff\u4e00-\u9fff])(?:[\u4e00-\u9fff々]+[\u3040-\u309f]*（[\u3040-\u30ff]+）|[\u3040-\u30ff\u4e00-\u9fff々、])*/g };
+/* Читання в дужках після ієрогліфа: 母（はは）. Окреме слово звучить за читанням, у реченні досить ієрогліфа; на екрані читання стоїть зверху. */
+const FURI = /([\u4e00-\u9fff々]+[\u3040-\u309f]*)（([\u3040-\u30ff]+)）/g;
+const fur = t => String(t).replace(/^([\u4e00-\u9fff々]+[\u3040-\u309f]*)（([\u3040-\u30ff]+)）$/, '$2').replace(FURI, '$1');
+const furi = t => esc(t).replace(FURI, '<ruby>$1<rt>$2</rt></ruby>');
 /* Склади на кшталт ka-WA зливаємо в слово. */
 const unsyl = x => x.replace(/[A-Za-zÀ-ž]+(?:-[A-Za-zÀ-ž]+)+/g, w => /-[A-ZĄĆĘŁŃÓŚŹŻ]{2}|^[A-ZĄĆĘŁŃÓŚŹŻ]{2,}-|[A-ZĄĆĘŁŃÓŚŹŻ]{2,}$/.test(w) || w.split('-').length > 2 ? w.replace(/-/g, '').toLowerCase() : w);
 /* Чистий текст для голосу: без кирилиці, дужок і стрілок. */
-const pure = (t, l) => l === 'jp' ? (t.match(NAT.jp) || []).join('。') : unsyl(t.replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').replace(/[\u0400-\u04ff][\u0400-\u04ff’' ,]*/g, ' ').replace(/[→=/]/g, ', ').replace(/_{2,}|…/g, ' ').replace(/\s+([,.?!:;])/g, '$1').replace(/\s+/g, ' ').replace(/([,:;])[,:;.]+/g, '$1').replace(/[,:;]+\./g, '.').replace(/^[\s,.:;–-]+|[\s,:;–-]+$/g, ''));
+const pure = (t, l) => l === 'jp' ? (t.match(NAT.jp) || []).map(fur).join('。') : unsyl(t.replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').replace(/[\u0400-\u04ff][\u0400-\u04ff’' ,]*/g, ' ').replace(/[→=/]/g, ', ').replace(/_{2,}|…/g, ' ').replace(/\s+([,.?!:;])/g, '$1').replace(/\s+/g, ' ').replace(/([,:;])[,:;.]+/g, '$1').replace(/[,:;]+\./g, '.').replace(/^[\s,.:;–-]+|[\s,:;–-]+$/g, ''));
 /* Буква сама по собі не звучить, тому для неї читаємо слова з цим звуком. Закінчення (-ego) лишаються текстом. */
 const voiced = (raw, l, let1) => {
-  if (l === 'jp') return /^[ゃゅょっャュョッ、]+$/.test(raw) ? '' : raw.replace(/、+$/, '');
+  if (l === 'jp') return /^[ゃゅょっャュョッ、]+$/.test(raw) ? '' : fur(raw.replace(/、+$/, ''));
   const k = raw.toLowerCase().replace(/[?!]$/, ''); if (/^-|-$/.test(raw)) return '';
   if (LET[k]) { if (let1) return LET[k]; if (!/^([aiouwz]|ci)$/.test(k)) return ''; }
   return unsyl(raw);
@@ -452,7 +456,7 @@ const lowSt = v => v.replace(/\b(?=[A-Za-z]*[a-z])[A-Za-z]*[A-Z]{2,}[A-Za-z]*\b/
 const vtext = (t, l) => {
   if (l === 'ec') return fx(t, l);
   if (l === 'en') return sents(t).map(x => { const v = lowSt(pure(x, l)); return /[A-Za-z]{2}/.test(v) ? spb(v, l, esc(x), 1) : esc(x); }).join(' ');
-  const q = LETT.test(t); return cutRuns(t, l).map(([k, x]) => { const v = k ? voiced(x, l, q) : ''; return v ? spb(v, l, esc(x)) : esc(x); }).join('');
+  const q = LETT.test(t); return cutRuns(t, l).map(([k, x]) => { const v = k ? voiced(x, l, q) : ''; const h = l === 'jp' ? furi(x) : esc(x); return v ? spb(v, l, h) : h; }).join('');
 };
 /* Усі іншомовні слова пояснення підряд, а для англійської все пояснення. */
 const allSaid = (ts, l) => l === 'en' ? ts.map(t => lowSt(pure(t, l))).join(' ') : [...new Set(ts.flatMap(t => { const q = LETT.test(t); return cutRuns(t, l).map(([k, x]) => k ? voiced(x, l, q) : ''); }).filter(Boolean))].map(x => /[.?!。]$/.test(x) ? x : x + (l === 'jp' ? '。' : '.')).join(' ');
@@ -472,7 +476,7 @@ const fillIn = (q, o, l) => {
   const wide = o != null && n > 1 && o.split(/\s*[,;/]\s*|\s+…\s+/).length === 1; if (wide) { x = x.replace(/_+.*_+/, '___'); n = 1; }
   const a = o == null ? [] : n > 1 ? o.split(/\s*[,;/]\s*|\s+…\s+/) : [o]; let i = 0;
   x = x.replace(/_+/g, () => { const y = o == null ? ' , ' : (a.length === n ? a[i] : i ? '' : o) || ''; i++; return /^(?:[-–—∅]|nothing|no article|zero article)$|[\u0400-\u04ff]/i.test(y) ? '' : y; });
-  return l === 'jp' ? x.replace(/[\u0400-\u04ff«»]+/g, '').replace(/\s+/g, '').replace(/^[:,.]+/, '').replace(/,/g, '、') : lowSt(tidy(pure(x, l)));
+  return l === 'jp' ? fur(x.trim()).replace(/[\u0400-\u04ff«»]+/g, '').replace(/\s+/g, '').replace(/^[:,.]+/, '').replace(/,/g, '、') : lowSt(tidy(pure(x, l)));
 };
 /* Тут правильна відповідь сама є помилковою формою: вголос її не читаємо. */
 const WRONGA = q => { const x = q.replace(/[«“"][^»”"]*[»”"]/g, ''); return /^where is .* wrong\?/i.test(x) || /(?:неможлив|неправильн|помилков)[а-яіїєґ]*\s*[?:]|зайв[а-яіїєґ]*\s*\?|знайди помилку:?\s*$|де помилка|є помилка\s*\?|не можна сказати\s*[?:]|так не кажуть/i.test(x) || /\bwhich\b.*\b(?:wrong|incorrect|mistake|error|not correct|impossible)\b/i.test(x) && !/correct(?:s|ed)?\b.*\bwrong|repair|cure/i.test(x) || /^(?:wrong|incorrect|impossible)\s*:?$/i.test(x.trim()); };
@@ -499,7 +503,7 @@ const filled = (t, l) => {
 /* Завдання до відповіді: пропуск звучить як пауза. */
 const asked = (t, l) => { const q = t.q || ''; if (l === 'ec' || !q || !BLANK.test(q) && (BADQ.test(q) || /^translate\b/i.test(q))) return ''; NAT.jp.lastIndex = 0; const v = hasV(BLANK.test(q) ? fillIn(q, null, l) : own1(q, l), l); NAT.jp.lastIndex = 0; return v; };
 /* Суцільний текст: кожне речення окремою кнопкою. */
-const stext = (t, l) => l === 'ec' ? esc(t) : t.split(/(?<=[.!?。])(\s*)/).map(x => /\S/.test(x) ? spb(x.trim(), l, esc(x), 1) : esc(x)).join('');
+const stext = (t, l) => l === 'ec' ? esc(t) : t.split(/(?<=[.!?。])(\s*)/).map(x => /\S/.test(x) ? spb(x.trim(), l, l === 'jp' ? furi(x) : esc(x), 1) : esc(x)).join('');
 const hearA = (t, l) => { const v = filled(t, l); return v ? `<div class="row">${sayBtn(v, l, 'Слухати правильно')}</div>` : ''; };
 const hearQ = (t, l) => { const v = asked(t, l); return v ? `<div class="row">${sayBtn(v, l, 'Слухати завдання')}</div>` : ''; };
 /* YouGlish: відео, де цю фразу кажуть люди. */
@@ -527,7 +531,7 @@ function say(t, l, r, b) {
     const sy = window.speechSynthesis; if (!sy) { hush(); return toast('Цей браузер не вміє читати вголос. Відкрий сторінку в Chrome.'); }
     const [v, n] = voiceOf(l); if (n && !v) { hush(); return toast(`На цьому пристрої немає голосу для мови: ${LN[l].toLowerCase()}. Додай його в налаштуваннях, розділ «Синтез мовлення».`); }
     let j = i; while (j < ps.length && (j === i || !live(ps[j], l) || dead.has(j))) j++;
-    ps.slice(i, j).forEach((y, k) => { const o = new SpeechSynthesisUtterance(y); o.lang = VOICE[l]; if (v) o.voice = v; o.rate = r; if (k === j - i - 1) o.onend = o.onerror = () => go(j); sy.speak(o); });
+    ps.slice(i, j).forEach((y, k) => { const o = new SpeechSynthesisUtterance(l === 'jp' ? fur(y) : y); o.lang = VOICE[l]; if (v) o.voice = v; o.rate = r; if (k === j - i - 1) o.onend = o.onerror = () => go(j); sy.speak(o); });
   };
   go(0);
 }
@@ -677,7 +681,7 @@ const JPK = '私わたし学生がくせい先生せんせい大学だいがく�
 /* Слова словника з ієрогліфами теж розпізнаються за читанням. */
 for (const w of DW.jp?.cards || []) if (w.y !== w.f && !JPK.some(x => x[0] === w.f)) JPK.push([w.f, w.y]);
 JPK.sort((a, b) => b[0].length - a[0].length);
-const kanaOf = t => { let s = String(t || '').normalize('NFKC').replace(/\s+/g, ''); if (/[a-z]/i.test(s)) s = toKana(s); for (const [k, r] of JPK) s = s.split(k).join(r); s = s.replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt() - 96)).replace(/[^\u3040-\u309fー\u4e00-\u9fff0-9]/g, ''); return [...s].map((c, i, a) => c === 'ー' ? Object.keys(VOW).find(v => VOW[v].includes(a[i - 1])) || '' : c).join('').replace(/は/g, 'わ').replace(/を/g, 'お').replace(/へ/g, 'え').replace(/ぢ/g, 'じ').replace(/づ/g, 'ず'); };
+const kanaOf = t => { let s = String(t || '').replace(FURI, '$2').normalize('NFKC').replace(/\s+/g, ''); if (/[a-z]/i.test(s)) s = toKana(s); for (const [k, r] of JPK) s = s.split(k).join(r); s = s.replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt() - 96)).replace(/[^\u3040-\u309fー\u4e00-\u9fff0-9]/g, ''); return [...s].map((c, i, a) => c === 'ー' ? Object.keys(VOW).find(v => VOW[v].includes(a[i - 1])) || '' : c).join('').replace(/は/g, 'わ').replace(/を/g, 'お').replace(/へ/g, 'え').replace(/ぢ/g, 'じ').replace(/づ/g, 'ず'); };
 const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
 /* Найдовша спільна послідовність: які слова кожного рядка збіглися. */
 function align(a, b, eq = (x, y) => x === y) {
@@ -825,7 +829,7 @@ function hark(id, l, free, done) {
 const micBtn = (id, attr, name = 'Сказати') => `<button class="mic${V.hr === id ? ' on' : ''}" data-a="talk" data-v="${id}" ${attr}${dis()}>${V.hr === id ? 'Слухаю… Натисни, щоб зупинити' : name}</button>`;
 const canSay = () => !!SR() && !V.nosr;
 const NOMIC = () => (micOff() ? 'Мікрофон зараз вимкнено. ' : 'Розпізнавання тут недоступне. ') + 'Постав курсор у поле і продиктуй: на телефоні це мікрофон на клавіатурі, на Windows клавіші Win + H. <button class="lk" data-a="micre">Спробувати мікрофон ще раз</button>';
-const marked = (it, B) => it.l === 'jp' ? esc(it.say) : it.say.split(/\s+/).map((w, i, a) => { const at = a.slice(0, i).reduce((n, y) => n + wordsOf(y, it.l).length, 0), k = wordsOf(w, it.l).length, ok = !k || B.slice(at, at + k).every(Boolean); return ok ? `<span class="ok">${esc(w)}</span>` : `<button class="vx no" data-a="say" data-v="${esc(uncy(w))}" data-l="${it.l}" data-r=".7">${esc(w)}</button>`; }).join(' ');
+const marked = (it, B) => it.l === 'jp' ? furi(it.say) : it.say.split(/\s+/).map((w, i, a) => { const at = a.slice(0, i).reduce((n, y) => n + wordsOf(y, it.l).length, 0), k = wordsOf(w, it.l).length, ok = !k || B.slice(at, at + k).every(Boolean); return ok ? `<span class="ok">${esc(w)}</span>` : `<button class="vx no" data-a="say" data-v="${esc(uncy(w))}" data-l="${it.l}" data-r=".7">${esc(w)}</button>`; }).join(' ');
 const ruby = t => esc(t).replace(RUB, '<ruby>$1<rt>$2</rt></ruby>');
 function voiceItem(ref, n) {
   const it = item(ref); if (!it) return ''; const s = V.ty[ref] || {}, r = s.h != null ? voiceR(s.p) : null, m = markedNow(it.id) ? SC[it.id] : null;
@@ -1376,7 +1380,7 @@ function tsay(segs, done) {
     const { l, t } = L[i], v = tvoice(l), r = T_?.slow ? .7 : l === 'en' ? 1 : l === 'uk' ? 1 : .85, est = t.length / cps(l, r) * 1000; let off = false; const next = () => { if (off) return; off = true; go(i + 1); };
     tcap(l, t); if (!mraf) mraf = requestAnimationFrame(lips);
     if (!sy || !v && sy.getVoices().length) { twd = setTimeout(next, Math.max(1400, t.length * 42)); return; }
-    const o = new SpeechSynthesisUtterance(t); o.lang = TV[l]; if (v) o.voice = v; o.rate = r;
+    const o = new SpeechSynthesisUtterance(l === 'ja' ? fur(t) : t); o.lang = TV[l]; if (v) o.voice = v; o.rate = r;
     o.onstart = () => { if (id === tk && !off) mt = { s: t, j: l === 'ja', from: 0, t: performance.now(), v: cps(l, r) }; };
     o.onboundary = e => { if (mt && id === tk && !off && e.charIndex >= 0) { mt.from = e.charIndex; mt.t = performance.now(); } };
     o.onend = o.onerror = next; T_.utt = o; sy.speak(o); twd = setTimeout(() => { if (!off && id === tk) { sy.cancel(); next(); } }, est * 2.6 + 5000);
