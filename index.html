@@ -1176,7 +1176,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 53;
+const BUILD = 54;
 const PACK = 2;
 const HOME = 'https:\/\/raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1704,12 +1704,18 @@ const KEYS = { pl: 'ąćęłńóśźż' };
 const keys = l => KEYS[l] ? `<div class="keys" role="group" aria-label="Польські літери">${[...KEYS[l]].map(c => `<button data-a="key" data-v="${c}" aria-label="Літера ${c}">${c}</button>`).join('')}</div>` : l === 'jp' ? '<p class="sm mut">Можна писати каною або латиницею: watashi перетвориться на わたし.</p>' : '';
 const field = (it, attr, v) => `<input ${attr} id="ti-${it.ref}" value="${esc(v)}" lang="${it.sign ? 'uk' : VOICE[it.l].slice(0, 2)}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="300" aria-labelledby="qz-${it.ref}"${dis()}>`;
 const mine = (a, A, l) => a.map((w, i) => A[i] ? esc(w) : `<b class="no">${esc(w)}</b>`).join(l === 'jp' ? '' : ' ');
+/* Диктант: кажемо, що саме не збіглося. Лапки, коми й крапки на оцінку не впливають. */
+function dhint(it, s) {
+  if (it.l === 'jp' || !s.a?.length || s.dia) return ''; const b = wordsOf(it.a[0], it.l), B = align(s.a, b).B, need = b.filter((_, i) => !B[i]), more = s.a.filter((_, i) => !s.A[i]); if (need.length > 3) return '';
+  const w = need.map(x => `<b>${esc(x[0])}…</b> (${num([...x].length, 'літера', 'літери', 'літер')})`).join(', ');
+  return `<p>${need.length ? `${more.length ? 'Замість виділеного тут звучить' : 'Пропущено'}: ${w}.` : `Зайве: <b>${esc(more.join(', '))}</b>.`} Лапки, коми й крапки не рахуються.</p>`;
+}
 /* Завдання з друком: перша відповідь іде в рахунок, далі можна виправити; після другої помилки видно відповідь. */
 function typed(ref, n) {
   const it = item(ref); if (!it) return ''; const s = V.ty[ref] || {}, m = markedNow(it.id) ? SC[it.id] : null, hearIt = 'ds'.includes(it.k), done = s.r === 2 || m === 1 && !s.n, open = s.show || s.n > 1;
   const good = it.sign ? esc(it.w.b) : esc(it.a[0]);
   const fb = done ? `<b class="ok">${m === 0 ? 'Тепер правильно' : 'Правильно'}</b><p><b>${good}</b></p>${it.why || (it.tr ? `<p>${esc(it.tr)}</p>` : '')}`
-    : s.n ? `<b class="no">${s.r === 1 ? s.dia ? 'Майже: перевір польські літери' : 'Майже, є дрібна помилка' : 'Ще ні'}</b>${s.a?.length && !it.sign ? `<p>${mine(s.a, s.A, it.l)}</p>` : ''}${open ? `<p>Правильно: <b>${good}</b></p>${it.why || ''}<p class="sm mut">Надрукуй правильний варіант, щоб він запам’ятався.</p>${'wgf'.includes(it.k) && s.r === 0 ? `<button type="button" class="lk" data-a="tok" data-v="${ref}">Мій варіант теж правильний</button>` : ''}` : '<p class="sm mut">Виправ і перевір ще раз.</p>'}` : '';
+    : s.n ? `<b class="no">${s.r === 1 ? s.dia ? 'Майже: перевір польські літери' : 'Майже, є дрібна помилка' : 'Ще ні'}</b>${s.a?.length && !it.sign ? `<p>${mine(s.a, s.A, it.l)}</p>` : ''}${open ? `<p>Правильно: <b>${good}</b></p>${it.why || ''}<p class="sm mut">Надрукуй правильний варіант, щоб він запам’ятався.</p>${'wgf'.includes(it.k) && s.r === 0 ? `<button type="button" class="lk" data-a="tok" data-v="${ref}">Мій варіант теж правильний</button>` : ''}` : `${hearIt ? dhint(it, s) : ''}<p class="sm mut">Виправ і перевір ще раз.</p>`}` : '';
   return `<div class="qz"><p id="qz-${ref}">${n}. ${it.q}</p>${hearIt ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати', .95)}${sayBtn(it.say, it.l, 'Повільно', .65)}</div>` : ''}
   ${done ? '' : `<form class="tyf" data-ty="${ref}">${field(it, `data-ti="${ref}"`, s.v || '')}<button>Перевірити</button>${s.n && !open ? `<button type="button" class="lk" data-a="tshow" data-v="${ref}">Показати відповідь</button>` : ''}</form>`}
   <div class="fb" role="status">${fb}${done && it.say && it.l !== 'ec' ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати')}</div>` : ''}</div></div>`;
