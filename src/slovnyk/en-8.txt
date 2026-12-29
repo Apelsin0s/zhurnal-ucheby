@@ -1,201 +1,201 @@
 # Business and finance C1
-acquisition|придбання, поглинання (фірми)|The acquisition cost two billion.|Поглинання коштувало два мільярди.|She works in mergers and acquisitions.|Вона працює у сфері злиттів і поглинань.
-audit|аудит|The audit found several mistakes.|Аудит виявив кілька помилок.|We have an audit every year.|У нас щороку аудит.
-bankruptcy|банкрутство|The firm filed for bankruptcy.|Фірма подала на банкрутство.|Bankruptcy hurts small suppliers.|Банкрутство б'є по малих постачальниках.
-brand loyalty|вірність бренду|Brand loyalty is hard to win.|Вірність бренду важко здобути.|Discounts can damage brand loyalty.|Знижки можуть зашкодити вірності бренду.
-bulk|великий обсяг, гуртом|It's cheaper to buy in bulk.|Дешевше купувати гуртом.|The bulk of the work is done.|Більшу частину роботи зроблено.
-capital|капітал|They raised capital from investors.|Вони залучили капітал від інвесторів.|The firm lacks capital.|Фірмі бракує капіталу.
-commodity|товар, сировина|Oil is a global commodity.|Нафта: світовий товар.|Commodity prices fell sharply.|Ціни на сировину різко впали.
-cut corners|халтурити, заощаджувати на якості|Don't cut corners on safety.|Не заощаджуй на безпеці.|The builders clearly cut corners.|Будівельники явно халтурили.
-deficit|дефіцит|The country runs a trade deficit.|Країна має торговельний дефіцит.|The deficit doubled last year.|Дефіцит торік подвоївся.
-dividend|дивіденд|Shareholders received a dividend.|Акціонери отримали дивіденди.|The dividend was cut in half.|Дивіденди скоротили вдвічі.
-forecast|прогноз|The forecast looks positive.|Прогноз оптимістичний.|Economists forecast slow growth.|Економісти прогнозують повільне зростання.
-franchise|франшиза|He runs a coffee franchise.|Він має кавову франшизу.|Buying a franchise reduces risk.|Купівля франшизи зменшує ризик.
-fund|фонд, фінансувати|The project is funded by the EU.|Проєкт фінансує ЄС.|She manages a pension fund.|Вона керує пенсійним фондом.
-gross income|валовий дохід|Gross income is before tax.|Валовий дохід: це дохід до податків.|His gross income rose.|Його валовий дохід зріс.
-net profit|чистий прибуток|Net profit fell by 5%.|Чистий прибуток упав на 5%.|The net profit surprised everyone.|Чистий прибуток усіх здивував.
-headquarters|головний офіс|The headquarters are in Warsaw.|Головний офіс у Варшаві.|They moved their headquarters.|Вони перенесли головний офіс.
-income tax|податок на доходи|Income tax went up this year.|Податок на доходи цього року зріс.|He forgot to pay income tax.|Він забув сплатити податок на доходи.
-interest-free|безвідсотковий|They offer interest-free credit.|Вони пропонують безвідсотковий кредит.|It's an interest-free loan.|Це безвідсоткова позика.
-launch|запускати, випуск|They launched a new product.|Вони випустили новий продукт.|The launch was a success.|Запуск був успішний.
-leasehold|оренда (довгострокова)|The flat is leasehold.|Квартира в довгостроковій оренді.|Check the leasehold terms.|Перевір умови оренди.
-manufacturer|виробник|The manufacturer offers a warranty.|Виробник дає гарантію.|It's the largest car manufacturer.|Це найбільший виробник авто.
-outsource|віддавати на аутсорс|They outsource their accounting.|Вони віддають бухгалтерію на аутсорс.|Many firms outsource IT support.|Багато фірм передають ІТ-підтримку стороннім.
-outstanding debt|непогашений борг|He has no outstanding debts.|Він не має непогашених боргів.|The outstanding debt keeps growing.|Непогашений борг зростає.
-payroll|зарплатна відомість|There are 80 people on the payroll.|У штаті 80 людей.|She handles the payroll.|Вона відповідає за зарплати.
-pension|пенсія|She lives on a small pension.|Вона живе на маленьку пенсію.|Start saving for your pension early.|Почни відкладати на пенсію рано.
-productivity|продуктивність|Breaks can improve productivity.|Перерви можуть підвищити продуктивність.|Productivity rose by 3%.|Продуктивність зросла на 3%.
-purchase|купівля, придбати|Keep the receipt for every purchase.|Зберігай чек на кожну покупку.|Tickets can be purchased online.|Квитки можна придбати онлайн.
-retailer|роздрібний продавець|Online retailers are growing fast.|Інтернет-магазини швидко зростають.|The retailer closed ten stores.|Мережа закрила десять крамниць.
-wholesale|оптовий|They sell at wholesale prices.|Вони продають за оптовими цінами.|He runs a wholesale business.|Він має оптовий бізнес.
-sales figures|показники продажів|Sales figures are disappointing.|Показники продажів розчаровують.|Send me the latest sales figures.|Надішли мені останні показники продажів.
-shareholding|пакет акцій|She has a 10% shareholding.|Вона має 10% акцій.|He sold his shareholding.|Він продав свій пакет акцій.
-stake|частка, ставка|He owns a stake in the firm.|Він має частку у фірмі.|A lot is at stake.|Багато поставлено на карту.
-start-up|стартап|They founded a start-up at university.|Вони заснували стартап в університеті.|Most start-ups fail.|Більшість стартапів зазнають невдачі.
-supplier|постачальник|Our supplier raised prices.|Наш постачальник підняв ціни.|We need a reliable supplier.|Нам потрібен надійний постачальник.
-taxpayer|платник податків|Taxpayers will cover the cost.|Витрати покриють платники податків.|Every taxpayer has rights.|Кожен платник податків має права.
-undercut|збивати ціну|They undercut all their rivals.|Вони збили ціни всіх конкурентів.|Cheap imports undercut local farmers.|Дешевий імпорт підриває місцевих фермерів.
-venture|підприємство, ризикована справа|The venture failed within a year.|Справа провалилася за рік.|It's a joint venture.|Це спільне підприємство.
-volatile|мінливий, нестабільний|Oil prices are volatile.|Ціни на нафту нестабільні.|The market is highly volatile.|Ринок дуже мінливий.
-wage gap|розрив у зарплатах|The gender wage gap is shrinking.|Гендерний розрив у зарплатах зменшується.|They studied the wage gap.|Вони вивчали розрив у зарплатах.
-yield|давати (результат), дохідність|The study yielded new results.|Дослідження дало нові результати.|The bond yield is 4%.|Дохідність облігації 4%.
+acquisition|придбання, поглинання (фірми)|The acquisition cost two billion.|Поглинання коштувало два мільярди.|She works in mergers and acquisitions.|Вона працює у сфері злиттів і поглинань.|The acquisition cost four billion dollars.|Придбання коштувало чотири мільярди доларів.
+audit|аудит|The audit found several mistakes.|Аудит виявив кілька помилок.|We have an audit every year.|У нас щороку аудит.|The company passed its yearly audit.|Компанія пройшла щорічний аудит.
+bankruptcy|банкрутство|The firm filed for bankruptcy.|Фірма подала на банкрутство.|Bankruptcy hurts small suppliers.|Банкрутство б'є по малих постачальниках.|Bankruptcy was the only way out.|Банкрутство було єдиним виходом.
+brand loyalty|вірність бренду|Brand loyalty is hard to win.|Вірність бренду важко здобути.|Discounts can damage brand loyalty.|Знижки можуть зашкодити вірності бренду.|Good service builds brand loyalty.|Добре обслуговування створює вірність бренду.
+bulk|великий обсяг, гуртом|It's cheaper to buy in bulk.|Дешевше купувати гуртом.|The bulk of the work is done.|Більшу частину роботи зроблено.|It is cheaper to buy rice in bulk.|Купувати рис гуртом дешевше.
+capital|капітал|They raised capital from investors.|Вони залучили капітал від інвесторів.|The firm lacks capital.|Фірмі бракує капіталу.|You need capital to open a restaurant.|Щоб відкрити ресторан, потрібен капітал.
+commodity|товар, сировина|Oil is a global commodity.|Нафта: світовий товар.|Commodity prices fell sharply.|Ціни на сировину різко впали.|Coffee is a valuable commodity.|Кава цінний товар.
+cut corners|халтурити, заощаджувати на якості|Don't cut corners on safety.|Не заощаджуй на безпеці.|The builders clearly cut corners.|Будівельники явно халтурили.|Never cut corners on safety.|Ніколи не заощаджуй на безпеці.
+deficit|дефіцит|The country runs a trade deficit.|Країна має торговельний дефіцит.|The deficit doubled last year.|Дефіцит торік подвоївся.|The city has a budget deficit.|Місто має дефіцит бюджету.
+dividend|дивіденд|Shareholders received a dividend.|Акціонери отримали дивіденди.|The dividend was cut in half.|Дивіденди скоротили вдвічі.|Shareholders receive a dividend every year.|Акціонери щороку отримують дивіденд.
+forecast|прогноз|The forecast looks positive.|Прогноз оптимістичний.|Economists forecast slow growth.|Економісти прогнозують повільне зростання.|The weather forecast was wrong again.|Прогноз погоди знову не справдився.
+franchise|франшиза|He runs a coffee franchise.|Він має кавову франшизу.|Buying a franchise reduces risk.|Купівля франшизи зменшує ризик.|He runs a fast food franchise.|Він керує франшизою швидкого харчування.
+fund|фонд, фінансувати|The project is funded by the EU.|Проєкт фінансує ЄС.|She manages a pension fund.|Вона керує пенсійним фондом.|The state funds this museum.|Цей музей фінансує держава.
+gross income|валовий дохід|Gross income is before tax.|Валовий дохід: це дохід до податків.|His gross income rose.|Його валовий дохід зріс.|What is your gross income?|Який ваш валовий дохід?
+net profit|чистий прибуток|Net profit fell by 5%.|Чистий прибуток упав на 5%.|The net profit surprised everyone.|Чистий прибуток усіх здивував.|Net profit is what is left after costs.|Чистий прибуток це те, що лишається після витрат.
+headquarters|головний офіс|The headquarters are in Warsaw.|Головний офіс у Варшаві.|They moved their headquarters.|Вони перенесли головний офіс.|The headquarters are in Geneva.|Головний офіс розташований у Женеві.
+income tax|податок на доходи|Income tax went up this year.|Податок на доходи цього року зріс.|He forgot to pay income tax.|Він забув сплатити податок на доходи.|Income tax is paid once a month.|Податок на доходи сплачують раз на місяць.
+interest-free|безвідсотковий|They offer interest-free credit.|Вони пропонують безвідсотковий кредит.|It's an interest-free loan.|Це безвідсоткова позика.|Friends give interest-free loans.|Друзі дають безвідсоткові позики.
+launch|запускати, випуск|They launched a new product.|Вони випустили новий продукт.|The launch was a success.|Запуск був успішний.|They launched a new phone in May.|У травні вони випустили новий телефон.
+leasehold|оренда (довгострокова)|The flat is leasehold.|Квартира в довгостроковій оренді.|Check the leasehold terms.|Перевір умови оренди.|The leasehold ends in ten years.|Оренда закінчується через десять років.
+manufacturer|виробник|The manufacturer offers a warranty.|Виробник дає гарантію.|It's the largest car manufacturer.|Це найбільший виробник авто.|The manufacturer offers a guarantee.|Виробник дає гарантію.
+outsource|віддавати на аутсорс|They outsource their accounting.|Вони віддають бухгалтерію на аутсорс.|Many firms outsource IT support.|Багато фірм передають ІТ-підтримку стороннім.|We outsource our cleaning.|Прибирання ми віддаємо стороннім фірмам.
+outstanding debt|непогашений борг|He has no outstanding debts.|Він не має непогашених боргів.|The outstanding debt keeps growing.|Непогашений борг зростає.|He has an outstanding debt of fifty euros.|Він має непогашений борг у п'ятдесят євро.
+payroll|зарплатна відомість|There are 80 people on the payroll.|У штаті 80 людей.|She handles the payroll.|Вона відповідає за зарплати.|Ten new people joined the payroll.|До зарплатної відомості додали десять людей.
+pension|пенсія|She lives on a small pension.|Вона живе на маленьку пенсію.|Start saving for your pension early.|Почни відкладати на пенсію рано.|Her pension is quite small.|Її пенсія досить мала.
+productivity|продуктивність|Breaks can improve productivity.|Перерви можуть підвищити продуктивність.|Productivity rose by 3%.|Продуктивність зросла на 3%.|Short breaks increase productivity.|Короткі перерви підвищують продуктивність.
+purchase|купівля, придбати|Keep the receipt for every purchase.|Зберігай чек на кожну покупку.|Tickets can be purchased online.|Квитки можна придбати онлайн.|Keep the receipt for your purchase.|Збережіть чек на свою покупку.
+retailer|роздрібний продавець|Online retailers are growing fast.|Інтернет-магазини швидко зростають.|The retailer closed ten stores.|Мережа закрила десять крамниць.|Online retailers never close.|Інтернет-крамниці ніколи не зачиняються.
+wholesale|оптовий|They sell at wholesale prices.|Вони продають за оптовими цінами.|He runs a wholesale business.|Він має оптовий бізнес.|We get a discount at wholesale prices.|За оптовими цінами ми маємо знижку.
+sales figures|показники продажів|Sales figures are disappointing.|Показники продажів розчаровують.|Send me the latest sales figures.|Надішли мені останні показники продажів.|The sales figures look good.|Показники продажів мають добрий вигляд.
+shareholding|пакет акцій|She has a 10% shareholding.|Вона має 10% акцій.|He sold his shareholding.|Він продав свій пакет акцій.|Her shareholding is worth a million.|Її пакет акцій коштує мільйон.
+stake|частка, ставка|He owns a stake in the firm.|Він має частку у фірмі.|A lot is at stake.|Багато поставлено на карту.|There is a lot at stake.|На кону багато.
+start-up|стартап|They founded a start-up at university.|Вони заснували стартап в університеті.|Most start-ups fail.|Більшість стартапів зазнають невдачі.|The start-up has only four employees.|У стартапі лише чотири працівники.
+supplier|постачальник|Our supplier raised prices.|Наш постачальник підняв ціни.|We need a reliable supplier.|Нам потрібен надійний постачальник.|Our supplier is always on time.|Наш постачальник завжди вчасний.
+taxpayer|платник податків|Taxpayers will cover the cost.|Витрати покриють платники податків.|Every taxpayer has rights.|Кожен платник податків має права.|Taxpayers paid for the new bridge.|За новий міст заплатили платники податків.
+undercut|збивати ціну|They undercut all their rivals.|Вони збили ціни всіх конкурентів.|Cheap imports undercut local farmers.|Дешевий імпорт підриває місцевих фермерів.|They undercut every shop in town.|Вони збили ціни всім крамницям міста.
+venture|підприємство, ризикована справа|The venture failed within a year.|Справа провалилася за рік.|It's a joint venture.|Це спільне підприємство.|His new venture is a bookshop.|Його нова справа це книгарня.
+volatile|мінливий, нестабільний|Oil prices are volatile.|Ціни на нафту нестабільні.|The market is highly volatile.|Ринок дуже мінливий.|Oil prices are very volatile.|Ціни на нафту дуже мінливі.
+wage gap|розрив у зарплатах|The gender wage gap is shrinking.|Гендерний розрив у зарплатах зменшується.|They studied the wage gap.|Вони вивчали розрив у зарплатах.|The wage gap is slowly closing.|Розрив у зарплатах поволі зменшується.
+yield|давати (результат), дохідність|The study yielded new results.|Дослідження дало нові результати.|The bond yield is 4%.|Дохідність облігації 4%.|The research yielded good results.|Дослідження дало добрі результати.
 # Verbs C1
-accommodate|уміщати, іти назустріч|The hall can accommodate 200 guests.|Зал уміщує 200 гостей.|We try to accommodate every request.|Ми намагаємося врахувати кожне прохання.
-accumulate|накопичувати|Dust accumulates quickly here.|Пил тут швидко накопичується.|He accumulated huge debts.|Він накопичив величезні борги.
-acknowledge|визнавати|She acknowledged her mistake.|Вона визнала свою помилку.|Please acknowledge receipt of this letter.|Прошу підтвердити отримання листа.
-advocate|виступати за|He advocates free education.|Він виступає за безплатну освіту.|Doctors advocate regular exercise.|Лікарі радять регулярні вправи.
-alleviate|полегшувати|This pill alleviates the pain.|Ця пігулка полегшує біль.|Aid helped alleviate hunger.|Допомога полегшила голод.
-amend|вносити поправки|The law was amended in May.|У травні до закону внесли поправки.|Please amend the contract.|Внесіть, будь ласка, зміни до договору.
-attribute|приписувати, пояснювати|She attributes her success to luck.|Вона пояснює свій успіх удачею.|The quote is attributed to Churchill.|Цитату приписують Черчиллю.
-cease|припиняти|The noise finally ceased.|Шум нарешті припинився.|They ceased production in 2010.|Вони припинили виробництво 2010 року.
-clarify|уточнити|Could you clarify that point?|Не могли б ви уточнити це?|The letter clarified everything.|Лист усе прояснив.
-coincide|збігатися|My holiday coincides with the festival.|Моя відпустка збігається з фестивалем.|Our views rarely coincide.|Наші погляди рідко збігаються.
-commit|присвячувати, вчиняти|She committed herself to the project.|Вона присвятила себе проєктові.|He committed a crime.|Він учинив злочин.
-compensate|компенсувати|Nothing can compensate for lost time.|Ніщо не компенсує втраченого часу.|They compensated us for the delay.|Нам компенсували затримку.
-comply|дотримуватися, виконувати|Firms must comply with the law.|Фірми мають дотримуватися закону.|He refused to comply.|Він відмовився підкоритися.
-comprise|складатися з|The team comprises ten people.|Команда складається з десяти людей.|The book comprises four parts.|Книжка має чотири частини.
-conceal|приховувати|She concealed the truth.|Вона приховала правду.|The camera was concealed in a clock.|Камеру сховали в годиннику.
-constrain|обмежувати|We are constrained by the budget.|Нас обмежує бюджет.|Rules should not constrain creativity.|Правила не мають обмежувати творчість.
-contradict|суперечити|The facts contradict his story.|Факти суперечать його розповіді.|Don't contradict your mother.|Не супереч матері.
-convey|передавати (зміст)|Words can't convey my feelings.|Слова не передають моїх почуттів.|The picture conveys sadness.|Картина передає смуток.
-cope|давати раду|How do you cope with stress?|Як ти даєш раду стресу?|She copes well on her own.|Вона добре справляється сама.
-deny|заперечувати, відмовляти|He denied everything.|Він усе заперечив.|They were denied entry.|Їм відмовили у в'їзді.
-deteriorate|погіршуватися|His health deteriorated quickly.|Його здоров'я швидко погіршилося.|Relations have deteriorated.|Стосунки погіршилися.
-devote|присвячувати|She devotes an hour a day to Polish.|Вона присвячує польській годину на день.|He devoted his life to science.|Він присвятив життя науці.
-diminish|зменшуватися|Interest in the topic diminished.|Інтерес до теми зменшився.|The pain will diminish with time.|Біль із часом ослабне.
-disclose|розголошувати|They refused to disclose the price.|Вони відмовилися розкрити ціну.|He disclosed secret information.|Він розголосив таємну інформацію.
-disrupt|порушувати, зривати|Strikes disrupted the trains.|Страйки зірвали рух поїздів.|Don't disrupt the class.|Не зривай урок.
-elaborate|розповісти докладніше|Could you elaborate on that?|Не могли б ви розповісти докладніше?|He refused to elaborate.|Він відмовився вдаватися в подробиці.
-eliminate|усувати|We must eliminate errors.|Ми мусимо усунути помилки.|Their team was eliminated early.|Їхня команда рано вибула.
-embrace|приймати, обіймати|She embraced the new idea.|Вона охоче прийняла нову ідею.|The two friends embraced.|Двоє друзів обійнялися.
-emerge|з'являтися, виринати|New problems emerged.|Виникли нові проблеми.|The sun emerged from the clouds.|Сонце виринуло з-за хмар.
-encounter|зіткнутися з|We encountered several difficulties.|Ми зіткнулися з кількома труднощами.|I first encountered him in Rome.|Уперше я стрівся з ним у Римі.
-endure|терпіти, витримувати|They endured a long winter.|Вони витримали довгу зиму.|She can't endure the noise.|Вона не витримує шуму.
-enforce|забезпечувати виконання|Police enforce the law.|Поліція забезпечує виконання закону.|The rule is hard to enforce.|За виконанням цього правила важко встежити.
-entail|спричиняти, передбачати|The job entails a lot of travel.|Робота передбачає багато поїздок.|What does the course entail?|Що передбачає курс?
-exploit|експлуатувати, використовувати|They exploit cheap labour.|Вони експлуатують дешеву працю.|We should exploit this opportunity.|Нам слід скористатися цією нагодою.
-fluctuate|коливатися|Prices fluctuate every day.|Ціни щодня коливаються.|Her weight fluctuates a lot.|Її вага дуже коливається.
-foster|сприяти, виховувати|Sport fosters team spirit.|Спорт виховує командний дух.|The city fosters small businesses.|Місто сприяє малому бізнесу.
-hinder|заважати|Bad weather hindered the search.|Негода заважала пошукам.|Fear hinders learning.|Страх заважає навчанню.
-impose|накладати, нав'язувати|They imposed a new tax.|Вони запровадили новий податок.|Don't impose your views on others.|Не нав'язуй своїх поглядів іншим.
-induce|спонукати, викликати|Nothing could induce him to stay.|Ніщо не могло спонукати його лишитися.|This tea induces sleep.|Цей чай викликає сон.
-inherit|успадкувати|She inherited a house.|Вона успадкувала дім.|He inherited his father's nose.|Він успадкував батьків ніс.
-neglect|нехтувати|Don't neglect your health.|Не нехтуй здоров'ям.|The garden was neglected for years.|Садом роками нехтували.
-overcome|подолати|She overcame her fear of flying.|Вона подолала страх польотів.|We'll overcome this together.|Ми подолаємо це разом.
-perceive|сприймати|People perceive colours differently.|Люди по-різному сприймають кольори.|He is perceived as cold.|Його сприймають як холодного.
-persist|тривати, наполягати|The cough persisted for weeks.|Кашель тривав тижнями.|If you persist, you'll succeed.|Якщо не здаватимешся, досягнеш успіху.
-postpone|відкладати|The match was postponed.|Матч відклали.|Don't postpone the decision.|Не відкладай рішення.
-prohibit|забороняти|Smoking is prohibited here.|Тут заборонено курити.|The law prohibits child labour.|Закон забороняє дитячу працю.
-pursue|прагнути, переслідувати|She is pursuing a career in law.|Вона будує кар'єру в праві.|The police pursued the car.|Поліція переслідувала авто.
-refrain from|утримуватися від|Please refrain from talking.|Прошу утриматися від розмов.|He refrained from comment.|Він утримався від коментарів.
-reinforce|посилювати, закріплювати|Homework reinforces what you learn.|Домашнє завдання закріплює вивчене.|They reinforced the bridge.|Міст укріпили.
-retain|зберігати, утримувати|The company wants to retain its staff.|Компанія хоче втримати працівників.|He retains a good memory.|Він зберігає добру пам'ять.
-sustain|підтримувати, витримувати|It's hard to sustain this pace.|Важко витримати цей темп.|Food sustains life.|Їжа підтримує життя.
-tackle|братися за (проблему)|We must tackle poverty.|Ми маємо боротися з бідністю.|Let's tackle the hard part first.|Візьмімося спершу за складне.
-trigger|запускати, спричиняти|Dust can trigger an allergy.|Пил може спричинити алергію.|The speech triggered protests.|Промова викликала протести.
-withdraw|знімати (гроші), відкликати|I withdrew fifty pounds.|Я зняв п'ятдесят фунтів.|She withdrew her application.|Вона відкликала заяву.
+accommodate|уміщати, іти назустріч|The hall can accommodate 200 guests.|Зал уміщує 200 гостей.|We try to accommodate every request.|Ми намагаємося врахувати кожне прохання.|The hall can accommodate 300 guests.|Зала може вмістити 300 гостей.
+accumulate|накопичувати|Dust accumulates quickly here.|Пил тут швидко накопичується.|He accumulated huge debts.|Він накопичив величезні борги.|Dust accumulates under the bed.|Пил накопичується під ліжком.
+acknowledge|визнавати|She acknowledged her mistake.|Вона визнала свою помилку.|Please acknowledge receipt of this letter.|Прошу підтвердити отримання листа.|He refused to acknowledge his mistake.|Він відмовився визнати свою помилку.
+advocate|виступати за|He advocates free education.|Він виступає за безплатну освіту.|Doctors advocate regular exercise.|Лікарі радять регулярні вправи.|Doctors advocate a healthy diet.|Лікарі виступають за здорове харчування.
+alleviate|полегшувати|This pill alleviates the pain.|Ця пігулка полегшує біль.|Aid helped alleviate hunger.|Допомога полегшила голод.|This tea will alleviate your cough.|Цей чай полегшить твій кашель.
+amend|вносити поправки|The law was amended in May.|У травні до закону внесли поправки.|Please amend the contract.|Внесіть, будь ласка, зміни до договору.|The contract was amended twice.|До договору двічі вносили поправки.
+attribute|приписувати, пояснювати|She attributes her success to luck.|Вона пояснює свій успіх удачею.|The quote is attributed to Churchill.|Цитату приписують Черчиллю.|To what do you attribute this result?|Чим ви пояснюєте цей результат?
+cease|припиняти|The noise finally ceased.|Шум нарешті припинився.|They ceased production in 2010.|Вони припинили виробництво 2010 року.|The rain ceased in the evening.|Увечері дощ припинився.
+clarify|уточнити|Could you clarify that point?|Не могли б ви уточнити це?|The letter clarified everything.|Лист усе прояснив.|Could you clarify the last point?|Чи могли б ви уточнити останній пункт?
+coincide|збігатися|My holiday coincides with the festival.|Моя відпустка збігається з фестивалем.|Our views rarely coincide.|Наші погляди рідко збігаються.|Our holidays coincide this year.|Цього року наші відпустки збігаються.
+commit|присвячувати, вчиняти|She committed herself to the project.|Вона присвятила себе проєктові.|He committed a crime.|Він учинив злочин.|He never commits to anything.|Він ніколи нічого твердо не обіцяє.
+compensate|компенсувати|Nothing can compensate for lost time.|Ніщо не компенсує втраченого часу.|They compensated us for the delay.|Нам компенсували затримку.|The airline compensated us for the delay.|Авіакомпанія компенсувала нам затримку.
+comply|дотримуватися, виконувати|Firms must comply with the law.|Фірми мають дотримуватися закону.|He refused to comply.|Він відмовився підкоритися.|You must comply with the rules.|Ви мусите дотримуватися правил.
+comprise|складатися з|The team comprises ten people.|Команда складається з десяти людей.|The book comprises four parts.|Книжка має чотири частини.|The course comprises ten lessons.|Курс складається з десяти уроків.
+conceal|приховувати|She concealed the truth.|Вона приховала правду.|The camera was concealed in a clock.|Камеру сховали в годиннику.|She couldn't conceal her joy.|Вона не могла приховати радості.
+constrain|обмежувати|We are constrained by the budget.|Нас обмежує бюджет.|Rules should not constrain creativity.|Правила не мають обмежувати творчість.|Lack of money constrained our plans.|Брак грошей обмежив наші плани.
+contradict|суперечити|The facts contradict his story.|Факти суперечать його розповіді.|Don't contradict your mother.|Не супереч матері.|Your words contradict your actions.|Твої слова суперечать твоїм учинкам.
+convey|передавати (зміст)|Words can't convey my feelings.|Слова не передають моїх почуттів.|The picture conveys sadness.|Картина передає смуток.|Colours can convey feelings.|Кольори можуть передавати почуття.
+cope|давати раду|How do you cope with stress?|Як ти даєш раду стресу?|She copes well on her own.|Вона добре справляється сама.|She copes well with three small kids.|Вона добре дає раду трьом малим дітям.
+deny|заперечувати, відмовляти|He denied everything.|Він усе заперечив.|They were denied entry.|Їм відмовили у в'їзді.|He denied breaking the window.|Він заперечував, що розбив вікно.
+deteriorate|погіршуватися|His health deteriorated quickly.|Його здоров'я швидко погіршилося.|Relations have deteriorated.|Стосунки погіршилися.|Her health deteriorated in winter.|Узимку її здоров'я погіршилося.
+devote|присвячувати|She devotes an hour a day to Polish.|Вона присвячує польській годину на день.|He devoted his life to science.|Він присвятив життя науці.|He devoted his life to music.|Він присвятив життя музиці.
+diminish|зменшуватися|Interest in the topic diminished.|Інтерес до теми зменшився.|The pain will diminish with time.|Біль із часом ослабне.|The noise diminished after midnight.|Після півночі шум зменшився.
+disclose|розголошувати|They refused to disclose the price.|Вони відмовилися розкрити ціну.|He disclosed secret information.|Він розголосив таємну інформацію.|Doctors must not disclose secrets.|Лікарі не повинні розголошувати таємниць.
+disrupt|порушувати, зривати|Strikes disrupted the trains.|Страйки зірвали рух поїздів.|Don't disrupt the class.|Не зривай урок.|Snow disrupted the train service.|Сніг порушив рух потягів.
+elaborate|розповісти докладніше|Could you elaborate on that?|Не могли б ви розповісти докладніше?|He refused to elaborate.|Він відмовився вдаватися в подробиці.|He refused to elaborate on his plans.|Він відмовився докладніше розповісти про свої плани.
+eliminate|усувати|We must eliminate errors.|Ми мусимо усунути помилки.|Their team was eliminated early.|Їхня команда рано вибула.|We must eliminate mistakes.|Ми мусимо усунути помилки.
+embrace|приймати, обіймати|She embraced the new idea.|Вона охоче прийняла нову ідею.|The two friends embraced.|Двоє друзів обійнялися.|They embraced and said goodbye.|Вони обійнялися й попрощалися.
+emerge|з'являтися, виринати|New problems emerged.|Виникли нові проблеми.|The sun emerged from the clouds.|Сонце виринуло з-за хмар.|The sun emerged from behind the clouds.|Сонце виринуло з-за хмар.
+encounter|зіткнутися з|We encountered several difficulties.|Ми зіткнулися з кількома труднощами.|I first encountered him in Rome.|Уперше я стрівся з ним у Римі.|We encountered a bear in the forest.|У лісі ми зіткнулися з ведмедем.
+endure|терпіти, витримувати|They endured a long winter.|Вони витримали довгу зиму.|She can't endure the noise.|Вона не витримує шуму.|He endured the pain in silence.|Він мовчки терпів біль.
+enforce|забезпечувати виконання|Police enforce the law.|Поліція забезпечує виконання закону.|The rule is hard to enforce.|За виконанням цього правила важко встежити.|The police enforce the law.|Поліція забезпечує виконання закону.
+entail|спричиняти, передбачати|The job entails a lot of travel.|Робота передбачає багато поїздок.|What does the course entail?|Що передбачає курс?|What does the exam entail?|Що передбачає іспит?
+exploit|експлуатувати, використовувати|They exploit cheap labour.|Вони експлуатують дешеву працю.|We should exploit this opportunity.|Нам слід скористатися цією нагодою.|Some companies exploit their workers.|Деякі компанії експлуатують працівників.
+fluctuate|коливатися|Prices fluctuate every day.|Ціни щодня коливаються.|Her weight fluctuates a lot.|Її вага дуже коливається.|The temperature fluctuates at night.|Уночі температура коливається.
+foster|сприяти, виховувати|Sport fosters team spirit.|Спорт виховує командний дух.|The city fosters small businesses.|Місто сприяє малому бізнесу.|Reading fosters imagination.|Читання розвиває уяву.
+hinder|заважати|Bad weather hindered the search.|Негода заважала пошукам.|Fear hinders learning.|Страх заважає навчанню.|His injury hinders his training.|Травма заважає йому тренуватися.
+impose|накладати, нав'язувати|They imposed a new tax.|Вони запровадили новий податок.|Don't impose your views on others.|Не нав'язуй своїх поглядів іншим.|The city imposed a parking fee.|Місто запровадило плату за паркування.
+induce|спонукати, викликати|Nothing could induce him to stay.|Ніщо не могло спонукати його лишитися.|This tea induces sleep.|Цей чай викликає сон.|Nothing would induce me to go back.|Ніщо не спонукало б мене повернутися.
+inherit|успадкувати|She inherited a house.|Вона успадкувала дім.|He inherited his father's nose.|Він успадкував батьків ніс.|She inherited a house from her aunt.|Вона успадкувала дім від тітки.
+neglect|нехтувати|Don't neglect your health.|Не нехтуй здоров'ям.|The garden was neglected for years.|Садом роками нехтували.|Don't neglect your teeth.|Не нехтуй зубами.
+overcome|подолати|She overcame her fear of flying.|Вона подолала страх польотів.|We'll overcome this together.|Ми подолаємо це разом.|Together we can overcome any problem.|Разом ми подолаємо будь-яку проблему.
+perceive|сприймати|People perceive colours differently.|Люди по-різному сприймають кольори.|He is perceived as cold.|Його сприймають як холодного.|How do others perceive you?|Як тебе сприймають інші?
+persist|тривати, наполягати|The cough persisted for weeks.|Кашель тривав тижнями.|If you persist, you'll succeed.|Якщо не здаватимешся, досягнеш успіху.|If the fever persists, call a doctor.|Якщо гарячка триває, викличте лікаря.
+postpone|відкладати|The match was postponed.|Матч відклали.|Don't postpone the decision.|Не відкладай рішення.|The wedding was postponed until June.|Весілля відклали до червня.
+prohibit|забороняти|Smoking is prohibited here.|Тут заборонено курити.|The law prohibits child labour.|Закон забороняє дитячу працю.|Cycling is prohibited in the park.|Їздити велосипедом у парку заборонено.
+pursue|прагнути, переслідувати|She is pursuing a career in law.|Вона будує кар'єру в праві.|The police pursued the car.|Поліція переслідувала авто.|She wants to pursue a career in law.|Вона хоче будувати кар'єру в праві.
+refrain from|утримуватися від|Please refrain from talking.|Прошу утриматися від розмов.|He refrained from comment.|Він утримався від коментарів.|Guests must refrain from smoking inside.|Гості мають утримуватися від куріння в приміщенні.
+reinforce|посилювати, закріплювати|Homework reinforces what you learn.|Домашнє завдання закріплює вивчене.|They reinforced the bridge.|Міст укріпили.|Practice reinforces what you learn.|Практика закріплює вивчене.
+retain|зберігати, утримувати|The company wants to retain its staff.|Компанія хоче втримати працівників.|He retains a good memory.|Він зберігає добру пам'ять.|Clay retains water well.|Глина добре утримує воду.
+sustain|підтримувати, витримувати|It's hard to sustain this pace.|Важко витримати цей темп.|Food sustains life.|Їжа підтримує життя.|He could not sustain the pace.|Він не міг витримати темп.
+tackle|братися за (проблему)|We must tackle poverty.|Ми маємо боротися з бідністю.|Let's tackle the hard part first.|Візьмімося спершу за складне.|Let's tackle the hardest task first.|Візьмімося спершу за найважче завдання.
+trigger|запускати, спричиняти|Dust can trigger an allergy.|Пил може спричинити алергію.|The speech triggered protests.|Промова викликала протести.|Loud sounds trigger my headache.|Гучні звуки спричиняють у мене головний біль.
+withdraw|знімати (гроші), відкликати|I withdrew fifty pounds.|Я зняв п'ятдесят фунтів.|She withdrew her application.|Вона відкликала заяву.|I need to withdraw some cash.|Мені треба зняти готівку.
 # Adjectives and character 2
-absent-minded|неуважний, розсіяний|My uncle is very absent-minded.|Мій дядько дуже розсіяний.|An absent-minded man lost his ticket.|Розсіяний чоловік загубив квиток.
-bitter|гіркий, озлоблений|The coffee is too bitter.|Кава надто гірка.|He is bitter about losing his job.|Він озлоблений через утрату роботи.
-blunt|прямий, тупий|To be blunt, it's a bad idea.|Прямо кажучи, це погана ідея.|The knife is blunt.|Ніж тупий.
-brilliant|блискучий, чудовий|What a brilliant idea!|Яка блискуча ідея!|She is a brilliant student.|Вона блискуча студентка.
-cautious|обережний|Be cautious on the ice.|Будь обережний на льоду.|He is cautious with money.|Він обачний із грошима.
-clumsy|незграбний|I'm so clumsy today!|Я сьогодні такий незграбний!|A clumsy waiter dropped the tray.|Незграбний офіціант упустив тацю.
-compassionate|співчутливий|Nurses need to be compassionate.|Медсестри мають бути співчутливими.|He gave a compassionate answer.|Він дав співчутливу відповідь.
-curious|допитливий|Children are naturally curious.|Діти від природи допитливі.|I'm curious to hear your opinion.|Цікаво почути твою думку.
-cynical|цинічний|Don't be so cynical.|Не будь таким цинічним.|Voters are becoming cynical.|Виборці стають цинічними.
-diligent|старанний|She is a diligent worker.|Вона старанна працівниця.|Diligent practice pays off.|Старанні вправи окупаються.
-dull|нудний, тьмяний|The lecture was dull.|Лекція була нудна.|It's a dull, grey day.|Сьогодні похмурий, сірий день.
-enthusiastic|захоплений, завзятий|He's enthusiastic about the trip.|Він у захваті від поїздки.|We need enthusiastic volunteers.|Нам потрібні завзяті волонтери.
-fierce|лютий, жорсткий|Competition is fierce.|Конкуренція жорстка.|A fierce dog guards the house.|Дім стереже лютий собака.
-fragile|крихкий|Careful, it's fragile.|Обережно, це крихке.|The peace is still fragile.|Мир іще крихкий.
-gifted|обдарований|She is a gifted pianist.|Вона обдарована піаністка.|This school is for gifted children.|Ця школа для обдарованих дітей.
-gullible|довірливий, легковірний|He's too gullible.|Він надто довірливий.|Gullible tourists pay double.|Легковірні туристи платять удвічі.
-immature|незрілий|His reaction was immature.|Його реакція була незріла.|She's immature for her age.|Вона незріла як на свій вік.
-impatient|нетерплячий|Don't be so impatient.|Не будь таким нетерплячим.|Impatient drivers cause accidents.|Нетерплячі водії спричиняють аварії.
-indifferent|байдужий|He seemed indifferent to the news.|Здавалося, новина йому байдужа.|I'm indifferent to fashion.|Мені байдужа мода.
-insecure|невпевнений у собі|Teenagers often feel insecure.|Підлітки часто невпевнені в собі.|He's insecure about his accent.|Він соромиться свого акценту.
-narrow|вузький|The street is very narrow.|Вулиця дуже вузька.|They won by a narrow margin.|Вони перемогли з мінімальною перевагою.
-neat|охайний|Her handwriting is neat.|У неї охайний почерк.|Keep your desk neat.|Тримай стіл в охайності.
-optimistic|оптимістичний|I'm optimistic about the exam.|Я оптимістично дивлюся на іспит.|It's an optimistic forecast.|Це оптимістичний прогноз.
-pessimistic|песимістичний|Don't be so pessimistic.|Не будь таким песимістом.|Analysts are pessimistic.|Аналітики песимістичні.
-polite|чемний|It's polite to say thank you.|Чемно казати «дякую».|He gave a polite smile.|Він чемно всміхнувся.
-rude|грубий|The driver was rude.|Водій був грубий.|It's rude to stare.|Витріщатися нечемно.
-sincere|щирий|Please accept my sincere apologies.|Прийміть мої щирі вибачення.|She sounded sincere.|Вона говорила щиро.
-spontaneous|спонтанний|It was a spontaneous decision.|Це було спонтанне рішення.|I love spontaneous trips.|Люблю спонтанні поїздки.
-stingy|скупий|He's too stingy to leave a tip.|Він заскупий, щоб лишити чайові.|Don't be stingy with praise.|Не скупися на похвалу.
-talkative|балакучий|My neighbour is very talkative.|Мій сусід дуже балакучий.|She's not talkative in the morning.|Уранці вона небалакуча.
-tidy|охайний, прибраний|His room is always tidy.|Його кімната завжди прибрана.|Please tidy your desk.|Прибери, будь ласка, на столі.
-tough|важкий, міцний|It was a tough year.|Це був важкий рік.|The meat is tough.|М'ясо жорстке.
-upset|засмучений|She was upset about the grade.|Вона засмутилася через оцінку.|I didn't mean to upset you.|Я не хотів тебе засмутити.
-versatile|універсальний, різнобічний|Eggs are a versatile food.|Яйця: універсальний продукт.|He's a versatile actor.|Він різнобічний актор.
-weird|дивний|I had a weird dream.|Мені наснився дивний сон.|That's a weird question.|Дивне запитання.
-wise|мудрий|It was a wise decision.|Це було мудре рішення.|My grandfather is a wise man.|Мій дід мудра людина.
+absent-minded|неуважний, розсіяний|My uncle is very absent-minded.|Мій дядько дуже розсіяний.|An absent-minded man lost his ticket.|Розсіяний чоловік загубив квиток.|The absent-minded man lost his hat.|Розсіяний чоловік загубив капелюх.
+bitter|гіркий, озлоблений|The coffee is too bitter.|Кава надто гірка.|He is bitter about losing his job.|Він озлоблений через утрату роботи.|This coffee is too bitter for me.|Ця кава для мене надто гірка.
+blunt|прямий, тупий|To be blunt, it's a bad idea.|Прямо кажучи, це погана ідея.|The knife is blunt.|Ніж тупий.|This knife is blunt.|Цей ніж тупий.
+brilliant|блискучий, чудовий|What a brilliant idea!|Яка блискуча ідея!|She is a brilliant student.|Вона блискуча студентка.|You have a brilliant idea!|У тебе блискуча ідея!
+cautious|обережний|Be cautious on the ice.|Будь обережний на льоду.|He is cautious with money.|Він обачний із грошима.|Be cautious on icy roads.|Будь обережним на слизьких дорогах.
+clumsy|незграбний|I'm so clumsy today!|Я сьогодні такий незграбний!|A clumsy waiter dropped the tray.|Незграбний офіціант упустив тацю.|I'm so clumsy, I dropped the cup.|Я такий незграбний, упустив чашку.
+compassionate|співчутливий|Nurses need to be compassionate.|Медсестри мають бути співчутливими.|He gave a compassionate answer.|Він дав співчутливу відповідь.|The nurse was kind and compassionate.|Медсестра була доброю і співчутливою.
+curious|допитливий|Children are naturally curious.|Діти від природи допитливі.|I'm curious to hear your opinion.|Цікаво почути твою думку.|Cats are curious animals.|Коти допитливі тварини.
+cynical|цинічний|Don't be so cynical.|Не будь таким цинічним.|Voters are becoming cynical.|Виборці стають цинічними.|Don't be so cynical about love.|Не будь таким цинічним щодо кохання.
+diligent|старанний|She is a diligent worker.|Вона старанна працівниця.|Diligent practice pays off.|Старанні вправи окупаються.|Diligent students get good results.|Старанні студенти мають добрі результати.
+dull|нудний, тьмяний|The lecture was dull.|Лекція була нудна.|It's a dull, grey day.|Сьогодні похмурий, сірий день.|The film was so dull that I fell asleep.|Фільм був такий нудний, що я заснув.
+enthusiastic|захоплений, завзятий|He's enthusiastic about the trip.|Він у захваті від поїздки.|We need enthusiastic volunteers.|Нам потрібні завзяті волонтери.|The fans were very enthusiastic.|Уболівальники були дуже захоплені.
+fierce|лютий, жорсткий|Competition is fierce.|Конкуренція жорстка.|A fierce dog guards the house.|Дім стереже лютий собака.|There is fierce competition for jobs.|За роботу точиться жорстка конкуренція.
+fragile|крихкий|Careful, it's fragile.|Обережно, це крихке.|The peace is still fragile.|Мир іще крихкий.|Be careful, the glass is fragile.|Обережно, скло крихке.
+gifted|обдарований|She is a gifted pianist.|Вона обдарована піаністка.|This school is for gifted children.|Ця школа для обдарованих дітей.|The school helps gifted children.|Школа допомагає обдарованим дітям.
+gullible|довірливий, легковірний|He's too gullible.|Він надто довірливий.|Gullible tourists pay double.|Легковірні туристи платять удвічі.|He is so gullible, he believes anything.|Він такий довірливий, вірить усьому.
+immature|незрілий|His reaction was immature.|Його реакція була незріла.|She's immature for her age.|Вона незріла як на свій вік.|That was an immature joke.|Це був дитячий, незрілий жарт.
+impatient|нетерплячий|Don't be so impatient.|Не будь таким нетерплячим.|Impatient drivers cause accidents.|Нетерплячі водії спричиняють аварії.|Don't be impatient, wait your turn.|Не будь нетерплячим, чекай своєї черги.
+indifferent|байдужий|He seemed indifferent to the news.|Здавалося, новина йому байдужа.|I'm indifferent to fashion.|Мені байдужа мода.|He seems indifferent to my problems.|Він, здається, байдужий до моїх проблем.
+insecure|невпевнений у собі|Teenagers often feel insecure.|Підлітки часто невпевнені в собі.|He's insecure about his accent.|Він соромиться свого акценту.|Many teenagers feel insecure.|Багато підлітків почуваються невпевнено.
+narrow|вузький|The street is very narrow.|Вулиця дуже вузька.|They won by a narrow margin.|Вони перемогли з мінімальною перевагою.|The streets of the old town are narrow.|Вулиці старого міста вузькі.
+neat|охайний|Her handwriting is neat.|У неї охайний почерк.|Keep your desk neat.|Тримай стіл в охайності.|Her handwriting is very neat.|У неї дуже охайний почерк.
+optimistic|оптимістичний|I'm optimistic about the exam.|Я оптимістично дивлюся на іспит.|It's an optimistic forecast.|Це оптимістичний прогноз.|Stay optimistic, things will improve.|Лишайся оптимістом, усе налагодиться.
+pessimistic|песимістичний|Don't be so pessimistic.|Не будь таким песимістом.|Analysts are pessimistic.|Аналітики песимістичні.|He has a pessimistic view of the future.|У нього песимістичний погляд на майбутнє.
+polite|чемний|It's polite to say thank you.|Чемно казати «дякую».|He gave a polite smile.|Він чемно всміхнувся.|It is polite to say thank you.|Казати «дякую» чемно.
+rude|грубий|The driver was rude.|Водій був грубий.|It's rude to stare.|Витріщатися нечемно.|The waiter was rude to us.|Офіціант був з нами грубий.
+sincere|щирий|Please accept my sincere apologies.|Прийміть мої щирі вибачення.|She sounded sincere.|Вона говорила щиро.|Please accept my sincere thanks.|Прийміть, будь ласка, мою щиру подяку.
+spontaneous|спонтанний|It was a spontaneous decision.|Це було спонтанне рішення.|I love spontaneous trips.|Люблю спонтанні поїздки.|We took a spontaneous trip to the sea.|Ми спонтанно поїхали до моря.
+stingy|скупий|He's too stingy to leave a tip.|Він заскупий, щоб лишити чайові.|Don't be stingy with praise.|Не скупися на похвалу.|He is too stingy to leave a tip.|Він надто скупий, щоб лишити чайові.
+talkative|балакучий|My neighbour is very talkative.|Мій сусід дуже балакучий.|She's not talkative in the morning.|Уранці вона небалакуча.|The taxi driver was very talkative.|Таксист був дуже балакучий.
+tidy|охайний, прибраний|His room is always tidy.|Його кімната завжди прибрана.|Please tidy your desk.|Прибери, будь ласка, на столі.|Your desk is so tidy today!|Твій стіл сьогодні такий прибраний!
+tough|важкий, міцний|It was a tough year.|Це був важкий рік.|The meat is tough.|М'ясо жорстке.|It was a tough exam.|Це був важкий іспит.
+upset|засмучений|She was upset about the grade.|Вона засмутилася через оцінку.|I didn't mean to upset you.|Я не хотів тебе засмутити.|Why are you upset?|Чому ти засмучений?
+versatile|універсальний, різнобічний|Eggs are a versatile food.|Яйця: універсальний продукт.|He's a versatile actor.|Він різнобічний актор.|An egg is a versatile ingredient.|Яйце універсальний складник.
+weird|дивний|I had a weird dream.|Мені наснився дивний сон.|That's a weird question.|Дивне запитання.|I had a weird dream last night.|Мені вночі снився дивний сон.
+wise|мудрий|It was a wise decision.|Це було мудре рішення.|My grandfather is a wise man.|Мій дід мудра людина.|My grandmother is a wise woman.|Моя бабуся мудра жінка.
 # Collocations and set phrases 2
-as far as I know|наскільки мені відомо|As far as I know, he's abroad.|Наскільки мені відомо, він за кордоном.|It's free, as far as I know.|Наскільки я знаю, це безплатно.
-at first glance|на перший погляд|At first glance, it seems easy.|На перший погляд це здається легким.|They look the same at first glance.|На перший погляд вони однакові.
-at the expense of|за рахунок, коштом|He succeeded at the expense of his health.|Він досяг успіху коштом здоров'я.|Growth came at the expense of nature.|Зростання відбулося за рахунок природи.
-back to square one|знову з нуля|The plan failed, so we're back to square one.|План провалився, тож починаємо з нуля.|One error put us back to square one.|Одна помилка повернула нас на початок.
-beat around the bush|ходити навколо та довкола|Stop beating around the bush!|Годі ходити околяса!|She never beats around the bush.|Вона завжди говорить прямо.
-by all means|звісно, будь ласка|"May I sit here?" "By all means."|«Можна тут сісти?» «Звісно».|By all means, take your time.|Звісно, не поспішайте.
-by far|безперечно, набагато|It's by far the best café here.|Це безперечно найкраща кав'ярня тут.|She is by far the fastest.|Вона набагато швидша за всіх.
-come in handy|стати в пригоді|A torch may come in handy.|Ліхтарик може стати в пригоді.|Your advice came in handy.|Твоя порада стала в пригоді.
-come true|здійснитися|Her dream came true.|Її мрія здійснилася.|I hope it comes true.|Сподіваюся, це здійсниться.
-cross my mind|спасти на думку|It never crossed my mind.|Мені таке й на думку не спадало.|A strange idea crossed his mind.|Йому спала на думку дивна ідея.
-do your best|старатися щосили|Just do your best.|Просто зроби все, що можеш.|I did my best but failed.|Я старався щосили, та не вийшло.
-fall into place|стати на свої місця|Suddenly everything fell into place.|Раптом усе стало на свої місця.|Things will fall into place.|Усе владнається.
-for the time being|наразі, поки що|I'm staying here for the time being.|Поки що я лишаюся тут.|For the time being, nothing changes.|Наразі нічого не змінюється.
-from scratch|з нуля|She built the company from scratch.|Вона збудувала компанію з нуля.|I made the cake from scratch.|Я спік торт із нуля.
-get to the point|перейти до суті|Please get to the point.|Прошу, до суті.|He never gets to the point.|Він ніколи не каже по суті.
-go without saying|само собою зрозуміло|It goes without saying that we'll help.|Само собою, ми допоможемо.|That goes without saying.|Це й так зрозуміло.
-have a word with|поговорити з|Can I have a word with you?|Можна тебе на слово?|I'll have a word with the manager.|Я поговорю з менеджером.
-have in common|мати спільне|We have a lot in common.|У нас багато спільного.|They have nothing in common.|У них немає нічого спільного.
-hit the nail on the head|влучити в точку|You hit the nail on the head.|Ти влучив у саму точку.|Her comment hit the nail on the head.|Її зауваження було в точку.
-in a hurry|поспішаючи|Sorry, I'm in a hurry.|Вибач, я поспішаю.|He left in a hurry.|Він пішов поспіхом.
-in charge of|відповідальний за|She's in charge of marketing.|Вона відповідає за маркетинг.|Who's in charge here?|Хто тут головний?
-in the meantime|тим часом|Dinner's at seven; in the meantime, relax.|Вечеря о сьомій, а тим часом відпочивай.|In the meantime, I'll call him.|Тим часом я йому зателефоную.
-in vain|марно|We waited in vain.|Ми чекали марно.|All his efforts were in vain.|Усі його зусилля були марні.
-it depends on|залежить від|It depends on the weather.|Залежить від погоди.|The price depends on the size.|Ціна залежить від розміру.
-it's up to you|вирішувати тобі|Pizza or pasta? It's up to you.|Піца чи паста? Вирішуй сам.|It's up to you to choose.|Вибирати тобі.
-keep in touch|підтримувати зв'язок|Let's keep in touch.|Будьмо на зв'язку.|We kept in touch for years.|Ми роками підтримували зв'язок.
-make a difference|мати значення, змінювати|Small steps make a difference.|Малі кроки мають значення.|Your help made a real difference.|Твоя допомога справді все змінила.
-make a fuss|здіймати галас|Don't make a fuss.|Не здіймай галасу.|He made a fuss about the bill.|Він влаштував сцену через рахунок.
-make fun of|глузувати з|Don't make fun of him.|Не глузуй з нього.|They made fun of my hat.|Вони глузували з мого капелюха.
-make sense|мати сенс|That doesn't make sense.|Це не має сенсу.|Does it make sense to you?|Тобі це зрозуміло?
-miss the point|не розуміти суті|You're missing the point.|Ти не розумієш суті.|He completely missed the point.|Він зовсім не вловив суті.
-no wonder|не дивно|No wonder you're tired.|Не дивно, що ти втомлений.|It's no wonder she left.|Не дивно, що вона пішла.
-on behalf of|від імені|I'm calling on behalf of my father.|Я телефоную від імені батька.|She thanked us on behalf of the team.|Вона подякувала нам від імені команди.
-on the verge of|на межі|He was on the verge of tears.|Він ледь не плакав.|The firm is on the verge of bankruptcy.|Фірма на межі банкрутства.
-out of the blue|як грім серед ясного неба|She called out of the blue.|Вона подзвонила зовсім несподівано.|The offer came out of the blue.|Пропозиція надійшла несподівано.
-out of the question|виключено|A new car is out of the question.|Про нове авто не може бути й мови.|Quitting now is out of the question.|Кинути зараз: виключено.
-pull someone's leg|жартувати з когось|Relax, I'm pulling your leg.|Спокійно, я жартую.|Are you pulling my leg?|Ти мене розігруєш?
-put yourself in my shoes|постав себе на моє місце|Put yourself in my shoes.|Постав себе на моє місце.|He never puts himself in others' shoes.|Він ніколи не ставить себе на місце інших.
-see eye to eye|сходитися в поглядах|We don't always see eye to eye.|Ми не завжди сходимося в поглядах.|They see eye to eye on politics.|У політиці вони однодумці.
-take care of|дбати про|Take care of yourself.|Бережи себе.|She takes care of two dogs.|Вона доглядає двох собак.
-take place|відбуватися|The meeting takes place on Monday.|Зустріч відбудеться в понеділок.|The festival takes place in July.|Фестиваль відбувається в липні.
-take your time|не поспішай|Take your time, there's no rush.|Не поспішай, немає куди.|He took his time to answer.|Він відповідав неквапом.
-the other way round|навпаки|No, it's the other way round.|Ні, усе навпаки.|Try it the other way round.|Спробуй навпаки.
-think outside the box|мислити нестандартно|We need to think outside the box.|Нам треба мислити нестандартно.|She thinks outside the box.|Вона мислить нестандартно.
-to be honest|чесно кажучи|To be honest, I didn't like it.|Чесно кажучи, мені не сподобалося.|I'm tired, to be honest.|Чесно кажучи, я втомився.
-turn a blind eye|заплющувати очі на|He turned a blind eye to the problem.|Він заплющив очі на проблему.|We can't turn a blind eye.|Ми не можемо цього не помічати.
-waste of time|марнування часу|This meeting is a waste of time.|Ця нарада: марнування часу.|It wasn't a waste of time.|Час минув недарма.
+as far as I know|наскільки мені відомо|As far as I know, he's abroad.|Наскільки мені відомо, він за кордоном.|It's free, as far as I know.|Наскільки я знаю, це безплатно.|As far as I know, he lives alone.|Наскільки мені відомо, він живе сам.
+at first glance|на перший погляд|At first glance, it seems easy.|На перший погляд це здається легким.|They look the same at first glance.|На перший погляд вони однакові.|At first glance, the house looked empty.|На перший погляд дім здавався порожнім.
+at the expense of|за рахунок, коштом|He succeeded at the expense of his health.|Він досяг успіху коштом здоров'я.|Growth came at the expense of nature.|Зростання відбулося за рахунок природи.|Don't work at the expense of your health.|Не працюй коштом здоров'я.
+back to square one|знову з нуля|The plan failed, so we're back to square one.|План провалився, тож починаємо з нуля.|One error put us back to square one.|Одна помилка повернула нас на початок.|The plan failed, so it's back to square one.|План провалився, тож знову з нуля.
+beat around the bush|ходити навколо та довкола|Stop beating around the bush!|Годі ходити околяса!|She never beats around the bush.|Вона завжди говорить прямо.|Don't beat around the bush, tell me the price.|Не ходи околяса, назви ціну.
+by all means|звісно, будь ласка|"May I sit here?" "By all means."|«Можна тут сісти?» «Звісно».|By all means, take your time.|Звісно, не поспішайте.|By all means, take a seat.|Звісно, сідайте.
+by far|безперечно, набагато|It's by far the best café here.|Це безперечно найкраща кав'ярня тут.|She is by far the fastest.|Вона набагато швидша за всіх.|This is by far the best pizza in town.|Це безперечно найкраща піца в місті.
+come in handy|стати в пригоді|A torch may come in handy.|Ліхтарик може стати в пригоді.|Your advice came in handy.|Твоя порада стала в пригоді.|Your umbrella came in handy yesterday.|Учора твоя парасолька стала в пригоді.
+come true|здійснитися|Her dream came true.|Її мрія здійснилася.|I hope it comes true.|Сподіваюся, це здійсниться.|Her dream finally came true.|Її мрія нарешті здійснилася.
+cross my mind|спасти на думку|It never crossed my mind.|Мені таке й на думку не спадало.|A strange idea crossed his mind.|Йому спала на думку дивна ідея.|It never crossed my mind to ask.|Мені й на думку не спало спитати.
+do your best|старатися щосили|Just do your best.|Просто зроби все, що можеш.|I did my best but failed.|Я старався щосили, та не вийшло.|Just do your best tomorrow.|Просто постарайся завтра щосили.
+fall into place|стати на свої місця|Suddenly everything fell into place.|Раптом усе стало на свої місця.|Things will fall into place.|Усе владнається.|Then everything fell into place.|Тоді все стало на свої місця.
+for the time being|наразі, поки що|I'm staying here for the time being.|Поки що я лишаюся тут.|For the time being, nothing changes.|Наразі нічого не змінюється.|Stay here for the time being.|Поки що залишся тут.
+from scratch|з нуля|She built the company from scratch.|Вона збудувала компанію з нуля.|I made the cake from scratch.|Я спік торт із нуля.|She learned Spanish from scratch.|Вона вивчила іспанську з нуля.
+get to the point|перейти до суті|Please get to the point.|Прошу, до суті.|He never gets to the point.|Він ніколи не каже по суті.|He talked for an hour before he got to the point.|Він говорив годину, перш ніж перейшов до суті.
+go without saying|само собою зрозуміло|It goes without saying that we'll help.|Само собою, ми допоможемо.|That goes without saying.|Це й так зрозуміло.|It goes without saying that you are invited.|Само собою зрозуміло, що ти запрошений.
+have a word with|поговорити з|Can I have a word with you?|Можна тебе на слово?|I'll have a word with the manager.|Я поговорю з менеджером.|The teacher wants to have a word with your parents.|Учителька хоче поговорити з твоїми батьками.
+have in common|мати спільне|We have a lot in common.|У нас багато спільного.|They have nothing in common.|У них немає нічого спільного.|What do cats and lions have in common?|Що спільного мають коти й леви?
+hit the nail on the head|влучити в точку|You hit the nail on the head.|Ти влучив у саму точку.|Her comment hit the nail on the head.|Її зауваження було в точку.|Her short answer hit the nail on the head.|Її коротка відповідь влучила в точку.
+in a hurry|поспішаючи|Sorry, I'm in a hurry.|Вибач, я поспішаю.|He left in a hurry.|Він пішов поспіхом.|I can't talk now, I'm in a hurry.|Не можу говорити, я поспішаю.
+in charge of|відповідальний за|She's in charge of marketing.|Вона відповідає за маркетинг.|Who's in charge here?|Хто тут головний?|Who is in charge of this shop?|Хто тут головний у крамниці?
+in the meantime|тим часом|Dinner's at seven; in the meantime, relax.|Вечеря о сьомій, а тим часом відпочивай.|In the meantime, I'll call him.|Тим часом я йому зателефоную.|Dinner is at eight. In the meantime, have some tea.|Вечеря о восьмій. А тим часом випий чаю.
+in vain|марно|We waited in vain.|Ми чекали марно.|All his efforts were in vain.|Усі його зусилля були марні.|We searched for the ring in vain.|Ми марно шукали каблучку.
+it depends on|залежить від|It depends on the weather.|Залежить від погоди.|The price depends on the size.|Ціна залежить від розміру.|How long it takes depends on the traffic.|Скільки це триватиме, залежить від руху.
+it's up to you|вирішувати тобі|Pizza or pasta? It's up to you.|Піца чи паста? Вирішуй сам.|It's up to you to choose.|Вибирати тобі.|It's up to you whether we stay or go.|Лишаємося чи йдемо, вирішувати тобі.
+keep in touch|підтримувати зв'язок|Let's keep in touch.|Будьмо на зв'язку.|We kept in touch for years.|Ми роками підтримували зв'язок.|Let's keep in touch after school.|Підтримуймо зв'язок після школи.
+make a difference|мати значення, змінювати|Small steps make a difference.|Малі кроки мають значення.|Your help made a real difference.|Твоя допомога справді все змінила.|Your help made a big difference.|Твоя допомога багато змінила.
+make a fuss|здіймати галас|Don't make a fuss.|Не здіймай галасу.|He made a fuss about the bill.|Він влаштував сцену через рахунок.|Don't make a fuss about nothing.|Не здіймай галасу через дрібниці.
+make fun of|глузувати з|Don't make fun of him.|Не глузуй з нього.|They made fun of my hat.|Вони глузували з мого капелюха.|It's not nice to make fun of others.|Негарно глузувати з інших.
+make sense|мати сенс|That doesn't make sense.|Це не має сенсу.|Does it make sense to you?|Тобі це зрозуміло?|Your answer doesn't make sense.|Твоя відповідь не має сенсу.
+miss the point|не розуміти суті|You're missing the point.|Ти не розумієш суті.|He completely missed the point.|Він зовсім не вловив суті.|I think you missed the point.|Гадаю, ти не зрозумів суті.
+no wonder|не дивно|No wonder you're tired.|Не дивно, що ти втомлений.|It's no wonder she left.|Не дивно, що вона пішла.|No wonder you are tired, it's midnight.|Не дивно, що ти втомлений, уже північ.
+on behalf of|від імені|I'm calling on behalf of my father.|Я телефоную від імені батька.|She thanked us on behalf of the team.|Вона подякувала нам від імені команди.|I am calling on behalf of my father.|Я телефоную від імені батька.
+on the verge of|на межі|He was on the verge of tears.|Він ледь не плакав.|The firm is on the verge of bankruptcy.|Фірма на межі банкрутства.|She was on the verge of tears.|Вона була на межі сліз.
+out of the blue|як грім серед ясного неба|She called out of the blue.|Вона подзвонила зовсім несподівано.|The offer came out of the blue.|Пропозиція надійшла несподівано.|He called me out of the blue.|Він зателефонував мені ні сіло ні впало.
+out of the question|виключено|A new car is out of the question.|Про нове авто не може бути й мови.|Quitting now is out of the question.|Кинути зараз: виключено.|Leaving now is out of the question.|Піти зараз виключено.
+pull someone's leg|жартувати з когось|Relax, I'm pulling your leg.|Спокійно, я жартую.|Are you pulling my leg?|Ти мене розігруєш?|Relax, I'm only pulling your leg.|Розслабся, я просто жартую з тебе.
+put yourself in my shoes|постав себе на моє місце|Put yourself in my shoes.|Постав себе на моє місце.|He never puts himself in others' shoes.|Він ніколи не ставить себе на місце інших.|Put yourself in my shoes for a moment.|Постав себе на мить на моє місце.
+see eye to eye|сходитися в поглядах|We don't always see eye to eye.|Ми не завжди сходимося в поглядах.|They see eye to eye on politics.|У політиці вони однодумці.|My parents and I don't see eye to eye.|Ми з батьками не сходимося в поглядах.
+take care of|дбати про|Take care of yourself.|Бережи себе.|She takes care of two dogs.|Вона доглядає двох собак.|Who will take care of the garden?|Хто подбає про сад?
+take place|відбуватися|The meeting takes place on Monday.|Зустріч відбудеться в понеділок.|The festival takes place in July.|Фестиваль відбувається в липні.|The concert takes place on Sunday.|Концерт відбудеться в неділю.
+take your time|не поспішай|Take your time, there's no rush.|Не поспішай, немає куди.|He took his time to answer.|Він відповідав неквапом.|Take your time, there is no rush.|Не поспішай, часу досить.
+the other way round|навпаки|No, it's the other way round.|Ні, усе навпаки.|Try it the other way round.|Спробуй навпаки.|I'm not angry, it's the other way round.|Я не серджуся, якраз навпаки.
+think outside the box|мислити нестандартно|We need to think outside the box.|Нам треба мислити нестандартно.|She thinks outside the box.|Вона мислить нестандартно.|We need people who think outside the box.|Нам потрібні люди, які мислять нестандартно.
+to be honest|чесно кажучи|To be honest, I didn't like it.|Чесно кажучи, мені не сподобалося.|I'm tired, to be honest.|Чесно кажучи, я втомився.|To be honest, I didn't like the film.|Чесно кажучи, фільм мені не сподобався.
+turn a blind eye|заплющувати очі на|He turned a blind eye to the problem.|Він заплющив очі на проблему.|We can't turn a blind eye.|Ми не можемо цього не помічати.|The teacher turned a blind eye to it.|Учитель заплющив на це очі.
+waste of time|марнування часу|This meeting is a waste of time.|Ця нарада: марнування часу.|It wasn't a waste of time.|Час минув недарма.|The meeting was a waste of time.|Нарада була марнуванням часу.
 # Health and body C1
-ache|боліти, ниючий біль|My back aches.|У мене ниє спина.|I have a dull ache in my knee.|У мене ниє коліно.
-bruise|синець|I have a bruise on my arm.|У мене синець на руці.|Peaches bruise easily.|Персики легко мнуться.
-contagious|заразний|The flu is contagious.|Грип заразний.|Her laughter is contagious.|Її сміх заразливий.
-cure|вилікувати, ліки|There is no cure yet.|Ліків поки немає.|The doctor cured him.|Лікар його вилікував.
-dehydrated|зневоднений|Drink or you'll get dehydrated.|Пий, бо буде зневоднення.|The patient was dehydrated.|Пацієнт був зневоднений.
-diagnosis|діагноз|The diagnosis was correct.|Діагноз був правильний.|We're waiting for a diagnosis.|Ми чекаємо на діагноз.
-dizzy|запаморочений|I feel dizzy.|У мене паморочиться голова.|Heights make her dizzy.|Від висоти в неї паморочиться голова.
-fracture|перелом|He has a fracture in his wrist.|У нього перелом зап'ястка.|The fracture healed quickly.|Перелом швидко зрісся.
-immune system|імунна система|Sleep helps your immune system.|Сон допомагає імунній системі.|A weak immune system is dangerous.|Слабкий імунітет небезпечний.
-infection|інфекція|Wash the cut to prevent infection.|Промий поріз, щоб не було інфекції.|She has an ear infection.|У неї запалення вуха.
-insomnia|безсоння|Coffee can cause insomnia.|Кава може спричинити безсоння.|He suffers from insomnia.|Він потерпає від безсоння.
-mental health|психічне здоров'я|Mental health matters.|Психічне здоров'я важливе.|Walking improves mental health.|Прогулянки поліпшують психічне здоров'я.
-numb|онімілий|My fingers are numb with cold.|Пальці заніміли від холоду.|She felt numb after the news.|Після новини вона заціпеніла.
-side effect|побічна дія|Does it have side effects?|Чи є побічна дія?|Sleepiness is a side effect.|Сонливість: побічна дія.
-sore|болючий, натертий|I have a sore throat.|У мене болить горло.|My legs are sore after the run.|Після бігу болять ноги.
-surgery|операція|He needs heart surgery.|Йому потрібна операція на серці.|The surgery went well.|Операція пройшла добре.
-swollen|опухлий|My ankle is swollen.|У мене опухла щиколотка.|Her eyes were swollen from crying.|Її очі опухли від сліз.
-vaccine|вакцина|The vaccine is safe.|Вакцина безпечна.|They developed a new vaccine.|Вони розробили нову вакцину.
-wound|рана|The wound is healing.|Рана гоїться.|He was wounded in the leg.|Його поранило в ногу.
+ache|боліти, ниючий біль|My back aches.|У мене ниє спина.|I have a dull ache in my knee.|У мене ниє коліно.|My legs ache after the long walk.|Після довгої прогулянки в мене болять ноги.
+bruise|синець|I have a bruise on my arm.|У мене синець на руці.|Peaches bruise easily.|Персики легко мнуться.|I have a big bruise on my knee.|У мене великий синець на коліні.
+contagious|заразний|The flu is contagious.|Грип заразний.|Her laughter is contagious.|Її сміх заразливий.|Is this disease contagious?|Ця хвороба заразна?
+cure|вилікувати, ліки|There is no cure yet.|Ліків поки немає.|The doctor cured him.|Лікар його вилікував.|There is still no cure for a cold.|Ліків від застуди досі немає.
+dehydrated|зневоднений|Drink or you'll get dehydrated.|Пий, бо буде зневоднення.|The patient was dehydrated.|Пацієнт був зневоднений.|Drink water or you'll get dehydrated.|Пий воду, бо зневоднишся.
+diagnosis|діагноз|The diagnosis was correct.|Діагноз був правильний.|We're waiting for a diagnosis.|Ми чекаємо на діагноз.|The doctor made the wrong diagnosis.|Лікар поставив хибний діагноз.
+dizzy|запаморочений|I feel dizzy.|У мене паморочиться голова.|Heights make her dizzy.|Від висоти в неї паморочиться голова.|I feel dizzy when I stand up quickly.|Коли я швидко встаю, у мене паморочиться голова.
+fracture|перелом|He has a fracture in his wrist.|У нього перелом зап'ястка.|The fracture healed quickly.|Перелом швидко зрісся.|The X-ray showed a small fracture.|Рентген показав невеликий перелом.
+immune system|імунна система|Sleep helps your immune system.|Сон допомагає імунній системі.|A weak immune system is dangerous.|Слабкий імунітет небезпечний.|Vitamins support the immune system.|Вітаміни підтримують імунну систему.
+infection|інфекція|Wash the cut to prevent infection.|Промий поріз, щоб не було інфекції.|She has an ear infection.|У неї запалення вуха.|Wash the cut to avoid infection.|Промий поріз, щоб уникнути інфекції.
+insomnia|безсоння|Coffee can cause insomnia.|Кава може спричинити безсоння.|He suffers from insomnia.|Він потерпає від безсоння.|Coffee at night causes insomnia.|Кава на ніч спричиняє безсоння.
+mental health|психічне здоров'я|Mental health matters.|Психічне здоров'я важливе.|Walking improves mental health.|Прогулянки поліпшують психічне здоров'я.|Walking is good for your mental health.|Ходьба корисна для психічного здоров'я.
+numb|онімілий|My fingers are numb with cold.|Пальці заніміли від холоду.|She felt numb after the news.|Після новини вона заціпеніла.|My leg went numb during the flight.|Під час польоту в мене заніміла нога.
+side effect|побічна дія|Does it have side effects?|Чи є побічна дія?|Sleepiness is a side effect.|Сонливість: побічна дія.|Does this pill have side effects?|Ця пігулка має побічну дію?
+sore|болючий, натертий|I have a sore throat.|У мене болить горло.|My legs are sore after the run.|Після бігу болять ноги.|My feet are sore after the hike.|Після походу в мене натерті ноги.
+surgery|операція|He needs heart surgery.|Йому потрібна операція на серці.|The surgery went well.|Операція пройшла добре.|The surgery took five hours.|Операція тривала п'ять годин.
+swollen|опухлий|My ankle is swollen.|У мене опухла щиколотка.|Her eyes were swollen from crying.|Її очі опухли від сліз.|The bee sting left a swollen spot.|Після укусу бджоли лишилося опухле місце.
+vaccine|вакцина|The vaccine is safe.|Вакцина безпечна.|They developed a new vaccine.|Вони розробили нову вакцину.|The vaccine is free for children.|Для дітей вакцина безкоштовна.
+wound|рана|The wound is healing.|Рана гоїться.|He was wounded in the leg.|Його поранило в ногу.|Clean the wound with warm water.|Промий рану теплою водою.

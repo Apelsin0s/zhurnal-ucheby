@@ -1,119 +1,119 @@
 # Думки і рішення (B1)
-myśleć|думати|O czym myślisz?|Про що ти думаєш?|Myślę, że masz rację.|Думаю, ти маєш рацію.
-uważać|вважати; бути обережним|Uważam, że to dobry pomysł.|Я вважаю, що це гарна ідея.|Uważaj na samochody.|Обережно з машинами.
-sądzić|вважати, гадати|Co o tym sądzisz?|Що ти про це думаєш?|Nie sądzę, żeby przyszedł.|Не думаю, що він прийде.
-decyzja|рішення|To była trudna decyzja.|Це було важке рішення.|Podjęliśmy decyzję o przeprowadzce.|Ми прийняли рішення про переїзд.
-wybór|вибір|Nie miałem wyboru.|У мене не було вибору.|Sklep ma duży wybór butów.|У магазині великий вибір взуття.
-wybrać|вибрати|Wybierz jedną odpowiedź.|Вибери одну відповідь.|Trudno wybrać prezent.|Важко вибрати подарунок.
-powód|причина|Jaki był powód spóźnienia?|Яка була причина запізнення?|Mam powód do radości.|У мене є привід для радості.
-skutek|наслідок|Skutki kryzysu są widoczne.|Наслідки кризи помітні.|Próbował bez skutku.|Він намагався безрезультатно.
-rozwiązanie|розв'язання|Znaleźliśmy dobre rozwiązanie.|Ми знайшли гарне рішення.|Rozwiązanie zadania jest na końcu książki.|Розв'язок завдання в кінці книжки.
-pomysł|ідея|Mam pomysł na prezent.|У мене є ідея для подарунка.|To świetny pomysł!|Це чудова ідея!
-opinia|думка|W mojej opinii film był za długi.|На мою думку, фільм був задовгий.|Hotel ma dobre opinie.|Готель має добрі відгуки.
-zdanie|думка; речення|Zmieniłem zdanie.|Я змінив думку.|Napisz pięć zdań.|Напиши п'ять речень.
-racja|рація, слушність|Masz rację.|Ти маєш рацію.|Każdy chce mieć rację.|Кожен хоче мати рацію.
-prawda|правда|Powiedz prawdę.|Скажи правду.|To prawda, że się przeprowadzasz?|Це правда, що ти переїжджаєш?
-kłamstwo|брехня|To zwykłe kłamstwo.|Це звичайна брехня.|Kłamstwo ma krótkie nogi.|У брехні короткі ноги.
-zgadzać się|погоджуватися|Zgadzam się z tobą.|Я з тобою погоджуюся.|Nie zgadzam się na te warunki.|Я не погоджуюся на ці умови.
-proponować|пропонувати|Proponuję spotkanie w środę.|Я пропоную зустріч у середу.|Co pan proponuje?|Що ви пропонуєте?
-radzić|радити|Radzę ci odpocząć.|Раджу тобі відпочити.|Jak sobie radzisz?|Як ти даєш собі раду?
-doradzać|радити, консультувати|Doradza firmom w sprawach podatków.|Він консультує фірми щодо податків.|Lekarz doradza więcej ruchu.|Лікар радить більше руху.
-próbować|пробувати|Próbuję zrozumieć tę regułę.|Я намагаюся зрозуміти це правило.|Spróbuj tego sera.|Спробуй цей сир.
-starać się|старатися|Staram się mówić po polsku.|Я стараюся говорити польською.|Starał się o pracę w banku.|Він намагався влаштуватися в банк.
-planować|планувати|Planujemy remont.|Ми плануємо ремонт.|Co planujesz na weekend?|Що ти плануєш на вихідні?
-zależeć|залежати|To zależy od pogody.|Це залежить від погоди.|Zależy mi na tobie.|Ти мені важливий.
-wydawać się|здаватися|Wydaje mi się, że pada.|Мені здається, що йде дощ.|To wydaje się łatwe.|Це здається легким.
-przekonać|переконати|Przekonałeś mnie.|Ти мене переконав.|Trudno ją przekonać.|Її важко переконати.
-udać się|вдатися|Udało mi się zdać egzamin.|Мені вдалося скласти іспит.|Ciasto się udało.|Пиріг вдався.
-osiągnąć|досягти|Osiągnęła swój cel.|Вона досягла своєї мети.|Firma osiągnęła rekordowy zysk.|Фірма досягла рекордного прибутку.
-cel|мета|Mój cel to poziom B2.|Моя мета це рівень B2.|Bez celu trudno się uczyć.|Без мети важко вчитися.
-sukces|успіх|Film odniósł sukces.|Фільм мав успіх.|Sukces wymaga pracy.|Успіх потребує праці.
-porażka|поразка|Porażka też czegoś uczy.|Поразка теж чогось учить.|To była bolesna porażka.|Це була болісна поразка.
-szansa|шанс|Dostałem drugą szansę.|Я отримав другий шанс.|Jest szansa na słońce.|Є шанс на сонце.
-umiejętność|уміння|Pisanie to ważna umiejętność.|Письмо це важливе вміння.|Jakie masz umiejętności?|Які в тебе вміння?
-wiedza|знання|Wiedza to potęga.|Знання це сила.|Ma dużą wiedzę o historii.|Він має великі знання з історії.
-rozwój|розвиток|Rozwój miasta trwa od lat.|Розвиток міста триває роками.|Firma inwestuje w rozwój pracowników.|Фірма інвестує в розвиток працівників.
-zmiana|зміна|To zmiana na lepsze.|Це зміна на краще.|Pracuję na nocną zmianę.|Я працюю в нічну зміну.
-możliwość|можливість|Mam możliwość pracy zdalnej.|У мене є можливість працювати віддалено.|Istnieje taka możliwość.|Така можливість існує.
+myśleć|думати|O czym myślisz?|Про що ти думаєш?|Myślę, że masz rację.|Думаю, ти маєш рацію.|Myślę o tobie codziennie.|Я думаю про тебе щодня.
+uważać|вважати; бути обережним|Uważam, że to dobry pomysł.|Я вважаю, що це гарна ідея.|Uważaj na samochody.|Обережно з машинами.|Uważam, że Ola ma talent.|Я вважаю, що Оля має талант.
+sądzić|вважати, гадати|Co o tym sądzisz?|Що ти про це думаєш?|Nie sądzę, żeby przyszedł.|Не думаю, що він прийде.|Co sądzisz o nowym szefie?|Що ти думаєш про нового начальника?
+decyzja|рішення|To była trudna decyzja.|Це було важке рішення.|Podjęliśmy decyzję o przeprowadzce.|Ми прийняли рішення про переїзд.|Decyzja zapadnie w piątek.|Рішення ухвалять у п'ятницю.
+wybór|вибір|Nie miałem wyboru.|У мене не було вибору.|Sklep ma duży wybór butów.|У магазині великий вибір взуття.|Mamy duży wybór serów.|У нас великий вибір сирів.
+wybrać|вибрати|Wybierz jedną odpowiedź.|Вибери одну відповідь.|Trudno wybrać prezent.|Важко вибрати подарунок.|Wybierz jedną kartę z talii.|Вибери одну карту з колоди.
+powód|причина|Jaki był powód spóźnienia?|Яка була причина запізнення?|Mam powód do radości.|У мене є привід для радості.|Z jakiego powodu płaczesz?|З якої причини ти плачеш?
+skutek|наслідок|Skutki kryzysu są widoczne.|Наслідки кризи помітні.|Próbował bez skutku.|Він намагався безрезультатно.|Skutki burzy widać wszędzie.|Наслідки бурі видно всюди.
+rozwiązanie|розв'язання|Znaleźliśmy dobre rozwiązanie.|Ми знайшли гарне рішення.|Rozwiązanie zadania jest na końcu książki.|Розв'язок завдання в кінці книжки.|Rozwiązanie jest na ostatniej stronie.|Розв'язання на останній сторінці.
+pomysł|ідея|Mam pomysł na prezent.|У мене є ідея для подарунка.|To świetny pomysł!|Це чудова ідея!|Kto wpadł na ten głupi pomysł?|Хто придумав цю дурну ідею?
+opinia|думка|W mojej opinii film był za długi.|На мою думку, фільм був задовгий.|Hotel ma dobre opinie.|Готель має добрі відгуки.|Opinie o tym hotelu są dobre.|Відгуки про цей готель добрі.
+zdanie|думка; речення|Zmieniłem zdanie.|Я змінив думку.|Napisz pięć zdań.|Напиши п'ять речень.|Moim zdaniem to za drogo.|На мою думку, це задорого.
+racja|рація, слушність|Masz rację.|Ти маєш рацію.|Każdy chce mieć rację.|Кожен хоче мати рацію.|Mama jak zawsze miała rację.|Мама, як завжди, мала рацію.
+prawda|правда|Powiedz prawdę.|Скажи правду.|To prawda, że się przeprowadzasz?|Це правда, що ти переїжджаєш?|Powiedz całą prawdę.|Скажи всю правду.
+kłamstwo|брехня|To zwykłe kłamstwo.|Це звичайна брехня.|Kłamstwo ma krótkie nogi.|У брехні короткі ноги.|Złapałam go na kłamstwie.|Я спіймала його на брехні.
+zgadzać się|погоджуватися|Zgadzam się z tobą.|Я з тобою погоджуюся.|Nie zgadzam się na te warunki.|Я не погоджуюся на ці умови.|Nie zgadzam się z tą oceną.|Я не згоден із цією оцінкою.
+proponować|пропонувати|Proponuję spotkanie w środę.|Я пропоную зустріч у середу.|Co pan proponuje?|Що ви пропонуєте?|Paweł proponuje wycieczkę rowerową.|Павел пропонує велопрогулянку.
+radzić|радити|Radzę ci odpocząć.|Раджу тобі відпочити.|Jak sobie radzisz?|Як ти даєш собі раду?|Co mi radzisz na ból głowy?|Що ти порадиш мені від болю голови?
+doradzać|радити, консультувати|Doradza firmom w sprawach podatków.|Він консультує фірми щодо податків.|Lekarz doradza więcej ruchu.|Лікар радить більше руху.|Prawnik doradza firmom.|Юрист консультує фірми.
+próbować|пробувати|Próbuję zrozumieć tę regułę.|Я намагаюся зрозуміти це правило.|Spróbuj tego sera.|Спробуй цей сир.|Próbuję otworzyć ten słoik.|Я пробую відкрити цю банку.
+starać się|старатися|Staram się mówić po polsku.|Я стараюся говорити польською.|Starał się o pracę w banku.|Він намагався влаштуватися в банк.|Staram się mówić po polsku w domu.|Я намагаюся говорити вдома польською.
+planować|планувати|Planujemy remont.|Ми плануємо ремонт.|Co planujesz na weekend?|Що ти плануєш на вихідні?|Planujemy remont na wiosnę.|Ми плануємо ремонт на весну.
+zależeć|залежати|To zależy od pogody.|Це залежить від погоди.|Zależy mi na tobie.|Ти мені важливий.|To zależy od ceny.|Це залежить від ціни.
+wydawać się|здаватися|Wydaje mi się, że pada.|Мені здається, що йде дощ.|To wydaje się łatwe.|Це здається легким.|Wydaje mi się, że ktoś puka.|Мені здається, що хтось стукає.
+przekonać|переконати|Przekonałeś mnie.|Ти мене переконав.|Trudno ją przekonać.|Її важко переконати.|Trudno przekonać mojego dziadka.|Мого дідуся важко переконати.
+udać się|вдатися|Udało mi się zdać egzamin.|Мені вдалося скласти іспит.|Ciasto się udało.|Пиріг вдався.|Ciasto udało się wspaniale.|Пиріг чудово вдався.
+osiągnąć|досягти|Osiągnęła swój cel.|Вона досягла своєї мети.|Firma osiągnęła rekordowy zysk.|Фірма досягла рекордного прибутку.|Sportowiec osiągnął świetny wynik.|Спортсмен досяг чудового результату.
+cel|мета|Mój cel to poziom B2.|Моя мета це рівень B2.|Bez celu trudno się uczyć.|Без мети важко вчитися.|Naszym celem jest szczyt.|Наша мета вершина.
+sukces|успіх|Film odniósł sukces.|Фільм мав успіх.|Sukces wymaga pracy.|Успіх потребує праці.|Film odniósł wielki sukces.|Фільм мав великий успіх.
+porażka|поразка|Porażka też czegoś uczy.|Поразка теж чогось учить.|To była bolesna porażka.|Це була болісна поразка.|Po porażce trener milczał.|Після поразки тренер мовчав.
+szansa|шанс|Dostałem drugą szansę.|Я отримав другий шанс.|Jest szansa na słońce.|Є шанс на сонце.|Daj mi jeszcze jedną szansę.|Дай мені ще один шанс.
+umiejętność|уміння|Pisanie to ważna umiejętność.|Письмо це важливе вміння.|Jakie masz umiejętności?|Які в тебе вміння?|Czytanie to ważna umiejętność.|Читання це важливе вміння.
+wiedza|знання|Wiedza to potęga.|Знання це сила.|Ma dużą wiedzę o historii.|Він має великі знання з історії.|Wiedza Kasi zaskoczyła wszystkich.|Знання Касі здивували всіх.
+rozwój|розвиток|Rozwój miasta trwa od lat.|Розвиток міста триває роками.|Firma inwestuje w rozwój pracowników.|Фірма інвестує в розвиток працівників.|Ruch jest ważny dla rozwoju dziecka.|Рух важливий для розвитку дитини.
+zmiana|зміна|To zmiana na lepsze.|Це зміна на краще.|Pracuję na nocną zmianę.|Я працюю в нічну зміну.|Czeka nas zmiana czasu.|На нас чекає переведення годинника.
+możliwość|можливість|Mam możliwość pracy zdalnej.|У мене є можливість працювати віддалено.|Istnieje taka możliwość.|Така можливість існує.|Mam możliwość pracy z domu.|Я маю можливість працювати з дому.
 # Суспільство і право
-państwo|держава; пані та панове|Polska to państwo w Unii Europejskiej.|Польща це держава в Європейському Союзі.|Czy państwo mają rezerwację?|Чи ви маєте бронювання?
-rząd|уряд|Rząd ogłosił nowe przepisy.|Уряд оголосив нові правила.|Rząd obniżył podatek.|Уряд знизив податок.
-wybory|вибори|Wybory odbędą się jesienią.|Вибори відбудуться восени.|Wygrali wybory niewielką różnicą.|Вони виграли вибори з невеликою різницею.
-prawo|право, закон|Prawo jest takie samo dla wszystkich.|Закон однаковий для всіх.|Masz prawo do odpowiedzi.|Ти маєш право на відповідь.
-ustawa|закон (документ)|Sejm przyjął ustawę.|Сейм ухвалив закон.|Nowa ustawa wchodzi w życie w styczniu.|Новий закон набирає чинності в січні.
-przepis|правило; рецепт страви|Przepisy zabraniają tu parkować.|Правила забороняють тут паркуватися.|Podaj mi przepis na sernik.|Дай мені рецепт сирника.
-obywatel|громадянин|Każdy obywatel może głosować.|Кожен громадянин може голосувати.|Jest obywatelem Ukrainy.|Він громадянин України.
-cudzoziemiec|іноземець|Urząd do spraw cudzoziemców jest tutaj.|Управління у справах іноземців тут.|Kurs jest dla cudzoziemców.|Курс для іноземців.
-dowód osobisty|посвідчення особи|Proszę pokazać dowód osobisty.|Покажіть, будь ласка, посвідчення особи.|Zgubiłem dowód osobisty.|Я загубив посвідчення особи.
-karta pobytu|посвідка на проживання|Czekam na kartę pobytu.|Я чекаю на посвідку на проживання.|Karta pobytu jest ważna trzy lata.|Посвідка дійсна три роки.
-wniosek|заява; висновок|Złożyłem wniosek w urzędzie.|Я подав заяву в установі.|Wniosek jest prosty.|Висновок простий.
-formularz|бланк, форма|Proszę wypełnić formularz.|Заповніть, будь ласка, бланк.|Formularz jest na stronie urzędu.|Форма є на сайті установи.
-zaświadczenie|довідка|Potrzebuję zaświadczenia z uczelni.|Мені потрібна довідка з університету.|Zaświadczenie odbiorę jutro.|Довідку я заберу завтра.
-podatek|податок|Podatek płacimy raz w roku.|Податок ми платимо раз на рік.|Podatki idą na drogi i szkoły.|Податки йдуть на дороги і школи.
-policja|поліція|Zadzwoń na policję.|Подзвони в поліцію.|Policja szuka świadków.|Поліція шукає свідків.
-mandat|штраф|Dostałem mandat za parkowanie.|Я отримав штраф за паркування.|Mandat wynosi sto złotych.|Штраф становить сто злотих.
-złodziej|злодій|Złodziej ukradł jej torebkę.|Злодій украв її сумочку.|Policja złapała złodzieja.|Поліція спіймала злодія.
-ukraść|вкрасти|Ukradli mi portfel w tramwaju.|У мене вкрали гаманець у трамваї.|Ktoś ukradł rower.|Хтось украв велосипед.
-wypadek|нещасний випадок, аварія|Na autostradzie był wypadek.|На автостраді була аварія.|W wypadku nikt nie zginął.|В аварії ніхто не загинув.
-pożar|пожежа|Straż ugasiła pożar.|Пожежники загасили пожежу.|Pożar wybuchł w nocy.|Пожежа спалахнула вночі.
-pomoc|допомога|Dziękuję za pomoc.|Дякую за допомогу.|Potrzebna jest szybka pomoc.|Потрібна швидка допомога.
-bezpieczeństwo|безпека|Bezpieczeństwo jest najważniejsze.|Безпека найважливіша.|Zapnij pasy dla bezpieczeństwa.|Пристебнися для безпеки.
-wolność|свобода|Wolność słowa to podstawa demokracji.|Свобода слова це основа демократії.|Walczyli o wolność.|Вони боролися за свободу.
-wojna|війна|Wojna zmieniła ich życie.|Війна змінила їхнє життя.|Uciekli przed wojną.|Вони втекли від війни.
-pokój na świecie|мир у світі|Wszyscy chcą pokoju na świecie.|Усі хочуть миру у світі.|Pracują dla pokoju na świecie.|Вони працюють заради миру у світі.
-społeczeństwo|суспільство|Społeczeństwo się starzeje.|Суспільство старіє.|Młodzi zmieniają społeczeństwo.|Молоді змінюють суспільство.
-kultura|культура|Interesuję się polską kulturą.|Я цікавлюся польською культурою.|To część naszej kultury.|Це частина нашої культури.
-święto|свято|Jutro jest święto, sklepy są zamknięte.|Завтра свято, магазини зачинені.|Jakie święta obchodzicie?|Які свята ви святкуєте?
-zwyczaj|звичай|To stary polski zwyczaj.|Це старий польський звичай.|Mam zwyczaj czytać przed snem.|У мене звичка читати перед сном.
+państwo|держава; пані та панове|Polska to państwo w Unii Europejskiej.|Польща це держава в Європейському Союзі.|Czy państwo mają rezerwację?|Чи ви маєте бронювання?|Czy państwo już zamówili?|Панове вже замовили?
+rząd|уряд|Rząd ogłosił nowe przepisy.|Уряд оголосив нові правила.|Rząd obniżył podatek.|Уряд знизив податок.|Rząd obniżył podatki.|Уряд знизив податки.
+wybory|вибори|Wybory odbędą się jesienią.|Вибори відбудуться восени.|Wygrali wybory niewielką różnicą.|Вони виграли вибори з невеликою різницею.|Wybory odbędą się w październiku.|Вибори відбудуться в жовтні.
+prawo|право, закон|Prawo jest takie samo dla wszystkich.|Закон однаковий для всіх.|Masz prawo do odpowiedzi.|Ти маєш право на відповідь.|Ola studiuje prawo w Lublinie.|Оля вивчає право в Любліні.
+ustawa|закон (документ)|Sejm przyjął ustawę.|Сейм ухвалив закон.|Nowa ustawa wchodzi w życie w styczniu.|Новий закон набирає чинності в січні.|Ustawa wchodzi w życie w maju.|Закон набуває чинності в травні.
+przepis|правило; рецепт страви|Przepisy zabraniają tu parkować.|Правила забороняють тут паркуватися.|Podaj mi przepis na sernik.|Дай мені рецепт сирника.|Daj mi przepis na ten żurek.|Дай мені рецепт цього журека.
+obywatel|громадянин|Każdy obywatel może głosować.|Кожен громадянин може голосувати.|Jest obywatelem Ukrainy.|Він громадянин України.|Obywatel ma prawo głosu.|Громадянин має право голосу.
+cudzoziemiec|іноземець|Urząd do spraw cudzoziemców jest tutaj.|Управління у справах іноземців тут.|Kurs jest dla cudzoziemców.|Курс для іноземців.|Cudzoziemcy uczą się polskiego.|Іноземці вчать польську.
+dowód osobisty|посвідчення особи|Proszę pokazać dowód osobisty.|Покажіть, будь ласка, посвідчення особи.|Zgubiłem dowód osobisty.|Я загубив посвідчення особи.|Zgubiłem dowód osobisty w pociągu.|Я загубив посвідчення особи в поїзді.
+karta pobytu|посвідка на проживання|Czekam na kartę pobytu.|Я чекаю на посвідку на проживання.|Karta pobytu jest ważna trzy lata.|Посвідка дійсна три роки.|Czekam na kartę pobytu od marca.|Чекаю на посвідку на проживання з березня.
+wniosek|заява; висновок|Złożyłem wniosek w urzędzie.|Я подав заяву в установі.|Wniosek jest prosty.|Висновок простий.|Wniosek rozpatrzą w ciągu miesiąca.|Заяву розглянуть протягом місяця.
+formularz|бланк, форма|Proszę wypełnić formularz.|Заповніть, будь ласка, бланк.|Formularz jest na stronie urzędu.|Форма є на сайті установи.|Formularz jest też po ukraińsku.|Бланк є також українською.
+zaświadczenie|довідка|Potrzebuję zaświadczenia z uczelni.|Мені потрібна довідка з університету.|Zaświadczenie odbiorę jutro.|Довідку я заберу завтра.|Potrzebuję zaświadczenia ze szkoły.|Мені потрібна довідка зі школи.
+podatek|податок|Podatek płacimy raz w roku.|Податок ми платимо раз на рік.|Podatki idą na drogi i szkoły.|Податки йдуть на дороги і школи.|Podatek płaci się do końca kwietnia.|Податок сплачують до кінця квітня.
+policja|поліція|Zadzwoń na policję.|Подзвони в поліцію.|Policja szuka świadków.|Поліція шукає свідків.|Policja zamknęła drogę.|Поліція перекрила дорогу.
+mandat|штраф|Dostałem mandat za parkowanie.|Я отримав штраф за паркування.|Mandat wynosi sto złotych.|Штраф становить сто злотих.|Dostałem mandat za złe parkowanie.|Я отримав штраф за неправильне паркування.
+złodziej|злодій|Złodziej ukradł jej torebkę.|Злодій украв її сумочку.|Policja złapała złodzieja.|Поліція спіймала злодія.|Złodziej uciekł przez okno.|Злодій утік через вікно.
+ukraść|вкрасти|Ukradli mi portfel w tramwaju.|У мене вкрали гаманець у трамваї.|Ktoś ukradł rower.|Хтось украв велосипед.|Ktoś ukradł mi rower spod bloku.|Хтось украв мій велосипед з-під будинку.
+wypadek|нещасний випадок, аварія|Na autostradzie był wypadek.|На автостраді була аварія.|W wypadku nikt nie zginął.|В аварії ніхто не загинув.|Przez wypadek stoimy w korku.|Через аварію ми стоїмо в заторі.
+pożar|пожежа|Straż ugasiła pożar.|Пожежники загасили пожежу.|Pożar wybuchł w nocy.|Пожежа спалахнула вночі.|Pożar ugaszono nad ranem.|Пожежу загасили під ранок.
+pomoc|допомога|Dziękuję za pomoc.|Дякую за допомогу.|Potrzebna jest szybka pomoc.|Потрібна швидка допомога.|Pomoc przyszła za późno.|Допомога прийшла запізно.
+bezpieczeństwo|безпека|Bezpieczeństwo jest najważniejsze.|Безпека найважливіша.|Zapnij pasy dla bezpieczeństwa.|Пристебнися для безпеки.|Pasy są dla twojego bezpieczeństwa.|Паски для твоєї безпеки.
+wolność|свобода|Wolność słowa to podstawa demokracji.|Свобода слова це основа демократії.|Walczyli o wolność.|Вони боролися за свободу.|Ptak w klatce marzy o wolności.|Птах у клітці мріє про свободу.
+wojna|війна|Wojna zmieniła ich życie.|Війна змінила їхнє життя.|Uciekli przed wojną.|Вони втекли від війни.|Wojna rozdzieliła wiele rodzin.|Війна розлучила багато родин.
+pokój na świecie|мир у світі|Wszyscy chcą pokoju na świecie.|Усі хочуть миру у світі.|Pracują dla pokoju na świecie.|Вони працюють заради миру у світі.|Wszyscy marzą o pokoju na świecie.|Усі мріють про мир у світі.
+społeczeństwo|суспільство|Społeczeństwo się starzeje.|Суспільство старіє.|Młodzi zmieniają społeczeństwo.|Молоді змінюють суспільство.|Szkoła uczy życia w społeczeństwie.|Школа вчить жити в суспільстві.
+kultura|культура|Interesuję się polską kulturą.|Я цікавлюся польською культурою.|To część naszej kultury.|Це частина нашої культури.|Kultura Podhala jest bardzo bogata.|Культура Підгалля дуже багата.
+święto|свято|Jutro jest święto, sklepy są zamknięte.|Завтра свято, магазини зачинені.|Jakie święta obchodzicie?|Які свята ви святкуєте?|W święta sklepy są zamknięte.|У свята крамниці зачинені.
+zwyczaj|звичай|To stary polski zwyczaj.|Це старий польський звичай.|Mam zwyczaj czytać przed snem.|У мене звичка читати перед сном.|To stary zwyczaj z mojej wsi.|Це давній звичай із мого села.
 # Економіка для навчання (B1-B2)
-gospodarka|економіка|Gospodarka rośnie wolniej.|Економіка зростає повільніше.|Gospodarka zależy od eksportu.|Економіка залежить від експорту.
-rynek pracy|ринок праці|Rynek pracy szybko się zmienia.|Ринок праці швидко змінюється.|Na rynku pracy brakuje kierowców.|На ринку праці бракує водіїв.
-popyt|попит|Popyt na mieszkania rośnie.|Попит на квартири зростає.|Gdy cena spada, popyt zwykle rośnie.|Коли ціна падає, попит зазвичай зростає.
-podaż|пропозиція (на ринку)|Podaż jest większa niż popyt.|Пропозиція більша за попит.|Dobre zbiory zwiększyły podaż zboża.|Добрий урожай збільшив пропозицію зерна.
-przedsiębiorstwo|підприємство|To przedsiębiorstwo produkuje meble.|Це підприємство виробляє меблі.|Małe przedsiębiorstwa tworzą miejsca pracy.|Малі підприємства створюють робочі місця.
-zysk|прибуток|Firma podwoiła zysk.|Фірма подвоїла прибуток.|Zysk to przychód minus koszty.|Прибуток це дохід мінус витрати.
-strata|збиток, втрата|Spółka poniosła stratę.|Компанія зазнала збитків.|To strata czasu.|Це марна трата часу.
-koszt|вартість, витрата|Koszty produkcji wzrosły.|Витрати на виробництво зросли.|Koszt naprawy to dwieście złotych.|Вартість ремонту двісті злотих.
-przychód|дохід, виторг|Przychód sklepu rośnie latem.|Виторг магазину зростає влітку.|Przychód nie oznacza zysku.|Дохід не означає прибутку.
-inflacja|інфляція|Inflacja obniża wartość pieniądza.|Інфляція знижує вартість грошей.|Inflacja wyniosła cztery procent.|Інфляція становила чотири відсотки.
-kredyt|кредит|Wzięli kredyt na mieszkanie.|Вони взяли кредит на квартиру.|Kredyt spłacimy za dziesięć lat.|Кредит ми виплатимо за десять років.
-odsetki|відсотки (за кредитом)|Bank nalicza odsetki co miesiąc.|Банк нараховує відсотки щомісяця.|Odsetki są wyższe niż rok temu.|Відсотки вищі, ніж рік тому.
-stopa procentowa|відсоткова ставка|Bank centralny podniósł stopę procentową.|Центральний банк підвищив відсоткову ставку.|Niska stopa procentowa zachęca do kredytów.|Низька відсоткова ставка заохочує брати кредити.
-inwestycja|інвестиція|To bezpieczna inwestycja.|Це безпечна інвестиція.|Nauka to inwestycja w przyszłość.|Навчання це інвестиція в майбутнє.
-towar|товар|Towar przyjechał z Chin.|Товар приїхав з Китаю.|Brakuje towaru na półkach.|На полицях бракує товару.
-usługa|послуга|Firma oferuje usługi sprzątania.|Фірма пропонує послуги прибирання.|Ceny usług rosną.|Ціни на послуги зростають.
-produkcja|виробництво|Produkcja ruszy w lutym.|Виробництво запустять у лютому.|Produkcja stali spadła.|Виробництво сталі впало.
-konkurencja|конкуренція|Konkurencja obniża ceny.|Конкуренція знижує ціни.|Na tym rynku jest silna konkurencja.|На цьому ринку сильна конкуренція.
-konsument|споживач|Konsument ma prawo do zwrotu.|Споживач має право на повернення.|Konsumenci wydają mniej.|Споживачі витрачають менше.
-wzrost|зростання; зріст|Wzrost gospodarczy wyniósł trzy procent.|Економічне зростання становило три відсотки.|Jestem średniego wzrostu.|Я середнього зросту.
-spadek|падіння; спадщина|Spadek cen ucieszył klientów.|Падіння цін порадувало покупців.|Dostał dom w spadku.|Він отримав дім у спадок.
-budżet|бюджет|Budżet miasta jest napięty.|Бюджет міста напружений.|Planujemy domowy budżet.|Ми плануємо домашній бюджет.
-dług|борг|Spłacił cały dług.|Він виплатив увесь борг.|Dług publiczny rośnie.|Державний борг зростає.
-waluta|валюта|Złoty to polska waluta.|Злотий це польська валюта.|Wymieniam walutę w kantorze.|Я обмінюю валюту в обміннику.
-handel|торгівля|Handel w sieci szybko rośnie.|Онлайн-торгівля швидко зростає.|Studiuję handel międzynarodowy.|Я вивчаю міжнародну торгівлю.
-umowa kupna|договір купівлі|Podpisali umowę kupna mieszkania.|Вони підписали договір купівлі квартири.|Przeczytaj umowę kupna dwa razy.|Прочитай договір купівлі двічі.
-badanie|дослідження; обстеження|Badanie objęło tysiąc osób.|Дослідження охопило тисячу осіб.|Mam badanie w szpitalu.|У мене обстеження в лікарні.
-wykres|графік|Wykres pokazuje ceny z dziesięciu lat.|Графік показує ціни за десять років.|Opisz ten wykres.|Опиши цей графік.
-porównać|порівняти|Porównajmy obie oferty.|Порівняймо обидві пропозиції.|Trudno to porównać.|Це важко порівняти.
-wpływ|вплив|Pogoda ma wpływ na zbiory.|Погода впливає на врожай.|Media mają duży wpływ na ludzi.|Медіа мають великий вплив на людей.
+gospodarka|економіка|Gospodarka rośnie wolniej.|Економіка зростає повільніше.|Gospodarka zależy od eksportu.|Економіка залежить від експорту.|Gospodarka rośnie wolniej niż rok temu.|Економіка зростає повільніше, ніж торік.
+rynek pracy|ринок праці|Rynek pracy szybko się zmienia.|Ринок праці швидко змінюється.|Na rynku pracy brakuje kierowców.|На ринку праці бракує водіїв.|Sytuacja na rynku pracy się poprawia.|Ситуація на ринку праці покращується.
+popyt|попит|Popyt na mieszkania rośnie.|Попит на квартири зростає.|Gdy cena spada, popyt zwykle rośnie.|Коли ціна падає, попит зазвичай зростає.|Popyt na mieszkania nie spada.|Попит на житло не падає.
+podaż|пропозиція (на ринку)|Podaż jest większa niż popyt.|Пропозиція більша за попит.|Dobre zbiory zwiększyły podaż zboża.|Добрий урожай збільшив пропозицію зерна.|Kiedy podaż rośnie, ceny spadają.|Коли пропозиція зростає, ціни падають.
+przedsiębiorstwo|підприємство|To przedsiębiorstwo produkuje meble.|Це підприємство виробляє меблі.|Małe przedsiębiorstwa tworzą miejsca pracy.|Малі підприємства створюють робочі місця.|Przedsiębiorstwo eksportuje okna.|Підприємство експортує вікна.
+zysk|прибуток|Firma podwoiła zysk.|Фірма подвоїла прибуток.|Zysk to przychód minus koszty.|Прибуток це дохід мінус витрати.|Zysk podzielili na pół.|Прибуток поділили навпіл.
+strata|збиток, втрата|Spółka poniosła stratę.|Компанія зазнала збитків.|To strata czasu.|Це марна трата часу.|To strata czasu i nerwów.|Це втрата часу й нервів.
+koszt|вартість, витрата|Koszty produkcji wzrosły.|Витрати на виробництво зросли.|Koszt naprawy to dwieście złotych.|Вартість ремонту двісті злотих.|Koszt naprawy nas zaskoczył.|Вартість ремонту нас здивувала.
+przychód|дохід, виторг|Przychód sklepu rośnie latem.|Виторг магазину зростає влітку.|Przychód nie oznacza zysku.|Дохід не означає прибутку.|Przychód sklepu spadł zimą.|Узимку виторг крамниці впав.
+inflacja|інфляція|Inflacja obniża wartość pieniądza.|Інфляція знижує вартість грошей.|Inflacja wyniosła cztery procent.|Інфляція становила чотири відсотки.|Inflacja zjada nasze oszczędności.|Інфляція з'їдає наші заощадження.
+kredyt|кредит|Wzięli kredyt na mieszkanie.|Вони взяли кредит на квартиру.|Kredyt spłacimy za dziesięć lat.|Кредит ми виплатимо за десять років.|Spłacam kredyt za samochód.|Я сплачую кредит за авто.
+odsetki|відсотки (за кредитом)|Bank nalicza odsetki co miesiąc.|Банк нараховує відсотки щомісяця.|Odsetki są wyższe niż rok temu.|Відсотки вищі, ніж рік тому.|Odsetki płacimy co miesiąc.|Відсотки ми платимо щомісяця.
+stopa procentowa|відсоткова ставка|Bank centralny podniósł stopę procentową.|Центральний банк підвищив відсоткову ставку.|Niska stopa procentowa zachęca do kredytów.|Низька відсоткова ставка заохочує брати кредити.|Stopa procentowa nie zmieniła się.|Відсоткова ставка не змінилася.
+inwestycja|інвестиція|To bezpieczna inwestycja.|Це безпечна інвестиція.|Nauka to inwestycja w przyszłość.|Навчання це інвестиція в майбутнє.|Nauka języka to dobra inwestycja.|Вивчення мови добра інвестиція.
+towar|товар|Towar przyjechał z Chin.|Товар приїхав з Китаю.|Brakuje towaru na półkach.|На полицях бракує товару.|Towar przyjedzie w czwartek.|Товар приїде в четвер.
+usługa|послуга|Firma oferuje usługi sprzątania.|Фірма пропонує послуги прибирання.|Ceny usług rosną.|Ціни на послуги зростають.|Usługa kosztuje pięćdziesiąt złotych.|Послуга коштує п'ятдесят злотих.
+produkcja|виробництво|Produkcja ruszy w lutym.|Виробництво запустять у лютому.|Produkcja stali spadła.|Виробництво сталі впало.|Produkcja ruszy po Nowym Roku.|Виробництво запустять після Нового року.
+konkurencja|конкуренція|Konkurencja obniża ceny.|Конкуренція знижує ціни.|Na tym rynku jest silna konkurencja.|На цьому ринку сильна конкуренція.|Konkurencja ma niższe ceny.|У конкурентів нижчі ціни.
+konsument|споживач|Konsument ma prawo do zwrotu.|Споживач має право на повернення.|Konsumenci wydają mniej.|Споживачі витрачають менше.|Konsument czyta etykiety.|Споживач читає етикетки.
+wzrost|зростання; зріст|Wzrost gospodarczy wyniósł trzy procent.|Економічне зростання становило три відсотки.|Jestem średniego wzrostu.|Я середнього зросту.|Podaj swój wzrost i wagę.|Вкажи свій зріст і вагу.
+spadek|падіння; спадщина|Spadek cen ucieszył klientów.|Падіння цін порадувало покупців.|Dostał dom w spadku.|Він отримав дім у спадок.|Dostali dom w spadku po ciotce.|Вони отримали дім у спадщину від тітки.
+budżet|бюджет|Budżet miasta jest napięty.|Бюджет міста напружений.|Planujemy domowy budżet.|Ми плануємо домашній бюджет.|Budżet domowy prowadzi mama.|Домашній бюджет веде мама.
+dług|борг|Spłacił cały dług.|Він виплатив увесь борг.|Dług publiczny rośnie.|Державний борг зростає.|Oddał mi dług co do grosza.|Він повернув мені борг до копійки.
+waluta|валюта|Złoty to polska waluta.|Злотий це польська валюта.|Wymieniam walutę w kantorze.|Я обмінюю валюту в обміннику.|Euro to waluta wielu krajów.|Євро це валюта багатьох країн.
+handel|торгівля|Handel w sieci szybko rośnie.|Онлайн-торгівля швидко зростає.|Studiuję handel międzynarodowy.|Я вивчаю міжнародну торгівлю.|Handel w niedzielę jest ograniczony.|Торгівлю в неділю обмежено.
+umowa kupna|договір купівлі|Podpisali umowę kupna mieszkania.|Вони підписали договір купівлі квартири.|Przeczytaj umowę kupna dwa razy.|Прочитай договір купівлі двічі.|Umowę kupna podpisaliśmy u notariusza.|Договір купівлі ми підписали в нотаріуса.
+badanie|дослідження; обстеження|Badanie objęło tysiąc osób.|Дослідження охопило тисячу осіб.|Mam badanie w szpitalu.|У мене обстеження в лікарні.|Badanie trwa pięć minut i nie boli.|Обстеження триває п'ять хвилин і не болить.
+wykres|графік|Wykres pokazuje ceny z dziesięciu lat.|Графік показує ціни за десять років.|Opisz ten wykres.|Опиши цей графік.|Wykres pokazuje wzrost cen.|Графік показує зростання цін.
+porównać|порівняти|Porównajmy obie oferty.|Порівняймо обидві пропозиції.|Trudno to porównać.|Це важко порівняти.|Porównaj te dwa zdjęcia.|Порівняй ці дві фотографії.
+wpływ|вплив|Pogoda ma wpływ na zbiory.|Погода впливає на врожай.|Media mają duży wpływ na ludzi.|Медіа мають великий вплив на людей.|Pogoda ma wpływ na mój nastrój.|Погода має вплив на мій настрій.
 # Зв'язки і корисні слова
-ponieważ|оскільки, бо|Nie idę, ponieważ jestem chory.|Я не йду, бо хворий.|Uczę się, ponieważ mam egzamin.|Я вчуся, оскільки в мене іспит.
-dlatego|тому|Pada, dlatego zostaję w domu.|Іде дощ, тому я лишаюся вдома.|Lubię Polskę, dlatego uczę się języka.|Мені подобається Польща, тому я вчу мову.
-jednak|однак|Było późno, jednak czekaliśmy.|Було пізно, однак ми чекали.|To jednak możliwe.|Це все ж можливо.
-chociaż|хоча|Wyszedł, chociaż padało.|Він вийшов, хоча йшов дощ.|Chociaż jest drogo, kupię to.|Хоча це дорого, я це куплю.
-jeśli|якщо|Jeśli masz czas, zadzwoń.|Якщо маєш час, подзвони.|Jeśli będzie słońce, pójdziemy na plażę.|Якщо буде сонце, підемо на пляж.
-kiedy|коли|Kiedy wracasz?|Коли ти повертаєшся?|Kiedy byłem mały, mieszkałem na wsi.|Коли я був малий, жив у селі.
-także|також|Mówi także po niemiecku.|Він говорить також німецькою.|Zapraszam także twoją siostrę.|Запрошую також твою сестру.
-nawet|навіть|Nawet dziecko to zrozumie.|Навіть дитина це зрозуміє.|Nie mam nawet minuty.|У мене немає навіть хвилини.
-tylko|тільки|Mam tylko dwa złote.|У мене лише два злоті.|Tylko ty mnie rozumiesz.|Тільки ти мене розумієш.
-już|уже|Już jestem gotowy.|Я вже готовий.|Czy już jadłeś?|Ти вже їв?
-jeszcze|ще|Jeszcze nie skończyłem.|Я ще не закінчив.|Poproszę jeszcze jedną kawę.|Ще одну каву, будь ласка.
-prawie|майже|Prawie zapomniałem o urodzinach.|Я майже забув про день народження.|Jest prawie północ.|Уже майже північ.
-na pewno|напевно, точно|Na pewno przyjdę.|Я точно прийду.|Czy to na pewno tutaj?|Це точно тут?
-może|може, можливо|Może pójdziemy do kina?|Може, підемо в кіно?|Może jutro będzie lepiej.|Можливо, завтра буде краще.
-niestety|на жаль|Niestety nie mam czasu.|На жаль, я не маю часу.|Niestety bilety się skończyły.|На жаль, квитки закінчилися.
-naprawdę|справді|Naprawdę mi się podoba.|Мені справді подобається.|Naprawdę tak powiedział?|Він справді так сказав?
-razem|разом|Mieszkamy razem.|Ми живемо разом.|Razem to będzie pięćdziesiąt złotych.|Разом це буде п'ятдесят злотих.
-między|між|Stoję między bankiem a apteką.|Я стою між банком і аптекою.|To zostaje między nami.|Це залишається між нами.
-przed|перед|Umyj ręce przed obiadem.|Помий руки перед обідом.|Czekam przed kinem.|Я чекаю перед кінотеатром.
-podczas|під час|Podczas lekcji nie używamy telefonów.|Під час уроку ми не користуємося телефонами.|Podczas podróży czytam.|Під час подорожі я читаю.
+ponieważ|оскільки, бо|Nie idę, ponieważ jestem chory.|Я не йду, бо хворий.|Uczę się, ponieważ mam egzamin.|Я вчуся, оскільки в мене іспит.|Zostałem w domu, ponieważ padało.|Я лишився вдома, бо дощило.
+dlatego|тому|Pada, dlatego zostaję w domu.|Іде дощ, тому я лишаюся вдома.|Lubię Polskę, dlatego uczę się języka.|Мені подобається Польща, тому я вчу мову.|Jestem chory, dlatego nie przyjdę.|Я хворий, тому не прийду.
+jednak|однак|Było późno, jednak czekaliśmy.|Було пізно, однак ми чекали.|To jednak możliwe.|Це все ж можливо.|Chciałem wyjść, jednak zostałem.|Я хотів піти, однак лишився.
+chociaż|хоча|Wyszedł, chociaż padało.|Він вийшов, хоча йшов дощ.|Chociaż jest drogo, kupię to.|Хоча це дорого, я це куплю.|Chociaż jest zimno, idziemy na spacer.|Хоча й холодно, ми йдемо гуляти.
+jeśli|якщо|Jeśli masz czas, zadzwoń.|Якщо маєш час, подзвони.|Jeśli będzie słońce, pójdziemy na plażę.|Якщо буде сонце, підемо на пляж.|Jeśli chcesz, zadzwonię jutro.|Якщо хочеш, я подзвоню завтра.
+kiedy|коли|Kiedy wracasz?|Коли ти повертаєшся?|Kiedy byłem mały, mieszkałem na wsi.|Коли я був малий, жив у селі.|Kiedy byłem mały, bałem się psów.|Коли я був малий, я боявся собак.
+także|також|Mówi także po niemiecku.|Він говорить також німецькою.|Zapraszam także twoją siostrę.|Запрошую також твою сестру.|Mówię także po niemiecku.|Я говорю також німецькою.
+nawet|навіть|Nawet dziecko to zrozumie.|Навіть дитина це зрозуміє.|Nie mam nawet minuty.|У мене немає навіть хвилини.|Nawet dziadek tańczył.|Навіть дідусь танцював.
+tylko|тільки|Mam tylko dwa złote.|У мене лише два злоті.|Tylko ty mnie rozumiesz.|Тільки ти мене розумієш.|Mam tylko pięć złotych.|У мене лише п'ять злотих.
+już|уже|Już jestem gotowy.|Я вже готовий.|Czy już jadłeś?|Ти вже їв?|Obiad już stoi na stole.|Обід уже стоїть на столі.
+jeszcze|ще|Jeszcze nie skończyłem.|Я ще не закінчив.|Poproszę jeszcze jedną kawę.|Ще одну каву, будь ласка.|Tata jeszcze nie wrócił.|Тато ще не повернувся.
+prawie|майже|Prawie zapomniałem o urodzinach.|Я майже забув про день народження.|Jest prawie północ.|Уже майже північ.|Prawie spadłem ze schodów.|Я мало не впав зі сходів.
+na pewno|напевно, точно|Na pewno przyjdę.|Я точно прийду.|Czy to na pewno tutaj?|Це точно тут?|Na pewno zamknąłeś drzwi?|Ти точно зачинив двері?
+może|може, можливо|Może pójdziemy do kina?|Може, підемо в кіно?|Może jutro będzie lepiej.|Можливо, завтра буде краще.|Może pójdziemy na pizzę?|Може, підемо на піцу?
+niestety|на жаль|Niestety nie mam czasu.|На жаль, я не маю часу.|Niestety bilety się skończyły.|На жаль, квитки закінчилися.|Niestety nie mamy wolnych pokoi.|На жаль, у нас немає вільних номерів.
+naprawdę|справді|Naprawdę mi się podoba.|Мені справді подобається.|Naprawdę tak powiedział?|Він справді так сказав?|Naprawdę lubisz szpinak?|Ти справді любиш шпинат?
+razem|разом|Mieszkamy razem.|Ми живемо разом.|Razem to będzie pięćdziesiąt złotych.|Разом це буде п'ятдесят злотих.|Mieszkamy razem od roku.|Ми живемо разом уже рік.
+między|між|Stoję między bankiem a apteką.|Я стою між банком і аптекою.|To zostaje między nami.|Це залишається між нами.|Usiądź między mną a Olą.|Сядь між мною й Олею.
+przed|перед|Umyj ręce przed obiadem.|Помий руки перед обідом.|Czekam przed kinem.|Я чекаю перед кінотеатром.|Umyj ręce przed jedzeniem.|Помий руки перед їжею.
+podczas|під час|Podczas lekcji nie używamy telefonów.|Під час уроку ми не користуємося телефонами.|Podczas podróży czytam.|Під час подорожі я читаю.|Podczas lotu wyłącz telefon.|Під час польоту вимкни телефон.

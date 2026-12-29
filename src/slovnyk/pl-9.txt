@@ -1,136 +1,136 @@
 # Їжа: деталі й кафе
-banan|банан|Banan jest dojrzały.|Банан стиглий.|Codziennie jem banana.|Я щодня їм банан.
-gruszka|груша|Ta gruszka jest słodka.|Ця груша солодка.|Na drzewie wisi gruszka.|На дереві висить груша.
-śliwka|слива|Śliwka jest kwaśna.|Слива кисла.|Ciasto ze śliwkami jest pyszne, śliwka pasuje.|Пиріг зі сливами смачний, слива пасує.
-wiśnia|вишня|Wiśnia rośnie w ogrodzie.|Вишня росте в саду.|Lubię dżem z wiśni.|Я люблю джем з вишні.
-winogrona|виноград|Winogrona są bez pestek.|Виноград без кісточок.|Kup winogrona.|Купи виноград.
-cytryna|лимон|Herbata z cytryną, proszę.|Чай з лимоном, будь ласка.|Cytryna jest kwaśna.|Лимон кислий.
-pomarańcza|апельсин|Obierz pomarańczę.|Почисть апельсин.|Pomarańcza ma dużo witamin.|Апельсин має багато вітамінів.
-arbuz|кавун|Latem jemy arbuza.|Улітку ми їмо кавун.|Ten arbuz waży pięć kilo.|Цей кавун важить п’ять кіло.
-malina|малина|Malina dojrzewa w lipcu.|Малина дозріває в липні.|Lubię sok z malin.|Я люблю сік з малини.
-orzech|горіх|Orzech jest twardy.|Горіх твердий.|Nie jem orzechów.|Я не їм горіхів.
-papryka|солодкий перець|Papryka jest czerwona.|Перець червоний.|Dodaj paprykę do sałatki.|Додай перець у салат.
-sałata|салат (листя)|Umyj sałatę.|Помий салат.|Sałata jest świeża.|Салат свіжий.
-sałatka|салат (страва)|Sałatka z kurczakiem jest smaczna.|Салат з куркою смачний.|Zrobię sałatkę.|Я зроблю салат.
-burak|буряк|Barszcz robi się z buraków.|Борщ готують із буряків.|Burak barwi ręce.|Буряк фарбує руки.
-fasola|квасоля|Fasola gotuje się długo.|Квасоля вариться довго.|Lubię zupę z fasoli.|Я люблю суп із квасолі.
-grzyb|гриб|Znalazłem duży grzyb.|Я знайшов великий гриб.|Zbieramy grzyby w lesie.|Ми збираємо гриби в лісі.
-kasza|крупа, каша|Kasza jest zdrowa.|Каша корисна.|Na obiad jest kasza z mięsem.|На обід каша з м’ясом.
-mąka|борошно|Potrzebuję kilo mąki.|Мені потрібен кілограм борошна.|Mąka jest w szafce.|Борошно в шафці.
-śmietana|сметана|Zupa ze śmietaną, proszę.|Суп зі сметаною, будь ласка.|Śmietana jest w lodówce.|Сметана в холодильнику.
-twaróg|сир (кисломолочний)|Na śniadanie jem twaróg.|На сніданок я їм сир.|Pierogi z twarogiem są pyszne.|Вареники з сиром смачні.
-jogurt|йогурт|Jem jogurt z owocami.|Я їм йогурт із фруктами.|Ten jogurt jest bez cukru.|Цей йогурт без цукру.
-miód|мед|Miód jest zdrowszy niż cukier.|Мед корисніший за цукор.|Piję herbatę z miodem.|Я п’ю чай з медом.
-dżem|джем|Kanapka z dżemem to śniadanie dzieci.|Канапка з джемом це сніданок дітей.|Babcia robi dżem.|Бабуся робить джем.
-czekolada|шоколад|Kocham gorzką czekoladę.|Обожнюю гіркий шоколад.|Czekolada poprawia humor.|Шоколад покращує настрій.
-ciastko|тістечко, печиво|Zjesz ciastko?|З’їси тістечко?|To ciastko jest z kremem.|Це тістечко з кремом.
-kanapka|канапка|Zrobiłem kanapkę do pracy.|Я зробив канапку на роботу.|Ta kanapka jest z serem.|Ця канапка з сиром.
-pieróg|вареник|Został jeden pieróg.|Залишився один вареник.|Pierogi z mięsem, proszę.|Вареники з м’ясом, будь ласка.
-wołowina|яловичина|Wołowina jest droga.|Яловичина дорога.|Kup pół kilo wołowiny.|Купи пів кіла яловичини.
-wieprzowina|свинина|Nie jem wieprzowiny.|Я не їм свинини.|Wieprzowina jest tańsza.|Свинина дешевша.
-pieprz|перець (мелений)|Sól i pieprz są na stole.|Сіль і перець на столі.|Dodaj trochę pieprzu.|Додай трохи перцю.
-przyprawa|приправа|Ta przyprawa jest ostra.|Ця приправа гостра.|Brakuje mi przypraw.|Мені бракує приправ.
-napój|напій|Jaki napój pan zamawia?|Який напій ви замовляєте?|Zimny napój w upał to dobry pomysł.|Холодний напій у спеку це добра ідея.
-butelka|пляшка|Kup butelkę wody.|Купи пляшку води.|Butelka jest pusta.|Пляшка порожня.
-plasterek|скибочка (тонка)|Poproszę plasterek szynki.|Прошу скибочку шинки.|Jeden plasterek wystarczy.|Однієї скибочки вистачить.
-kawałek|шматок|Zjem kawałek ciasta.|Я з’їм шматок пирога.|To tylko kawałek chleba.|Це лише шматок хліба.
-przepis kulinarny|кулінарний рецепт|Masz dobry przepis kulinarny?|Маєш добрий кулінарний рецепт?|To stary przepis kulinarny babci.|Це старий кулінарний рецепт бабусі.
-restauracja|ресторан|Ta restauracja jest droga.|Цей ресторан дорогий.|Idziemy do restauracji.|Ми йдемо до ресторану.
-kawiarnia|кав’ярня|Spotkajmy się w kawiarni.|Зустріньмося в кав’ярні.|Kawiarnia jest na rogu.|Кав’ярня на розі.
-stolik|столик|Czy ten stolik jest wolny?|Цей столик вільний?|Chcę zarezerwować stolik.|Хочу забронювати столик.
-napiwek|чайові|Zostawiłem napiwek.|Я залишив чайові.|Napiwek nie jest obowiązkowy.|Чайові не обов’язкові.
-na wynos|із собою|Kawa na wynos, proszę.|Каву із собою, будь ласка.|Na miejscu czy na wynos?|Тут чи із собою?
-smacznego|смачного|Smacznego wszystkim!|Усім смачного!|Proszę, smacznego!|Прошу, смачного!
-świeży|свіжий|Ten chleb jest świeży.|Цей хліб свіжий.|Kupuję świeże ryby.|Я купую свіжу рибу.
-ostry|гострий|Ten sos jest ostry.|Цей соус гострий.|Uważaj, nóż jest ostry.|Обережно, ніж гострий.
-słony|солоний|Ser jest za słony.|Сир занадто солоний.|Wolę słone przekąski.|Я віддаю перевагу солоним закускам.
-surowy|сирий, суворий|Mięso jest jeszcze surowe.|М’ясо ще сире.|Surowy szef nie lubi spóźnień.|Суворий начальник не любить запізнень.
-pyszny|дуже смачний|Pyszny obiad, dziękuję!|Дуже смачний обід, дякую!|Ten tort jest pyszny.|Цей торт дуже смачний.
-apetyt|апетит|Nie mam apetytu.|У мене немає апетиту.|Apetyt rośnie w miarę jedzenia.|Апетит приходить під час їжі.
-głód|голод|Czuję głód.|Я відчуваю голод.|Głód to problem wielu krajów.|Голод це проблема багатьох країн.
-pragnienie|спрага, прагнення|Mam pragnienie, daj mi wody.|У мене спрага, дай води.|To moje największe pragnienie.|Це моє найбільше прагнення.
-nakryć do stołu|накрити на стіл|Pomóż mi nakryć do stołu.|Допоможи мені накрити на стіл.|Czas nakryć do stołu.|Час накривати на стіл.
-spróbować|спробувати, скуштувати|Musisz spróbować tej zupy.|Мусиш скуштувати цей суп.|Chcę spróbować jeszcze raz.|Хочу спробувати ще раз.
+banan|банан|Banan jest dojrzały.|Банан стиглий.|Codziennie jem banana.|Я щодня їм банан.|Małpa obiera banana.|Мавпа чистить банан.
+gruszka|груша|Ta gruszka jest słodka.|Ця груша солодка.|Na drzewie wisi gruszka.|На дереві висить груша.|Ta gruszka jest jeszcze twarda.|Ця груша ще тверда.
+śliwka|слива|Śliwka jest kwaśna.|Слива кисла.|Ciasto ze śliwkami jest pyszne, śliwka pasuje.|Пиріг зі сливами смачний, слива пасує.|Z węgierskich śliwek robię powidła.|З угорських слив я роблю повидло.
+wiśnia|вишня|Wiśnia rośnie w ogrodzie.|Вишня росте в саду.|Lubię dżem z wiśni.|Я люблю джем з вишні.|Na torcie leży jedna wiśnia.|На торті лежить одна вишня.
+winogrona|виноград|Winogrona są bez pestek.|Виноград без кісточок.|Kup winogrona.|Купи виноград.|Kupiłam kiść winogron.|Я купила гроно винограду.
+cytryna|лимон|Herbata z cytryną, proszę.|Чай з лимоном, будь ласка.|Cytryna jest kwaśna.|Лимон кислий.|Wyciśnij cytrynę do herbaty.|Вичави лимон у чай.
+pomarańcza|апельсин|Obierz pomarańczę.|Почисть апельсин.|Pomarańcza ma dużo witamin.|Апельсин має багато вітамінів.|Pomarańcze przyjechały z Hiszpanii.|Апельсини приїхали з Іспанії.
+arbuz|кавун|Latem jemy arbuza.|Улітку ми їмо кавун.|Ten arbuz waży pięć kilo.|Цей кавун важить п’ять кіло.|Arbuz waży siedem kilo.|Кавун важить сім кіло.
+malina|малина|Malina dojrzewa w lipcu.|Малина дозріває в липні.|Lubię sok z malin.|Я люблю сік з малини.|Malina rośnie pod płotem.|Малина росте під парканом.
+orzech|горіх|Orzech jest twardy.|Горіх твердий.|Nie jem orzechów.|Я не їм горіхів.|Wiewiórka zakopała orzech.|Білка закопала горіх.
+papryka|солодкий перець|Papryka jest czerwona.|Перець червоний.|Dodaj paprykę do sałatki.|Додай перець у салат.|Do gulaszu dodaj czerwoną paprykę.|До гуляшу додай червоний перець.
+sałata|салат (листя)|Umyj sałatę.|Помий салат.|Sałata jest świeża.|Салат свіжий.|Ślimaki zjadły całą sałatę.|Равлики з'їли весь салат.
+sałatka|салат (страва)|Sałatka z kurczakiem jest smaczna.|Салат з куркою смачний.|Zrobię sałatkę.|Я зроблю салат.|Zrobię sałatkę z tuńczykiem.|Я зроблю салат із тунцем.
+burak|буряк|Barszcz robi się z buraków.|Борщ готують із буряків.|Burak barwi ręce.|Буряк фарбує руки.|Od buraków mam czerwone ręce.|Від буряків у мене червоні руки.
+fasola|квасоля|Fasola gotuje się długo.|Квасоля вариться довго.|Lubię zupę z fasoli.|Я люблю суп із квасолі.|Fasola musi moczyć się całą noc.|Квасоля має мокнути цілу ніч.
+grzyb|гриб|Znalazłem duży grzyb.|Я знайшов великий гриб.|Zbieramy grzyby w lesie.|Ми збираємо гриби в лісі.|Nie zbieraj grzybów, których nie znasz.|Не збирай грибів, яких не знаєш.
+kasza|крупа, каша|Kasza jest zdrowa.|Каша корисна.|Na obiad jest kasza z mięsem.|На обід каша з м’ясом.|Kasza gryczana pasuje do mięsa.|Гречана каша пасує до м'яса.
+mąka|борошно|Potrzebuję kilo mąki.|Мені потрібен кілограм борошна.|Mąka jest w szafce.|Борошно в шафці.|Mąka rozsypała się po całej kuchni.|Борошно розсипалося по всій кухні.
+śmietana|сметана|Zupa ze śmietaną, proszę.|Суп зі сметаною, будь ласка.|Śmietana jest w lodówce.|Сметана в холодильнику.|Truskawki ze śmietaną to mój deser.|Полуниці зі сметаною мій десерт.
+twaróg|сир (кисломолочний)|Na śniadanie jem twaróg.|На сніданок я їм сир.|Pierogi z twarogiem są pyszne.|Вареники з сиром смачні.|Twaróg kupuję na pierogi.|Сир я купую на вареники.
+jogurt|йогурт|Jem jogurt z owocami.|Я їм йогурт із фруктами.|Ten jogurt jest bez cukru.|Цей йогурт без цукру.|Zjadłem tylko jogurt i jabłko.|Я з'їв лише йогурт і яблуко.
+miód|мед|Miód jest zdrowszy niż cukier.|Мед корисніший за цукор.|Piję herbatę z miodem.|Я п’ю чай з медом.|Niedźwiedź uwielbia miód.|Ведмідь обожнює мед.
+dżem|джем|Kanapka z dżemem to śniadanie dzieci.|Канапка з джемом це сніданок дітей.|Babcia robi dżem.|Бабуся робить джем.|Babcia dała nam dżem z wiśni.|Бабуся дала нам вишневий джем.
+czekolada|шоколад|Kocham gorzką czekoladę.|Обожнюю гіркий шоколад.|Czekolada poprawia humor.|Шоколад покращує настрій.|Kostka czekolady poprawia humor.|Шматочок шоколаду покращує настрій.
+ciastko|тістечко, печиво|Zjesz ciastko?|З’їси тістечко?|To ciastko jest z kremem.|Це тістечко з кремом.|Do kawy poproszę ciastko z kremem.|До кави, будь ласка, тістечко з кремом.
+kanapka|канапка|Zrobiłem kanapkę do pracy.|Я зробив канапку на роботу.|Ta kanapka jest z serem.|Ця канапка з сиром.|Mama robi mi kanapki do szkoły.|Мама робить мені канапки до школи.
+pieróg|вареник|Został jeden pieróg.|Залишився один вареник.|Pierogi z mięsem, proszę.|Вареники з м’ясом, будь ласка.|Zjadłem piętnaście pierogów!|Я з'їв п'ятнадцять вареників!
+wołowina|яловичина|Wołowina jest droga.|Яловичина дорога.|Kup pół kilo wołowiny.|Купи пів кіла яловичини.|Gulasz z wołowiny gotuje się długo.|Гуляш із яловичини вариться довго.
+wieprzowina|свинина|Nie jem wieprzowiny.|Я не їм свинини.|Wieprzowina jest tańsza.|Свинина дешевша.|Tomek nie je wieprzowiny.|Томек не їсть свинини.
+pieprz|перець (мелений)|Sól i pieprz są na stole.|Сіль і перець на столі.|Dodaj trochę pieprzu.|Додай трохи перцю.|Kichnąłem od pieprzu.|Я чхнув від перцю.
+przyprawa|приправа|Ta przyprawa jest ostra.|Ця приправа гостра.|Brakuje mi przypraw.|Мені бракує приправ.|Cynamon to moja ulubiona przyprawa.|Кориця моя улюблена приправа.
+napój|напій|Jaki napój pan zamawia?|Який напій ви замовляєте?|Zimny napój w upał to dobry pomysł.|Холодний напій у спеку це добра ідея.|Jaki napój podać do obiadu?|Який напій подати до обіду?
+butelka|пляшка|Kup butelkę wody.|Купи пляшку води.|Butelka jest pusta.|Пляшка порожня.|W butelce jest jeszcze trochę wina.|У пляшці ще є трохи вина.
+plasterek|скибочка (тонка)|Poproszę plasterek szynki.|Прошу скибочку шинки.|Jeden plasterek wystarczy.|Однієї скибочки вистачить.|Połóż plasterek sera na chleb.|Поклади скибочку сиру на хліб.
+kawałek|шматок|Zjem kawałek ciasta.|Я з’їм шматок пирога.|To tylko kawałek chleba.|Це лише шматок хліба.|Zostaw mi kawałek pizzy.|Залиш мені шматок піци.
+przepis kulinarny|кулінарний рецепт|Masz dobry przepis kulinarny?|Маєш добрий кулінарний рецепт?|To stary przepis kulinarny babci.|Це старий кулінарний рецепт бабусі.|Przepis kulinarny znalazłam w gazecie.|Кулінарний рецепт я знайшла в газеті.
+restauracja|ресторан|Ta restauracja jest droga.|Цей ресторан дорогий.|Idziemy do restauracji.|Ми йдемо до ресторану.|Ta restauracja ma widok na port.|Цей ресторан має вид на порт.
+kawiarnia|кав’ярня|Spotkajmy się w kawiarni.|Зустріньмося в кав’ярні.|Kawiarnia jest na rogu.|Кав’ярня на розі.|Spotkajmy się w kawiarni przy teatrze.|Зустріньмося в кав'ярні біля театру.
+stolik|столик|Czy ten stolik jest wolny?|Цей столик вільний?|Chcę zarezerwować stolik.|Хочу забронювати столик.|Wolny jest tylko stolik przy drzwiach.|Вільний лише столик біля дверей.
+napiwek|чайові|Zostawiłem napiwek.|Я залишив чайові.|Napiwek nie jest obowiązkowy.|Чайові не обов’язкові.|Napiwek zostaw na stole.|Чайові залиш на столі.
+na wynos|із собою|Kawa na wynos, proszę.|Каву із собою, будь ласка.|Na miejscu czy na wynos?|Тут чи із собою?|Dwie zupy na wynos, proszę.|Два супи із собою, будь ласка.
+smacznego|смачного|Smacznego wszystkim!|Усім смачного!|Proszę, smacznego!|Прошу, смачного!|Smacznego, jedzcie, póki gorące!|Смачного, їжте, поки гаряче!
+świeży|свіжий|Ten chleb jest świeży.|Цей хліб свіжий.|Kupuję świeże ryby.|Я купую свіжу рибу.|Świeży chleb pachnie w całym domu.|Свіжий хліб пахне на весь дім.
+ostry|гострий|Ten sos jest ostry.|Цей соус гострий.|Uważaj, nóż jest ostry.|Обережно, ніж гострий.|Uwaga, ten sos jest bardzo ostry.|Увага, цей соус дуже гострий.
+słony|солоний|Ser jest za słony.|Сир занадто солоний.|Wolę słone przekąski.|Я віддаю перевагу солоним закускам.|Morze jest słone, a jezioro nie.|Море солоне, а озеро ні.
+surowy|сирий, суворий|Mięso jest jeszcze surowe.|М’ясо ще сире.|Surowy szef nie lubi spóźnień.|Суворий начальник не любить запізнень.|Tatar robi się z surowego mięsa.|Татар роблять із сирого м'яса.
+pyszny|дуже смачний|Pyszny obiad, dziękuję!|Дуже смачний обід, дякую!|Ten tort jest pyszny.|Цей торт дуже смачний.|Pyszny barszcz, poproszę dokładkę!|Смачнющий борщ, можна добавки?
+apetyt|апетит|Nie mam apetytu.|У мене немає апетиту.|Apetyt rośnie w miarę jedzenia.|Апетит приходить під час їжі.|Po spacerze mam wilczy apetyt.|Після прогулянки в мене вовчий апетит.
+głód|голод|Czuję głód.|Я відчуваю голод.|Głód to problem wielu krajów.|Голод це проблема багатьох країн.|Z głodu nie mogłem zasnąć.|Від голоду я не міг заснути.
+pragnienie|спрага, прагнення|Mam pragnienie, daj mi wody.|У мене спрага, дай води.|To moje największe pragnienie.|Це моє найбільше прагнення.|Lemoniada świetnie gasi pragnienie.|Лимонад чудово втамовує спрагу.
+nakryć do stołu|накрити на стіл|Pomóż mi nakryć do stołu.|Допоможи мені накрити на стіл.|Czas nakryć do stołu.|Час накривати на стіл.|Kasia pomaga nakryć do stołu.|Кася допомагає накрити на стіл.
+spróbować|спробувати, скуштувати|Musisz spróbować tej zupy.|Мусиш скуштувати цей суп.|Chcę spróbować jeszcze raz.|Хочу спробувати ще раз.|Musisz spróbować tego sernika.|Ти маєш скуштувати цей сирник.
 # Люди: зовнішність і характер
-wygląd|зовнішність, вигляд|Wygląd nie jest najważniejszy.|Зовнішність не найважливіша.|Zmienił swój wygląd.|Він змінив свій вигляд.
-wyglądać|виглядати|Dobrze wyglądasz.|Ти добре виглядаєш.|On chce wyglądać młodo.|Він хоче виглядати молодо.
-przystojny|гарний (про чоловіка)|Twój brat jest przystojny.|Твій брат гарний.|Przystojny aktor podpisuje zdjęcia.|Гарний актор підписує фото.
-piękny|прекрасний|Jaki piękny widok!|Який прекрасний краєвид!|To piękny dzień.|Це прекрасний день.
-gruby|товстий|Ta książka jest gruba.|Ця книжка товста.|Gruby kot śpi na fotelu.|Товстий кіт спить у кріслі.
-szczupły|стрункий|Jest wysoki i szczupły.|Він високий і стрункий.|Szczupły chłopak biegnie.|Стрункий хлопець біжить.
-łysy|лисий|Mój dziadek jest łysy.|Мій дідусь лисий.|Łysy pan czeka w kolejce.|Лисий пан чекає в черзі.
-broda|борода, підборіддя|Tata ma długą brodę.|Тато має довгу бороду.|Broda mu pasuje.|Борода йому пасує.
-wąsy|вуса|Dziadek ma siwe wąsy.|У дідуся сиві вуса.|Zgolił wąsy.|Він зголив вуса.
-blondyn|блондин|Ten blondyn to mój kuzyn.|Цей блондин мій кузен.|Jest wysokim blondynem.|Він високий блондин.
-uśmiech|усмішка|Ma ładny uśmiech.|У неї гарна усмішка.|Uśmiech nic nie kosztuje.|Усмішка нічого не коштує.
-charakter|характер|Ma trudny charakter.|У нього важкий характер.|Charakter widać w pracy.|Характер видно в роботі.
-zaleta|перевага, чеснота|Cierpliwość to jego zaleta.|Терпіння це його чеснота.|Największa zaleta mieszkania to widok.|Найбільша перевага квартири це краєвид.
-wada|вада, недолік|Każdy ma jakąś wadę.|У кожного є якась вада.|Jedyna wada to cena.|Єдиний недолік це ціна.
-inteligentny|розумний|To inteligentny student.|Це розумний студент.|Inteligentny człowiek pyta.|Розумна людина запитує.
-zdolny|здібний|Ona jest bardzo zdolna.|Вона дуже здібна.|Zdolny uczeń nudzi się na lekcji.|Здібний учень нудьгує на уроці.
-odpowiedzialny|відповідальний|Kto jest za to odpowiedzialny?|Хто за це відповідальний?|Szukamy odpowiedzialnej osoby.|Шукаємо відповідальну людину.
-towarzyski|товариський|Jestem raczej towarzyski.|Я радше товариський.|Towarzyski sąsiad zna wszystkich.|Товариський сусід знає всіх.
-zazdrosny|ревнивий, заздрісний|Jest zazdrosny o żonę.|Він ревнує дружину.|Nie bądź zazdrosny.|Не будь заздрісним.
-uparty|упертий|Uparty jak osioł.|Упертий, як осел.|Mój syn jest uparty.|Мій син упертий.
-samolubny|егоїстичний|To samolubny człowiek.|Це егоїстична людина.|Nie bądź taki samolubny.|Не будь таким егоїстичним.
-hojny|щедрий|Wujek jest bardzo hojny.|Дядько дуже щедрий.|Hojny gość zostawił napiwek.|Щедрий гість залишив чайові.
-skąpy|скупий|On jest skąpy i nie da napiwku.|Він скупий і не дасть чайових.|Skąpy właściciel nie robi remontu.|Скупий власник не робить ремонту.
-pewny siebie|упевнений у собі|Na rozmowie bądź pewny siebie.|На співбесіді будь упевнений у собі.|To chłopak pewny siebie.|Це впевнений у собі хлопець.
-ciekawski|допитливий, цікавий|Nasz sąsiad jest zbyt ciekawski.|Наш сусід занадто цікавий.|Ciekawski kot wszedł do szafy.|Цікавий кіт заліз у шафу.
-rozsądny|розсудливий|To rozsądny pomysł.|Це розсудлива ідея.|Bądź rozsądny.|Будь розсудливим.
-szalony|шалений, божевільний|To był szalony tydzień.|Це був шалений тиждень.|Mam szalony pomysł.|У мене божевільна ідея.
-znajomy|знайомий|To mój stary znajomy.|Це мій давній знайомий.|Znajomy pomógł mi z mieszkaniem.|Знайомий допоміг мені з квартирою.
-para młoda|наречені|Para młoda tańczy pierwsza.|Наречені танцюють першими.|Para młoda wyjechała po weselu.|Наречені виїхали після весілля.
-wesele|весілля (святкування)|Wesele trwało do rana.|Весілля тривало до ранку.|Byłem na weselu kuzyna.|Я був на весіллі кузена.
-rozwód|розлучення|Rozwód był trudny.|Розлучення було важким.|Są po rozwodzie.|Вони розлучені.
-ciąża|вагітність|Ciąża trwa dziewięć miesięcy.|Вагітність триває дев’ять місяців.|Siostra jest w ciąży.|Сестра вагітна.
-niemowlę|немовля|Niemowlę śpi cały dzień.|Немовля спить цілий день.|Niemowlę nie umie mówić.|Немовля не вміє говорити.
-nastolatek|підліток|Mój brat to nastolatek.|Мій брат підліток.|Nastolatek siedzi w telefonie.|Підліток сидить у телефоні.
-emeryt|пенсіонер|Dziadek jest emerytem.|Дідусь пенсіонер.|Emeryt ma zniżkę.|Пенсіонер має знижку.
-wnuk|онук|Wnuk odwiedza dziadków.|Онук відвідує дідуся й бабусю.|Mam jednego wnuka.|У мене один онук.
-wnuczka|онучка|Wnuczka czyta babci.|Онучка читає бабусі.|Moja wnuczka ma pięć lat.|Моїй онучці п’ять років.
-teściowa|теща, свекруха|Teściowa dobrze gotuje.|Теща добре готує.|Jutro przyjeżdża teściowa.|Завтра приїжджає теща.
-rodzeństwo|брати й сестри|Masz rodzeństwo?|У тебе є брати чи сестри?|Rodzeństwo często się kłóci.|Брати й сестри часто сваряться.
-związek|стосунки, зв’язок|Są w związku od roku.|Вони у стосунках уже рік.|Ich związek jest silny.|Їхні стосунки міцні.
-przyjaźń|дружба|Nasza przyjaźń trwa od szkoły.|Наша дружба триває зі школи.|Przyjaźń wymaga czasu.|Дружба потребує часу.
-zaufanie|довіра|Zaufanie buduje się latami.|Довіра будується роками.|Dziękuję za zaufanie.|Дякую за довіру.
-ufać|довіряти|Możesz mi ufać.|Можеш мені довіряти.|Trudno ufać obcym.|Важко довіряти чужим.
-wstyd|сором|Wstyd mi za niego.|Мені за нього соромно.|To żaden wstyd zapytać.|Запитати зовсім не соромно.
-żart|жарт|To był tylko żart.|Це був лише жарт.|Opowiedz jakiś żart.|Розкажи якийсь жарт.
-wrażenie|враження|Zrobił dobre wrażenie.|Він справив добре враження.|Mam wrażenie, że cię znam.|У мене враження, що я тебе знаю.
-nastrój|настрій|Mam dobry nastrój.|У мене гарний настрій.|Muzyka zmienia nastrój.|Музика змінює настрій.
-złość|злість|Krzyknął ze złości.|Він крикнув від злості.|Złość szybko mu minęła.|Злість у нього швидко минула.
-radość|радість|To dla mnie wielka radość.|Це для мене велика радість.|Dzieci krzyczą z radości.|Діти кричать від радості.
-smutek|смуток|Smutek trwał długo.|Смуток тривав довго.|W jego głosie był smutek.|У його голосі був смуток.
-niespodzianka|сюрприз|Mam dla ciebie niespodziankę.|У мене для тебе сюрприз.|Co za niespodzianka!|Оце так сюрприз!
+wygląd|зовнішність, вигляд|Wygląd nie jest najważniejszy.|Зовнішність не найважливіша.|Zmienił swój wygląd.|Він змінив свій вигляд.|Zmieniła wygląd i kolor włosów.|Вона змінила зовнішність і колір волосся.
+wyglądać|виглядати|Dobrze wyglądasz.|Ти добре виглядаєш.|On chce wyglądać młodo.|Він хоче виглядати молодо.|Wyglądasz dziś na zmęczonego.|Ти сьогодні маєш втомлений вигляд.
+przystojny|гарний (про чоловіка)|Twój brat jest przystojny.|Твій брат гарний.|Przystojny aktor podpisuje zdjęcia.|Гарний актор підписує фото.|Przystojny aktor podpisywał zdjęcia.|Гарний актор підписував фотографії.
+piękny|прекрасний|Jaki piękny widok!|Який прекрасний краєвид!|To piękny dzień.|Це прекрасний день.|Jaki piękny zachód słońca!|Який прекрасний захід сонця!
+gruby|товстий|Ta książka jest gruba.|Ця книжка товста.|Gruby kot śpi na fotelu.|Товстий кіт спить у кріслі.|Ten gruby słownik waży dwa kilo.|Цей товстий словник важить два кіло.
+szczupły|стрункий|Jest wysoki i szczupły.|Він високий і стрункий.|Szczupły chłopak biegnie.|Стрункий хлопець біжить.|Szczupły chłopak biega najszybciej.|Стрункий хлопець бігає найшвидше.
+łysy|лисий|Mój dziadek jest łysy.|Мій дідусь лисий.|Łysy pan czeka w kolejce.|Лисий пан чекає в черзі.|Mój wujek jest łysy jak kolano.|Мій дядько лисий, як коліно.
+broda|борода, підборіддя|Tata ma długą brodę.|Тато має довгу бороду.|Broda mu pasuje.|Борода йому пасує.|Święty Mikołaj ma białą brodę.|Святий Миколай має білу бороду.
+wąsy|вуса|Dziadek ma siwe wąsy.|У дідуся сиві вуса.|Zgolił wąsy.|Він зголив вуса.|Kot ma długie wąsy.|Кіт має довгі вуса.
+blondyn|блондин|Ten blondyn to mój kuzyn.|Цей блондин мій кузен.|Jest wysokim blondynem.|Він високий блондин.|Ten wysoki blondyn to mój brat.|Цей високий блондин мій брат.
+uśmiech|усмішка|Ma ładny uśmiech.|У неї гарна усмішка.|Uśmiech nic nie kosztuje.|Усмішка нічого не коштує.|Twój uśmiech poprawił mi dzień.|Твоя усмішка покращила мені день.
+charakter|характер|Ma trudny charakter.|У нього важкий характер.|Charakter widać w pracy.|Характер видно в роботі.|Pies ma łagodny charakter.|Пес має лагідний характер.
+zaleta|перевага, чеснота|Cierpliwość to jego zaleta.|Терпіння це його чеснота.|Największa zaleta mieszkania to widok.|Найбільша перевага квартири це краєвид.|Największą zaletą domu jest ogród.|Найбільша перевага будинку сад.
+wada|вада, недолік|Każdy ma jakąś wadę.|У кожного є якась вада.|Jedyna wada to cena.|Єдиний недолік це ціна.|Każdy ma jakieś wady.|У кожного є якісь вади.
+inteligentny|розумний|To inteligentny student.|Це розумний студент.|Inteligentny człowiek pyta.|Розумна людина запитує.|Delfin to inteligentne zwierzę.|Дельфін розумна тварина.
+zdolny|здібний|Ona jest bardzo zdolna.|Вона дуже здібна.|Zdolny uczeń nudzi się na lekcji.|Здібний учень нудьгує на уроці.|To zdolny muzyk, gra ze słuchu.|Це здібний музикант, грає на слух.
+odpowiedzialny|відповідальний|Kto jest za to odpowiedzialny?|Хто за це відповідальний?|Szukamy odpowiedzialnej osoby.|Шукаємо відповідальну людину.|Kto jest odpowiedzialny za klucze?|Хто відповідальний за ключі?
+towarzyski|товариський|Jestem raczej towarzyski.|Я радше товариський.|Towarzyski sąsiad zna wszystkich.|Товариський сусід знає всіх.|Papuga jest bardzo towarzyska.|Папуга дуже товариська.
+zazdrosny|ревнивий, заздрісний|Jest zazdrosny o żonę.|Він ревнує дружину.|Nie bądź zazdrosny.|Не будь заздрісним.|Pies jest zazdrosny o dziecko.|Пес ревнує до дитини.
+uparty|упертий|Uparty jak osioł.|Упертий, як осел.|Mój syn jest uparty.|Мій син упертий.|Uparty osioł nie chce iść.|Упертий осел не хоче йти.
+samolubny|егоїстичний|To samolubny człowiek.|Це егоїстична людина.|Nie bądź taki samolubny.|Не будь таким егоїстичним.|Nie bądź samolubny, zostaw coś siostrze.|Не будь егоїстом, залиш щось сестрі.
+hojny|щедрий|Wujek jest bardzo hojny.|Дядько дуже щедрий.|Hojny gość zostawił napiwek.|Щедрий гість залишив чайові.|Hojny gość zostawił duży napiwek.|Щедрий гість залишив великі чайові.
+skąpy|скупий|On jest skąpy i nie da napiwku.|Він скупий і не дасть чайових.|Skąpy właściciel nie robi remontu.|Скупий власник не робить ремонту.|Skąpy wujek nie kupił prezentu.|Скупий дядько не купив подарунка.
+pewny siebie|упевнений у собі|Na rozmowie bądź pewny siebie.|На співбесіді будь упевнений у собі.|To chłopak pewny siebie.|Це впевнений у собі хлопець.|Pewny siebie kandydat dostał pracę.|Упевнений у собі кандидат отримав роботу.
+ciekawski|допитливий, цікавий|Nasz sąsiad jest zbyt ciekawski.|Наш сусід занадто цікавий.|Ciekawski kot wszedł do szafy.|Цікавий кіт заліз у шафу.|Ciekawski kot wlazł do pudła.|Цікавий кіт заліз у коробку.
+rozsądny|розсудливий|To rozsądny pomysł.|Це розсудлива ідея.|Bądź rozsądny.|Будь розсудливим.|Bądź rozsądny i weź kurtkę.|Будь розсудливим і візьми куртку.
+szalony|шалений, божевільний|To był szalony tydzień.|Це був шалений тиждень.|Mam szalony pomysł.|У мене божевільна ідея.|Mieli szalony plan ucieczki.|Вони мали шалений план утечі.
+znajomy|знайомий|To mój stary znajomy.|Це мій давній знайомий.|Znajomy pomógł mi z mieszkaniem.|Знайомий допоміг мені з квартирою.|Znajomy z pracy naprawi ci komputer.|Знайомий з роботи полагодить тобі комп'ютер.
+para młoda|наречені|Para młoda tańczy pierwsza.|Наречені танцюють першими.|Para młoda wyjechała po weselu.|Наречені виїхали після весілля.|Para młoda tańczy pierwszy taniec.|Наречені танцюють перший танець.
+wesele|весілля (святкування)|Wesele trwało do rana.|Весілля тривало до ранку.|Byłem na weselu kuzyna.|Я був на весіллі кузена.|Na wesele przyszło dwieście osób.|На весілля прийшло двісті людей.
+rozwód|розлучення|Rozwód był trudny.|Розлучення було важким.|Są po rozwodzie.|Вони розлучені.|Po rozwodzie zostali przyjaciółmi.|Після розлучення вони лишилися друзями.
+ciąża|вагітність|Ciąża trwa dziewięć miesięcy.|Вагітність триває дев’ять місяців.|Siostra jest w ciąży.|Сестра вагітна.|W czasie ciąży dużo spała.|Під час вагітності вона багато спала.
+niemowlę|немовля|Niemowlę śpi cały dzień.|Немовля спить цілий день.|Niemowlę nie umie mówić.|Немовля не вміє говорити.|Niemowlę śpi szesnaście godzin.|Немовля спить шістнадцять годин.
+nastolatek|підліток|Mój brat to nastolatek.|Мій брат підліток.|Nastolatek siedzi w telefonie.|Підліток сидить у телефоні.|Nastolatek zamknął się w pokoju.|Підліток зачинився в кімнаті.
+emeryt|пенсіонер|Dziadek jest emerytem.|Дідусь пенсіонер.|Emeryt ma zniżkę.|Пенсіонер має знижку.|Emeryt karmi gołębie w parku.|Пенсіонер годує голубів у парку.
+wnuk|онук|Wnuk odwiedza dziadków.|Онук відвідує дідуся й бабусю.|Mam jednego wnuka.|У мене один онук.|Dziadek uczy wnuka grać w szachy.|Дідусь вчить онука грати в шахи.
+wnuczka|онучка|Wnuczka czyta babci.|Онучка читає бабусі.|Moja wnuczka ma pięć lat.|Моїй онучці п’ять років.|Wnuczka przyniosła babci kwiaty.|Онучка принесла бабусі квіти.
+teściowa|теща, свекруха|Teściowa dobrze gotuje.|Теща добре готує.|Jutro przyjeżdża teściowa.|Завтра приїжджає теща.|Teściowa przyjeżdża w sobotę.|Теща приїжджає в суботу.
+rodzeństwo|брати й сестри|Masz rodzeństwo?|У тебе є брати чи сестри?|Rodzeństwo często się kłóci.|Брати й сестри часто сваряться.|Mam liczne rodzeństwo: trzech braci.|У мене багато рідних: троє братів.
+związek|стосунки, зв’язок|Są w związku od roku.|Вони у стосунках уже рік.|Ich związek jest silny.|Їхні стосунки міцні.|Ich związek trwa już dziesięć lat.|Їхні стосунки тривають уже десять років.
+przyjaźń|дружба|Nasza przyjaźń trwa od szkoły.|Наша дружба триває зі школи.|Przyjaźń wymaga czasu.|Дружба потребує часу.|Ta przyjaźń przetrwała wszystko.|Ця дружба витримала все.
+zaufanie|довіра|Zaufanie buduje się latami.|Довіра будується роками.|Dziękuję za zaufanie.|Дякую за довіру.|Trudno odzyskać zaufanie.|Довіру важко повернути.
+ufać|довіряти|Możesz mi ufać.|Можеш мені довіряти.|Trudno ufać obcym.|Важко довіряти чужим.|Nie ufam obcym psom.|Я не довіряю чужим псам.
+wstyd|сором|Wstyd mi za niego.|Мені за нього соромно.|To żaden wstyd zapytać.|Запитати зовсім не соромно.|Ze wstydu zrobił się czerwony.|Від сорому він почервонів.
+żart|жарт|To był tylko żart.|Це був лише жарт.|Opowiedz jakiś żart.|Розкажи якийсь жарт.|To był tylko głupi żart.|Це був лише дурний жарт.
+wrażenie|враження|Zrobił dobre wrażenie.|Він справив добре враження.|Mam wrażenie, że cię znam.|У мене враження, що я тебе знаю.|Mam wrażenie, że ktoś nas śledzi.|У мене враження, що за нами хтось стежить.
+nastrój|настрій|Mam dobry nastrój.|У мене гарний настрій.|Muzyka zmienia nastrój.|Музика змінює настрій.|Od rana mam świetny nastrój.|Із самого ранку в мене чудовий настрій.
+złość|злість|Krzyknął ze złości.|Він крикнув від злості.|Złość szybko mu minęła.|Злість у нього швидко минула.|Ze złości rzucił talerzem.|Зі злості він кинув тарілкою.
+radość|радість|To dla mnie wielka radość.|Це для мене велика радість.|Dzieci krzyczą z radości.|Діти кричать від радості.|Radość dzieci nie miała końca.|Радості дітей не було меж.
+smutek|смуток|Smutek trwał długo.|Смуток тривав довго.|W jego głosie był smutek.|У його голосі був смуток.|W jej oczach widać smutek.|У її очах видно смуток.
+niespodzianka|сюрприз|Mam dla ciebie niespodziankę.|У мене для тебе сюрприз.|Co za niespodzianka!|Оце так сюрприз!|Zamknij oczy, mam niespodziankę.|Заплющ очі, у мене сюрприз.
 # Уряд, документи, допомога
-załatwić sprawę|вирішити справу|Muszę załatwić sprawę w urzędzie.|Мушу вирішити справу в установі.|Jak załatwić sprawę szybciej?|Як вирішити справу швидше?
-podpis|підпис|Tu brakuje podpisu.|Тут бракує підпису.|Podpis musi być czytelny.|Підпис має бути розбірливим.
-imię|ім’я|Jak masz na imię?|Як тебе звати?|Wpisz imię tutaj.|Впиши ім’я тут.
-nazwisko|прізвище|Proszę podać nazwisko.|Назвіть прізвище, будь ласка.|Moje nazwisko jest długie.|Моє прізвище довге.
-obywatelstwo|громадянство|Mam ukraińskie obywatelstwo.|У мене українське громадянство.|Obywatelstwo można zmienić.|Громадянство можна змінити.
-zezwolenie na pracę|дозвіл на роботу|Czy potrzebuję zezwolenia na pracę?|Чи потрібен мені дозвіл на роботу?|Zezwolenie na pracę jest ważne rok.|Дозвіл на роботу чинний рік.
-ubezpieczenie|страхування|Mam ubezpieczenie zdrowotne.|У мене є медичне страхування.|Ubezpieczenie kosztuje sto złotych.|Страхування коштує сто злотих.
-opłata|плата, збір|Opłata wynosi dwadzieścia złotych.|Плата становить двадцять злотих.|Jest dodatkowa opłata za bagaż.|Є додаткова плата за багаж.
-okienko|віконце (в установі)|Proszę podejść do okienka.|Підійдіть до віконця, будь ласка.|To okienko jest nieczynne.|Це віконце не працює.
-godziny otwarcia|години роботи|Jakie są godziny otwarcia?|Які години роботи?|Godziny otwarcia są na drzwiach.|Години роботи на дверях.
-załącznik|додаток, вкладення|Dokument jest w załączniku.|Документ у вкладенні.|Nie mogę otworzyć załącznika.|Не можу відкрити вкладення.
-kopia|копія|Potrzebna jest kopia paszportu.|Потрібна копія паспорта.|Zrób dwie kopie.|Зроби дві копії.
-ważność|термін дії|Sprawdź ważność karty.|Перевір термін дії картки.|Paszport traci ważność w maju.|Паспорт втрачає чинність у травні.
-zameldowanie|реєстрація місця проживання|Zameldowanie jest obowiązkowe.|Реєстрація обов’язкова.|Potrzebuję potwierdzenia zameldowania.|Мені потрібне підтвердження реєстрації.
-decyzja urzędu|рішення установи|Decyzja urzędu przyszła pocztą.|Рішення установи прийшло поштою.|Czekam na decyzję urzędu.|Чекаю на рішення установи.
-odwołanie|оскарження, апеляція|Mam prawo do odwołania.|Я маю право на оскарження.|Złożyłem odwołanie.|Я подав апеляцію.
-złożyć wniosek|подати заяву|Chcę złożyć wniosek o kartę pobytu.|Хочу подати заяву на карту побуту.|Gdzie mogę złożyć wniosek?|Де я можу подати заяву?
-ratunku|рятуйте|Ratunku, pomocy!|Рятуйте, допоможіть!|Ktoś krzyczy ratunku.|Хтось кричить «рятуйте».
-karetka|швидка допомога (авто)|Karetka przyjechała szybko.|Швидка приїхала швидко.|Proszę wezwać karetkę!|Викличте швидку!
-straż pożarna|пожежна служба|Straż pożarna gasi pożar.|Пожежники гасять пожежу.|Zadzwoń po straż pożarną.|Подзвони до пожежників.
-świadek|свідок|Świadek widział wypadek.|Свідок бачив аварію.|Szukają świadka.|Шукають свідка.
-zgłosić|повідомити, заявити|Chcę zgłosić kradzież.|Хочу заявити про крадіжку.|Trzeba to zgłosić na policję.|Про це треба повідомити поліцію.
-kradzież|крадіжка|To zwykła kradzież.|Це звичайна крадіжка.|Kradzież roweru zgłoszono wczoraj.|Про крадіжку велосипеда заявили вчора.
-winny|винний|On nie jest winny.|Він не винний.|Kto jest winny wypadku?|Хто винен в аварії?
-sąd|суд|Sprawa trafiła do sądu.|Справа потрапила до суду.|Sąd wydał wyrok.|Суд ухвалив вирок.
-kara|покарання, штраф|Kara wynosi sto złotych.|Штраф становить сто злотих.|To zbyt surowa kara.|Це занадто суворе покарання.
-ochrona|охорона, захист|Ochrona sprawdza torby.|Охорона перевіряє сумки.|Ochrona danych jest ważna.|Захист даних важливий.
-zakaz|заборона|Tu jest zakaz parkowania.|Тут заборона паркування.|Zakaz palenia dotyczy wszystkich.|Заборона куріння стосується всіх.
-uchodźca|біженець|Uchodźca prosi o ochronę.|Біженець просить захисту.|Pomagamy uchodźcom.|Ми допомагаємо біженцям.
-kolejny|черговий, наступний|To kolejny problem.|Це чергова проблема.|Kolejny krok to podpis.|Наступний крок це підпис.
+załatwić sprawę|вирішити справу|Muszę załatwić sprawę w urzędzie.|Мушу вирішити справу в установі.|Jak załatwić sprawę szybciej?|Як вирішити справу швидше?|Muszę załatwić sprawę w banku.|Мені треба вирішити справу в банку.
+podpis|підпис|Tu brakuje podpisu.|Тут бракує підпису.|Podpis musi być czytelny.|Підпис має бути розбірливим.|Brakuje pana podpisu.|Бракує вашого підпису.
+imię|ім’я|Jak masz na imię?|Як тебе звати?|Wpisz imię tutaj.|Впиши ім’я тут.|Jakie imię dacie córce?|Яке ім'я ви дасте доньці?
+nazwisko|прізвище|Proszę podać nazwisko.|Назвіть прізвище, будь ласка.|Moje nazwisko jest długie.|Моє прізвище довге.|Proszę przeliterować nazwisko.|Прошу продиктувати прізвище по літерах.
+obywatelstwo|громадянство|Mam ukraińskie obywatelstwo.|У мене українське громадянство.|Obywatelstwo można zmienić.|Громадянство можна змінити.|Kasia ma podwójne obywatelstwo.|Кася має подвійне громадянство.
+zezwolenie na pracę|дозвіл на роботу|Czy potrzebuję zezwolenia na pracę?|Чи потрібен мені дозвіл на роботу?|Zezwolenie na pracę jest ważne rok.|Дозвіл на роботу чинний рік.|Firma załatwiła mi zezwolenie na pracę.|Фірма оформила мені дозвіл на роботу.
+ubezpieczenie|страхування|Mam ubezpieczenie zdrowotne.|У мене є медичне страхування.|Ubezpieczenie kosztuje sto złotych.|Страхування коштує сто злотих.|Bez ubezpieczenia nie jedź w góry.|Без страховки не їдь у гори.
+opłata|плата, збір|Opłata wynosi dwadzieścia złotych.|Плата становить двадцять злотих.|Jest dodatkowa opłata za bagaż.|Є додаткова плата за багаж.|Opłata za psa wynosi dwadzieścia złotych.|Плата за собаку становить двадцять злотих.
+okienko|віконце (в установі)|Proszę podejść do okienka.|Підійдіть до віконця, будь ласка.|To okienko jest nieczynne.|Це віконце не працює.|Proszę podejść do okienka numer trzy.|Прошу підійти до віконця номер три.
+godziny otwarcia|години роботи|Jakie są godziny otwarcia?|Які години роботи?|Godziny otwarcia są na drzwiach.|Години роботи на дверях.|Sprawdź godziny otwarcia basenu.|Перевір години роботи басейну.
+załącznik|додаток, вкладення|Dokument jest w załączniku.|Документ у вкладенні.|Nie mogę otworzyć załącznika.|Не можу відкрити вкладення.|Zapomniałem dodać załącznik.|Я забув додати вкладення.
+kopia|копія|Potrzebna jest kopia paszportu.|Потрібна копія паспорта.|Zrób dwie kopie.|Зроби дві копії.|Proszę zrobić dwie kopie.|Прошу зробити дві копії.
+ważność|термін дії|Sprawdź ważność karty.|Перевір термін дії картки.|Paszport traci ważność w maju.|Паспорт втрачає чинність у травні.|Mleko straciło ważność wczoraj.|Термін придатності молока сплив учора.
+zameldowanie|реєстрація місця проживання|Zameldowanie jest obowiązkowe.|Реєстрація обов’язкова.|Potrzebuję potwierdzenia zameldowania.|Мені потрібне підтвердження реєстрації.|Do zameldowania potrzebna jest umowa najmu.|Для реєстрації потрібен договір оренди.
+decyzja urzędu|рішення установи|Decyzja urzędu przyszła pocztą.|Рішення установи прийшло поштою.|Czekam na decyzję urzędu.|Чекаю на рішення установи.|Nie zgadzam się z decyzją urzędu.|Я не згоден із рішенням установи.
+odwołanie|оскарження, апеляція|Mam prawo do odwołania.|Я маю право на оскарження.|Złożyłem odwołanie.|Я подав апеляцію.|Masz czternaście dni na odwołanie.|У тебе чотирнадцять днів на оскарження.
+złożyć wniosek|подати заяву|Chcę złożyć wniosek o kartę pobytu.|Хочу подати заяву на карту побуту.|Gdzie mogę złożyć wniosek?|Де я можу подати заяву?|Gdzie mogę złożyć wniosek o wizę?|Де я можу подати заяву на візу?
+ratunku|рятуйте|Ratunku, pomocy!|Рятуйте, допоможіть!|Ktoś krzyczy ratunku.|Хтось кричить «рятуйте».|Ratunku, nie umiem pływać!|Рятуйте, я не вмію плавати!
+karetka|швидка допомога (авто)|Karetka przyjechała szybko.|Швидка приїхала швидко.|Proszę wezwać karetkę!|Викличте швидку!|Karetka stoi przed blokiem.|Швидка стоїть перед будинком.
+straż pożarna|пожежна служба|Straż pożarna gasi pożar.|Пожежники гасять пожежу.|Zadzwoń po straż pożarną.|Подзвони до пожежників.|Straż pożarna zdjęła kota z drzewa.|Пожежники зняли кота з дерева.
+świadek|свідок|Świadek widział wypadek.|Свідок бачив аварію.|Szukają świadka.|Шукають свідка.|Świadek opisał kolor samochodu.|Свідок описав колір авто.
+zgłosić|повідомити, заявити|Chcę zgłosić kradzież.|Хочу заявити про крадіжку.|Trzeba to zgłosić na policję.|Про це треба повідомити поліцію.|Trzeba to szybko zgłosić szefowi.|Про це треба швидко повідомити начальника.
+kradzież|крадіжка|To zwykła kradzież.|Це звичайна крадіжка.|Kradzież roweru zgłoszono wczoraj.|Про крадіжку велосипеда заявили вчора.|Kradzież roweru zgłosiłem wczoraj.|Про крадіжку велосипеда я заявив учора.
+winny|винний|On nie jest winny.|Він не винний.|Kto jest winny wypadku?|Хто винен в аварії?|Kto jest winny tego bałaganu?|Хто винен у цьому безладі?
+sąd|суд|Sprawa trafiła do sądu.|Справа потрапила до суду.|Sąd wydał wyrok.|Суд ухвалив вирок.|Świadek nie przyszedł do sądu.|Свідок не прийшов до суду.
+kara|покарання, штраф|Kara wynosi sto złotych.|Штраф становить сто злотих.|To zbyt surowa kara.|Це занадто суворе покарання.|Za spóźnienie grozi kara.|За запізнення загрожує штраф.
+ochrona|охорона, захист|Ochrona sprawdza torby.|Охорона перевіряє сумки.|Ochrona danych jest ważna.|Захист даних важливий.|Ochrona nie wpuściła nas do klubu.|Охорона не пустила нас до клубу.
+zakaz|заборона|Tu jest zakaz parkowania.|Тут заборона паркування.|Zakaz palenia dotyczy wszystkich.|Заборона куріння стосується всіх.|W lesie jest zakaz palenia ognisk.|У лісі заборонено палити вогнища.
+uchodźca|біженець|Uchodźca prosi o ochronę.|Біженець просить захисту.|Pomagamy uchodźcom.|Ми допомагаємо біженцям.|Uchodźcy znaleźli dom w Polsce.|Біженці знайшли дім у Польщі.
+kolejny|черговий, наступний|To kolejny problem.|Це чергова проблема.|Kolejny krok to podpis.|Наступний крок це підпис.|To już kolejny deszczowy dzień.|Це вже черговий дощовий день.

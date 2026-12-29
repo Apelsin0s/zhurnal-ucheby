@@ -1,110 +1,110 @@
 # Тіло і здоров'я
-głowa|голова|Boli mnie głowa.|У мене болить голова.|Kiwnął głową na zgodę.|Він кивнув головою на знак згоди.
-twarz|обличчя|Umyj twarz zimną wodą.|Умий обличчя холодною водою.|Znam tę twarz.|Я знаю це обличчя.
-oko|око|Coś mi wpadło do oka.|Мені щось потрапило в око.|Ma zielone oczy.|У неї зелені очі.
-ucho|вухо|Boli mnie lewe ucho.|У мене болить ліве вухо.|Powiedziała mi to na ucho.|Вона сказала мені це на вухо.
-nos|ніс|Mam zatkany nos.|У мене закладений ніс.|Pies ma mokry nos.|У собаки мокрий ніс.
-usta|рот, губи|Proszę otworzyć usta.|Відкрийте, будь ласка, рот.|Nie mów z pełnymi ustami.|Не говори з повним ротом.
-ząb|зуб|Boli mnie ząb.|У мене болить зуб.|Myj zęby dwa razy dziennie.|Чисти зуби двічі на день.
-gardło|горло|Od wczoraj boli mnie gardło.|Від учора в мене болить горло.|Pastylki na gardło kupisz w aptece.|Пастилки для горла купиш в аптеці.
-ręka|рука|Podaj mi rękę.|Дай мені руку.|Umyj ręce przed jedzeniem.|Помий руки перед їжею.
-palec|палець|Skaleczyłem się w palec.|Я порізав палець.|Pierścionek jest za mały na ten palec.|Каблучка замала на цей палець.
-noga|нога|Złamał nogę na nartach.|Він зламав ногу на лижах.|Bolą mnie nogi po treningu.|У мене болять ноги після тренування.
-kolano|коліно|Upadła i rozbiła kolano.|Вона впала й розбила коліно.|Kolano boli, kiedy biegam.|Коліно болить, коли я бігаю.
-plecy|спина|Bolą mnie plecy od siedzenia.|У мене болить спина від сидіння.|Śpię na plecach.|Я сплю на спині.
-brzuch|живіт|Dziecko boli brzuch.|У дитини болить живіт.|Po obiedzie mam pełny brzuch.|Після обіду в мене повний живіт.
-serce|серце|Serce mocno mi bije.|Серце в мене сильно б'ється.|Ma dobre serce.|У нього добре серце.
-skóra|шкіра|Mam suchą skórę.|У мене суха шкіра.|Ten krem jest do wrażliwej skóry.|Цей крем для чутливої шкіри.
-włosy|волосся|Ona ma długie włosy.|У неї довге волосся.|Muszę obciąć włosy.|Мені треба підстригтися.
-krew|кров|Jutro mam badanie krwi.|Завтра в мене аналіз крові.|Leci mi krew z nosa.|У мене йде кров з носа.
-lekarz|лікар|Umówiłem się do lekarza.|Я записався до лікаря.|Lekarz przepisał antybiotyk.|Лікар виписав антибіотик.
-dentysta|стоматолог|Boję się dentysty.|Я боюся стоматолога.|Mam wizytę u dentysty we wtorek.|У вівторок у мене візит до стоматолога.
-recepta|рецепт|Ten lek jest tylko na receptę.|Ці ліки лише за рецептом.|Lekarz wysłał mi receptę SMS-em.|Лікар надіслав мені рецепт у SMS.
-lek|ліки|Biorę lek trzy razy dziennie.|Я приймаю ліки тричі на день.|Ten lek pomaga na alergię.|Ці ліки допомагають від алергії.
-tabletka|таблетка|Weź tabletkę po jedzeniu.|Прийми таблетку після їжі.|Zostały dwie tabletki.|Залишилося дві таблетки.
-gorączka|температура, гарячка|Mam gorączkę i dreszcze.|У мене температура й озноб.|Gorączka spadła w nocy.|Температура спала вночі.
-kaszel|кашель|Ten kaszel trwa już tydzień.|Цей кашель триває вже тиждень.|Syrop na kaszel jest słodki.|Сироп від кашлю солодкий.
-katar|нежить|Mam katar od wczoraj.|У мене нежить від учора.|Przy katarze trudno oddychać.|З нежиттю важко дихати.
-przeziębienie|застуда|To zwykłe przeziębienie.|Це звичайна застуда.|Przeziębienie mija po tygodniu.|Застуда минає за тиждень.
-ból|біль|Czuję silny ból w plecach.|Я відчуваю сильний біль у спині.|Mam tabletki na ból głowy.|У мене є таблетки від головного болю.
-choroba|хвороба|To poważna choroba.|Це серйозна хвороба.|Po chorobie musi odpoczywać.|Після хвороби він має відпочивати.
-zdrowy|здоровий|Jestem już zdrowy.|Я вже здоровий.|Warzywa są zdrowe.|Овочі корисні.
-chory|хворий|Nie przyjdę, jestem chory.|Я не прийду, я хворий.|Chore dziecko zostało w domu.|Хвора дитина залишилася вдома.
-zmęczony|втомлений|Jestem zmęczony po pracy.|Я втомлений після роботи.|Wyglądasz na zmęczoną.|Ти маєш утомлений вигляд.
-boleć|боліти|Co pana boli?|Що у вас болить?|Bolą mnie oczy od komputera.|У мене болять очі від комп'ютера.
-czuć się|почуватися|Jak się dziś czujesz?|Як ти сьогодні почуваєшся?|Czuję się znacznie lepiej.|Я почуваюся значно краще.
-wyzdrowieć|одужати|Szybko wyzdrowiał.|Він швидко одужав.|Mam nadzieję, że wkrótce wyzdrowiejesz.|Сподіваюся, ти скоро одужаєш.
-pogotowie|швидка допомога|Trzeba wezwać pogotowie.|Треба викликати швидку.|Pogotowie przyjechało po dziesięciu minutach.|Швидка приїхала за десять хвилин.
+głowa|голова|Boli mnie głowa.|У мене болить голова.|Kiwnął głową na zgodę.|Він кивнув головою на знак згоди.|Uderzyłem się głową w półkę.|Я вдарився головою об полицю.
+twarz|обличчя|Umyj twarz zimną wodą.|Умий обличчя холодною водою.|Znam tę twarz.|Я знаю це обличчя.|Znam skądś tę twarz.|Я звідкись знаю це обличчя.
+oko|око|Coś mi wpadło do oka.|Мені щось потрапило в око.|Ma zielone oczy.|У неї зелені очі.|Coś wpadło mi do oka.|Щось потрапило мені в око.
+ucho|вухо|Boli mnie lewe ucho.|У мене болить ліве вухо.|Powiedziała mi to na ucho.|Вона сказала мені це на вухо.|Szepnęła mu coś do ucha.|Вона щось шепнула йому на вухо.
+nos|ніс|Mam zatkany nos.|У мене закладений ніс.|Pies ma mokry nos.|У собаки мокрий ніс.|Zimno, mam czerwony nos.|Холодно, у мене червоний ніс.
+usta|рот, губи|Proszę otworzyć usta.|Відкрийте, будь ласка, рот.|Nie mów z pełnymi ustami.|Не говори з повним ротом.|Zamknij usta, kiedy jesz.|Закрий рота, коли їси.
+ząb|зуб|Boli mnie ząb.|У мене болить зуб.|Myj zęby dwa razy dziennie.|Чисти зуби двічі на день.|Dziecku rośnie pierwszy ząb.|У дитини росте перший зуб.
+gardło|горло|Od wczoraj boli mnie gardło.|Від учора в мене болить горло.|Pastylki na gardło kupisz w aptece.|Пастилки для горла купиш в аптеці.|Gardło mam suche jak pieprz.|У горлі в мене сухо, як у пустелі.
+ręka|рука|Podaj mi rękę.|Дай мені руку.|Umyj ręce przed jedzeniem.|Помий руки перед їжею.|Podnieś rękę, jeśli znasz odpowiedź.|Підніми руку, якщо знаєш відповідь.
+palec|палець|Skaleczyłem się w palec.|Я порізав палець.|Pierścionek jest za mały na ten palec.|Каблучка замала на цей палець.|Skaleczyłam się w palec.|Я порізала палець.
+noga|нога|Złamał nogę na nartach.|Він зламав ногу на лижах.|Bolą mnie nogi po treningu.|У мене болять ноги після тренування.|Pies stoi na trzech nogach.|Пес стоїть на трьох ногах.
+kolano|коліно|Upadła i rozbiła kolano.|Вона впала й розбила коліно.|Kolano boli, kiedy biegam.|Коліно болить, коли я бігаю.|Bramkarz ma kontuzję kolana.|У воротаря травма коліна.
+plecy|спина|Bolą mnie plecy od siedzenia.|У мене болить спина від сидіння.|Śpię na plecach.|Я сплю на спині.|Śpij na plecach, a nie na brzuchu.|Спи на спині, а не на животі.
+brzuch|живіт|Dziecko boli brzuch.|У дитини болить живіт.|Po obiedzie mam pełny brzuch.|Після обіду в мене повний живіт.|Z głodu burczy mi w brzuchu.|Від голоду в мене бурчить у животі.
+serce|серце|Serce mocno mi bije.|Серце в мене сильно б'ється.|Ma dobre serce.|У нього добре серце.|Serce bije mi jak młotem.|Серце б'ється, як молот.
+skóra|шкіра|Mam suchą skórę.|У мене суха шкіра.|Ten krem jest do wrażliwej skóry.|Цей крем для чутливої шкіри.|Ten krem jest do suchej skóry.|Цей крем для сухої шкіри.
+włosy|волосся|Ona ma długie włosy.|У неї довге волосся.|Muszę obciąć włosy.|Мені треба підстригтися.|Mama rozczesuje córce włosy.|Мама розчісує доньці волосся.
+krew|кров|Jutro mam badanie krwi.|Завтра в мене аналіз крові.|Leci mi krew z nosa.|У мене йде кров з носа.|Z nosa leci mu krew.|У нього з носа йде кров.
+lekarz|лікар|Umówiłem się do lekarza.|Я записався до лікаря.|Lekarz przepisał antybiotyk.|Лікар виписав антибіотик.|Lekarz osłuchał Marka.|Лікар послухав Марека.
+dentysta|стоматолог|Boję się dentysty.|Я боюся стоматолога.|Mam wizytę u dentysty we wtorek.|У вівторок у мене візит до стоматолога.|Boję się dentysty od dziecka.|Я боюся стоматолога з дитинства.
+recepta|рецепт|Ten lek jest tylko na receptę.|Ці ліки лише за рецептом.|Lekarz wysłał mi receptę SMS-em.|Лікар надіслав мені рецепт у SMS.|Ten syrop jest bez recepty.|Цей сироп без рецепта.
+lek|ліки|Biorę lek trzy razy dziennie.|Я приймаю ліки тричі на день.|Ten lek pomaga na alergię.|Ці ліки допомагають від алергії.|Weź lek po jedzeniu.|Прийми ліки після їжі.
+tabletka|таблетка|Weź tabletkę po jedzeniu.|Прийми таблетку після їжі.|Zostały dwie tabletki.|Залишилося дві таблетки.|Popij tabletkę wodą.|Запий таблетку водою.
+gorączka|температура, гарячка|Mam gorączkę i dreszcze.|У мене температура й озноб.|Gorączka spadła w nocy.|Температура спала вночі.|Syn ma gorączkę, trzydzieści dziewięć.|У сина температура, тридцять дев'ять.
+kaszel|кашель|Ten kaszel trwa już tydzień.|Цей кашель триває вже тиждень.|Syrop na kaszel jest słodki.|Сироп від кашлю солодкий.|Kaszel męczy mnie całą noc.|Кашель мучить мене всю ніч.
+katar|нежить|Mam katar od wczoraj.|У мене нежить від учора.|Przy katarze trudno oddychać.|З нежиттю важко дихати.|Na katar piję herbatę z miodem.|Від нежитю я п'ю чай із медом.
+przeziębienie|застуда|To zwykłe przeziębienie.|Це звичайна застуда.|Przeziębienie mija po tygodniu.|Застуда минає за тиждень.|Przeziębienie trwa zwykle tydzień.|Застуда зазвичай триває тиждень.
+ból|біль|Czuję silny ból w plecach.|Я відчуваю сильний біль у спині.|Mam tabletki na ból głowy.|У мене є таблетки від головного болю.|Ból pleców minął po masażu.|Біль у спині минув після масажу.
+choroba|хвороба|To poważna choroba.|Це серйозна хвороба.|Po chorobie musi odpoczywać.|Після хвороби він має відпочивати.|Ta choroba nie jest groźna.|Ця хвороба не небезпечна.
+zdrowy|здоровий|Jestem już zdrowy.|Я вже здоровий.|Warzywa są zdrowe.|Овочі корисні.|Zdrowy człowiek nie myśli o lekarzu.|Здорова людина не думає про лікаря.
+chory|хворий|Nie przyjdę, jestem chory.|Я не прийду, я хворий.|Chore dziecko zostało w domu.|Хвора дитина залишилася вдома.|Kot jest chory, jedziemy do weterynarza.|Кіт хворий, їдемо до ветеринара.
+zmęczony|втомлений|Jestem zmęczony po pracy.|Я втомлений після роботи.|Wyglądasz na zmęczoną.|Ти маєш утомлений вигляд.|Po meczu byliśmy strasznie zmęczeni.|Після матчу ми були страшенно втомлені.
+boleć|боліти|Co pana boli?|Що у вас болить?|Bolą mnie oczy od komputera.|У мене болять очі від комп'ютера.|Od rana boli mnie ząb.|Відранку в мене болить зуб.
+czuć się|почуватися|Jak się dziś czujesz?|Як ти сьогодні почуваєшся?|Czuję się znacznie lepiej.|Я почуваюся значно краще.|Jak się pan dzisiaj czuje?|Як ви сьогодні почуваєтеся?
+wyzdrowieć|одужати|Szybko wyzdrowiał.|Він швидко одужав.|Mam nadzieję, że wkrótce wyzdrowiejesz.|Сподіваюся, ти скоро одужаєш.|Wypoczywaj, żeby szybko wyzdrowieć.|Відпочивай, щоб швидко одужати.
+pogotowie|швидка допомога|Trzeba wezwać pogotowie.|Треба викликати швидку.|Pogotowie przyjechało po dziesięciu minutach.|Швидка приїхала за десять хвилин.|Dzwoń po pogotowie, on nie oddycha!|Дзвони у швидку, він не дихає!
 # Дім і щоденні справи
-wstawać|вставати|Wstaję o siódmej.|Я встаю о сьомій.|W weekend wstajemy późno.|На вихідних ми встаємо пізно.
-budzić się|прокидатися|Budzę się bez budzika.|Я прокидаюся без будильника.|Często budzę się w nocy.|Я часто прокидаюся вночі.
-spać|спати|Śpię osiem godzin.|Я сплю вісім годин.|Dziecko już śpi.|Дитина вже спить.
-myć się|митися|Myję się rano i wieczorem.|Я миюся зранку і ввечері.|Kot sam się myje.|Кіт миється сам.
-ubierać się|одягатися|Ubieram się bardzo szybko.|Я одягаюся дуже швидко.|Ubieraj się ciepło.|Одягайся тепло.
-jeść|їсти|Co jesz na śniadanie?|Що ти їси на сніданок?|Oni nie jedzą mięsa.|Вони не їдять м'яса.
-pić|пити|Co pijesz?|Що ти п'єш?|Piję dwie kawy dziennie.|Я п'ю дві кави на день.
-robić|робити|Co robisz?|Що ти робиш?|Robię zakupy w sobotę.|Я роблю покупки в суботу.
-iść|іти|Idę do pracy.|Я йду на роботу.|Dokąd idziecie?|Куди ви йдете?
-chodzić|ходити|Chodzę na kurs polskiego.|Я ходжу на курс польської.|Dziecko już chodzi.|Дитина вже ходить.
-jechać|їхати|Jedziemy nad morze.|Ми їдемо на море.|Czym jedziesz do pracy?|Чим ти їдеш на роботу?
-wracać|повертатися|Wracam późno wieczorem.|Я повертаюся пізно ввечері.|Kiedy wracasz z urlopu?|Коли ти повертаєшся з відпустки?
-przychodzić|приходити|Przychodzi zawsze punktualnie.|Він завжди приходить вчасно.|O której przychodzą goście?|О котрій приходять гості?
-wychodzić|виходити|Wychodzę z domu o ósmej.|Я виходжу з дому о восьмій.|Pada, nie wychodź bez parasola.|Іде дощ, не виходь без парасольки.
-siedzieć|сидіти|Siedzimy w kawiarni.|Ми сидимо в кав'ярні.|Kto siedzi obok ciebie?|Хто сидить поруч із тобою?
-stać|стояти|Samochód stoi przed domem.|Машина стоїть перед будинком.|Stoję w kolejce.|Я стою в черзі.
-leżeć|лежати|Książka leży na stole.|Книжка лежить на столі.|Leżę w łóżku z gorączką.|Я лежу в ліжку з температурою.
-brać|брати|Biorę prysznic rano.|Я приймаю душ зранку.|Zawsze biorę ze sobą wodę.|Я завжди беру з собою воду.
-dawać|давати|Daję korepetycje z matematyki.|Я даю уроки з математики.|Nie dawaj psu czekolady.|Не давай собаці шоколаду.
-szukać|шукати|Szukam pracy.|Я шукаю роботу.|Czego szukasz?|Чого ти шукаєш?
-znaleźć|знайти|Znalazłem twój telefon.|Я знайшов твій телефон.|Gdzie mogę znaleźć informację?|Де я можу знайти інформацію?
-zgubić|загубити|Zgubiłam parasol.|Я загубила парасольку.|Uważaj, nie zgub kluczy.|Дивися, не загуби ключів.
-otwierać|відчиняти|O której otwierają sklep?|О котрій відчиняють магазин?|Kto otwiera drzwi?|Хто відчиняє двері?
-zamykać|зачиняти|Zamykam okno, bo wieje.|Я зачиняю вікно, бо дме.|Zamykają o dwudziestej.|Зачиняють о двадцятій.
-zaczynać|починати|Zaczynam pracę o dziewiątej.|Я починаю роботу о дев'ятій.|Film zaczyna się za chwilę.|Фільм починається за мить.
-kończyć|закінчувати|Kiedy kończysz lekcje?|Коли ти закінчуєш уроки?|Kończę pracę o piątej.|Я закінчую роботу о п'ятій.
-czekać|чекати|Czekam na przyjaciela.|Я чекаю на друга.|Długo czekałeś?|Ти довго чекав?
-pomagać|допомагати|Pomagam mamie w kuchni.|Я допомагаю мамі на кухні.|Czy może mi pan pomóc?|Чи можете ви мені допомогти?
-odpoczywać|відпочивати|W niedzielę odpoczywam.|У неділю я відпочиваю.|Musisz więcej odpoczywać.|Тобі треба більше відпочивати.
-spieszyć się|поспішати|Spieszę się na pociąg.|Я поспішаю на поїзд.|Nie spiesz się, mamy czas.|Не поспішай, у нас є час.
-używać|користуватися, вживати|Używam tego słownika codziennie.|Я користуюся цим словником щодня.|Nie używaj telefonu podczas jazdy.|Не користуйся телефоном під час їзди.
-naprawić|полагодити|Tata naprawił rower.|Тато полагодив велосипед.|Trzeba naprawić kran.|Треба полагодити кран.
-zepsuć się|зламатися, зіпсуватися|Zepsuł się komputer.|Зламався комп'ютер.|Mleko się zepsuło.|Молоко зіпсувалося.
-potrzebować|потребувати|Potrzebuję twojej pomocy.|Мені потрібна твоя допомога.|Czego potrzebujesz?|Що тобі потрібно?
-zapomnieć|забути|Zapomniałem hasła.|Я забув пароль.|Nie zapomnij o spotkaniu.|Не забудь про зустріч.
-pamiętać|пам'ятати|Pamiętasz jego nazwisko?|Ти пам'ятаєш його прізвище?|Pamiętam ten dzień.|Я пам'ятаю цей день.
+wstawać|вставати|Wstaję o siódmej.|Я встаю о сьомій.|W weekend wstajemy późno.|На вихідних ми встаємо пізно.|W niedzielę wstaję dopiero o dziesiątej.|У неділю я встаю аж о десятій.
+budzić się|прокидатися|Budzę się bez budzika.|Я прокидаюся без будильника.|Często budzę się w nocy.|Я часто прокидаюся вночі.|Budzę się przed budzikiem.|Я прокидаюся раніше за будильник.
+spać|спати|Śpię osiem godzin.|Я сплю вісім годин.|Dziecko już śpi.|Дитина вже спить.|Dziecko śpi, mów ciszej.|Дитина спить, говори тихіше.
+myć się|митися|Myję się rano i wieczorem.|Я миюся зранку і ввечері.|Kot sam się myje.|Кіт миється сам.|Kot myje się po każdym posiłku.|Кіт миється після кожної їжі.
+ubierać się|одягатися|Ubieram się bardzo szybko.|Я одягаюся дуже швидко.|Ubieraj się ciepło.|Одягайся тепло.|Ubieraj się, zaraz wychodzimy!|Одягайся, зараз виходимо!
+jeść|їсти|Co jesz na śniadanie?|Що ти їси на сніданок?|Oni nie jedzą mięsa.|Вони не їдять м'яса.|Wieczorem jem tylko sałatkę.|Увечері я їм лише салат.
+pić|пити|Co pijesz?|Що ти п'єш?|Piję dwie kawy dziennie.|Я п'ю дві кави на день.|Nie pij tak zimnej wody.|Не пий такої холодної води.
+robić|робити|Co robisz?|Що ти робиш?|Robię zakupy w sobotę.|Я роблю покупки в суботу.|Co robisz w sobotę?|Що ти робиш у суботу?
+iść|іти|Idę do pracy.|Я йду на роботу.|Dokąd idziecie?|Куди ви йдете?|Idę po chleb, zaraz będę.|Іду по хліб, зараз буду.
+chodzić|ходити|Chodzę na kurs polskiego.|Я ходжу на курс польської.|Dziecko już chodzi.|Дитина вже ходить.|Ola chodzi na kurs tańca.|Оля ходить на курси танців.
+jechać|їхати|Jedziemy nad morze.|Ми їдемо на море.|Czym jedziesz do pracy?|Чим ти їдеш на роботу?|W piątek jadę do Lublina.|У п'ятницю я їду до Любліна.
+wracać|повертатися|Wracam późno wieczorem.|Я повертаюся пізно ввечері.|Kiedy wracasz z urlopu?|Коли ти повертаєшся з відпустки?|O której wracasz z pracy?|О котрій ти повертаєшся з роботи?
+przychodzić|приходити|Przychodzi zawsze punktualnie.|Він завжди приходить вчасно.|O której przychodzą goście?|О котрій приходять гості?|Listonosz przychodzi przed południem.|Листоноша приходить до полудня.
+wychodzić|виходити|Wychodzę z domu o ósmej.|Я виходжу з дому о восьмій.|Pada, nie wychodź bez parasola.|Іде дощ, не виходь без парасольки.|Wychodzę z psem dwa razy dziennie.|Я виходжу з собакою двічі на день.
+siedzieć|сидіти|Siedzimy w kawiarni.|Ми сидимо в кав'ярні.|Kto siedzi obok ciebie?|Хто сидить поруч із тобою?|Dziadek siedzi na ławce w parku.|Дідусь сидить на лавці в парку.
+stać|стояти|Samochód stoi przed domem.|Машина стоїть перед будинком.|Stoję w kolejce.|Я стою в черзі.|Dlaczego stoisz na deszczu?|Чому ти стоїш під дощем?
+leżeć|лежати|Książka leży na stole.|Книжка лежить на столі.|Leżę w łóżku z gorączką.|Я лежу в ліжку з температурою.|Gazeta leży pod krzesłem.|Газета лежить під стільцем.
+brać|брати|Biorę prysznic rano.|Я приймаю душ зранку.|Zawsze biorę ze sobą wodę.|Я завжди беру з собою воду.|Zawsze biorę ze sobą książkę.|Я завжди беру з собою книжку.
+dawać|давати|Daję korepetycje z matematyki.|Я даю уроки з математики.|Nie dawaj psu czekolady.|Не давай собаці шоколаду.|Babcia daje kurom ziarno.|Бабуся дає курям зерно.
+szukać|шукати|Szukam pracy.|Я шукаю роботу.|Czego szukasz?|Чого ти шукаєш?|Szukam pracy w Gdyni.|Я шукаю роботу в Ґдині.
+znaleźć|знайти|Znalazłem twój telefon.|Я знайшов твій телефон.|Gdzie mogę znaleźć informację?|Де я можу знайти інформацію?|Muszę znaleźć tańsze mieszkanie.|Мені треба знайти дешевшу квартиру.
+zgubić|загубити|Zgubiłam parasol.|Я загубила парасольку.|Uważaj, nie zgub kluczy.|Дивися, не загуби ключів.|Marek zgubił portfel w autobusie.|Марек загубив гаманець в автобусі.
+otwierać|відчиняти|O której otwierają sklep?|О котрій відчиняють магазин?|Kto otwiera drzwi?|Хто відчиняє двері?|Bibliotekę otwierają o ósmej.|Бібліотеку відчиняють о восьмій.
+zamykać|зачиняти|Zamykam okno, bo wieje.|Я зачиняю вікно, бо дме.|Zamykają o dwudziestej.|Зачиняють о двадцятій.|Zamykam oczy i widzę morze.|Я заплющую очі й бачу море.
+zaczynać|починати|Zaczynam pracę o dziewiątej.|Я починаю роботу о дев'ятій.|Film zaczyna się za chwilę.|Фільм починається за мить.|Film zaczyna się za kwadrans.|Фільм починається за чверть години.
+kończyć|закінчувати|Kiedy kończysz lekcje?|Коли ти закінчуєш уроки?|Kończę pracę o piątej.|Я закінчую роботу о п'ятій.|W piątki kończę pracę wcześniej.|У п'ятницю я закінчую роботу раніше.
+czekać|чекати|Czekam na przyjaciela.|Я чекаю на друга.|Długo czekałeś?|Ти довго чекав?|Czekam na ciebie przed kinem.|Чекаю на тебе перед кінотеатром.
+pomagać|допомагати|Pomagam mamie w kuchni.|Я допомагаю мамі на кухні.|Czy może mi pan pomóc?|Чи можете ви мені допомогти?|Syn pomaga mi w ogrodzie.|Син допомагає мені в саду.
+odpoczywać|відпочивати|W niedzielę odpoczywam.|У неділю я відпочиваю.|Musisz więcej odpoczywać.|Тобі треба більше відпочивати.|Odpoczywamy pod drzewem.|Ми відпочиваємо під деревом.
+spieszyć się|поспішати|Spieszę się na pociąg.|Я поспішаю на поїзд.|Nie spiesz się, mamy czas.|Не поспішай, у нас є час.|Nie spiesz się, mamy godzinę.|Не поспішай, маємо годину.
+używać|користуватися, вживати|Używam tego słownika codziennie.|Я користуюся цим словником щодня.|Nie używaj telefonu podczas jazdy.|Не користуйся телефоном під час їзди.|Czy umiesz używać tego programu?|Ти вмієш користуватися цією програмою?
+naprawić|полагодити|Tata naprawił rower.|Тато полагодив велосипед.|Trzeba naprawić kran.|Треба полагодити кран.|Mechanik naprawił hamulce.|Механік полагодив гальма.
+zepsuć się|зламатися, зіпсуватися|Zepsuł się komputer.|Зламався комп'ютер.|Mleko się zepsuło.|Молоко зіпсувалося.|Telewizor zepsuł się w czasie meczu.|Телевізор зламався під час матчу.
+potrzebować|потребувати|Potrzebuję twojej pomocy.|Мені потрібна твоя допомога.|Czego potrzebujesz?|Що тобі потрібно?|Potrzebuję nowych butów na zimę.|Мені потрібне нове взуття на зиму.
+zapomnieć|забути|Zapomniałem hasła.|Я забув пароль.|Nie zapomnij o spotkaniu.|Не забудь про зустріч.|Nie zapomnij parasola!|Не забудь парасольку!
+pamiętać|пам'ятати|Pamiętasz jego nazwisko?|Ти пам'ятаєш його прізвище?|Pamiętam ten dzień.|Я пам'ятаю цей день.|Pamiętam ten dzień bardzo dobrze.|Я дуже добре пам'ятаю той день.
 # Навчання
-szkoła|школа|Szkoła zaczyna się we wrześniu.|Школа починається у вересні.|Chodzi do szkoły językowej.|Він ходить у мовну школу.
-uczelnia|виш|Moja uczelnia jest w Warszawie.|Мій університет у Варшаві.|Na uczelni jest duża biblioteka.|В університеті велика бібліотека.
-studia|навчання у виші|Zaczynam studia w październiku.|Я починаю навчання в жовтні.|Skończyła studia ekonomiczne.|Вона закінчила економічний факультет.
-nauczyciel|учитель|Nauczyciel wyjaśnia regułę.|Учитель пояснює правило.|To cierpliwy nauczyciel.|Це терплячий учитель.
-uczeń|учень|Uczeń odpowiada na pytanie.|Учень відповідає на запитання.|W klasie jest dwudziestu uczniów.|У класі двадцять учнів.
-wykład|лекція|Wykład zaczyna się o dziesiątej.|Лекція починається о десятій.|Notuję wszystko na wykładzie.|Я все записую на лекції.
-zajęcia|заняття|Jutro nie ma zajęć.|Завтра немає занять.|Zajęcia odbywają się online.|Заняття відбуваються онлайн.
-przedmiot|предмет|Mój ulubiony przedmiot to historia.|Мій улюблений предмет історія.|Mamy sześć przedmiotów w semestrze.|У нас шість предметів у семестрі.
-zadanie|завдання|To zadanie jest trudne.|Це завдання складне.|Zrobiłeś już zadanie domowe?|Ти вже зробив домашнє завдання?
-ćwiczenie|вправа|Zróbcie ćwiczenie trzecie.|Зробіть третю вправу.|To ćwiczenie poprawia wymowę.|Ця вправа поліпшує вимову.
-egzamin|іспит|Zdaję egzamin w czerwcu.|Я складаю іспит у червні.|Egzamin składa się z dwóch części.|Іспит складається з двох частин.
-ocena|оцінка|Dostałem dobrą ocenę.|Я отримав добру оцінку.|Jaką masz ocenę z polskiego?|Яка в тебе оцінка з польської?
-błąd|помилка|Popełniłem błąd.|Я зробив помилку.|W tym zdaniu jest jeden błąd.|У цьому реченні одна помилка.
-pytanie|запитання|Mam pytanie.|У мене є запитання.|To dobre pytanie.|Це гарне запитання.
-odpowiedź|відповідь|Nie znam odpowiedzi.|Я не знаю відповіді.|Czekam na twoją odpowiedź.|Я чекаю на твою відповідь.
-książka|книжка|Czytam ciekawą książkę.|Я читаю цікаву книжку.|Oddaj książkę do biblioteki.|Поверни книжку в бібліотеку.
-zeszyt|зошит|Zapisz to w zeszycie.|Запиши це в зошит.|Mój zeszyt jest pełny.|Мій зошит повний.
-długopis|ручка|Masz długopis?|У тебе є ручка?|Podpisz się czarnym długopisem.|Підпишися чорною ручкою.
-słownik|словник|Sprawdź to słowo w słowniku.|Перевір це слово у словнику.|Mam słownik polsko-ukraiński.|У мене є польсько-український словник.
-strona|сторінка; сторона|Otwórzcie książki na stronie dziesiątej.|Відкрийте книжки на десятій сторінці.|Apteka jest po drugiej stronie ulicy.|Аптека на другому боці вулиці.
-znaczenie|значення|Jakie jest znaczenie tego słowa?|Яке значення цього слова?|To nie ma znaczenia.|Це не має значення.
-uczyć się|вчитися|Uczę się polskiego codziennie.|Я вчу польську щодня.|Uczymy się na egzamin.|Ми готуємося до іспиту.
-uczyć|навчати|Ona uczy angielskiego.|Вона викладає англійську.|Kto cię uczy?|Хто тебе вчить?
-czytać|читати|Czytam przed snem.|Я читаю перед сном.|Czytaj na głos.|Читай уголос.
-pisać|писати|Piszę list do mamy.|Я пишу листа мамі.|Jak się to pisze?|Як це пишеться?
-słuchać|слухати|Słucham polskiego radia.|Я слухаю польське радіо.|Słuchaj uważnie.|Слухай уважно.
-rozumieć|розуміти|Nie rozumiem tego zdania.|Я не розумію цього речення.|Rozumiesz po polsku?|Ти розумієш польською?
-wiedzieć|знати (факт)|Nie wiem, gdzie on jest.|Я не знаю, де він.|Wiesz, która godzina?|Знаєш, котра година?
-znać|знати (кого, що)|Znam dobrą restaurację.|Я знаю хороший ресторан.|Czy zna pan Marka?|Ви знаєте Марека?
-umieć|уміти|Umiem pływać.|Я вмію плавати.|Umiesz gotować?|Ти вмієш готувати?
-zdać|скласти (іспит)|Zdałem egzamin!|Я склав іспит!|Na pewno zdasz.|Ти точно складеш.
-powtarzać|повторювати|Powtarzam słówka rano.|Я повторюю слова зранку.|Proszę powtórzyć.|Повторіть, будь ласка.
-tłumaczyć|перекладати; пояснювати|Tłumaczy z ukraińskiego na polski.|Він перекладає з української на польську.|Tłumaczyła mi to dwa razy.|Вона пояснювала мені це двічі.
-łatwy|легкий|To łatwe pytanie.|Це легке запитання.|Test był łatwy.|Тест був легкий.
-trudny|важкий, складний|Polska wymowa jest trudna.|Польська вимова складна.|To był trudny rok.|Це був важкий рік.
+szkoła|школа|Szkoła zaczyna się we wrześniu.|Школа починається у вересні.|Chodzi do szkoły językowej.|Він ходить у мовну школу.|Szkoła Oli ma własny basen.|Школа Олі має власний басейн.
+uczelnia|виш|Moja uczelnia jest w Warszawie.|Мій університет у Варшаві.|Na uczelni jest duża biblioteka.|В університеті велика бібліотека.|Moja uczelnia jest w starym zamku.|Мій виш у старому замку.
+studia|навчання у виші|Zaczynam studia w październiku.|Я починаю навчання в жовтні.|Skończyła studia ekonomiczne.|Вона закінчила економічний факультет.|Po studiach wyjechała do Norwegii.|Після університету вона поїхала до Норвегії.
+nauczyciel|учитель|Nauczyciel wyjaśnia regułę.|Учитель пояснює правило.|To cierpliwy nauczyciel.|Це терплячий учитель.|Nauczyciel fizyki często żartuje.|Учитель фізики часто жартує.
+uczeń|учень|Uczeń odpowiada na pytanie.|Учень відповідає на запитання.|W klasie jest dwudziestu uczniów.|У класі двадцять учнів.|Nowy uczeń siedzi przy oknie.|Новий учень сидить біля вікна.
+wykład|лекція|Wykład zaczyna się o dziesiątej.|Лекція починається о десятій.|Notuję wszystko na wykładzie.|Я все записую на лекції.|Na wykładzie z ekonomii było pusto.|На лекції з економіки було порожньо.
+zajęcia|заняття|Jutro nie ma zajęć.|Завтра немає занять.|Zajęcia odbywają się online.|Заняття відбуваються онлайн.|Dziś zajęcia są odwołane.|Сьогодні заняття скасовано.
+przedmiot|предмет|Mój ulubiony przedmiot to historia.|Мій улюблений предмет історія.|Mamy sześć przedmiotów w semestrze.|У нас шість предметів у семестрі.|Moim ulubionym przedmiotem jest historia.|Мій улюблений предмет історія.
+zadanie|завдання|To zadanie jest trudne.|Це завдання складне.|Zrobiłeś już zadanie domowe?|Ти вже зробив домашнє завдання?|To zadanie ma dwa rozwiązania.|Це завдання має два розв'язки.
+ćwiczenie|вправа|Zróbcie ćwiczenie trzecie.|Зробіть третю вправу.|To ćwiczenie poprawia wymowę.|Ця вправа поліпшує вимову.|Zrób ćwiczenie piąte na jutro.|Зроби на завтра п'яту вправу.
+egzamin|іспит|Zdaję egzamin w czerwcu.|Я складаю іспит у червні.|Egzamin składa się z dwóch części.|Іспит складається з двох частин.|Egzamin ustny jest w czwartek.|Усний іспит у четвер.
+ocena|оцінка|Dostałem dobrą ocenę.|Я отримав добру оцінку.|Jaką masz ocenę z polskiego?|Яка в тебе оцінка з польської?|Kasia dostała najlepszą ocenę w klasie.|Кася отримала найкращу оцінку в класі.
+błąd|помилка|Popełniłem błąd.|Я зробив помилку.|W tym zdaniu jest jeden błąd.|У цьому реченні одна помилка.|W tym słowie jest błąd.|У цьому слові помилка.
+pytanie|запитання|Mam pytanie.|У мене є запитання.|To dobre pytanie.|Це гарне запитання.|Mam jedno pytanie do pani.|У мене одне запитання до вас.
+odpowiedź|відповідь|Nie znam odpowiedzi.|Я не знаю відповіді.|Czekam na twoją odpowiedź.|Я чекаю на твою відповідь.|Czekamy na odpowiedź z banku.|Чекаємо відповіді з банку.
+książka|книжка|Czytam ciekawą książkę.|Я читаю цікаву книжку.|Oddaj książkę do biblioteki.|Поверни книжку в бібліотеку.|Ta książka ma pięćset stron.|Ця книжка має п'ятсот сторінок.
+zeszyt|зошит|Zapisz to w zeszycie.|Запиши це в зошит.|Mój zeszyt jest pełny.|Мій зошит повний.|Zapisz nowe słowa w zeszycie.|Запиши нові слова в зошит.
+długopis|ручка|Masz długopis?|У тебе є ручка?|Podpisz się czarnym długopisem.|Підпишися чорною ручкою.|Pożycz mi długopis na chwilę.|Позич мені ручку на хвилинку.
+słownik|словник|Sprawdź to słowo w słowniku.|Перевір це слово у словнику.|Mam słownik polsko-ukraiński.|У мене є польсько-український словник.|Bez słownika nie dam rady.|Без словника я не впораюся.
+strona|сторінка; сторона|Otwórzcie książki na stronie dziesiątej.|Відкрийте книжки на десятій сторінці.|Apteka jest po drugiej stronie ulicy.|Аптека на другому боці вулиці.|Po drugiej stronie ulicy jest bank.|На другому боці вулиці є банк.
+znaczenie|значення|Jakie jest znaczenie tego słowa?|Яке значення цього слова?|To nie ma znaczenia.|Це не має значення.|Jakie jest znaczenie tego przysłowia?|Яке значення цього прислів'я?
+uczyć się|вчитися|Uczę się polskiego codziennie.|Я вчу польську щодня.|Uczymy się na egzamin.|Ми готуємося до іспиту.|Uczę się polskiego od miesiąca.|Я вчу польську вже місяць.
+uczyć|навчати|Ona uczy angielskiego.|Вона викладає англійську.|Kto cię uczy?|Хто тебе вчить?|Tata uczy mnie prowadzić samochód.|Тато вчить мене водити авто.
+czytać|читати|Czytam przed snem.|Я читаю перед сном.|Czytaj na głos.|Читай уголос.|Przed snem czytam córce bajkę.|Перед сном я читаю доньці казку.
+pisać|писати|Piszę list do mamy.|Я пишу листа мамі.|Jak się to pisze?|Як це пишеться?|Piszę list do babci.|Я пишу листа бабусі.
+słuchać|слухати|Słucham polskiego radia.|Я слухаю польське радіо.|Słuchaj uważnie.|Слухай уважно.|Biegam i słucham muzyki.|Я бігаю і слухаю музику.
+rozumieć|розуміти|Nie rozumiem tego zdania.|Я не розумію цього речення.|Rozumiesz po polsku?|Ти розумієш польською?|Nie rozumiem tego słowa.|Я не розумію цього слова.
+wiedzieć|знати (факт)|Nie wiem, gdzie on jest.|Я не знаю, де він.|Wiesz, która godzina?|Знаєш, котра година?|Skąd wiesz, że to prawda?|Звідки ти знаєш, що це правда?
+znać|знати (кого, що)|Znam dobrą restaurację.|Я знаю хороший ресторан.|Czy zna pan Marka?|Ви знаєте Марека?|Znasz tę piosenkę?|Знаєш цю пісню?
+umieć|уміти|Umiem pływać.|Я вмію плавати.|Umiesz gotować?|Ти вмієш готувати?|Mój syn umie już liczyć do stu.|Мій син уже вміє рахувати до ста.
+zdać|скласти (іспит)|Zdałem egzamin!|Я склав іспит!|Na pewno zdasz.|Ти точно складеш.|Ola zdała egzamin za pierwszym razem.|Оля склала іспит із першого разу.
+powtarzać|повторювати|Powtarzam słówka rano.|Я повторюю слова зранку.|Proszę powtórzyć.|Повторіть, будь ласка.|Powtarzaj za mną: cześć.|Повторюй за мною: привіт.
+tłumaczyć|перекладати; пояснювати|Tłumaczy z ukraińskiego na polski.|Він перекладає з української на польську.|Tłumaczyła mi to dwa razy.|Вона пояснювала мені це двічі.|Kto tłumaczy ten film?|Хто перекладає цей фільм?
+łatwy|легкий|To łatwe pytanie.|Це легке запитання.|Test był łatwy.|Тест був легкий.|Dla Pawła matematyka jest łatwa.|Для Павла математика легка.
+trudny|важкий, складний|Polska wymowa jest trudna.|Польська вимова складна.|To był trudny rok.|Це був важкий рік.|Polskie „szcz” jest trudne.|Польське «szcz» важке.

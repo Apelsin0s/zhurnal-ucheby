@@ -1,128 +1,128 @@
 # Дієслова щодня: 1
-być|бути|Chcę być lekarzem.|Я хочу бути лікарем.|Dobrze być w domu.|Добре бути вдома.
-mieć|мати|Chcę mieć psa.|Я хочу мати собаку.|Musisz mieć bilet.|Ти мусиш мати квиток.
-móc|могти|Chcę móc podróżować.|Хочу мати змогу подорожувати.|Dobrze jest móc wybierać.|Добре мати змогу обирати.
-musieć|мусити|Nie lubię musieć się spieszyć.|Не люблю, коли мушу поспішати.|Będziesz musieć poczekać.|Тобі доведеться зачекати.
-chcieć|хотіти|Trzeba tylko chcieć.|Треба лише хотіти.|Można chcieć za dużo.|Можна хотіти забагато.
-woleć|віддавати перевагу|Możesz woleć herbatę.|Ти можеш віддавати перевагу чаю.|Zawsze będę woleć lato.|Я завжди більше любитиму літо.
-mieszkać|жити, мешкати|Chcę mieszkać nad morzem.|Я хочу жити біля моря.|Drogo jest mieszkać w centrum.|Жити в центрі дорого.
-pracować|працювати|Lubię pracować w zespole.|Я люблю працювати в команді.|Muszę pracować w sobotę.|Я мушу працювати в суботу.
-zostać|залишитися, стати|Muszę zostać w domu.|Я мушу залишитися вдома.|Chcę zostać ekonomistą.|Я хочу стати економістом.
-oglądać|дивитися (фільм)|Lubię oglądać seriale.|Я люблю дивитися серіали.|Nie mam czasu oglądać telewizji.|Не маю часу дивитися телевізор.
-widzieć|бачити|Miło cię widzieć.|Радий тебе бачити.|Chcę widzieć morze z okna.|Хочу бачити море з вікна.
-patrzeć|дивитися (на щось)|Nie musisz na mnie patrzeć.|Не треба на мене дивитися.|Lubię patrzeć na morze.|Я люблю дивитися на море.
-słyszeć|чути|Miło to słyszeć.|Приємно це чути.|Chcę słyszeć twój głos.|Хочу чути твій голос.
-spotkać|зустріти|Chcę spotkać się z tobą.|Я хочу зустрітися з тобою.|Można go spotkać w parku.|Його можна зустріти в парку.
-rozpocząć|розпочати|Czas rozpocząć zebranie.|Час розпочати збори.|Chcę rozpocząć studia w maju.|Я хочу розпочати навчання у травні.
-skończyć|закінчити|Muszę to skończyć dzisiaj.|Я мушу закінчити це сьогодні.|Chcę skończyć studia.|Я хочу закінчити навчання.
-kontynuować|продовжувати|Chcę kontynuować naukę.|Я хочу продовжувати навчання.|Możemy kontynuować jutro.|Можемо продовжити завтра.
-przestać|перестати|Musisz przestać palić.|Ти мусиш перестати курити.|Nie mogę przestać myśleć.|Не можу перестати думати.
-zmieniać|змінювати|Nie lubię zmieniać planów.|Не люблю змінювати плани.|Trzeba zmieniać hasło.|Треба змінювати пароль.
-wejść|увійти|Czy mogę wejść?|Можна увійти?|Nie można wejść bez biletu.|Без квитка не можна увійти.
-wyjść|вийти|Muszę wyjść na chwilę.|Мушу вийти на хвилинку.|Jak stąd wyjść?|Як звідси вийти?
-przyjechać|приїхати|Kiedy możesz przyjechać?|Коли ти можеш приїхати?|Chcę przyjechać w maju.|Я хочу приїхати в травні.
-wyjechać|виїхати|Musimy wyjechać o piątej.|Ми мусимо виїхати о п’ятій.|Chcę wyjechać za granicę.|Я хочу виїхати за кордон.
-prowadzić|вести, керувати|Umiesz prowadzić samochód?|Ти вмієш водити машину?|Chcę prowadzić własną firmę.|Я хочу вести власну фірму.
-lecieć|летіти|Wolę lecieć samolotem.|Я волію летіти літаком.|Muszę już lecieć!|Мушу вже бігти!
-nieść|нести|Pomóż mi to nieść.|Допоможи мені це нести.|Trudno nieść dwie walizki.|Важко нести дві валізи.
-przynieść|принести|Możesz przynieść wodę?|Можеш принести воду?|Zapomniałem przynieść książkę.|Я забув принести книжку.
-położyć|покласти|Gdzie to położyć?|Куди це покласти?|Muszę położyć dziecko spać.|Мушу покласти дитину спати.
-postawić|поставити|Gdzie postawić wazon?|Куди поставити вазу?|Możesz postawić torbę tutaj.|Можеш поставити сумку тут.
-trzymać|тримати|Trzeba trzymać psa na smyczy.|Собаку треба тримати на повідку.|Pomóż mi trzymać drzwi.|Допоможи мені тримати двері.
-zbierać|збирати|Lubię zbierać grzyby.|Я люблю збирати гриби.|Zaczął zbierać monety.|Він почав збирати монети.
-ciągnąć|тягнути|Trzeba ciągnąć, nie pchać.|Треба тягнути, а не штовхати.|Koń może ciągnąć wóz.|Кінь може тягнути віз.
-pchać|штовхати|Musieliśmy pchać auto.|Ми мусили штовхати машину.|Proszę się nie pchać.|Прошу не штовхатися.
-rzucać|кидати|Dzieci lubią rzucać śnieżkami.|Діти люблять кидати сніжки.|Nie wolno rzucać śmieci na ziemię.|Не можна кидати сміття на землю.
-złapać|зловити|Próbował złapać piłkę.|Він намагався зловити м’яч.|Trudno złapać taksówkę.|Важко зловити таксі.
-wisieć|висіти|Obraz może wisieć tutaj.|Картина може висіти тут.|Płaszcz musi wisieć w szafie.|Пальто має висіти в шафі.
-rosnąć|рости|Ceny będą rosnąć.|Ціни зростатимуть.|Dzieci muszą rosnąć zdrowo.|Діти мають рости здоровими.
-umrzeć|померти|Nikt nie chce umrzeć.|Ніхто не хоче померти.|Kwiaty mogą umrzeć bez wody.|Квіти можуть загинути без води.
-żyć|жити|Chcę żyć spokojnie.|Я хочу жити спокійно.|Trudno żyć bez przyjaciół.|Важко жити без друзів.
-śnić|снитися, бачити сон|Lubię śnić o morzu.|Я люблю бачити сни про море.|Można śnić po polsku.|Можна бачити сни польською.
+być|бути|Chcę być lekarzem.|Я хочу бути лікарем.|Dobrze być w domu.|Добре бути вдома.|Chcę być pilotem.|Я хочу бути пілотом.
+mieć|мати|Chcę mieć psa.|Я хочу мати собаку.|Musisz mieć bilet.|Ти мусиш мати квиток.|Musisz mieć cierpliwość.|Треба мати терпіння.
+móc|могти|Chcę móc podróżować.|Хочу мати змогу подорожувати.|Dobrze jest móc wybierać.|Добре мати змогу обирати.|Czy mógłbyś mi pomóc?|Чи міг би ти мені допомогти?
+musieć|мусити|Nie lubię musieć się spieszyć.|Не люблю, коли мушу поспішати.|Będziesz musieć poczekać.|Тобі доведеться зачекати.|Muszę kupić prezent dla Oli.|Мушу купити подарунок для Олі.
+chcieć|хотіти|Trzeba tylko chcieć.|Треба лише хотіти.|Można chcieć za dużo.|Можна хотіти забагато.|Kto chce jeszcze zupy?|Хто хоче ще супу?
+woleć|віддавати перевагу|Możesz woleć herbatę.|Ти можеш віддавати перевагу чаю.|Zawsze będę woleć lato.|Я завжди більше любитиму літо.|Wolę góry niż morze.|Я волію гори, а не море.
+mieszkać|жити, мешкати|Chcę mieszkać nad morzem.|Я хочу жити біля моря.|Drogo jest mieszkać w centrum.|Жити в центрі дорого.|Mieszkam na wsi od urodzenia.|Я живу в селі від народження.
+pracować|працювати|Lubię pracować w zespole.|Я люблю працювати в команді.|Muszę pracować w sobotę.|Я мушу працювати в суботу.|Mama pracuje w piekarni od piątej rano.|Мама працює в пекарні з п'ятої ранку.
+zostać|залишитися, стати|Muszę zostać w domu.|Я мушу залишитися вдома.|Chcę zostać ekonomistą.|Я хочу стати економістом.|Zostań z nami na noc.|Залишся з нами на ніч.
+oglądać|дивитися (фільм)|Lubię oglądać seriale.|Я люблю дивитися серіали.|Nie mam czasu oglądać telewizji.|Не маю часу дивитися телевізор.|Co wieczór oglądam wiadomości.|Щовечора я дивлюся новини.
+widzieć|бачити|Miło cię widzieć.|Радий тебе бачити.|Chcę widzieć morze z okna.|Хочу бачити море з вікна.|Z okna widzę szczyty gór.|З вікна я бачу вершини гір.
+patrzeć|дивитися (на щось)|Nie musisz na mnie patrzeć.|Не треба на мене дивитися.|Lubię patrzeć na morze.|Я люблю дивитися на море.|Nie patrz prosto w słońce.|Не дивись прямо на сонце.
+słyszeć|чути|Miło to słyszeć.|Приємно це чути.|Chcę słyszeć twój głos.|Хочу чути твій голос.|Słyszysz ten dziwny dźwięk?|Чуєш цей дивний звук?
+spotkać|зустріти|Chcę spotkać się z tobą.|Я хочу зустрітися з тобою.|Można go spotkać w parku.|Його можна зустріти в парку.|Miło było panią spotkać.|Приємно було вас зустріти.
+rozpocząć|розпочати|Czas rozpocząć zebranie.|Час розпочати збори.|Chcę rozpocząć studia w maju.|Я хочу розпочати навчання у травні.|Orkiestra może rozpocząć koncert.|Оркестр може розпочати концерт.
+skończyć|закінчити|Muszę to skończyć dzisiaj.|Я мушу закінчити це сьогодні.|Chcę skończyć studia.|Я хочу закінчити навчання.|Muszę skończyć tę książkę dzisiaj.|Мені треба закінчити цю книжку сьогодні.
+kontynuować|продовжувати|Chcę kontynuować naukę.|Я хочу продовжувати навчання.|Możemy kontynuować jutro.|Можемо продовжити завтра.|Po przerwie kontynuujemy lekcję.|Після перерви продовжуємо урок.
+przestać|перестати|Musisz przestać palić.|Ти мусиш перестати курити.|Nie mogę przestać myśleć.|Не можу перестати думати.|Dziecko przestało płakać.|Дитина перестала плакати.
+zmieniać|змінювати|Nie lubię zmieniać planów.|Не люблю змінювати плани.|Trzeba zmieniać hasło.|Треба змінювати пароль.|Oni ciągle zmieniają plany.|Вони постійно змінюють плани.
+wejść|увійти|Czy mogę wejść?|Можна увійти?|Nie można wejść bez biletu.|Без квитка не можна увійти.|Proszę wejść i usiąść.|Прошу ввійти й сісти.
+wyjść|вийти|Muszę wyjść na chwilę.|Мушу вийти на хвилинку.|Jak stąd wyjść?|Як звідси вийти?|Zapomniałem wyjść z psem.|Я забув вийти з собакою.
+przyjechać|приїхати|Kiedy możesz przyjechać?|Коли ти можеш приїхати?|Chcę przyjechać w maju.|Я хочу приїхати в травні.|Kiedy możesz do nas przyjechać?|Коли ти можеш до нас приїхати?
+wyjechać|виїхати|Musimy wyjechać o piątej.|Ми мусимо виїхати о п’ятій.|Chcę wyjechać za granicę.|Я хочу виїхати за кордон.|Musimy wyjechać przed świtem.|Нам треба виїхати до світанку.
+prowadzić|вести, керувати|Umiesz prowadzić samochód?|Ти вмієш водити машину?|Chcę prowadzić własną firmę.|Я хочу вести власну фірму.|Ola prowadzi mały hotel w górach.|Оля керує маленьким готелем у горах.
+lecieć|летіти|Wolę lecieć samolotem.|Я волію летіти літаком.|Muszę już lecieć!|Мушу вже бігти!|Balon leci nad miastem.|Повітряна куля летить над містом.
+nieść|нести|Pomóż mi to nieść.|Допоможи мені це нести.|Trudno nieść dwie walizki.|Важко нести дві валізи.|Mrówka niesie liść.|Мураха несе листок.
+przynieść|принести|Możesz przynieść wodę?|Можеш принести воду?|Zapomniałem przynieść książkę.|Я забув принести книжку.|Możesz mi przynieść szklankę wody?|Можеш принести мені склянку води?
+położyć|покласти|Gdzie to położyć?|Куди це покласти?|Muszę położyć dziecko spać.|Мушу покласти дитину спати.|Położyłem listy na biurku.|Я поклав листи на стіл.
+postawić|поставити|Gdzie postawić wazon?|Куди поставити вазу?|Możesz postawić torbę tutaj.|Можеш поставити сумку тут.|Postaw krzesło przy oknie.|Постав стілець біля вікна.
+trzymać|тримати|Trzeba trzymać psa na smyczy.|Собаку треба тримати на повідку.|Pomóż mi trzymać drzwi.|Допоможи мені тримати двері.|Trzymaj mnie za rękę.|Тримай мене за руку.
+zbierać|збирати|Lubię zbierać grzyby.|Я люблю збирати гриби.|Zaczął zbierać monety.|Він почав збирати монети.|Mój wujek zbiera stare monety.|Мій дядько збирає старі монети.
+ciągnąć|тягнути|Trzeba ciągnąć, nie pchać.|Треба тягнути, а не штовхати.|Koń może ciągnąć wóz.|Кінь може тягнути віз.|Koń ciągnie wóz z sianem.|Кінь тягне віз із сіном.
+pchać|штовхати|Musieliśmy pchać auto.|Ми мусили штовхати машину.|Proszę się nie pchać.|Прошу не штовхатися.|Na drzwiach jest napis: pchać.|На дверях напис: штовхати.
+rzucać|кидати|Dzieci lubią rzucać śnieżkami.|Діти люблять кидати сніжки.|Nie wolno rzucać śmieci na ziemię.|Не можна кидати сміття на землю.|Dzieci rzucają śnieżkami.|Діти кидаються сніжками.
+złapać|зловити|Próbował złapać piłkę.|Він намагався зловити м’яч.|Trudno złapać taksówkę.|Важко зловити таксі.|Kot złapał mysz.|Кіт упіймав мишу.
+wisieć|висіти|Obraz może wisieć tutaj.|Картина може висіти тут.|Płaszcz musi wisieć w szafie.|Пальто має висіти в шафі.|Pranie wisi na balkonie.|Білизна висить на балконі.
+rosnąć|рости|Ceny będą rosnąć.|Ціни зростатимуть.|Dzieci muszą rosnąć zdrowo.|Діти мають рости здоровими.|Pod oknem rosną róże.|Під вікном ростуть троянди.
+umrzeć|померти|Nikt nie chce umrzeć.|Ніхто не хоче померти.|Kwiaty mogą umrzeć bez wody.|Квіти можуть загинути без води.|Bez wody każda roślina musi umrzeć.|Без води кожна рослина мусить померти.
+żyć|жити|Chcę żyć spokojnie.|Я хочу жити спокійно.|Trudno żyć bez przyjaciół.|Важко жити без друзів.|Chcę żyć blisko natury.|Хочу жити ближче до природи.
+śnić|снитися, бачити сон|Lubię śnić o morzu.|Я люблю бачити сни про море.|Można śnić po polsku.|Можна бачити сни польською.|Śniło mi się, że latam.|Мені снилося, що я літаю.
 # Дієслова щодня: 2
-sprawdzić|перевірити|Muszę sprawdzić pocztę.|Мушу перевірити пошту.|Warto sprawdzić cenę.|Варто перевірити ціну.
-wybierać|обирати|Trudno wybierać spośród tylu opcji.|Важко обирати серед стількох варіантів.|Możesz wybierać sam.|Можеш обирати сам.
-dostać|отримати|Chcę dostać tę pracę.|Я хочу отримати цю роботу.|Gdzie można dostać bilety?|Де можна дістати квитки?
-otrzymać|одержати|Powinien pan otrzymać list.|Ви маєте одержати лист.|Można otrzymać zwrot pieniędzy.|Можна одержати гроші назад.
-oddać|віддати|Muszę oddać książkę.|Мушу віддати книжку.|Możesz oddać mi klucze?|Можеш віддати мені ключі?
-pokazać|показати|Chcę ci coś pokazać.|Хочу тобі дещо показати.|Proszę pokazać bilet.|Покажіть квиток, будь ласка.
-przedstawić|представити|Chcę przedstawić mojego brata.|Хочу представити мого брата.|Muszę się przedstawić.|Мушу представитися.
-podać|подати|Możesz podać sól?|Можеш подати сіль?|Proszę podać adres.|Назвіть адресу, будь ласка.
-schować|сховати|Gdzie schować pieniądze?|Де сховати гроші?|Kot lubi się schować.|Кіт любить сховатися.
-zatrzymać|зупинити|Trudno zatrzymać pociąg.|Важко зупинити поїзд.|Proszę się zatrzymać!|Зупиніться, будь ласка!
-ruszać|рушати|Czas ruszać w drogę.|Час рушати в дорогу.|Nie mogę ruszać ręką.|Не можу рухати рукою.
-spaść|впасти|Możesz spaść z drabiny.|Ти можеш впасти з драбини.|Temperatura ma spaść.|Температура має впасти.
-złamać|зламати|Łatwo złamać nogę.|Легко зламати ногу.|Nie wolno złamać prawa.|Не можна порушити закон.
-budować|будувати|Chcą budować nowy most.|Хочуть будувати новий міст.|Drogo jest budować dom.|Будувати дім дорого.
-zbudować|збудувати|Planują zbudować szkołę.|Планують збудувати школу.|Tata chce zbudować garaż.|Тато хоче збудувати гараж.
-malować|малювати, фарбувати|Córka lubi malować.|Донька любить малювати.|Musimy malować ściany.|Мусимо фарбувати стіни.
-czyścić|чистити|Muszę czyścić buty.|Мушу чистити взуття.|Trzeba czyścić zęby.|Треба чистити зуби.
-prasować|прасувати|Nie lubię prasować koszul.|Не люблю прасувати сорочки.|Muszę prasować ubrania.|Мушу прасувати одяг.
-zmywać|мити посуд|Kto będzie zmywać naczynia?|Хто митиме посуд?|Nie lubię zmywać.|Не люблю мити посуд.
-odkurzać|пилососити|Muszę odkurzać dywan.|Мушу пилососити килим.|W sobotę trzeba odkurzać.|У суботу треба пилососити.
-piec|пекти|Babcia lubi piec ciasta.|Бабуся любить пекти пироги.|Trzeba piec godzinę.|Треба пекти годину.
-jeździć|їздити|Lubię jeździć na rowerze.|Я люблю їздити на велосипеді.|Wolę jeździć pociągiem.|Я волію їздити поїздом.
-parkować|паркувати|Tu nie wolno parkować.|Тут не можна паркувати.|Gdzie można parkować?|Де можна паркуватися?
-dbać|дбати|Trzeba dbać o zdrowie.|Треба дбати про здоров’я.|Lubię dbać o ogród.|Я люблю дбати про сад.
-opiekować się|опікуватися, доглядати|Muszę opiekować się babcią.|Мушу доглядати бабусю.|Lubi opiekować się dziećmi.|Їй подобається доглядати дітей.
-zajmować się|займатися|Chcę zajmować się finansami.|Я хочу займатися фінансами.|Kto będzie zajmować się domem?|Хто займатиметься домом?
-interesować się|цікавитися|Zacząłem interesować się ekonomią.|Я почав цікавитися економікою.|Warto interesować się światem.|Варто цікавитися світом.
-przyzwyczaić się|звикнути|Trudno przyzwyczaić się do zimy.|Важко звикнути до зими.|Musisz się przyzwyczaić.|Ти мусиш звикнути.
-zgodzić się|погодитися|Nie mogę się zgodzić.|Не можу погодитися.|Szef musi zgodzić się na urlop.|Начальник має погодитися на відпустку.
-odmówić|відмовити|Trudno mi odmówić.|Мені важко відмовити.|Masz prawo odmówić.|Ти маєш право відмовити.
-pozwolić|дозволити|Nie mogę na to pozwolić.|Не можу цього дозволити.|Rodzice muszą pozwolić.|Батьки мають дозволити.
-zabronić|заборонити|Lekarz może zabronić biegania.|Лікар може заборонити бігати.|Chcą zabronić palenia.|Хочуть заборонити куріння.
-zauważyć|помітити|Łatwo zauważyć błąd.|Легко помітити помилку.|Można zauważyć zmianę.|Можна помітити зміну.
-zdecydować|вирішити|Musisz zdecydować dzisiaj.|Ти мусиш вирішити сьогодні.|Trudno zdecydować.|Важко вирішити.
-sprawiać|спричиняти, завдавати|Nie chcę sprawiać kłopotu.|Не хочу завдавати клопоту.|To może sprawiać ból.|Це може завдавати болю.
-należeć|належати|Ten dom może należeć do miasta.|Цей дім може належати місту.|Chcę należeć do klubu.|Я хочу належати до клубу.
-istnieć|існувати|Firma przestała istnieć.|Фірма перестала існувати.|Musi istnieć inne wyjście.|Має існувати інший вихід.
-składać się|складатися|Obiad powinien składać się z warzyw.|Обід має складатися з овочів.|Test będzie składać się z trzech części.|Тест складатиметься з трьох частин.
-tworzyć|творити, створювати|Lubię tworzyć muzykę.|Я люблю творити музику.|Trzeba tworzyć miejsca pracy.|Треба створювати робочі місця.
-usunąć|видалити|Chcę usunąć konto.|Я хочу видалити обліковий запис.|Dentysta musi usunąć ząb.|Стоматолог має видалити зуб.
-dodać|додати|Możesz dodać soli.|Можеш додати солі.|Chcę coś dodać.|Хочу дещо додати.
-zdążyć|встигнути|Muszę zdążyć na autobus.|Мушу встигнути на автобус.|Trudno zdążyć ze wszystkim.|Важко встигнути з усім.
-wrócić|повернутися|Chcę wrócić do domu.|Я хочу повернутися додому.|Możesz wrócić później?|Можеш повернутися пізніше?
-zapisać|записати|Muszę to zapisać.|Мушу це записати.|Można się zapisać na kurs.|Можна записатися на курс.
-wypełnić|заповнити|Proszę wypełnić formularz.|Заповніть бланк, будь ласка.|Trzeba wypełnić wniosek.|Треба заповнити заяву.
+sprawdzić|перевірити|Muszę sprawdzić pocztę.|Мушу перевірити пошту.|Warto sprawdzić cenę.|Варто перевірити ціну.|Sprawdź, czy drzwi są zamknięte.|Перевір, чи зачинені двері.
+wybierać|обирати|Trudno wybierać spośród tylu opcji.|Важко обирати серед стількох варіантів.|Możesz wybierać sam.|Можеш обирати сам.|Kasia długo wybiera sukienkę.|Кася довго обирає сукню.
+dostać|отримати|Chcę dostać tę pracę.|Я хочу отримати цю роботу.|Gdzie można dostać bilety?|Де можна дістати квитки?|Na święta chcę dostać rower.|На свята я хочу отримати велосипед.
+otrzymać|одержати|Powinien pan otrzymać list.|Ви маєте одержати лист.|Można otrzymać zwrot pieniędzy.|Можна одержати гроші назад.|Może pan otrzymać zwrot pieniędzy.|Ви можете отримати повернення грошей.
+oddać|віддати|Muszę oddać książkę.|Мушу віддати книжку.|Możesz oddać mi klucze?|Можеш віддати мені ключі?|Musisz oddać mi te pieniądze.|Ти мусиш віддати мені ці гроші.
+pokazać|показати|Chcę ci coś pokazać.|Хочу тобі дещо показати.|Proszę pokazać bilet.|Покажіть квиток, будь ласка.|Pokaż mi swój rysunek.|Покажи мені свій малюнок.
+przedstawić|представити|Chcę przedstawić mojego brata.|Хочу представити мого брата.|Muszę się przedstawić.|Мушу представитися.|Chciałbym przedstawić wam Marka.|Хотів би представити вам Марека.
+podać|подати|Możesz podać sól?|Можеш подати сіль?|Proszę podać adres.|Назвіть адресу, будь ласка.|Czy możesz podać mi chleb?|Можеш подати мені хліб?
+schować|сховати|Gdzie schować pieniądze?|Де сховати гроші?|Kot lubi się schować.|Кіт любить сховатися.|Trzeba schować prezenty przed dziećmi.|Треба сховати подарунки від дітей.
+zatrzymać|зупинити|Trudno zatrzymać pociąg.|Важко зупинити поїзд.|Proszę się zatrzymać!|Зупиніться, будь ласка!|Nie mogłem zatrzymać łez.|Я не міг стримати сліз.
+ruszać|рушати|Czas ruszać w drogę.|Час рушати в дорогу.|Nie mogę ruszać ręką.|Не можу рухати рукою.|Za chwilę ruszamy w drogę.|За мить ми рушаємо в дорогу.
+spaść|впасти|Możesz spaść z drabiny.|Ти можеш впасти з драбини.|Temperatura ma spaść.|Температура має впасти.|Szklanka spadła i się rozbiła.|Склянка впала й розбилася.
+złamać|зламати|Łatwo złamać nogę.|Легко зламати ногу.|Nie wolno złamać prawa.|Не можна порушити закон.|Łatwo złamać taki cienki patyk.|Таку тонку паличку легко зламати.
+budować|будувати|Chcą budować nowy most.|Хочуть будувати новий міст.|Drogo jest budować dom.|Будувати дім дорого.|Bobry budują tamę na rzece.|Бобри будують греблю на річці.
+zbudować|збудувати|Planują zbudować szkołę.|Планують збудувати школу.|Tata chce zbudować garaż.|Тато хоче збудувати гараж.|Dziadek zbudował nam domek na drzewie.|Дідусь збудував нам хатинку на дереві.
+malować|малювати, фарбувати|Córka lubi malować.|Донька любить малювати.|Musimy malować ściany.|Мусимо фарбувати стіни.|W wakacje malujemy płot.|На канікулах ми фарбуємо паркан.
+czyścić|чистити|Muszę czyścić buty.|Мушу чистити взуття.|Trzeba czyścić zęby.|Треба чистити зуби.|Kot lubi czyścić swoje futro.|Кіт любить чистити своє хутро.
+prasować|прасувати|Nie lubię prasować koszul.|Не люблю прасувати сорочки.|Muszę prasować ubrania.|Мушу прасувати одяг.|Tata sam prasuje koszule.|Тато сам прасує сорочки.
+zmywać|мити посуд|Kto będzie zmywać naczynia?|Хто митиме посуд?|Nie lubię zmywać.|Не люблю мити посуд.|Kto dzisiaj zmywa talerze?|Хто сьогодні миє тарілки?
+odkurzać|пилососити|Muszę odkurzać dywan.|Мушу пилососити килим.|W sobotę trzeba odkurzać.|У суботу треба пилососити.|W soboty Paweł odkurza dywany.|Щосуботи Павел пилососить килими.
+piec|пекти|Babcia lubi piec ciasta.|Бабуся любить пекти пироги.|Trzeba piec godzinę.|Треба пекти годину.|Babcia uczy mnie piec ciasteczka.|Бабуся вчить мене пекти печиво.
+jeździć|їздити|Lubię jeździć na rowerze.|Я люблю їздити на велосипеді.|Wolę jeździć pociągiem.|Я волію їздити поїздом.|Kasia jeździ na rolkach.|Кася їздить на роликах.
+parkować|паркувати|Tu nie wolno parkować.|Тут не можна паркувати.|Gdzie można parkować?|Де можна паркуватися?|Możesz parkować za sklepem.|Можеш паркувати за крамницею.
+dbać|дбати|Trzeba dbać o zdrowie.|Треба дбати про здоров’я.|Lubię dbać o ogród.|Я люблю дбати про сад.|Trzeba dbać o zęby.|Треба дбати про зуби.
+opiekować się|опікуватися, доглядати|Muszę opiekować się babcią.|Мушу доглядати бабусю.|Lubi opiekować się dziećmi.|Їй подобається доглядати дітей.|Opiekuję się młodszym bratem.|Я доглядаю молодшого брата.
+zajmować się|займатися|Chcę zajmować się finansami.|Я хочу займатися фінансами.|Kto będzie zajmować się domem?|Хто займатиметься домом?|Czym zajmuje się twoja firma?|Чим займається твоя фірма?
+interesować się|цікавитися|Zacząłem interesować się ekonomią.|Я почав цікавитися економікою.|Warto interesować się światem.|Варто цікавитися світом.|Tomek interesuje się kosmosem.|Томек цікавиться космосом.
+przyzwyczaić się|звикнути|Trudno przyzwyczaić się do zimy.|Важко звикнути до зими.|Musisz się przyzwyczaić.|Ти мусиш звикнути.|Trudno przyzwyczaić się do ciszy.|Важко звикнути до тиші.
+zgodzić się|погодитися|Nie mogę się zgodzić.|Не можу погодитися.|Szef musi zgodzić się na urlop.|Начальник має погодитися на відпустку.|Szef nie chce zgodzić się na urlop.|Начальник не хоче погодитися на відпустку.
+odmówić|відмовити|Trudno mi odmówić.|Мені важко відмовити.|Masz prawo odmówić.|Ти маєш право відмовити.|Nie umiem odmówić babci.|Я не вмію відмовити бабусі.
+pozwolić|дозволити|Nie mogę na to pozwolić.|Не можу цього дозволити.|Rodzice muszą pozwolić.|Батьки мають дозволити.|Mama musi pozwolić ci na tę wycieczkę.|Мама має дозволити тобі цю поїздку.
+zabronić|заборонити|Lekarz może zabronić biegania.|Лікар може заборонити бігати.|Chcą zabronić palenia.|Хочуть заборонити куріння.|Lekarz może zabronić mu palenia.|Лікар може заборонити йому курити.
+zauważyć|помітити|Łatwo zauważyć błąd.|Легко помітити помилку.|Można zauważyć zmianę.|Можна помітити зміну.|Nie zauważyłem znaku stop.|Я не помітив знака «стоп».
+zdecydować|вирішити|Musisz zdecydować dzisiaj.|Ти мусиш вирішити сьогодні.|Trudno zdecydować.|Важко вирішити.|Nie mogę się zdecydować.|Я не можу вирішити.
+sprawiać|спричиняти, завдавати|Nie chcę sprawiać kłopotu.|Не хочу завдавати клопоту.|To może sprawiać ból.|Це може завдавати болю.|Ten hałas sprawia mi ból.|Цей шум завдає мені болю.
+należeć|належати|Ten dom może należeć do miasta.|Цей дім може належати місту.|Chcę należeć do klubu.|Я хочу належати до клубу.|Do kogo należy ten pies?|Кому належить цей пес?
+istnieć|існувати|Firma przestała istnieć.|Фірма перестала існувати.|Musi istnieć inne wyjście.|Має існувати інший вихід.|Smoki nie istnieją.|Драконів не існує.
+składać się|складатися|Obiad powinien składać się z warzyw.|Обід має складатися з овочів.|Test będzie składać się z trzech części.|Тест складатиметься з трьох частин.|Zestaw składa się z sześciu kubków.|Набір складається із шести чашок.
+tworzyć|творити, створювати|Lubię tworzyć muzykę.|Я люблю творити музику.|Trzeba tworzyć miejsca pracy.|Треба створювати робочі місця.|Artysta tworzy w garażu.|Митець творить у гаражі.
+usunąć|видалити|Chcę usunąć konto.|Я хочу видалити обліковий запис.|Dentysta musi usunąć ząb.|Стоматолог має видалити зуб.|Dentysta musi usunąć ten ząb.|Стоматолог мусить видалити цей зуб.
+dodać|додати|Możesz dodać soli.|Можеш додати солі.|Chcę coś dodać.|Хочу дещо додати.|Zapomniałaś dodać soli.|Ти забула додати солі.
+zdążyć|встигнути|Muszę zdążyć na autobus.|Мушу встигнути на автобус.|Trudno zdążyć ze wszystkim.|Важко встигнути з усім.|Musimy zdążyć przed deszczem.|Нам треба встигнути до дощу.
+wrócić|повернутися|Chcę wrócić do domu.|Я хочу повернутися додому.|Możesz wrócić później?|Можеш повернутися пізніше?|Obiecaj wrócić przed północą.|Пообіцяй повернутися до півночі.
+zapisać|записати|Muszę to zapisać.|Мушу це записати.|Można się zapisać na kurs.|Можна записатися на курс.|Gdzie mogę to zapisać?|Де я можу це записати?
+wypełnić|заповнити|Proszę wypełnić formularz.|Заповніть бланк, будь ласка.|Trzeba wypełnić wniosek.|Треба заповнити заяву.|Trzeba wypełnić obie strony.|Треба заповнити обидві сторони.
 # Дім: деталі
-adres|адреса|Podaj mi swój adres.|Дай мені свою адресу.|Zmieniłem adres.|Я змінив адресу.
-blok|багатоповерхівка|Nasz blok jest nowy.|Наш будинок новий.|Ten blok ma dziesięć pięter.|У цьому будинку десять поверхів.
-balkon|балкон|Mamy duży balkon.|У нас великий балкон.|Balkon wychodzi na park.|Балкон виходить на парк.
-ogród|сад|Za domem jest ogród.|За будинком сад.|Ogród wymaga pracy.|Сад потребує праці.
-piwnica|підвал|Piwnica jest ciemna.|Підвал темний.|Rower stoi w piwnicy.|Велосипед стоїть у підвалі.
-kanapa|диван|Kanapa stoi pod oknom.|Диван стоїть під вікном.|Kot śpi, kanapa jest jego.|Кіт спить, диван його.
-fotel|крісло|Dziadek lubi swój fotel.|Дідусь любить своє крісло.|Ten fotel jest wygodny.|Це крісло зручне.
-dywan|килим|Dywan jest miękki.|Килим м’який.|Muszę wyczyścić dywan.|Мушу почистити килим.
-obraz|картина|Obraz wisi na ścianie.|Картина висить на стіні.|Kupiłem piękny obraz.|Я купив гарну картину.
-zegar|годинник (настінний)|Zegar pokazuje piątą.|Годинник показує п’яту.|Stary zegar nie działa.|Старий годинник не працює.
-zegarek|годинник (на руку)|Mam nowy zegarek.|У мене новий годинник.|Zegarek się spóźnia.|Годинник відстає.
-szklanka|склянка|Proszę szklankę wody, szklanka jest czysta.|Склянку води, будь ласка, склянка чиста.|Szklanka spadła na podłogę.|Склянка впала на підлогу.
-kubek|кухоль, чашка|To mój ulubiony kubek.|Це мій улюблений кухоль.|Kubek jest gorący.|Кухоль гарячий.
-talerz|тарілка|Talerz jest pusty.|Тарілка порожня.|Podaj mi talerz.|Подай мені тарілку.
-miska|миска|Miska zupy, proszę.|Миску супу, будь ласка.|Miska stoi na stole.|Миска стоїть на столі.
-łyżka|ложка|Łyżka leży obok talerza.|Ложка лежить біля тарілки.|Jedna łyżka cukru wystarczy.|Однієї ложки цукру вистачить.
-widelec|виделка|Gdzie jest widelec?|Де виделка?|Widelec leży po lewej.|Виделка лежить ліворуч.
-nóż|ніж|Ten nóż jest ostry.|Цей ніж гострий.|Podaj mi nóż.|Подай мені ніж.
-garnek|каструля|Garnek stoi na kuchence.|Каструля стоїть на плиті.|Garnek jest za mały.|Каструля замала.
-patelnia|сковорідка|Patelnia jest gorąca.|Сковорідка гаряча.|Nowa patelnia nie przywiera.|До нової сковорідки не пристає.
-piekarnik|духовка|Piekarnik jest włączony.|Духовка увімкнена.|Wstaw ciasto, piekarnik jest gorący.|Постав пиріг, духовка гаряча.
-czajnik|чайник|Włącz czajnik.|Увімкни чайник.|Czajnik już gwiżdże.|Чайник уже свистить.
-zlew|мийка|Zlew jest pełny naczyń.|Мийка повна посуду.|Umyj zlew.|Помий мийку.
-kran|кран|Kran cieknie.|Кран тече.|Zakręć kran.|Закрути кран.
-prysznic|душ|Rano biorę prysznic.|Вранці я приймаю душ.|Prysznic jest wolny.|Душ вільний.
-wanna|ванна|Wanna jest pełna wody.|Ванна повна води.|Wanna zajmuje dużo miejsca.|Ванна займає багато місця.
-mydło|мило|Mydło się skończyło.|Мило закінчилося.|To mydło ładnie pachnie.|Це мило гарно пахне.
-szampon|шампунь|Kup szampon do włosów.|Купи шампунь для волосся.|Ten szampon jest dobry.|Цей шампунь добрий.
-pasta do zębów|зубна паста|Pasta do zębów jest w łazience.|Зубна паста у ванній.|Skończyła się pasta do zębów.|Закінчилася зубна паста.
-szczoteczka do zębów|зубна щітка|Gdzie jest moja szczoteczka do zębów?|Де моя зубна щітка?|Nowa szczoteczka do zębów jest miękka.|Нова зубна щітка м’яка.
-papier toaletowy|туалетний папір|Skończył się papier toaletowy.|Закінчився туалетний папір.|Kup papier toaletowy.|Купи туалетний папір.
-odkurzacz|пилосос|Odkurzacz jest głośny.|Пилосос гучний.|Gdzie jest odkurzacz?|Де пилосос?
-żelazko|праска|Żelazko jest gorące.|Праска гаряча.|Wyłącz żelazko!|Вимкни праску!
-gniazdko|розетка|Gdzie jest gniazdko?|Де розетка?|Gniazdko nie działa.|Розетка не працює.
-kosz na śmieci|смітник|Kosz na śmieci jest pełny.|Смітник повний.|Gdzie jest kosz na śmieci?|Де смітник?
-remont|ремонт|Robimy remont kuchni.|Ми робимо ремонт кухні.|Remont trwa już miesiąc.|Ремонт триває вже місяць.
-ogrzewanie|опалення|Ogrzewanie nie działa.|Опалення не працює.|Zimą włączają ogrzewanie.|Узимку вмикають опалення.
-właściciel|власник|Właściciel mieszka obok.|Власник живе поруч.|Właściciel podniósł czynsz.|Власник підняв оплату.
-współlokator|сусід по квартирі|Mój współlokator gotuje.|Мій сусід по квартирі готує.|Szukam nowego współlokatora.|Шукаю нового сусіда по квартирі.
-kaucja|застава|Kaucja to dwa czynsze.|Застава це дві місячні оплати.|Kaucja wróci do ciebie.|Застава повернеться до тебе.
+adres|адреса|Podaj mi swój adres.|Дай мені свою адресу.|Zmieniłem adres.|Я змінив адресу.|Taksówkarz pyta o adres.|Таксист питає адресу.
+blok|багатоповерхівка|Nasz blok jest nowy.|Наш будинок новий.|Ten blok ma dziesięć pięter.|У цьому будинку десять поверхів.|W naszym bloku nie ma windy.|У нашій багатоповерхівці немає ліфта.
+balkon|балкон|Mamy duży balkon.|У нас великий балкон.|Balkon wychodzi na park.|Балкон виходить на парк.|Na balkonie hoduję pomidory.|На балконі я вирощую помідори.
+ogród|сад|Za domem jest ogród.|За будинком сад.|Ogród wymaga pracy.|Сад потребує праці.|Sad i ogród sięgają do rzeki.|Садок і город сягають річки.
+piwnica|підвал|Piwnica jest ciemna.|Підвал темний.|Rower stoi w piwnicy.|Велосипед стоїть у підвалі.|Rower i narty trzymam w piwnicy.|Велосипед і лижі я тримаю в підвалі.
+kanapa|диван|Kanapa stoi pod oknom.|Диван стоїть під вікном.|Kot śpi, kanapa jest jego.|Кіт спить, диван його.|Goście śpią na kanapie.|Гості сплять на дивані.
+fotel|крісло|Dziadek lubi swój fotel.|Дідусь любить своє крісло.|Ten fotel jest wygodny.|Це крісло зручне.|Fotel dziadka stoi przy piecu.|Крісло дідуся стоїть біля печі.
+dywan|килим|Dywan jest miękki.|Килим м’який.|Muszę wyczyścić dywan.|Мушу почистити килим.|Kot podrapał nowy dywan.|Кіт подряпав новий килим.
+obraz|картина|Obraz wisi na ścianie.|Картина висить на стіні.|Kupiłem piękny obraz.|Я купив гарну картину.|Ten obraz jest wart milion.|Ця картина варта мільйон.
+zegar|годинник (настінний)|Zegar pokazuje piątą.|Годинник показує п’яту.|Stary zegar nie działa.|Старий годинник не працює.|Zegar na wieży spóźnia się o minutę.|Годинник на вежі відстає на хвилину.
+zegarek|годинник (на руку)|Mam nowy zegarek.|У мене новий годинник.|Zegarek się spóźnia.|Годинник відстає.|Dostałem od taty zegarek.|Я отримав від тата годинник.
+szklanka|склянка|Proszę szklankę wody, szklanka jest czysta.|Склянку води, будь ласка, склянка чиста.|Szklanka spadła na podłogę.|Склянка впала на підлогу.|Wlej szklankę mleka do miski.|Влий склянку молока в миску.
+kubek|кухоль, чашка|To mój ulubiony kubek.|Це мій улюблений кухоль.|Kubek jest gorący.|Кухоль гарячий.|Mój ulubiony kubek pękł.|Моя улюблена чашка тріснула.
+talerz|тарілка|Talerz jest pusty.|Тарілка порожня.|Podaj mi talerz.|Подай мені тарілку.|Każdy myje swój talerz.|Кожен миє свою тарілку.
+miska|миска|Miska zupy, proszę.|Миску супу, будь ласка.|Miska stoi na stole.|Миска стоїть на столі.|Miska kota jest pusta.|Миска кота порожня.
+łyżka|ложка|Łyżka leży obok talerza.|Ложка лежить біля тарілки.|Jedna łyżka cukru wystarczy.|Однієї ложки цукру вистачить.|Dodaj łyżkę miodu.|Додай ложку меду.
+widelec|виделка|Gdzie jest widelec?|Де виделка?|Widelec leży po lewej.|Виделка лежить ліворуч.|Spadł mi widelec, poproszę drugi.|У мене впала виделка, прошу другу.
+nóż|ніж|Ten nóż jest ostry.|Цей ніж гострий.|Podaj mi nóż.|Подай мені ніж.|Nóż leży po prawej stronie talerza.|Ніж лежить праворуч від тарілки.
+garnek|каструля|Garnek stoi na kuchence.|Каструля стоїть на плиті.|Garnek jest za mały.|Каструля замала.|W dużym garnku gotuję bigos.|У великій каструлі я варю бігос.
+patelnia|сковорідка|Patelnia jest gorąca.|Сковорідка гаряча.|Nowa patelnia nie przywiera.|До нової сковорідки не пристає.|Rozgrzej patelnię na dużym ogniu.|Розігрій сковорідку на великому вогні.
+piekarnik|духовка|Piekarnik jest włączony.|Духовка увімкнена.|Wstaw ciasto, piekarnik jest gorący.|Постав пиріг, духовка гаряча.|Ciasto jest jeszcze w piekarniku.|Пиріг ще в духовці.
+czajnik|чайник|Włącz czajnik.|Увімкни чайник.|Czajnik już gwiżdże.|Чайник уже свистить.|Czajnik gwiżdże w kuchni.|У кухні свистить чайник.
+zlew|мийка|Zlew jest pełny naczyń.|Мийка повна посуду.|Umyj zlew.|Помий мийку.|W zlewie stoją brudne garnki.|У мийці стоять брудні каструлі.
+kran|кран|Kran cieknie.|Кран тече.|Zakręć kran.|Закрути кран.|Kran cieknie od wczoraj.|Кран тече від учора.
+prysznic|душ|Rano biorę prysznic.|Вранці я приймаю душ.|Prysznic jest wolny.|Душ вільний.|Rano biorę zimny prysznic.|Уранці я приймаю холодний душ.
+wanna|ванна|Wanna jest pełna wody.|Ванна повна води.|Wanna zajmuje dużo miejsca.|Ванна займає багато місця.|Pies nie chce wejść do wanny.|Пес не хоче лізти у ванну.
+mydło|мило|Mydło się skończyło.|Мило закінчилося.|To mydło ładnie pachnie.|Це мило гарно пахне.|Mydło pachnie lawendą.|Мило пахне лавандою.
+szampon|шампунь|Kup szampon do włosów.|Купи шампунь для волосся.|Ten szampon jest dobry.|Цей шампунь добрий.|Skończył się szampon dla dzieci.|Скінчився дитячий шампунь.
+pasta do zębów|зубна паста|Pasta do zębów jest w łazience.|Зубна паста у ванній.|Skończyła się pasta do zębów.|Закінчилася зубна паста.|Pasta do zębów jest na półce.|Зубна паста на полиці.
+szczoteczka do zębów|зубна щітка|Gdzie jest moja szczoteczka do zębów?|Де моя зубна щітка?|Nowa szczoteczka do zębów jest miękka.|Нова зубна щітка м’яка.|Zapomniałem szczoteczki do zębów.|Я забув зубну щітку.
+papier toaletowy|туалетний папір|Skończył się papier toaletowy.|Закінчився туалетний папір.|Kup papier toaletowy.|Купи туалетний папір.|Kup papier toaletowy i mydło.|Купи туалетний папір і мило.
+odkurzacz|пилосос|Odkurzacz jest głośny.|Пилосос гучний.|Gdzie jest odkurzacz?|Де пилосос?|Kot ucieka przed odkurzaczem.|Кіт тікає від пилососа.
+żelazko|праска|Żelazko jest gorące.|Праска гаряча.|Wyłącz żelazko!|Вимкни праску!|Nie dotykaj gorącego żelazka.|Не торкайся гарячої праски.
+gniazdko|розетка|Gdzie jest gniazdko?|Де розетка?|Gniazdko nie działa.|Розетка не працює.|Gniazdko jest za szafą.|Розетка за шафою.
+kosz na śmieci|смітник|Kosz na śmieci jest pełny.|Смітник повний.|Gdzie jest kosz na śmieci?|Де смітник?|Wrzuć to do kosza na śmieci.|Викинь це в смітник.
+remont|ремонт|Robimy remont kuchni.|Ми робимо ремонт кухні.|Remont trwa już miesiąc.|Ремонт триває вже місяць.|Remont kuchni trwał dwa miesiące.|Ремонт кухні тривав два місяці.
+ogrzewanie|опалення|Ogrzewanie nie działa.|Опалення не працює.|Zimą włączają ogrzewanie.|Узимку вмикають опалення.|Zimą ogrzewanie dużo kosztuje.|Узимку опалення дорого коштує.
+właściciel|власник|Właściciel mieszka obok.|Власник живе поруч.|Właściciel podniósł czynsz.|Власник підняв оплату.|Właściciel psa pobiegł za nim.|Власник собаки побіг за ним.
+współlokator|сусід по квартирі|Mój współlokator gotuje.|Мій сусід по квартирі готує.|Szukam nowego współlokatora.|Шукаю нового сусіда по квартирі.|Mój współlokator gra na bębnach.|Мій сусід по квартирі грає на барабанах.
+kaucja|застава|Kaucja to dwa czynsze.|Застава це дві місячні оплати.|Kaucja wróci do ciebie.|Застава повернеться до тебе.|Kaucja wynosi tysiąc złotych.|Застава становить тисячу злотих.

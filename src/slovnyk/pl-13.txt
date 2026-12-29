@@ -1,215 +1,215 @@
 # Місто, транспорт, подорож 3
-chodnik|тротуар|Idź po chodniku.|Іди тротуаром.|Chodnik jest śliski.|Тротуар слизький.
-przejście dla pieszych|пішохідний перехід|Przechodź na przejściu dla pieszych.|Переходь на пішохідному переході.|Przejście dla pieszych jest przy szkole.|Перехід біля школи.
-rondo|кільцева розв'язка|Na rondzie skręć w prawo.|На кільці поверни праворуч.|Spotkajmy się przy rondzie.|Зустріньмося біля кільця.
-zakręt|поворот|Uwaga, ostry zakręt!|Увага, крутий поворот!|Dom jest za zakrętem.|Дім за поворотом.
-objazd|об'їзд|Jest objazd przez las.|Є об'їзд через ліс.|Droga zamknięta, jedź objazdem.|Дорогу закрито, їдь в об'їзд.
-autostrada|автострада|Na autostradzie jest korek.|На автостраді затор.|Autostrada do Berlina jest płatna.|Автострада до Берліна платна.
-parking|паркінг|Parking jest za budynkiem.|Паркінг за будівлею.|Nie ma miejsc na parkingu.|На паркінгу немає місць.
-stacja benzynowa|автозаправка|Zatrzymaj się na stacji benzynowej.|Зупинися на заправці.|Najbliższa stacja benzynowa jest daleko.|Найближча заправка далеко.
-paliwo|паливо|Paliwo znowu podrożało.|Паливо знову подорожчало.|Skończyło się nam paliwo.|У нас закінчилося паливо.
-prawo jazdy|водійські права|Zdałem na prawo jazdy.|Я склав іспит на права.|Proszę pokazać prawo jazdy.|Прошу показати права.
-pas bezpieczeństwa|пасок безпеки|Zapnij pas bezpieczeństwa.|Пристебни пасок безпеки.|Pas bezpieczeństwa ratuje życie.|Пасок безпеки рятує життя.
-hamulec|гальмо|Hamulce nie działają!|Гальма не працюють!|Naciśnij hamulec.|Натисни на гальмо.
-opona|шина|Mam przebitą oponę.|У мене пробита шина.|Trzeba zmienić opony na zimowe.|Треба змінити шини на зимові.
-hulajnoga|самокат|Jeżdżę do pracy hulajnogą.|Я їжджу на роботу самокатом.|Hulajnoga elektryczna jest szybka.|Електросамокат швидкий.
-bilet ulgowy|пільговий квиток|Poproszę bilet ulgowy.|Мені пільговий квиток.|Studenci kupują bilety ulgowe.|Студенти купують пільгові квитки.
-bilet miesięczny|місячний квиток|Bilet miesięczny się opłaca.|Місячний квиток вигідний.|Zgubiłem bilet miesięczny.|Я загубив місячний квиток.
-skasować bilet|прокомпостувати квиток|Pamiętaj, żeby skasować bilet.|Не забудь прокомпостувати квиток.|Nie skasowałem biletu.|Я не прокомпостував квиток.
-rozkład jazdy|розклад руху|Sprawdź rozkład jazdy.|Перевір розклад руху.|Rozkład jazdy wisi na przystanku.|Розклад висить на зупинці.
-przedział|купе|W przedziale było gorąco.|У купе було спекотно.|Mamy miejsca w tym samym przedziale.|У нас місця в одному купе.
-wagon|вагон|Nasz wagon jest na końcu.|Наш вагон у кінці.|Wagon restauracyjny jest zamknięty.|Вагон-ресторан зачинено.
-odprawa|реєстрація на рейс|Odprawa zaczyna się o ósmej.|Реєстрація починається о восьмій.|Zrobiłem odprawę online.|Я зареєструвався онлайн.
-odlot|виліт|Odlot jest opóźniony.|Виліт затримується.|Tablica odlotów jest po lewej.|Табло вильотів ліворуч.
-przylot|приліт|Przylot do Warszawy o 14.|Приліт до Варшави о 14.|Czekam w hali przylotów.|Чекаю в залі прильоту.
-lądować|приземлятися|Samolot ląduje za chwilę.|Літак за мить приземлиться.|Wylądowaliśmy bezpiecznie.|Ми безпечно приземлилися.
-prom|пором|Prom płynie do Szwecji.|Пором пливе до Швеції.|Promem płynie się osiem godzin.|Поромом плисти вісім годин.
-namiot|намет|Śpimy w namiocie.|Ми спимо в наметі.|Rozłóż namiot przed deszczem.|Постав намет до дощу.
-śpiwór|спальний мішок|Weź ciepły śpiwór.|Візьми теплий спальник.|Śpiwór jest mokry.|Спальник мокрий.
-pokój dwuosobowy|двомісний номер|Rezerwuję pokój dwuosobowy.|Бронюю двомісний номер.|Pokój dwuosobowy ze śniadaniem.|Двомісний номер зі сніданком.
-zameldować się|зареєструватися (в готелі)|Zameldowaliśmy się w hotelu.|Ми поселилися в готелі.|Muszę się zameldować w urzędzie.|Мушу зареєструватися в установі.
-przewodnik|гід, путівник|Przewodnik mówi po ukraińsku.|Гід говорить українською.|Kupiłem przewodnik po Krakowie.|Я купив путівник Краковом.
-zamek|замок|Zamek stoi na wzgórzu.|Замок стоїть на пагорбі.|Zwiedziliśmy zamek w Malborku.|Ми оглянули замок у Мальборку.
-pomnik|пам'ятник|Spotkajmy się pod pomnikiem.|Зустріньмося біля пам'ятника.|To pomnik Kopernika.|Це пам'ятник Копернику.
-wieża|вежа|Z wieży widać całe miasto.|З вежі видно все місто.|Weszliśmy na wieżę.|Ми зійшли на вежу.
-fontanna|фонтан|Dzieci bawią się przy fontannie.|Діти граються біля фонтана.|Fontanna działa tylko latem.|Фонтан працює лише влітку.
-biblioteka|бібліотека|Biblioteka jest czynna do 20.|Бібліотека працює до 20.|Uczę się w bibliotece.|Я вчуся в бібліотеці.
-piekarnia|пекарня|W piekarni pachnie chlebem.|У пекарні пахне хлібом.|Piekarnia otwiera się o szóstej.|Пекарня відчиняється о шостій.
-księgarnia|книгарня|Kupiłem słownik w księgarni.|Я купив словник у книгарні.|Księgarnia jest obok kina.|Книгарня поруч із кінотеатром.
-fryzjer|перукар|Idę do fryzjera.|Іду до перукаря.|Fryzjer obciął mi włosy.|Перукар мене підстриг.
-bankomat|банкомат|Gdzie jest bankomat?|Де банкомат?|Bankomat nie wydał pieniędzy.|Банкомат не видав грошей.
-kiosk|кіоск|Bilety kupisz w kiosku.|Квитки купиш у кіоску.|Kiosk jest zamknięty.|Кіоск зачинено.
-wieżowiec|хмарочос|Pracuję w wieżowcu.|Я працюю в хмарочосі.|Budują nowy wieżowiec.|Будують новий хмарочос.
-przedmieście|передмістя|Mieszkają na przedmieściach.|Вони живуть у передмісті.|Na przedmieściu jest spokojnie.|У передмісті спокійно.
-mieszkaniec|мешканець|Mieszkańcy lubią to miasto.|Мешканці люблять це місто.|Miasto ma milion mieszkańców.|У місті мільйон мешканців.
-turysta|турист|Latem jest tu dużo turystów.|Улітку тут багато туристів.|Turysta pyta o drogę.|Турист питає дорогу.
-tłum|натовп|Na rynku był tłum ludzi.|На площі був натовп людей.|Nie lubię tłumów.|Не люблю натовпів.
-hałas|шум|Hałas nie daje mi spać.|Шум не дає мені спати.|Skąd ten hałas?|Звідки цей шум?
+chodnik|тротуар|Idź po chodniku.|Іди тротуаром.|Chodnik jest śliski.|Тротуар слизький.|Rower zostawił na środku chodnika.|Він залишив велосипед посеред тротуару.
+przejście dla pieszych|пішохідний перехід|Przechodź na przejściu dla pieszych.|Переходь на пішохідному переході.|Przejście dla pieszych jest przy szkole.|Перехід біля школи.|Szkoła jest tuż za przejściem dla pieszych.|Школа одразу за пішохідним переходом.
+rondo|кільцева розв'язка|Na rondzie skręć w prawo.|На кільці поверни праворуч.|Spotkajmy się przy rondzie.|Зустріньмося біля кільця.|Na rondzie zjedź drugim zjazdem.|На кільці з'їдь на другому з'їзді.
+zakręt|поворот|Uwaga, ostry zakręt!|Увага, крутий поворот!|Dom jest za zakrętem.|Дім за поворотом.|Za zakrętem zobaczysz jezioro.|За поворотом побачиш озеро.
+objazd|об'їзд|Jest objazd przez las.|Є об'їзд через ліс.|Droga zamknięta, jedź objazdem.|Дорогу закрито, їдь в об'їзд.|Przez objazd straciliśmy godzinę.|Через об'їзд ми втратили годину.
+autostrada|автострада|Na autostradzie jest korek.|На автостраді затор.|Autostrada do Berlina jest płatna.|Автострада до Берліна платна.|Na autostradzie był wypadek.|На автостраді була аварія.
+parking|паркінг|Parking jest za budynkiem.|Паркінг за будівлею.|Nie ma miejsc na parkingu.|На паркінгу немає місць.|Parking pod hotelem jest płatny.|Паркінг біля готелю платний.
+stacja benzynowa|автозаправка|Zatrzymaj się na stacji benzynowej.|Зупинися на заправці.|Najbliższa stacja benzynowa jest daleko.|Найближча заправка далеко.|Na stacji benzynowej kupiłem hot doga.|На автозаправці я купив хот-дог.
+paliwo|паливо|Paliwo znowu podrożało.|Паливо знову подорожчало.|Skończyło się nam paliwo.|У нас закінчилося паливо.|Skończyło nam się paliwo w lesie.|У нас скінчилося паливо в лісі.
+prawo jazdy|водійські права|Zdałem na prawo jazdy.|Я склав іспит на права.|Proszę pokazać prawo jazdy.|Прошу показати права.|Prawo jazdy zrobiłem w wieku osiemnastu lat.|Права я отримав у вісімнадцять років.
+pas bezpieczeństwa|пасок безпеки|Zapnij pas bezpieczeństwa.|Пристебни пасок безпеки.|Pas bezpieczeństwa ratuje życie.|Пасок безпеки рятує життя.|Pas bezpieczeństwa uratował mu życie.|Пасок безпеки врятував йому життя.
+hamulec|гальмо|Hamulce nie działają!|Гальма не працюють!|Naciśnij hamulec.|Натисни на гальмо.|Rower Marka ma słaby hamulec.|Велосипед Марека має слабке гальмо.
+opona|шина|Mam przebitą oponę.|У мене пробита шина.|Trzeba zmienić opony na zimowe.|Треба змінити шини на зимові.|Złapałem gumę, trzeba zmienić oponę.|Я пробив колесо, треба змінити шину.
+hulajnoga|самокат|Jeżdżę do pracy hulajnogą.|Я їжджу на роботу самокатом.|Hulajnoga elektryczna jest szybka.|Електросамокат швидкий.|Hulajnoga leży na trawniku.|Самокат лежить на газоні.
+bilet ulgowy|пільговий квиток|Poproszę bilet ulgowy.|Мені пільговий квиток.|Studenci kupują bilety ulgowe.|Студенти купують пільгові квитки.|Poproszę jeden bilet ulgowy.|Один пільговий квиток, будь ласка.
+bilet miesięczny|місячний квиток|Bilet miesięczny się opłaca.|Місячний квиток вигідний.|Zgubiłem bilet miesięczny.|Я загубив місячний квиток.|Bilet miesięczny jest tańszy.|Місячний квиток дешевший.
+skasować bilet|прокомпостувати квиток|Pamiętaj, żeby skasować bilet.|Не забудь прокомпостувати квиток.|Nie skasowałem biletu.|Я не прокомпостував квиток.|Zapomniałem skasować bilet.|Я забув прокомпостувати квиток.
+rozkład jazdy|розклад руху|Sprawdź rozkład jazdy.|Перевір розклад руху.|Rozkład jazdy wisi na przystanku.|Розклад висить на зупинці.|Rozkład jazdy wisi na słupie.|Розклад руху висить на стовпі.
+przedział|купе|W przedziale było gorąco.|У купе було спекотно.|Mamy miejsca w tym samym przedziale.|У нас місця в одному купе.|W naszym przedziale spał żołnierz.|У нашому купе спав солдат.
+wagon|вагон|Nasz wagon jest na końcu.|Наш вагон у кінці.|Wagon restauracyjny jest zamknięty.|Вагон-ресторан зачинено.|Restauracja jest w trzecim wagonie.|Ресторан у третьому вагоні.
+odprawa|реєстрація на рейс|Odprawa zaczyna się o ósmej.|Реєстрація починається о восьмій.|Zrobiłem odprawę online.|Я зареєструвався онлайн.|Odprawa zaczyna się o piątej.|Реєстрація починається о п'ятій.
+odlot|виліт|Odlot jest opóźniony.|Виліт затримується.|Tablica odlotów jest po lewej.|Табло вильотів ліворуч.|Odlot opóźnił się przez śnieg.|Виліт затримався через сніг.
+przylot|приліт|Przylot do Warszawy o 14.|Приліт до Варшави о 14.|Czekam w hali przylotów.|Чекаю в залі прильоту.|Przylot z Oslo jest o dziewiątej.|Приліт з Осло о дев'ятій.
+lądować|приземлятися|Samolot ląduje za chwilę.|Літак за мить приземлиться.|Wylądowaliśmy bezpiecznie.|Ми безпечно приземлилися.|Samolot musiał lądować we mgle.|Літак мусив сідати в тумані.
+prom|пором|Prom płynie do Szwecji.|Пором пливе до Швеції.|Promem płynie się osiem godzin.|Поромом плисти вісім годин.|Prom do Szwecji płynie nocą.|Пором до Швеції йде вночі.
+namiot|намет|Śpimy w namiocie.|Ми спимо в наметі.|Rozłóż namiot przed deszczem.|Постав намет до дощу.|W nocy wiatr porwał nam namiot.|Уночі вітер зірвав наш намет.
+śpiwór|спальний мішок|Weź ciepły śpiwór.|Візьми теплий спальник.|Śpiwór jest mokry.|Спальник мокрий.|Śpiwór suszy się na słońcu.|Спальник сушиться на сонці.
+pokój dwuosobowy|двомісний номер|Rezerwuję pokój dwuosobowy.|Бронюю двомісний номер.|Pokój dwuosobowy ze śniadaniem.|Двомісний номер зі сніданком.|Pokój dwuosobowy z widokiem na morze.|Двомісний номер із видом на море.
+zameldować się|зареєструватися (в готелі)|Zameldowaliśmy się w hotelu.|Ми поселилися в готелі.|Muszę się zameldować w urzędzie.|Мушу зареєструватися в установі.|W hotelu można zameldować się od czternastej.|У готелі можна зареєструватися з чотирнадцятої.
+przewodnik|гід, путівник|Przewodnik mówi po ukraińsku.|Гід говорить українською.|Kupiłem przewodnik po Krakowie.|Я купив путівник Краковом.|Przewodnik zna każdy kamień w mieście.|Гід знає кожен камінь у місті.
+zamek|замок|Zamek stoi na wzgórzu.|Замок стоїть на пагорбі.|Zwiedziliśmy zamek w Malborku.|Ми оглянули замок у Мальборку.|W tym zamku podobno straszy.|Кажуть, у цьому замку водяться привиди.
+pomnik|пам'ятник|Spotkajmy się pod pomnikiem.|Зустріньмося біля пам'ятника.|To pomnik Kopernika.|Це пам'ятник Копернику.|Gołębie siedzą na pomniku.|Голуби сидять на пам'ятнику.
+wieża|вежа|Z wieży widać całe miasto.|З вежі видно все місто.|Weszliśmy na wieżę.|Ми зійшли на вежу.|Na wieżę prowadzi dwieście schodów.|На вежу веде двісті сходинок.
+fontanna|фонтан|Dzieci bawią się przy fontannie.|Діти граються біля фонтана.|Fontanna działa tylko latem.|Фонтан працює лише влітку.|Wrzuć monetę do fontanny.|Кинь монету у фонтан.
+biblioteka|бібліотека|Biblioteka jest czynna do 20.|Бібліотека працює до 20.|Uczę się w bibliotece.|Я вчуся в бібліотеці.|Biblioteka ma czytelnię dla dzieci.|Бібліотека має читальню для дітей.
+piekarnia|пекарня|W piekarni pachnie chlebem.|У пекарні пахне хлібом.|Piekarnia otwiera się o szóstej.|Пекарня відчиняється о шостій.|Z piekarni pachnie na całą ulicę.|З пекарні пахне на всю вулицю.
+księgarnia|книгарня|Kupiłem słownik w księgarni.|Я купив словник у книгарні.|Księgarnia jest obok kina.|Книгарня поруч із кінотеатром.|W księgarni pije się dobrą kawę.|У книгарні п'ють добру каву.
+fryzjer|перукар|Idę do fryzjera.|Іду до перукаря.|Fryzjer obciął mi włosy.|Перукар мене підстриг.|Fryzjer obciął mnie za krótko.|Перукар підстриг мене закоротко.
+bankomat|банкомат|Gdzie jest bankomat?|Де банкомат?|Bankomat nie wydał pieniędzy.|Банкомат не видав грошей.|Bankomat połknął moją kartę.|Банкомат проковтнув мою картку.
+kiosk|кіоск|Bilety kupisz w kiosku.|Квитки купиш у кіоску.|Kiosk jest zamknięty.|Кіоск зачинено.|Bilety sprzedają też w kiosku.|Квитки продають і в кіоску.
+wieżowiec|хмарочос|Pracuję w wieżowcu.|Я працюю в хмарочосі.|Budują nowy wieżowiec.|Будують новий хмарочос.|Z wieżowca widać całe miasto.|З хмарочоса видно все місто.
+przedmieście|передмістя|Mieszkają na przedmieściach.|Вони живуть у передмісті.|Na przedmieściu jest spokojnie.|У передмісті спокійно.|Na przedmieściu jest taniej.|У передмісті дешевше.
+mieszkaniec|мешканець|Mieszkańcy lubią to miasto.|Мешканці люблять це місто.|Miasto ma milion mieszkańców.|У місті мільйон мешканців.|Najstarszy mieszkaniec ma sto dwa lata.|Найстаршому мешканцю сто два роки.
+turysta|турист|Latem jest tu dużo turystów.|Улітку тут багато туристів.|Turysta pyta o drogę.|Турист питає дорогу.|Turysta pyta o drogę do zamku.|Турист питає дорогу до замку.
+tłum|натовп|Na rynku był tłum ludzi.|На площі був натовп людей.|Nie lubię tłumów.|Не люблю натовпів.|Zgubiłam syna w tłumie.|Я загубила сина в натовпі.
+hałas|шум|Hałas nie daje mi spać.|Шум не дає мені спати.|Skąd ten hałas?|Звідки цей шум?|Obudził mnie hałas na dworze.|Мене розбудив шум надворі.
 # Прикметники 3
-ciemny|темний|Ten pokój jest za ciemny.|Ця кімната надто темна.|Noszę ciemne ubrania.|Я ношу темний одяг.
-jasny|світлий, ясний|To jasny pokój.|Це світла кімната.|Wszystko jasne?|Усе ясно?
-wąski|вузький|Ulica jest wąska.|Вулиця вузька.|Te spodnie są za wąskie.|Ці штани завузькі.
-szeroki|широкий|Wisła jest szeroka.|Вісла широка.|Szeroki uśmiech na twarzy.|Широка усмішка на обличчі.
-głęboki|глибокий|Jezioro jest głębokie.|Озеро глибоке.|Weź głęboki oddech.|Зроби глибокий вдих.
-płytki|мілкий|Woda jest tu płytka.|Вода тут мілка.|Dzieci kąpią się w płytkiej wodzie.|Діти купаються в мілкій воді.
-gładki|гладкий|Kamień jest gładki.|Камінь гладкий.|Masz gładką skórę.|У тебе гладенька шкіра.
-miękki|м'який|Chleb jest miękki.|Хліб м'який.|Lubię miękkie poduszki.|Люблю м'які подушки.
-twardy|твердий|Ser jest twardy.|Сир твердий.|To twardy człowiek.|Це міцна людина.
-mokry|мокрий|Mam mokre buty.|У мене мокре взуття.|Uwaga, mokra podłoga!|Увага, мокра підлога!
-suchy|сухий|Mam suchą skórę.|У мене суха шкіра.|Pranie jest już suche.|Білизна вже суха.
-okrągły|круглий|Stół jest okrągły.|Стіл круглий.|Ziemia jest okrągła.|Земля кругла.
-kwadratowy|квадратний|Pudełko jest kwadratowe.|Коробка квадратна.|Dwa metry kwadratowe.|Два квадратні метри.
-ogromny|величезний|Mają ogromny dom.|У них величезний дім.|To ogromna różnica.|Це величезна різниця.
-drobny|дрібний|Nie mam drobnych pieniędzy.|Не маю дрібних грошей.|To tylko drobny błąd.|Це лише дрібна помилка.
-cenny|цінний|To cenna rada.|Це цінна порада.|Zostaw cenne rzeczy w sejfie.|Лиши цінні речі в сейфі.
-używany|уживаний|Kupiłem używany rower.|Я купив уживаний велосипед.|Używane książki są tańsze.|Уживані книжки дешевші.
-nowoczesny|сучасний|To nowoczesny szpital.|Це сучасна лікарня.|Lubię nowoczesną sztukę.|Люблю сучасне мистецтво.
-starożytny|стародавній|Starożytny Rzym mnie fascynuje.|Стародавній Рим мене захоплює.|To starożytne miasto.|Це стародавнє місто.
-popularny|популярний|To popularna piosenka.|Це популярна пісня.|Ten film jest bardzo popularny.|Цей фільм дуже популярний.
-sławny|славетний, відомий|Chopin był sławny.|Шопен був славетний.|Ona jest sławną aktorką.|Вона відома акторка.
-wyjątkowy|винятковий|To wyjątkowy dzień.|Це особливий день.|Jesteś wyjątkowa.|Ти виняткова.
-zwykły|звичайний|To zwykły poniedziałek.|Це звичайний понеділок.|Zwykła woda wystarczy.|Звичайної води досить.
-dziwny|дивний|Słyszę dziwny dźwięk.|Чую дивний звук.|To dziwne, że nie dzwoni.|Дивно, що він не дзвонить.
-prawdziwy|справжній|To prawdziwy przyjaciel.|Це справжній друг.|Czy to prawdziwe złoto?|Це справжнє золото?
-fałszywy|фальшивий|Dostałem fałszywy banknot.|Мені дали фальшиву купюру.|To fałszywa wiadomość.|Це неправдива новина.
-gotowy|готовий|Obiad jest gotowy.|Обід готовий.|Jesteś gotowa?|Ти готова?
-obecny|присутній, теперішній|Wszyscy są obecni.|Усі присутні.|Obecny szef jest lepszy.|Теперішній начальник кращий.
-podobny|схожий|Jestem podobny do ojca.|Я схожий на батька.|Mamy podobne zdanie.|У нас схожа думка.
-różny|різний|Mamy różne gusta.|У нас різні смаки.|Ludzie są różni.|Люди різні.
-jedyny|єдиний|To jedyna szansa.|Це єдиний шанс.|Jestem jedynym dzieckiem.|Я єдина дитина.
-pilny|терміновий, старанний|Mam pilną sprawę.|У мене термінова справа.|To pilna uczennica.|Це старанна учениця.
-szczegółowy|докладний|Potrzebuję szczegółowych informacji.|Мені потрібна докладна інформація.|Raport jest bardzo szczegółowy.|Звіт дуже докладний.
-ostateczny|остаточний|To ostateczna decyzja.|Це остаточне рішення.|Ostateczny termin mija jutro.|Останній термін минає завтра.
-wspaniały|чудовий|To był wspaniały koncert.|Це був чудовий концерт.|Masz wspaniałą rodzinę.|У тебе чудова родина.
-okropny|жахливий|Pogoda jest okropna.|Погода жахлива.|Miałem okropny dzień.|У мене був жахливий день.
-grzeczny|чемний|Bądź grzeczny!|Будь чемним!|To grzeczne dziecko.|Це чемна дитина.
-niegrzeczny|нечемний|Kelner był niegrzeczny.|Офіціант був нечемний.|Niegrzeczny pies zjadł buty.|Неслухняний собака з'їв взуття.
-ambitny|амбітний|Ona jest bardzo ambitna.|Вона дуже амбітна.|To ambitny plan.|Це амбітний план.
-wrażliwy|чутливий|Mam wrażliwą skórę.|У мене чутлива шкіра.|On jest wrażliwy na krytykę.|Він чутливий до критики.
-zdecydowany|рішучий|Jest zdecydowana wyjechać.|Вона твердо вирішила поїхати.|Potrzebny jest zdecydowany lider.|Потрібен рішучий лідер.
-skomplikowany|складний|Ta gra jest skomplikowana.|Ця гра складна.|To skomplikowana sytuacja.|Це складна ситуація.
+ciemny|темний|Ten pokój jest za ciemny.|Ця кімната надто темна.|Noszę ciemne ubrania.|Я ношу темний одяг.|Nie wchodź sam do ciemnego lasu.|Не заходь сам у темний ліс.
+jasny|світлий, ясний|To jasny pokój.|Це світла кімната.|Wszystko jasne?|Усе ясно?|W jasny dzień widać stąd morze.|Ясного дня звідси видно море.
+wąski|вузький|Ulica jest wąska.|Вулиця вузька.|Te spodnie są za wąskie.|Ці штани завузькі.|Wąski mostek prowadzi na wyspę.|Вузький місток веде на острів.
+szeroki|широкий|Wisła jest szeroka.|Вісла широка.|Szeroki uśmiech na twarzy.|Широка усмішка на обличчі.|Szeroka rzeka płynie powoli.|Широка річка тече повільно.
+głęboki|глибокий|Jezioro jest głębokie.|Озеро глибоке.|Weź głęboki oddech.|Зроби глибокий вдих.|W tym głębokim jeziorze są sumy.|У цьому глибокому озері є соми.
+płytki|мілкий|Woda jest tu płytka.|Вода тут мілка.|Dzieci kąpią się w płytkiej wodzie.|Діти купаються в мілкій воді.|Dzieci bawią się w płytkiej wodzie.|Діти граються в мілкій воді.
+gładki|гладкий|Kamień jest gładki.|Камінь гладкий.|Masz gładką skórę.|У тебе гладенька шкіра.|Gładki kamień leży na dnie.|Гладенький камінь лежить на дні.
+miękki|м'який|Chleb jest miękki.|Хліб м'який.|Lubię miękkie poduszki.|Люблю м'які подушки.|Kot ma miękkie łapki.|Кіт має м'які лапки.
+twardy|твердий|Ser jest twardy.|Сир твердий.|To twardy człowiek.|Це міцна людина.|Chleb zrobił się twardy.|Хліб став твердим.
+mokry|мокрий|Mam mokre buty.|У мене мокре взуття.|Uwaga, mokra podłoga!|Увага, мокра підлога!|Mokry pies otrząsa się na dywanie.|Мокрий пес обтрушується на килимі.
+suchy|сухий|Mam suchą skórę.|У мене суха шкіра.|Pranie jest już suche.|Білизна вже суха.|Suchy liść szeleści pod nogami.|Сухий листок шелестить під ногами.
+okrągły|круглий|Stół jest okrągły.|Стіл круглий.|Ziemia jest okrągła.|Земля кругла.|Piłka i pomarańcza są okrągłe.|М'яч і апельсин круглі.
+kwadratowy|квадратний|Pudełko jest kwadratowe.|Коробка квадратна.|Dwa metry kwadratowe.|Два квадратні метри.|Pokój jest kwadratowy i jasny.|Кімната квадратна й світла.
+ogromny|величезний|Mają ogromny dom.|У них величезний дім.|To ogromna różnica.|Це величезна різниця.|W ogrodzie wyrosła ogromna dynia.|У саду виріс величезний гарбуз.
+drobny|дрібний|Nie mam drobnych pieniędzy.|Не маю дрібних грошей.|To tylko drobny błąd.|Це лише дрібна помилка.|Mam przy sobie tylko drobne monety.|Маю при собі лише дрібні монети.
+cenny|цінний|To cenna rada.|Це цінна порада.|Zostaw cenne rzeczy w sejfie.|Лиши цінні речі в сейфі.|Najcenniejszy jest czas, to cenny dar.|Найцінніший час, це цінний дар.
+używany|уживаний|Kupiłem używany rower.|Я купив уживаний велосипед.|Używane książki są tańsze.|Уживані книжки дешевші.|Używany telefon działa jak nowy.|Уживаний телефон працює, як новий.
+nowoczesny|сучасний|To nowoczesny szpital.|Це сучасна лікарня.|Lubię nowoczesną sztukę.|Люблю сучасне мистецтво.|Szpital ma nowoczesny sprzęt.|Лікарня має сучасне обладнання.
+starożytny|стародавній|Starożytny Rzym mnie fascynuje.|Стародавній Рим мене захоплює.|To starożytne miasto.|Це стародавнє місто.|Rzym to starożytne miasto.|Рим стародавнє місто.
+popularny|популярний|To popularna piosenka.|Це популярна пісня.|Ten film jest bardzo popularny.|Цей фільм дуже популярний.|Ola to popularne imię.|Оля популярне ім'я.
+sławny|славетний, відомий|Chopin był sławny.|Шопен був славетний.|Ona jest sławną aktorką.|Вона відома акторка.|Sławny pisarz mieszkał w tym domu.|У цьому домі жив славетний письменник.
+wyjątkowy|винятковий|To wyjątkowy dzień.|Це особливий день.|Jesteś wyjątkowa.|Ти виняткова.|To był wyjątkowy wieczór.|Це був винятковий вечір.
+zwykły|звичайний|To zwykły poniedziałek.|Це звичайний понеділок.|Zwykła woda wystarczy.|Звичайної води досить.|Zwykły dzień zmienił się w święto.|Звичайний день перетворився на свято.
+dziwny|дивний|Słyszę dziwny dźwięk.|Чую дивний звук.|To dziwne, że nie dzwoni.|Дивно, що він не дзвонить.|Słyszę dziwny dźwięk z piwnicy.|Я чую дивний звук із підвалу.
+prawdziwy|справжній|To prawdziwy przyjaciel.|Це справжній друг.|Czy to prawdziwe złoto?|Це справжнє золото?|Prawdziwy miód robi się twardy.|Справжній мед стає твердим.
+fałszywy|фальшивий|Dostałem fałszywy banknot.|Мені дали фальшиву купюру.|To fałszywa wiadomość.|Це неправдива новина.|Kelner zauważył fałszywy banknot.|Офіціант помітив фальшиву банкноту.
+gotowy|готовий|Obiad jest gotowy.|Обід готовий.|Jesteś gotowa?|Ти готова?|Gotowy? Zaczynamy!|Готовий? Починаємо!
+obecny|присутній, теперішній|Wszyscy są obecni.|Усі присутні.|Obecny szef jest lepszy.|Теперішній начальник кращий.|Obecny król ma troje dzieci.|Теперішній король має трьох дітей.
+podobny|схожий|Jestem podobny do ojca.|Я схожий на батька.|Mamy podobne zdanie.|У нас схожа думка.|Jesteś podobny do dziadka.|Ти схожий на дідуся.
+różny|різний|Mamy różne gusta.|У нас різні смаки.|Ludzie są różni.|Люди різні.|Bracia mają różne charaktery.|Брати мають різні характери.
+jedyny|єдиний|To jedyna szansa.|Це єдиний шанс.|Jestem jedynym dzieckiem.|Я єдина дитина.|To jedyny klucz do piwnicy.|Це єдиний ключ від підвалу.
+pilny|терміновий, старанний|Mam pilną sprawę.|У мене термінова справа.|To pilna uczennica.|Це старанна учениця.|Pilny uczeń siedzi w pierwszej ławce.|Старанний учень сидить за першою партою.
+szczegółowy|докладний|Potrzebuję szczegółowych informacji.|Мені потрібна докладна інформація.|Raport jest bardzo szczegółowy.|Звіт дуже докладний.|Szczegółowy plan masz w mailu.|Докладний план у тебе в листі.
+ostateczny|остаточний|To ostateczna decyzja.|Це остаточне рішення.|Ostateczny termin mija jutro.|Останній термін минає завтра.|Ostateczny termin to piątek.|Остаточний термін п'ятниця.
+wspaniały|чудовий|To był wspaniały koncert.|Це був чудовий концерт.|Masz wspaniałą rodzinę.|У тебе чудова родина.|Mieliśmy wspaniałą pogodę.|У нас була чудова погода.
+okropny|жахливий|Pogoda jest okropna.|Погода жахлива.|Miałem okropny dzień.|У мене був жахливий день.|Co za okropny zapach!|Який жахливий запах!
+grzeczny|чемний|Bądź grzeczny!|Будь чемним!|To grzeczne dziecko.|Це чемна дитина.|Grzeczny pies dostanie smakołyk.|Чемний пес отримає смаколик.
+niegrzeczny|нечемний|Kelner był niegrzeczny.|Офіціант був нечемний.|Niegrzeczny pies zjadł buty.|Неслухняний собака з'їв взуття.|Niegrzeczny kot zrzucił kwiatek.|Нечемний кіт скинув вазон.
+ambitny|амбітний|Ona jest bardzo ambitna.|Вона дуже амбітна.|To ambitny plan.|Це амбітний план.|Ambitny plan, ale możliwy.|Амбітний план, але можливий.
+wrażliwy|чутливий|Mam wrażliwą skórę.|У мене чутлива шкіра.|On jest wrażliwy na krytykę.|Він чутливий до критики.|Mam wrażliwe zęby.|У мене чутливі зуби.
+zdecydowany|рішучий|Jest zdecydowana wyjechać.|Вона твердо вирішила поїхати.|Potrzebny jest zdecydowany lider.|Потрібен рішучий лідер.|Zdecydowany ruch wygrał partię.|Рішучий хід виграв партію.
+skomplikowany|складний|Ta gra jest skomplikowana.|Ця гра складна.|To skomplikowana sytuacja.|Це складна ситуація.|Instrukcja jest zbyt skomplikowana.|Інструкція надто складна.
 # Прислівники й сполучники 3
-niemal|майже|Niemal zapomniałem.|Я майже забув.|Byli tam niemal wszyscy.|Там були майже всі.
-całkiem|цілком, доволі|Całkiem dobry pomysł.|Доволі добра ідея.|Jestem całkiem spokojny.|Я цілком спокійний.
-zdecydowanie|безперечно|Zdecydowanie wolę lato.|Безперечно, я більше люблю літо.|To zdecydowanie za drogo.|Це явно задорого.
-stopniowo|поступово|Stopniowo rozumiem coraz więcej.|Поступово розумію дедалі більше.|Ceny stopniowo rosną.|Ціни поступово ростуть.
-natychmiast|негайно|Przyjdź natychmiast!|Прийди негайно!|Lekarz przyjechał natychmiast.|Лікар приїхав негайно.
-bezpośrednio|безпосередньо, прямо|Zapytaj go bezpośrednio.|Спитай його прямо.|Pociąg jedzie bezpośrednio do Gdańska.|Поїзд їде прямо до Гданська.
-dokładnie|точно|Dokładnie tak!|Саме так!|Przeczytaj to dokładnie.|Прочитай це уважно.
-mniej więcej|приблизно|Mniej więcej za godzinę.|Приблизно за годину.|Rozumiem mniej więcej połowę.|Розумію приблизно половину.
-celowo|навмисно|Zrobił to celowo.|Він зробив це навмисно.|Celowo nie odebrałem telefonu.|Я навмисно не взяв слухавки.
-zazwyczaj|зазвичай|Zazwyczaj wstaję o siódmej.|Зазвичай встаю о сьомій.|Zazwyczaj jemy w domu.|Зазвичай їмо вдома.
-wciąż|досі, все ще|Wciąż na ciebie czekam.|Я досі на тебе чекаю.|Wciąż pada.|Усе ще дощить.
-odtąd|відтепер|Odtąd będę punktualny.|Відтепер буду пунктуальний.|Odtąd wszystko się zmieniło.|Відтоді все змінилося.
-dotąd|досі|Dotąd nie odpowiedział.|Він досі не відповів.|Gdzie byłeś dotąd?|Де ти був досі?
-ostatnio|останнім часом|Ostatnio źle śpię.|Останнім часом погано сплю.|Widziałeś go ostatnio?|Ти бачив його останнім часом?
-z góry|наперед|Z góry dziękuję.|Наперед дякую.|Płacimy z góry.|Платимо наперед.
-naraz|водночас|Nie mówcie wszyscy naraz.|Не говоріть усі водночас.|Zrobił trzy rzeczy naraz.|Він зробив три речі водночас.
-z kolei|своєю чергою|Brat jest wysoki, ja z kolei niski.|Брат високий, а я, навпаки, низький.|To z kolei powoduje problemy.|Це своєю чергою спричиняє проблеми.
-zarówno|як (…, так і)|Zarówno ja, jak i żona lubimy góry.|І я, і дружина любимо гори.|Zarówno latem, jak i zimą.|Як улітку, так і взимку.
-wprawdzie|щоправда|Wprawdzie jest drogo, ale warto.|Щоправда, дорого, але варто.|Wprawdzie pada, ale idziemy.|Хоч і дощить, але ми йдемо.
-natomiast|натомість|Ja lubię kawę, on natomiast herbatę.|Я люблю каву, а він натомість чай.|Zima była ciepła, natomiast wiosna zimna.|Зима була тепла, натомість весна холодна.
-mimo że|попри те що|Mimo że jest zimno, idę biegać.|Попри те що холодно, іду бігати.|Zdał, mimo że się nie uczył.|Він склав, хоч і не вчився.
-podczas gdy|тоді як|Ona gotuje, podczas gdy on śpi.|Вона готує, тоді як він спить.|Podczas gdy czekałem, zaczęło padać.|Поки я чекав, пішов дощ.
-odkąd|відколи|Odkąd tu mieszkam, jestem szczęśliwy.|Відколи живу тут, я щасливий.|Odkąd pamiętam, lubię czytać.|Скільки пам'ятаю, люблю читати.
-jak tylko|щойно, як тільки|Zadzwonię, jak tylko dojadę.|Подзвоню, щойно доїду.|Jak tylko skończę, wychodzę.|Щойно закінчу, виходжу.
-w przeciwnym razie|інакше|Pospiesz się, w przeciwnym razie się spóźnimy.|Поспішай, інакше запізнимося.|Zapłać, w przeciwnym razie będzie kara.|Заплати, інакше буде штраф.
-co więcej|ба більше|Jest tanio, co więcej, smacznie.|Тут дешево, ба більше, смачно.|Co więcej, pracuje za darmo.|Ба більше, він працює безплатно.
-innymi słowy|іншими словами|Innymi słowy, nie masz czasu.|Іншими словами, ти не маєш часу.|Innymi słowy, zaczynamy od nowa.|Іншими словами, починаємо спочатку.
-pod warunkiem że|за умови що|Pójdę, pod warunkiem że ty też.|Піду за умови, що й ти.|Możesz wziąć auto, pod warunkiem że uważasz.|Можеш узяти авто за умови, що будеш обережний.
-o ile|якщо, наскільки|O ile wiem, on jest w Polsce.|Наскільки я знаю, він у Польщі.|Przyjdę, o ile zdążę.|Прийду, якщо встигну.
-skoro|якщо вже, раз|Skoro już jesteś, pomóż mi.|Раз ти вже тут, допоможи мені.|Skoro tak mówisz, wierzę ci.|Якщо вже ти так кажеш, вірю.
+niemal|майже|Niemal zapomniałem.|Я майже забув.|Byli tam niemal wszyscy.|Там були майже всі.|Czekaliśmy niemal godzinę.|Ми чекали майже годину.
+całkiem|цілком, доволі|Całkiem dobry pomysł.|Доволі добра ідея.|Jestem całkiem spokojny.|Я цілком спокійний.|Zupa jest całkiem dobra.|Суп доволі добрий.
+zdecydowanie|безперечно|Zdecydowanie wolę lato.|Безперечно, я більше люблю літо.|To zdecydowanie za drogo.|Це явно задорого.|Zdecydowanie wolę pociąg.|Я безперечно волію поїзд.
+stopniowo|поступово|Stopniowo rozumiem coraz więcej.|Поступово розумію дедалі більше.|Ceny stopniowo rosną.|Ціни поступово ростуть.|Stopniowo robi się cieplej.|Поступово теплішає.
+natychmiast|негайно|Przyjdź natychmiast!|Прийди негайно!|Lekarz przyjechał natychmiast.|Лікар приїхав негайно.|Natychmiast odłóż ten nóż!|Негайно поклади цей ніж!
+bezpośrednio|безпосередньо, прямо|Zapytaj go bezpośrednio.|Спитай його прямо.|Pociąg jedzie bezpośrednio do Gdańska.|Поїзд їде прямо до Гданська.|Zadzwoń bezpośrednio do szefa.|Подзвони прямо начальникові.
+dokładnie|точно|Dokładnie tak!|Саме так!|Przeczytaj to dokładnie.|Прочитай це уважно.|Dokładnie umyj warzywa.|Ретельно помий овочі.
+mniej więcej|приблизно|Mniej więcej za godzinę.|Приблизно за годину.|Rozumiem mniej więcej połowę.|Розумію приблизно половину.|To mniej więcej tyle samo.|Це приблизно стільки ж.
+celowo|навмисно|Zrobił to celowo.|Він зробив це навмисно.|Celowo nie odebrałem telefonu.|Я навмисно не взяв слухавки.|Celowo nic ci nie mówiłem.|Я навмисно нічого тобі не казав.
+zazwyczaj|зазвичай|Zazwyczaj wstaję o siódmej.|Зазвичай встаю о сьомій.|Zazwyczaj jemy w domu.|Зазвичай їмо вдома.|Zazwyczaj wstaję przed siódmą.|Зазвичай я встаю до сьомої.
+wciąż|досі, все ще|Wciąż na ciebie czekam.|Я досі на тебе чекаю.|Wciąż pada.|Усе ще дощить.|Wciąż czekam na jej list.|Я все ще чекаю її листа.
+odtąd|відтепер|Odtąd będę punktualny.|Відтепер буду пунктуальний.|Odtąd wszystko się zmieniło.|Відтоді все змінилося.|Odtąd będę ci mówił po imieniu.|Відтепер я зватиму тебе на ім'я.
+dotąd|досі|Dotąd nie odpowiedział.|Він досі не відповів.|Gdzie byłeś dotąd?|Де ти був досі?|Dotąd nie miałem psa.|Досі в мене не було собаки.
+ostatnio|останнім часом|Ostatnio źle śpię.|Останнім часом погано сплю.|Widziałeś go ostatnio?|Ти бачив його останнім часом?|Ostatnio źle sypiam.|Останнім часом я погано сплю.
+z góry|наперед|Z góry dziękuję.|Наперед дякую.|Płacimy z góry.|Платимо наперед.|Dziękuję z góry za pomoc.|Наперед дякую за допомогу.
+naraz|водночас|Nie mówcie wszyscy naraz.|Не говоріть усі водночас.|Zrobił trzy rzeczy naraz.|Він зробив три речі водночас.|Nie da się jeść i mówić naraz.|Не можна водночас їсти й говорити.
+z kolei|своєю чергою|Brat jest wysoki, ja z kolei niski.|Брат високий, а я, навпаки, низький.|To z kolei powoduje problemy.|Це своєю чергою спричиняє проблеми.|Ja lubię koty, brat z kolei woli psy.|Я люблю котів, а брат, своєю чергою, собак.
+zarówno|як (…, так і)|Zarówno ja, jak i żona lubimy góry.|І я, і дружина любимо гори.|Zarówno latem, jak i zimą.|Як улітку, так і взимку.|Lubię zarówno góry, jak i morze.|Я люблю як гори, так і море.
+wprawdzie|щоправда|Wprawdzie jest drogo, ale warto.|Щоправда, дорого, але варто.|Wprawdzie pada, ale idziemy.|Хоч і дощить, але ми йдемо.|Wprawdzie pada, ale jest ciepło.|Щоправда, дощить, але тепло.
+natomiast|натомість|Ja lubię kawę, on natomiast herbatę.|Я люблю каву, а він натомість чай.|Zima była ciepła, natomiast wiosna zimna.|Зима була тепла, натомість весна холодна.|Ola śpi, Marek natomiast pracuje.|Оля спить, Марек натомість працює.
+mimo że|попри те що|Mimo że jest zimno, idę biegać.|Попри те що холодно, іду бігати.|Zdał, mimo że się nie uczył.|Він склав, хоч і не вчився.|Wyszedł, mimo że padało.|Він вийшов, попри те що дощило.
+podczas gdy|тоді як|Ona gotuje, podczas gdy on śpi.|Вона готує, тоді як він спить.|Podczas gdy czekałem, zaczęło padać.|Поки я чекав, пішов дощ.|Tata zmywał, podczas gdy my graliśmy.|Тато мив посуд, тоді як ми гралися.
+odkąd|відколи|Odkąd tu mieszkam, jestem szczęśliwy.|Відколи живу тут, я щасливий.|Odkąd pamiętam, lubię czytać.|Скільки пам'ятаю, люблю читати.|Odkąd mam psa, dużo chodzę.|Відколи маю собаку, я багато ходжу.
+jak tylko|щойно, як тільки|Zadzwonię, jak tylko dojadę.|Подзвоню, щойно доїду.|Jak tylko skończę, wychodzę.|Щойно закінчу, виходжу.|Zadzwonię, jak tylko wyląduję.|Подзвоню, щойно приземлюся.
+w przeciwnym razie|інакше|Pospiesz się, w przeciwnym razie się spóźnimy.|Поспішай, інакше запізнимося.|Zapłać, w przeciwnym razie będzie kara.|Заплати, інакше буде штраф.|Pospiesz się, w przeciwnym razie zamkną sklep.|Поквапся, інакше зачинять крамницю.
+co więcej|ба більше|Jest tanio, co więcej, smacznie.|Тут дешево, ба більше, смачно.|Co więcej, pracuje za darmo.|Ба більше, він працює безплатно.|Zgubił bilet, a co więcej, paszport.|Він загубив квиток, ба більше, паспорт.
+innymi słowy|іншими словами|Innymi słowy, nie masz czasu.|Іншими словами, ти не маєш часу.|Innymi słowy, zaczynamy od nowa.|Іншими словами, починаємо спочатку.|Innymi słowy, nie masz pieniędzy.|Іншими словами, грошей у тебе немає.
+pod warunkiem że|за умови що|Pójdę, pod warunkiem że ty też.|Піду за умови, що й ти.|Możesz wziąć auto, pod warunkiem że uważasz.|Можеш узяти авто за умови, що будеш обережний.|Pożyczę ci auto, pod warunkiem że zatankujesz.|Позичу тобі авто за умови, що заправиш його.
+o ile|якщо, наскільки|O ile wiem, on jest w Polsce.|Наскільки я знаю, він у Польщі.|Przyjdę, o ile zdążę.|Прийду, якщо встигну.|O ile wiem, sklep jest zamknięty.|Наскільки я знаю, крамниця зачинена.
+skoro|якщо вже, раз|Skoro już jesteś, pomóż mi.|Раз ти вже тут, допоможи мені.|Skoro tak mówisz, wierzę ci.|Якщо вже ти так кажеш, вірю.|Skoro pada, zostańmy w domu.|Раз дощить, лишімося вдома.
 # Робота, гроші, економіка 3
-podwyżka|підвищення (зарплати)|Dostałem podwyżkę.|Я отримав підвищення.|Poproś szefa o podwyżkę.|Попроси в начальника підвищення.
-premia|премія|W grudniu dostajemy premię.|У грудні ми отримуємо премію.|Premia zależy od wyników.|Премія залежить від результатів.
-wypowiedzenie|звільнення, заява про звільнення|Złożyłem wypowiedzenie.|Я подав заяву на звільнення.|Okres wypowiedzenia trwa miesiąc.|Термін попередження про звільнення: місяць.
-umowa o pracę|трудовий договір|Mam umowę o pracę na rok.|Маю трудовий договір на рік.|Umowa o pracę daje urlop.|Трудовий договір дає відпустку.
-staż|стажування, стаж|Zaczynam staż w banku.|Починаю стажування в банку.|Mam pięć lat stażu.|Маю п'ять років стажу.
-praktyki|практика (студентська)|Latem mam praktyki.|Улітку в мене практика.|Praktyki są obowiązkowe.|Практика обов'язкова.
-branża|галузь|Pracuję w branży spożywczej.|Я працюю в харчовій галузі.|Ta branża szybko rośnie.|Ця галузь швидко росте.
-zebranie|збори|Zebranie trwało dwie godziny.|Збори тривали дві години.|Jutro mamy zebranie.|Завтра в нас збори.
-dział|відділ|Pracuję w dziale sprzedaży.|Я працюю у відділі продажів.|Dział kadr jest na górze.|Відділ кадрів нагорі.
-księgowy|бухгалтер|Księgowy rozlicza podatki.|Бухгалтер розраховує податки.|Zapytaj księgowego.|Спитай бухгалтера.
-kierownik|керівник|Kierownik jest na urlopie.|Керівник у відпустці.|Chcę rozmawiać z kierownikiem.|Хочу говорити з керівником.
-podwładny|підлеглий|Ma dziesięciu podwładnych.|Він має десятьох підлеглих.|Szanuje swoich podwładnych.|Він поважає своїх підлеглих.
-zaległości|заборгованість, відставання|Mam zaległości w pracy.|У мене завали на роботі.|Spłacił zaległości za czynsz.|Він сплатив борг за оренду.
-faktura|рахунок-фактура|Proszę o fakturę.|Прошу рахунок-фактуру.|Faktura jest płatna w 14 dni.|Рахунок треба оплатити за 14 днів.
-rachunek bankowy|банківський рахунок|Otworzyłem rachunek bankowy.|Я відкрив банківський рахунок.|Rachunek bankowy jest darmowy.|Банківський рахунок безплатний.
-kurs walut|курс валют|Sprawdź kurs walut.|Перевір курс валют.|Kurs walut ciągle się zmienia.|Курс валют постійно змінюється.
-kantor|обмінник|Wymienię hrywny w kantorze.|Обміняю гривні в обміннику.|Kantor jest przy dworcu.|Обмінник біля вокзалу.
-napad|напад|Był napad na bank.|Був напад на банк.|Mam napad kaszlu.|У мене напад кашлю.
-opłacać się|бути вигідним|To się nie opłaca.|Це не вигідно.|Opłaca się kupować w promocji.|Вигідно купувати за акцією.
-zadłużenie|заборгованість|Zadłużenie firmy rośnie.|Заборгованість фірми зростає.|Zadłużenie państwa jest duże.|Державний борг великий.
-zasiłek|допомога (соціальна)|Dostaje zasiłek dla bezrobotnych.|Він отримує допомогу з безробіття.|Złożyłam wniosek o zasiłek.|Я подала заяву на допомогу.
-składka|внесок|Płacę składki na ubezpieczenie.|Плачу страхові внески.|Składka członkowska wynosi 50 zł.|Членський внесок 50 злотих.
-dotacja|дотація, грант|Firma dostała dotację z Unii.|Фірма отримала дотацію від ЄС.|Szkoła czeka na dotację.|Школа чекає на дотацію.
-wydajność|продуктивність|Wydajność pracy wzrosła.|Продуктивність праці зросла.|Przerwy zwiększają wydajność.|Перерви підвищують продуктивність.
-niedobór|нестача|Mamy niedobór pracowników.|У нас нестача працівників.|Niedobór wody to problem.|Нестача води: проблема.
-nadwyżka|надлишок|Mamy nadwyżkę towaru w magazynie.|У нас надлишок товару на складі.|Budżet ma nadwyżkę.|Бюджет має профіцит.
-przetarg|тендер|Firma wygrała przetarg.|Фірма виграла тендер.|Ogłoszono przetarg na budowę drogi.|Оголосили тендер на будівництво дороги.
-udział w rynku|частка ринку|Nasz udział w rynku rośnie.|Наша частка ринку зростає.|Stracili udział w rynku.|Вони втратили частку ринку.
-spółka|товариство, компанія|Spółka ma trzech właścicieli.|Компанія має трьох власників.|Założyli spółkę w Warszawie.|Вони заснували компанію у Варшаві.
-upadłość|банкрутство|Firma ogłosiła upadłość.|Фірма оголосила банкрутство.|Upadłość kosztowała setki miejsc pracy.|Банкрутство коштувало сотень робочих місць.
+podwyżka|підвищення (зарплати)|Dostałem podwyżkę.|Я отримав підвищення.|Poproś szefa o podwyżkę.|Попроси в начальника підвищення.|Szef obiecał mi podwyżkę od maja.|Начальник обіцяв мені підвищення від травня.
+premia|премія|W grudniu dostajemy premię.|У грудні ми отримуємо премію.|Premia zależy od wyników.|Премія залежить від результатів.|Za premię kupiłem rower.|За премію я купив велосипед.
+wypowiedzenie|звільнення, заява про звільнення|Złożyłem wypowiedzenie.|Я подав заяву на звільнення.|Okres wypowiedzenia trwa miesiąc.|Термін попередження про звільнення: місяць.|Złożyła wypowiedzenie w piątek.|Вона подала заяву про звільнення в п'ятницю.
+umowa o pracę|трудовий договір|Mam umowę o pracę na rok.|Маю трудовий договір на рік.|Umowa o pracę daje urlop.|Трудовий договір дає відпустку.|Umowa o pracę jest na dwa lata.|Трудовий договір на два роки.
+staż|стажування, стаж|Zaczynam staż w banku.|Починаю стажування в банку.|Mam pięć lat stażu.|Маю п'ять років стажу.|Na stażu parzyłem głównie kawę.|На стажуванні я переважно варив каву.
+praktyki|практика (студентська)|Latem mam praktyki.|Улітку в мене практика.|Praktyki są obowiązkowe.|Практика обов'язкова.|Praktyki odbywam w banku.|Практику я проходжу в банку.
+branża|галузь|Pracuję w branży spożywczej.|Я працюю в харчовій галузі.|Ta branża szybko rośnie.|Ця галузь швидко росте.|W tej branży liczy się szybkość.|У цій галузі важлива швидкість.
+zebranie|збори|Zebranie trwało dwie godziny.|Збори тривали дві години.|Jutro mamy zebranie.|Завтра в нас збори.|Zebranie skończyło się kłótnią.|Збори закінчилися сваркою.
+dział|відділ|Pracuję w dziale sprzedaży.|Я працюю у відділі продажів.|Dział kadr jest na górze.|Відділ кадрів нагорі.|Dział sprzedaży jest na dole.|Відділ продажів унизу.
+księgowy|бухгалтер|Księgowy rozlicza podatki.|Бухгалтер розраховує податки.|Zapytaj księgowego.|Спитай бухгалтера.|Księgowy znalazł błąd w rachunkach.|Бухгалтер знайшов помилку в рахунках.
+kierownik|керівник|Kierownik jest na urlopie.|Керівник у відпустці.|Chcę rozmawiać z kierownikiem.|Хочу говорити з керівником.|Kierownik sklepu oddał mi pieniądze.|Керівник крамниці повернув мені гроші.
+podwładny|підлеглий|Ma dziesięciu podwładnych.|Він має десятьох підлеглих.|Szanuje swoich podwładnych.|Він поважає своїх підлеглих.|Podwładni lubią nową szefową.|Підлеглі люблять нову начальницю.
+zaległości|заборгованість, відставання|Mam zaległości w pracy.|У мене завали на роботі.|Spłacił zaległości za czynsz.|Він сплатив борг за оренду.|Mam zaległości w nauce.|У мене відставання в навчанні.
+faktura|рахунок-фактура|Proszę o fakturę.|Прошу рахунок-фактуру.|Faktura jest płatna w 14 dni.|Рахунок треба оплатити за 14 днів.|Proszę o fakturę na firmę.|Прошу рахунок-фактуру на фірму.
+rachunek bankowy|банківський рахунок|Otworzyłem rachunek bankowy.|Я відкрив банківський рахунок.|Rachunek bankowy jest darmowy.|Банківський рахунок безплатний.|Rachunek bankowy założysz przez Internet.|Банківський рахунок відкриєш через інтернет.
+kurs walut|курс валют|Sprawdź kurs walut.|Перевір курс валют.|Kurs walut ciągle się zmienia.|Курс валют постійно змінюється.|Kurs walut zmienia się codziennie.|Курс валют змінюється щодня.
+kantor|обмінник|Wymienię hrywny w kantorze.|Обміняю гривні в обміннику.|Kantor jest przy dworcu.|Обмінник біля вокзалу.|W kantorze przy dworcu jest drożej.|В обміннику біля вокзалу дорожче.
+napad|напад|Był napad na bank.|Був напад на банк.|Mam napad kaszlu.|У мене напад кашлю.|Napad na kantor trwał minutę.|Напад на обмінник тривав хвилину.
+opłacać się|бути вигідним|To się nie opłaca.|Це не вигідно.|Opłaca się kupować w promocji.|Вигідно купувати за акцією.|Opłaca się kupować przez Internet.|Купувати в інтернеті вигідно.
+zadłużenie|заборгованість|Zadłużenie firmy rośnie.|Заборгованість фірми зростає.|Zadłużenie państwa jest duże.|Державний борг великий.|Zadłużenie szpitala rośnie.|Заборгованість лікарні зростає.
+zasiłek|допомога (соціальна)|Dostaje zasiłek dla bezrobotnych.|Він отримує допомогу з безробіття.|Złożyłam wniosek o zasiłek.|Я подала заяву на допомогу.|Matka dostaje zasiłek na dzieci.|Мати отримує допомогу на дітей.
+składka|внесок|Płacę składki na ubezpieczenie.|Плачу страхові внески.|Składka członkowska wynosi 50 zł.|Членський внесок 50 злотих.|Składka na ubezpieczenie wzrosła.|Внесок на страхування зріс.
+dotacja|дотація, грант|Firma dostała dotację z Unii.|Фірма отримала дотацію від ЄС.|Szkoła czeka na dotację.|Школа чекає на дотацію.|Szkoła dostała dotację na komputery.|Школа отримала грант на комп'ютери.
+wydajność|продуктивність|Wydajność pracy wzrosła.|Продуктивність праці зросла.|Przerwy zwiększają wydajność.|Перерви підвищують продуктивність.|Wydajność spada po obiedzie.|Після обіду продуктивність падає.
+niedobór|нестача|Mamy niedobór pracowników.|У нас нестача працівників.|Niedobór wody to problem.|Нестача води: проблема.|Niedobór snu szkodzi zdrowiu.|Нестача сну шкодить здоров'ю.
+nadwyżka|надлишок|Mamy nadwyżkę towaru w magazynie.|У нас надлишок товару на складі.|Budżet ma nadwyżkę.|Бюджет має профіцит.|Nadwyżkę jabłek oddamy sąsiadom.|Надлишок яблук ми віддамо сусідам.
+przetarg|тендер|Firma wygrała przetarg.|Фірма виграла тендер.|Ogłoszono przetarg na budowę drogi.|Оголосили тендер на будівництво дороги.|Przetarg na budowę drogi ogłoszono w maju.|Тендер на будівництво дороги оголосили в травні.
+udział w rynku|частка ринку|Nasz udział w rynku rośnie.|Наша частка ринку зростає.|Stracili udział w rynku.|Вони втратили частку ринку.|Udział w rynku tej marki rośnie.|Частка ринку цього бренду зростає.
+spółka|товариство, компанія|Spółka ma trzech właścicieli.|Компанія має трьох власників.|Założyli spółkę w Warszawie.|Вони заснували компанію у Варшаві.|Spółkę założyli trzej koledzy.|Компанію заснували троє приятелів.
+upadłość|банкрутство|Firma ogłosiła upadłość.|Фірма оголосила банкрутство.|Upadłość kosztowała setki miejsc pracy.|Банкрутство коштувало сотень робочих місць.|Upadłość firmy zaskoczyła wszystkich.|Банкрутство фірми всіх здивувало.
 # Навчання, техніка, медіа 3
-gumka|гумка|Pożycz mi gumkę.|Позич мені гумку.|Zmaż to gumką.|Зітри це гумкою.
-nożyczki|ножиці|Podaj nożyczki.|Подай ножиці.|Nożyczki są tępe.|Ножиці тупі.
-tablica|дошка|Napisz to na tablicy.|Напиши це на дошці.|Tablica jest czysta.|Дошка чиста.
-lekcja|урок|Lekcja trwa 45 minut.|Урок триває 45 хвилин.|Odrobiłem lekcje.|Я зробив уроки.
-ściągać|списувати|Nie wolno ściągać na egzaminie.|На іспиті не можна списувати.|Przyłapali go na ściąganiu.|Його впіймали на списуванні.
-zaliczenie|залік|Jutro mam zaliczenie.|Завтра в мене залік.|Dostałem zaliczenie z angielskiego.|Я отримав залік з англійської.
-rok akademicki|навчальний рік|Rok akademicki zaczyna się w październiku.|Навчальний рік починається в жовтні.|To mój pierwszy rok akademicki.|Це мій перший навчальний рік.
-wydział|факультет|Studiuję na wydziale ekonomii.|Я навчаюся на економічному факультеті.|Wydział ma nowy budynek.|Факультет має нову будівлю.
-czesne|плата за навчання|Czesne płaci się co semestr.|Плату за навчання вносять щосеместру.|Czesne wzrosło w tym roku.|Плата за навчання цього року зросла.
-legitymacja studencka|студентський квиток|Pokaż legitymację studencką.|Покажи студентський.|Zgubiłem legitymację studencką.|Я загубив студентський квиток.
-zapisać się na kurs|записатися на курс|Zapisałem się na kurs polskiego.|Я записався на курс польської.|Zapisz się na kurs online.|Запишися на онлайн-курс.
-poziom|рівень|Jaki masz poziom z polskiego?|Який у тебе рівень польської?|Poziom wody rośnie.|Рівень води зростає.
-postęp w nauce|успіх у навчанні|Widzę postęp w nauce.|Бачу успіх у навчанні.|Postęp w nauce wymaga czasu.|Успіх у навчанні потребує часу.
-wymowa|вимова|Ćwiczę wymowę.|Я треную вимову.|Masz dobrą wymowę.|У тебе добра вимова.
-gramatyka|граматика|Polska gramatyka jest trudna.|Польська граматика важка.|Powtarzam gramatykę.|Я повторюю граматику.
-zdanie złożone|складне речення|To jest zdanie złożone.|Це складне речення.|Napisz trzy zdania złożone.|Напиши три складні речення.
-wyrażenie|вислів|Zapisz to wyrażenie.|Запиши цей вислів.|Znam wiele wyrażeń.|Я знаю багато висловів.
-myszka|мишка (комп'ютерна)|Myszka nie działa.|Мишка не працює.|Kup myszkę bez kabla.|Купи бездротову мишку.
-ładować się|заряджатися|Telefon się ładuje.|Телефон заряджається.|Strona długo się ładuje.|Сторінка довго завантажується.
-zalogować się|увійти (в акаунт)|Nie mogę się zalogować.|Не можу увійти.|Zaloguj się na konto.|Увійди до акаунта.
-kliknąć|клацнути|Kliknij tutaj.|Клацни тут.|Kliknąłem w zły link.|Я клацнув не те посилання.
-wydrukować|роздрукувати|Wydrukuj bilet.|Роздрукуй квиток.|Wydrukowałem dwie kopie.|Я роздрукував дві копії.
-zawiesić się|зависнути|Komputer się zawiesił.|Комп'ютер завис.|Aplikacja ciągle się zawiesza.|Додаток постійно зависає.
-wyciek danych|витік даних|Był wyciek danych klientów.|Стався витік даних клієнтів.|Firma ukryła wyciek danych.|Фірма приховала витік даних.
-sztuczna inteligencja|штучний інтелект|Sztuczna inteligencja pomaga w nauce.|Штучний інтелект допомагає в навчанні.|Boję się sztucznej inteligencji.|Я боюся штучного інтелекту.
-odcinek|серія, епізод|Obejrzałem ostatni odcinek.|Я подивився останню серію.|Nowy odcinek jest w piątek.|Нова серія в п'ятницю.
-serial|серіал|Oglądam polski serial.|Дивлюся польський серіал.|Ten serial ma sześć sezonów.|Цей серіал має шість сезонів.
-napisy|субтитри|Oglądam z napisami.|Дивлюся із субтитрами.|Włącz polskie napisy.|Увімкни польські субтитри.
-nagrać|записати (звук, відео)|Nagraj swoją wymowę.|Запиши свою вимову.|Nagrałem film telefonem.|Я зняв відео телефоном.
+gumka|гумка|Pożycz mi gumkę.|Позич мені гумку.|Zmaż to gumką.|Зітри це гумкою.|Pożycz mi gumkę do mazania.|Позич мені гумку.
+nożyczki|ножиці|Podaj nożyczki.|Подай ножиці.|Nożyczki są tępe.|Ножиці тупі.|Nożyczki dla leworęcznych są droższe.|Ножиці для шульг дорожчі.
+tablica|дошка|Napisz to na tablicy.|Напиши це на дошці.|Tablica jest czysta.|Дошка чиста.|Nauczyciel pisze kredą na tablicy.|Учитель пише крейдою на дошці.
+lekcja|урок|Lekcja trwa 45 minut.|Урок триває 45 хвилин.|Odrobiłem lekcje.|Я зробив уроки.|Lekcja historii jest o czwartej.|Урок історії о четвертій.
+ściągać|списувати|Nie wolno ściągać na egzaminie.|На іспиті не можна списувати.|Przyłapali go na ściąganiu.|Його впіймали на списуванні.|Kto ściąga, ten oszukuje siebie.|Хто списує, той обманює себе.
+zaliczenie|залік|Jutro mam zaliczenie.|Завтра в мене залік.|Dostałem zaliczenie z angielskiego.|Я отримав залік з англійської.|Do zaliczenia brakuje mi punktu.|До заліку мені бракує бала.
+rok akademicki|навчальний рік|Rok akademicki zaczyna się w październiku.|Навчальний рік починається в жовтні.|To mój pierwszy rok akademicki.|Це мій перший навчальний рік.|Rektor otworzył rok akademicki.|Ректор відкрив навчальний рік.
+wydział|факультет|Studiuję na wydziale ekonomii.|Я навчаюся на економічному факультеті.|Wydział ma nowy budynek.|Факультет має нову будівлю.|Wydział prawa jest w centrum.|Юридичний факультет у центрі.
+czesne|плата за навчання|Czesne płaci się co semestr.|Плату за навчання вносять щосеместру.|Czesne wzrosło w tym roku.|Плата за навчання цього року зросла.|Czesne płacę w dwóch ratach.|Плату за навчання я вношу двома частинами.
+legitymacja studencka|студентський квиток|Pokaż legitymację studencką.|Покажи студентський.|Zgubiłem legitymację studencką.|Я загубив студентський квиток.|Z legitymacją studencką kino jest tańsze.|Зі студентським квитком кіно дешевше.
+zapisać się na kurs|записатися на курс|Zapisałem się na kurs polskiego.|Я записався на курс польської.|Zapisz się na kurs online.|Запишися на онлайн-курс.|Chcę zapisać się na kurs tańca.|Хочу записатися на курс танців.
+poziom|рівень|Jaki masz poziom z polskiego?|Який у тебе рівень польської?|Poziom wody rośnie.|Рівень води зростає.|Poziom wody w rzece opada.|Рівень води в річці падає.
+postęp w nauce|успіх у навчанні|Widzę postęp w nauce.|Бачу успіх у навчанні.|Postęp w nauce wymaga czasu.|Успіх у навчанні потребує часу.|Nauczycielka chwali Tomka za postępy w nauce.|Учителька хвалить Томека за успіхи в навчанні.
+wymowa|вимова|Ćwiczę wymowę.|Я треную вимову.|Masz dobrą wymowę.|У тебе добра вимова.|Ćwicz wymowę przed lustrem.|Тренуй вимову перед дзеркалом.
+gramatyka|граматика|Polska gramatyka jest trudna.|Польська граматика важка.|Powtarzam gramatykę.|Я повторюю граматику.|Polska gramatyka ma siedem przypadków.|Польська граматика має сім відмінків.
+zdanie złożone|складне речення|To jest zdanie złożone.|Це складне речення.|Napisz trzy zdania złożone.|Напиши три складні речення.|Zdanie złożone ma dwa czasowniki.|Складне речення має два дієслова.
+wyrażenie|вислів|Zapisz to wyrażenie.|Запиши цей вислів.|Znam wiele wyrażeń.|Я знаю багато висловів.|To wyrażenie znają tylko Polacy.|Цей вислів знають лише поляки.
+myszka|мишка (комп'ютерна)|Myszka nie działa.|Мишка не працює.|Kup myszkę bez kabla.|Купи бездротову мишку.|Myszka nie działa bez baterii.|Мишка не працює без батарейки.
+ładować się|заряджатися|Telefon się ładuje.|Телефон заряджається.|Strona długo się ładuje.|Сторінка довго завантажується.|Telefon ładuje się na biurku.|Телефон заряджається на столі.
+zalogować się|увійти (в акаунт)|Nie mogę się zalogować.|Не можу увійти.|Zaloguj się na konto.|Увійди до акаунта.|Nie mogę zalogować się do banku.|Я не можу увійти в банк.
+kliknąć|клацнути|Kliknij tutaj.|Клацни тут.|Kliknąłem w zły link.|Я клацнув не те посилання.|Wystarczy kliknąć raz.|Досить клацнути раз.
+wydrukować|роздрукувати|Wydrukuj bilet.|Роздрукуй квиток.|Wydrukowałem dwie kopie.|Я роздрукував дві копії.|Muszę wydrukować bilet.|Мені треба роздрукувати квиток.
+zawiesić się|зависнути|Komputer się zawiesił.|Комп'ютер завис.|Aplikacja ciągle się zawiesza.|Додаток постійно зависає.|Program lubi się zawiesić.|Програма любить зависнути.
+wyciek danych|витік даних|Był wyciek danych klientów.|Стався витік даних клієнтів.|Firma ukryła wyciek danych.|Фірма приховала витік даних.|Wyciek danych dotknął tysiące klientów.|Витік даних зачепив тисячі клієнтів.
+sztuczna inteligencja|штучний інтелект|Sztuczna inteligencja pomaga w nauce.|Штучний інтелект допомагає в навчанні.|Boję się sztucznej inteligencji.|Я боюся штучного інтелекту.|Sztuczna inteligencja pisze wiersze.|Штучний інтелект пише вірші.
+odcinek|серія, епізод|Obejrzałem ostatni odcinek.|Я подивився останню серію.|Nowy odcinek jest w piątek.|Нова серія в п'ятницю.|Ostatni odcinek był smutny.|Остання серія була сумна.
+serial|серіал|Oglądam polski serial.|Дивлюся польський серіал.|Ten serial ma sześć sezonów.|Цей серіал має шість сезонів.|Ten serial ma osiem sezonów.|Цей серіал має вісім сезонів.
+napisy|субтитри|Oglądam z napisami.|Дивлюся із субтитрами.|Włącz polskie napisy.|Увімкни польські субтитри.|Oglądam filmy z polskimi napisami.|Я дивлюся фільми з польськими субтитрами.
+nagrać|записати (звук, відео)|Nagraj swoją wymowę.|Запиши свою вимову.|Nagrałem film telefonem.|Я зняв відео телефоном.|Chcę nagrać głos babci.|Хочу записати голос бабусі.
 # Природа і тварини 3
-sosna|сосна|Sosna rośnie na piasku.|Сосна росте на піску.|Za domem szumią sosny.|За домом шумлять сосни.
-dąb|дуб|Ten dąb ma trzysta lat.|Цьому дубові триста років.|Pod dębem jest ławka.|Під дубом лавка.
-brzoza|береза|Brzoza ma białą korę.|Береза має білу кору.|Za domem rosną brzozy.|За домом ростуть берези.
-krzak|кущ|Kot schował się w krzakach.|Кіт сховався в кущах.|Krzak malin rośnie przy płocie.|Кущ малини росте біля паркана.
-gałąź|гілка|Ptak siedzi na gałęzi.|Птах сидить на гілці.|Gałąź spadła na samochód.|Гілка впала на авто.
-łąka|лука|Krowy są na łące.|Корови на луці.|Na łące kwitną maki.|На луці цвітуть маки.
-dolina|долина|Dolina jest zielona.|Долина зелена.|Schodzimy do doliny.|Спускаємося в долину.
-szczyt|вершина|Weszliśmy na szczyt.|Ми зійшли на вершину.|Ze szczytu widać morze.|З вершини видно море.
-jaskinia|печера|W jaskini jest zimno.|У печері холодно.|Zwiedzamy jaskinię z przewodnikiem.|Оглядаємо печеру з гідом.
-wodospad|водоспад|Wodospad ma 40 metrów.|Водоспад має 40 метрів.|Słychać szum wodospadu.|Чути шум водоспаду.
-powódź|повінь|Powódź zalała piwnice.|Повінь затопила підвали.|Miasto boi się powodzi.|Місто боїться повені.
-susza|посуха|Latem była susza.|Улітку була посуха.|Rolnicy walczą z suszą.|Фермери борються з посухою.
-trzęsienie ziemi|землетрус|W Polsce rzadko są trzęsienia ziemi.|У Польщі рідко бувають землетруси.|Trzęsienie ziemi zniszczyło miasto.|Землетрус знищив місто.
-grad|град|Grad zniszczył pomidory.|Град побив помідори.|Pada grad!|Іде град!
-rosa|роса|Rano trawa jest mokra od rosy.|Уранці трава мокра від роси.|Rosa błyszczy w słońcu.|Роса блищить на сонці.
-wschód słońca|схід сонця|Wschód słońca jest o piątej.|Схід сонця о п'ятій.|Obejrzeliśmy wschód słońca.|Ми дивилися схід сонця.
-zachód słońca|захід сонця|Zachód słońca nad morzem jest piękny.|Захід сонця над морем прекрасний.|Wrócimy przed zachodem słońca.|Повернемося до заходу сонця.
-jeleń|олень|Jeleń wyszedł z lasu.|Олень вийшов із лісу.|Widziałem jelenia na drodze.|Я бачив оленя на дорозі.
-dzik|кабан|Dziki chodzą po mieście.|Кабани ходять містом.|Dzik zniszczył ogród.|Кабан знищив город.
-wiewiórka|білка|Wiewiórka je orzech.|Білка їсть горіх.|W parku są wiewiórki.|У парку є білки.
-jeż|їжак|Jeż śpi całą zimę.|Їжак спить усю зиму.|W ogrodzie mieszka jeż.|У садку живе їжак.
-bocian|лелека|Bocian wraca wiosną.|Лелека повертається навесні.|Na dachu jest gniazdo bociana.|На даху гніздо лелеки.
-sowa|сова|Sowa poluje w nocy.|Сова полює вночі.|Słyszałem sowę.|Я чув сову.
-wrona|ворона|Wrona ukradła chleb.|Ворона вкрала хліб.|Wrony są bardzo mądre.|Ворони дуже розумні.
-gołąb|голуб|Nie karm gołębi.|Не годуй голубів.|Gołąb usiadł na oknie.|Голуб сів на вікно.
-motyl|метелик|Motyl usiadł na kwiatku.|Метелик сів на квітку.|Mam motyle w brzuchu.|У мене метелики в животі.
-mrówka|мураха|Mrówki weszły do kuchni.|Мурахи залізли на кухню.|Mrówka jest bardzo silna.|Мураха дуже сильна.
-żółw|черепаха|Żółw idzie powoli.|Черепаха йде повільно.|Mój żółw ma 30 lat.|Моїй черепасі 30 років.
-tygrys|тигр|Tygrys śpi w cieniu.|Тигр спить у затінку.|Tygrysy są zagrożone.|Тиграм загрожує вимирання.
-lew|лев|Lew głośno ryczy.|Лев гучно реве.|W zoo są dwa lwy.|У зоопарку два леви.
-szczeniak|цуценя|Szczeniak gryzie buty.|Цуценя гризе взуття.|Dostałem szczeniaka na urodziny.|Мені подарували цуценя на день народження.
-ogon|хвіст|Pies macha ogonem.|Собака махає хвостом.|Lis ma rudy ogon.|У лиса рудий хвіст.
+sosna|сосна|Sosna rośnie na piasku.|Сосна росте на піску.|Za domem szumią sosny.|За домом шумлять сосни.|Pod starą sosną rosną maślaki.|Під старою сосною ростуть маслюки.
+dąb|дуб|Ten dąb ma trzysta lat.|Цьому дубові триста років.|Pod dębem jest ławka.|Під дубом лавка.|Dąb Bartek ma około siedmiuset lat.|Дубові Бартеку близько семисот років.
+brzoza|береза|Brzoza ma białą korę.|Береза має білу кору.|Za domem rosną brzozy.|За домом ростуть берези.|Kora brzozy jest biała.|Кора берези біла.
+krzak|кущ|Kot schował się w krzakach.|Кіт сховався в кущах.|Krzak malin rośnie przy płocie.|Кущ малини росте біля паркана.|Za krzakiem schował się zając.|За кущем сховався заєць.
+gałąź|гілка|Ptak siedzi na gałęzi.|Птах сидить на гілці.|Gałąź spadła na samochód.|Гілка впала на авто.|Na gałęzi siedzi dzięcioł.|На гілці сидить дятел.
+łąka|лука|Krowy są na łące.|Корови на луці.|Na łące kwitną maki.|На луці цвітуть маки.|Krowy wracają z łąki.|Корови повертаються з луки.
+dolina|долина|Dolina jest zielona.|Долина зелена.|Schodzimy do doliny.|Спускаємося в долину.|Dolina jest pełna mgły.|Долина повна туману.
+szczyt|вершина|Weszliśmy na szczyt.|Ми зійшли на вершину.|Ze szczytu widać morze.|З вершини видно море.|Na szczycie czekała nas nagroda: widok.|На вершині на нас чекала нагорода: краєвид.
+jaskinia|печера|W jaskini jest zimno.|У печері холодно.|Zwiedzamy jaskinię z przewodnikiem.|Оглядаємо печеру з гідом.|W jaskini jest zawsze zimno.|У печері завжди холодно.
+wodospad|водоспад|Wodospad ma 40 metrów.|Водоспад має 40 метрів.|Słychać szum wodospadu.|Чути шум водоспаду.|Kąpaliśmy się pod wodospadem.|Ми купалися під водоспадом.
+powódź|повінь|Powódź zalała piwnice.|Повінь затопила підвали.|Miasto boi się powodzi.|Місто боїться повені.|Po powodzi miasto sprzątało tydzień.|Після повені місто прибирали тиждень.
+susza|посуха|Latem była susza.|Улітку була посуха.|Rolnicy walczą z suszą.|Фермери борються з посухою.|Przez suszę wyschła studnia.|Через посуху висохла криниця.
+trzęsienie ziemi|землетрус|W Polsce rzadko są trzęsienia ziemi.|У Польщі рідко бувають землетруси.|Trzęsienie ziemi zniszczyło miasto.|Землетрус знищив місто.|Trzęsienie ziemi obudziło całe miasto.|Землетрус розбудив усе місто.
+grad|град|Grad zniszczył pomidory.|Град побив помідори.|Pada grad!|Іде град!|Grad zniszczył mi pomidory.|Град знищив мої помідори.
+rosa|роса|Rano trawa jest mokra od rosy.|Уранці трава мокра від роси.|Rosa błyszczy w słońcu.|Роса блищить на сонці.|Rosa błyszczy na trawie.|Роса блищить на траві.
+wschód słońca|схід сонця|Wschód słońca jest o piątej.|Схід сонця о п'ятій.|Obejrzeliśmy wschód słońca.|Ми дивилися схід сонця.|Wstaliśmy, żeby zobaczyć wschód słońca.|Ми встали, щоб побачити схід сонця.
+zachód słońca|захід сонця|Zachód słońca nad morzem jest piękny.|Захід сонця над морем прекрасний.|Wrócimy przed zachodem słońca.|Повернемося до заходу сонця.|Zachód słońca oglądamy z plaży.|Захід сонця ми дивимося з пляжу.
+jeleń|олень|Jeleń wyszedł z lasu.|Олень вийшов із лісу.|Widziałem jelenia na drodze.|Я бачив оленя на дорозі.|Jeleń stanął na środku drogi.|Олень став посеред дороги.
+dzik|кабан|Dziki chodzą po mieście.|Кабани ходять містом.|Dzik zniszczył ogród.|Кабан знищив город.|Dzik szuka żołędzi.|Кабан шукає жолуді.
+wiewiórka|білка|Wiewiórka je orzech.|Білка їсть горіх.|W parku są wiewiórki.|У парку є білки.|Wiewiórka mieszka w naszym drzewie.|На нашому дереві живе білка.
+jeż|їжак|Jeż śpi całą zimę.|Їжак спить усю зиму.|W ogrodzie mieszka jeż.|У садку живе їжак.|Jeż zwinął się w kłębek.|Їжак згорнувся клубком.
+bocian|лелека|Bocian wraca wiosną.|Лелека повертається навесні.|Na dachu jest gniazdo bociana.|На даху гніздо лелеки.|Bocian łapie żaby na łące.|Лелека ловить жаб на луці.
+sowa|сова|Sowa poluje w nocy.|Сова полює вночі.|Słyszałem sowę.|Я чув сову.|Biała sowa siedzi na dachu kościoła.|Біла сова сидить на даху костелу.
+wrona|ворона|Wrona ukradła chleb.|Ворона вкрала хліб.|Wrony są bardzo mądre.|Ворони дуже розумні.|Wrona ukradła mi kanapkę.|Ворона вкрала мою канапку.
+gołąb|голуб|Nie karm gołębi.|Не годуй голубів.|Gołąb usiadł na oknie.|Голуб сів на вікно.|Gołąb siedzi na parapecie.|Голуб сидить на підвіконні.
+motyl|метелик|Motyl usiadł na kwiatku.|Метелик сів на квітку.|Mam motyle w brzuchu.|У мене метелики в животі.|Motyl usiadł mi na ręce.|Метелик сів мені на руку.
+mrówka|мураха|Mrówki weszły do kuchni.|Мурахи залізли на кухню.|Mrówka jest bardzo silna.|Мураха дуже сильна.|Mrówka jest silniejsza, niż wygląda.|Мураха сильніша, ніж здається.
+żółw|черепаха|Żółw idzie powoli.|Черепаха йде повільно.|Mój żółw ma 30 lat.|Моїй черепасі 30 років.|Żółw żyje ponad sto lat.|Черепаха живе понад сто років.
+tygrys|тигр|Tygrys śpi w cieniu.|Тигр спить у затінку.|Tygrysy są zagrożone.|Тиграм загрожує вимирання.|Tygrys umie świetnie pływać.|Тигр чудово вміє плавати.
+lew|лев|Lew głośno ryczy.|Лев гучно реве.|W zoo są dwa lwy.|У зоопарку два леви.|Lew śpi dwadzieścia godzin na dobę.|Лев спить двадцять годин на добу.
+szczeniak|цуценя|Szczeniak gryzie buty.|Цуценя гризе взуття.|Dostałem szczeniaka na urodziny.|Мені подарували цуценя на день народження.|Szczeniak pogryzł mi kapcie.|Цуценя погризло мої капці.
+ogon|хвіст|Pies macha ogonem.|Собака махає хвостом.|Lis ma rudy ogon.|У лиса рудий хвіст.|Pies stracił ogon w wypadku.|Пес утратив хвіст в аварії.

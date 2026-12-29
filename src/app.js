@@ -309,7 +309,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 50;
+const BUILD = 51;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -1707,9 +1707,11 @@ function dstat(l) {
 }
 const ddue = () => DL.reduce((n, l) => n + dstat(l).due.length, 0);
 const dlang = () => { const l = V.dl || S.settings?.dl; return DW[l] ? l : null; };
-const dtheme = l => { const t = S.settings?.dt?.[l]; return DW[l].th[t] ? +t : -1; };
+const dtheme = l => { const t = S.settings?.dt?.[l]; return t === -2 ? -2 : DW[l].th[t] ? +t : -1; };
 /* Нові слова йдуть з обраної теми, а коли вона закінчиться, з наступних. */
-const dfresh = l => { const W = DW[l].cards, t = dtheme(l), from = t < 0 ? 0 : DW[l].th[t].from; for (let n = 0; n < W.length; n++) { const i = (from + n) % W.length; if (!wst(l, i)) return i; } return null; };
+/* Випадково: щоразу інша тема, з неї випадкове нове слово; три останні теми не повторюються, поки є інші. */
+const drand = l => { const T = DW[l].th.map((t, k) => ({ k, w: Array.from({ length: t.to - t.from }, (_, j) => t.from + j).filter(i => !wst(l, i)) })).filter(t => t.w.length), far = T.filter(t => !(V.dlt?.[l] || []).includes(t.k)), P = far.length ? far : T, t = P[Math.floor(Math.random() * P.length)]; return t ? t.w[Math.floor(Math.random() * t.w.length)] : null; };
+const dfresh = l => { if (dtheme(l) === -2) return drand(l); const W = DW[l].cards, t = dtheme(l), from = t < 0 ? 0 : DW[l].th[t].from; for (let n = 0; n < W.length; n++) { const i = (from + n) % W.length; if (!wst(l, i)) return i; } return null; };
 const dmix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const wface = w => w.r ? ruby(w.r) : esc(w.f), wsay = w => w.y || w.f;
 /* Японський рядок ділимо на шматки: ієрогліфи з читанням або одна кана. */
@@ -1759,6 +1761,7 @@ function dnext() {
   if (i == null) i = old[0] ?? due[0] ?? (fresh != null && !pool.length ? fresh : pool[0]) ?? null;
   if (i != null && !wst(l, i)) intro = true;
   if (i == null) { D.end = true; D.cur = null; return; }
+  if (intro) V.dlt = { ...V.dlt, [l]: [DW[l].cards[i].th, ...(V.dlt?.[l] || [])].slice(0, 3) };
   D.at[i] = n; D.intro = intro; const s = wst(l, i)?.s ?? 0; D.log[i] ??= { s: intro ? -1 : s, e: 0 };
   D.cur = { i, s, ...(intro ? { t: 'go' } : dtask(l, i, s)) }; delete V.draft.dti;
   const w = DW[l].cards[i], c = D.cur; if (c.t === 'go' || c.t === 'h' || c.t === 'd' || c.au) dsound(w);
@@ -1787,7 +1790,7 @@ function dcardv() {
   if (D.end) return dend();
   const c = D.cur, i = c.i, w = DW[l].cards[i], x = wst(l, i), ja = l === 'jp' ? ' lang="ja"' : '', lg = l === 'jp' ? ' lang="ja"' : ` lang="${l}"`, done = c.r != null;
   if (c.t === 'z' && !canSay() && !done) { D.quiet = true; Object.assign(c, dtask(l, i, 4)); }
-  const st = dstat(l), lv = x ? x.s : 0, name = c.t === 'go' ? LVN[0] : c.s >= 5 ? 'Повторення' : LVN[c.s + 1];
+  const st = dstat(l), lv = x ? x.s : 0, name = c.t === 'go' ? LVN[0] + (dtheme(l) === -2 ? ': ' + DW[l].th[w.th].n : '') : c.s >= 5 ? 'Повторення' : LVN[c.s + 1];
   const opts = (f, cls = '') => `<div class="dop ${cls}">${c.o.map((o, n) => `<button id="do-${n}" data-a="dpick" data-v="${n}"${done ? ' aria-disabled="true"' : ''} class="${done ? n === c.a ? 'r' : n === c.n ? 'x' : '' : ''}"${cls ? ja : ''}>${f(o)}</button>`).join('')}</div>`, rb = o => l === 'jp' ? ruby(o) : esc(o);
   const face = `<p class="dfr"${lg}>${wface(w)}</p>${w.r ? trl(w.r) : ''}`, au = (t, n = 'Слухати') => `<div class="row dau">${sayBtn(t, l, n, .9)}${sayBtn(t, l, 'Повільно', .6)}</div>`;
   let top, body, foot = '';
@@ -1808,7 +1811,7 @@ function dcardv() {
   if (done && c.t !== 'z') foot = '<button class="go" id="dcgo" data-a="dnx">Далі</button>';
   const an = V.dan !== D.n; V.dan = D.n;
   return `<div class="dcw"><div class="row sp dct"><button id="dcx" data-a="dend">Закінчити</button><p class="sm">Сьогодні: ${num(st.added, 'нове слово', 'нові слова', 'нових слів')}, вивчено ${st.got}${st.due.length ? `, повторити ще ${st.due.length}` : ''}</p>${D.mode === 'rep' ? '' : `<button id="dst" data-a="dstop" aria-pressed="${D.stop}">${D.stop ? 'Нові слова вимкнено' : 'Без нових слів'}</button>`}</div>
-  <div class="dcd ${l}${an ? ' an' : ''}"><div class="dcf"><div class="row sp"><b class="sm">${name}</b>${dbar(lv)}</div>${top}</div><div class="dcb">${body}${fb}</div></div><div class="row dcn">${foot}</div></div>`;
+  <div class="dcd ${l}${an ? ' an' : ''}"><div class="dcf"><div class="row sp"><b class="sm">${esc(name)}</b>${dbar(lv)}</div>${top}</div><div class="dcb">${body}${fb}</div></div><div class="row dcn">${foot}</div></div>`;
 }
 const dheard = r => r?.h == null ? '' : `<p class="dhr" role="status"><b>${['Поки незрозуміло', 'Майже зрозуміло', 'Правильно'][voiceR(r.p)]}: ${Math.round(r.p * 100)}%</b> Почуто: ${esc(r.h)}</p>`;
 function dend() {
@@ -1839,7 +1842,7 @@ function vDict() {
   ${dthsel(l, T)}
   <div><h3>Як росте слово</h3><ol class="dhl">${['Знайомство: слово, звук, приклади', 'Обираєш переклад', 'Обираєш слово за перекладом або на слух', 'Вставляєш слово в речення', l === 'jp' ? 'Складаєш слово з кани' : 'Пишеш слово сам', 'Кажеш слово і речення в мікрофон'].map((t, i) => `<li>${dbar(i)}<span>${t}</span></li>`).join('')}</ol><p class="mut">Помилка опускає слово на рівень. Після п’ятого рівня журнал сам повертає його на повторення: завтра, потім через дедалі довші проміжки.</p></div>`;
 }
-const dthsel = (l, T) => `<label class="f">Тема нових слів<select id="dth"><option value="-1">Усі теми по черзі</option>${DW[l].th.map((t, i) => { let k = 0; for (let j = t.from; j < t.to; j++) if (wst(l, j)?.s >= 5) k++; return `<option value="${i}"${T === i ? ' selected' : ''}>${esc(t.n)}, ${k} з ${t.to - t.from}</option>`; }).join('')}</select></label>`;
+const dthsel = (l, T) => `<label class="f">Тема нових слів<select id="dth"><option value="-1">Усі теми по черзі</option><option value="-2"${T === -2 ? ' selected' : ''}>Випадково: слова з різних тем</option>${DW[l].th.map((t, i) => { let k = 0; for (let j = t.from; j < t.to; j++) if (wst(l, j)?.s >= 5) k++; return `<option value="${i}"${T === i ? ' selected' : ''}>${esc(t.n)}, ${k} з ${t.to - t.from}</option>`; }).join('')}</select></label>`;
 const DACT = {
   dl: v => { V.dl = v; V.dw = V.ds = null; V.dall = false; V.draft.dq = ''; patch('settings', { dl: v }); }, dgo: v => dstart(v),
   dseg: v => { V.dall = true; V.dfl = v; V.dlim = 60; patch('settings', { dt: { [dlang()]: -1 } }); }, dall: () => { V.dall = true; V.dfl = ''; V.dlim = 60; }, dfl: v => { V.dfl = v; V.dlim = 60; }, dmore: () => { V.dlim = (V.dlim || 60) + 100; },

@@ -1,124 +1,124 @@
 # Люди і родина
-człowiek|людина|To dobry człowiek.|Це добра людина.|Każdy człowiek popełnia błędy.|Кожна людина робить помилки.
-kobieta|жінка|Ta kobieta mówi po ukraińsku.|Ця жінка говорить українською.|Kobieta czeka na autobus.|Жінка чекає на автобус.
-mężczyzna|чоловік (не жінка)|Kim jest ten mężczyzna?|Хто цей чоловік?|Wysoki mężczyzna stoi przy drzwiach.|Високий чоловік стоїть біля дверей.
-dziecko|дитина|Dziecko śpi w pokoju.|Дитина спить у кімнаті.|Mają dwoje dzieci.|У них двоє дітей.
-rodzina|родина|Moja rodzina mieszka w Ukrainie.|Моя родина живе в Україні.|W niedzielę jemy obiad z rodziną.|У неділю ми обідаємо з родиною.
-rodzice|батьки|Moi rodzice pracują.|Мої батьки працюють.|Dzwonię do rodziców co tydzień.|Я дзвоню батькам щотижня.
-matka|мати|Jego matka jest lekarką.|Його мати лікарка.|Matka czyta dziecku książkę.|Мати читає дитині книжку.
-ojciec|батько|Mój ojciec lubi kawę.|Мій батько любить каву.|Pomagam ojcu w ogrodzie.|Я допомагаю батькові в саду.
-brat|брат|Mam starszego brata.|У мене є старший брат.|Mój brat uczy się w szkole.|Мій брат вчиться в школі.
-siostra|сестра|Moja siostra ma na imię Olena.|Мою сестру звати Олена.|Idę z siostrą do kina.|Я йду із сестрою в кіно.
-syn|син|Ich syn ma pięć lat.|Їхньому синові п'ять років.|Syn gra w piłkę.|Син грає у м'яча.
-córka|донька|Córka sąsiadów jest studentką.|Донька сусідів студентка.|Mają dwie córki.|У них дві доньки.
-dziadek|дідусь|Dziadek opowiada ciekawe historie.|Дідусь розповідає цікаві історії.|Mój dziadek ma osiemdziesiąt lat.|Моєму дідусеві вісімдесят років.
-babcia|бабуся|Babcia piecze ciasto.|Бабуся пече пиріг.|W sobotę jedziemy do babci.|У суботу ми їдемо до бабусі.
-mąż|чоловік (у шлюбі)|Jej mąż jest kierowcą.|Її чоловік водій.|Mąż gotuje dziś kolację.|Чоловік сьогодні готує вечерю.
-żona|дружина|To moja żona, Anna.|Це моя дружина Анна.|Jego żona pracuje w banku.|Його дружина працює в банку.
-wujek|дядько|Wujek mieszka w Krakowie.|Дядько живе в Кракові.|Wujek kupił nowy samochód.|Дядько купив нову машину.
-ciocia|тітка|Ciocia zaprosiła nas na święta.|Тітка запросила нас на свята.|Lubię rozmawiać z ciocią.|Я люблю розмовляти з тіткою.
-kuzyn|двоюрідний брат|Mój kuzyn studiuje w Warszawie.|Мій двоюрідний брат навчається у Варшаві.|Spotykam się z kuzynem w sobotę.|Я зустрічаюся з двоюрідним братом у суботу.
-przyjaciel|друг|To mój najlepszy przyjaciel.|Це мій найкращий друг.|Mogę liczyć na przyjaciela.|Я можу розраховувати на друга.
-kolega|приятель, колега|Kolega z pracy mówi po angielsku.|Колега з роботи говорить англійською.|Idę na piwo z kolegami.|Я йду на пиво з приятелями.
-koleżanka|приятелька, колега|Koleżanka pomaga mi w nauce.|Приятелька допомагає мені в навчанні.|Znam twoją koleżankę.|Я знаю твою приятельку.
-sąsiad|сусід|Sąsiad ma dużego psa.|У сусіда великий собака.|Nasi sąsiedzi są bardzo mili.|Наші сусіди дуже милі.
-chłopak|хлопець|Ten chłopak chodzi do mojej grupy.|Цей хлопець ходить у мою групу.|Jej chłopak gra na gitarze.|Її хлопець грає на гітарі.
-dziewczyna|дівчина|Dziewczyna w czerwonej kurtce to Marta.|Дівчина в червоній куртці це Марта.|Moja dziewczyna lubi podróże.|Моя дівчина любить подорожі.
-gość|гість|Goście przychodzą o siódmej.|Гості приходять о сьомій.|Mamy dziś gościa.|У нас сьогодні гість.
-wiek|вік|W tym wieku trudno zmienić nawyki.|У цьому віці важко змінити звички.|Jesteśmy w podobnym wieku.|Ми приблизно одного віку.
-urodziny|день народження|Kiedy masz urodziny?|Коли в тебе день народження?|Zapraszam cię na moje urodziny.|Запрошую тебе на свій день народження.
-ślub|шлюб, весілля|Ich ślub jest w czerwcu.|Їхнє весілля в червні.|Po ślubie zamieszkali w Gdańsku.|Після шлюбу вони оселилися у Гданську.
-dorosły|дорослий|Bilet dla dorosłego kosztuje dziesięć złotych.|Квиток для дорослого коштує десять злотих.|Jesteś już dorosły i sam decydujesz.|Ти вже дорослий і сам вирішуєш.
-młody|молодий|To młody nauczyciel.|Це молодий учитель.|Młodzi ludzie szukają pracy.|Молоді люди шукають роботу.
-stary|старий|To bardzo stary dom.|Це дуже старий будинок.|Mój pies jest już stary.|Мій собака вже старий.
-żonaty|одружений|Czy on jest żonaty?|Він одружений?|Jestem żonaty od trzech lat.|Я одружений три роки.
-samotny|самотній|Czuję się tu samotny.|Я почуваюся тут самотнім.|Samotny człowiek często dzwoni do radia.|Самотня людина часто дзвонить на радіо.
-poznać|познайомитися, пізнати|Chcę poznać nowych ludzi.|Я хочу познайомитися з новими людьми.|Miło mi pana poznać.|Приємно з вами познайомитися.
-nazywać się|називатися, мати прізвище|Nazywam się Kowalski.|Моє прізвище Ковальський.|Jak się pani nazywa?|Як ваше прізвище?
-urodzić się|народитися|Urodziłem się we Lwowie.|Я народився у Львові.|Gdzie się urodziłaś?|Де ти народилася?
+człowiek|людина|To dobry człowiek.|Це добра людина.|Każdy człowiek popełnia błędy.|Кожна людина робить помилки.|Na przystanku stoi obcy człowiek.|На зупинці стоїть незнайома людина.
+kobieta|жінка|Ta kobieta mówi po ukraińsku.|Ця жінка говорить українською.|Kobieta czeka na autobus.|Жінка чекає на автобус.|Obok mnie w tramwaju siedzi kobieta z psem.|Поруч зі мною в трамваї сидить жінка з собакою.
+mężczyzna|чоловік (не жінка)|Kim jest ten mężczyzna?|Хто цей чоловік?|Wysoki mężczyzna stoi przy drzwiach.|Високий чоловік стоїть біля дверей.|Mężczyzna w kapeluszu pyta o drogę.|Чоловік у капелюсі питає дорогу.
+dziecko|дитина|Dziecko śpi w pokoju.|Дитина спить у кімнаті.|Mają dwoje dzieci.|У них двоє дітей.|Każde dziecko lubi się bawić.|Кожна дитина любить гратися.
+rodzina|родина|Moja rodzina mieszka w Ukrainie.|Моя родина живе в Україні.|W niedzielę jemy obiad z rodziną.|У неділю ми обідаємо з родиною.|W niedzielę cała rodzina je obiad u babci.|У неділю вся родина обідає в бабусі.
+rodzice|батьки|Moi rodzice pracują.|Мої батьки працюють.|Dzwonię do rodziców co tydzień.|Я дзвоню батькам щотижня.|Moi rodzice poznali się na studiach.|Мої батьки познайомилися в університеті.
+matka|мати|Jego matka jest lekarką.|Його мати лікарка.|Matka czyta dziecku książkę.|Мати читає дитині книжку.|Matka Oli jest lekarką.|Мати Олі лікарка.
+ojciec|батько|Mój ojciec lubi kawę.|Мій батько любить каву.|Pomagam ojcu w ogrodzie.|Я допомагаю батькові в саду.|Ojciec Marka naprawia stare zegary.|Батько Марека лагодить старі годинники.
+brat|брат|Mam starszego brata.|У мене є старший брат.|Mój brat uczy się w szkole.|Мій брат вчиться в школі.|Twój brat gra na gitarze lepiej niż ja.|Твій брат грає на гітарі краще за мене.
+siostra|сестра|Moja siostra ma na imię Olena.|Мою сестру звати Олена.|Idę z siostrą do kina.|Я йду із сестрою в кіно.|Siostra Pawła wychodzi jutro za mąż.|Сестра Павла завтра виходить заміж.
+syn|син|Ich syn ma pięć lat.|Їхньому синові п'ять років.|Syn gra w piłkę.|Син грає у м'яча.|Ich syn chodzi już do przedszkola.|Їхній син уже ходить у садок.
+córka|донька|Córka sąsiadów jest studentką.|Донька сусідів студентка.|Mają dwie córki.|У них дві доньки.|Córka sąsiadów ma dziś trzy latka.|Доньці сусідів сьогодні три рочки.
+dziadek|дідусь|Dziadek opowiada ciekawe historie.|Дідусь розповідає цікаві історії.|Mój dziadek ma osiemdziesiąt lat.|Моєму дідусеві вісімдесят років.|Dziadek opowiada wnukom o wojnie.|Дідусь розповідає онукам про війну.
+babcia|бабуся|Babcia piecze ciasto.|Бабуся пече пиріг.|W sobotę jedziemy do babci.|У суботу ми їдемо до бабусі.|Babcia robi na drutach ciepły szalik.|Бабуся плете теплий шарф.
+mąż|чоловік (у шлюбі)|Jej mąż jest kierowcą.|Її чоловік водій.|Mąż gotuje dziś kolację.|Чоловік сьогодні готує вечерю.|Mąż Anny gotuje lepiej niż ona.|Чоловік Анни готує краще за неї.
+żona|дружина|To moja żona, Anna.|Це моя дружина Анна.|Jego żona pracuje w banku.|Його дружина працює в банку.|Żona Tomka uczy matematyki.|Дружина Томека викладає математику.
+wujek|дядько|Wujek mieszka w Krakowie.|Дядько живе в Кракові.|Wujek kupił nowy samochód.|Дядько купив нову машину.|Wujek z Krakowa przywiózł nam obwarzanki.|Дядько з Кракова привіз нам обважанки.
+ciocia|тітка|Ciocia zaprosiła nas na święta.|Тітка запросила нас на свята.|Lubię rozmawiać z ciocią.|Я люблю розмовляти з тіткою.|Ciocia Basia zawsze daje nam cukierki.|Тітка Бася завжди дає нам цукерки.
+kuzyn|двоюрідний брат|Mój kuzyn studiuje w Warszawie.|Мій двоюрідний брат навчається у Варшаві.|Spotykam się z kuzynem w sobotę.|Я зустрічаюся з двоюрідним братом у суботу.|Z kuzynem jeździmy razem na ryby.|З двоюрідним братом ми їздимо на риболовлю.
+przyjaciel|друг|To mój najlepszy przyjaciel.|Це мій найкращий друг.|Mogę liczyć na przyjaciela.|Я можу розраховувати на друга.|Prawdziwy przyjaciel mówi prawdę.|Справжній друг каже правду.
+kolega|приятель, колега|Kolega z pracy mówi po angielsku.|Колега з роботи говорить англійською.|Idę na piwo z kolegami.|Я йду на пиво з приятелями.|Kolega z biura pożyczył mi parasol.|Приятель з офісу позичив мені парасольку.
+koleżanka|приятелька, колега|Koleżanka pomaga mi w nauce.|Приятелька допомагає мені в навчанні.|Znam twoją koleżankę.|Я знаю твою приятельку.|Koleżanka z klasy zaprosiła mnie do kina.|Однокласниця запросила мене в кіно.
+sąsiad|сусід|Sąsiad ma dużego psa.|У сусіда великий собака.|Nasi sąsiedzi są bardzo mili.|Наші сусіди дуже милі.|Sąsiad z góry znowu gra na trąbce.|Сусід згори знову грає на трубі.
+chłopak|хлопець|Ten chłopak chodzi do mojej grupy.|Цей хлопець ходить у мою групу.|Jej chłopak gra na gitarze.|Її хлопець грає на гітарі.|Ten chłopak w okularach to mój uczeń.|Цей хлопець в окулярах мій учень.
+dziewczyna|дівчина|Dziewczyna w czerwonej kurtce to Marta.|Дівчина в червоній куртці це Марта.|Moja dziewczyna lubi podróże.|Моя дівчина любить подорожі.|Dziewczyna z recepcji mówi po czesku.|Дівчина з рецепції говорить чеською.
+gość|гість|Goście przychodzą o siódmej.|Гості приходять о сьомій.|Mamy dziś gościa.|У нас сьогодні гість.|Goście przyniosą wino i kwiaty.|Гості принесуть вино та квіти.
+wiek|вік|W tym wieku trudno zmienić nawyki.|У цьому віці важко змінити звички.|Jesteśmy w podobnym wieku.|Ми приблизно одного віку.|W tym wieku trudno zmienić zawód.|У цьому віці важко змінити професію.
+urodziny|день народження|Kiedy masz urodziny?|Коли в тебе день народження?|Zapraszam cię na moje urodziny.|Запрошую тебе на свій день народження.|Na urodziny Kasia upiekła wielki tort.|На день народження Кася спекла великий торт.
+ślub|шлюб, весілля|Ich ślub jest w czerwcu.|Їхнє весілля в червні.|Po ślubie zamieszkali w Gdańsku.|Після шлюбу вони оселилися у Гданську.|Ich ślub odbył się w małym kościele.|Їхнє весілля відбулося в маленькому костелі.
+dorosły|дорослий|Bilet dla dorosłego kosztuje dziesięć złotych.|Квиток для дорослого коштує десять злотих.|Jesteś już dorosły i sam decydujesz.|Ти вже дорослий і сам вирішуєш.|Dorosły bilet kosztuje dwa razy więcej.|Дорослий квиток коштує вдвічі більше.
+młody|молодий|To młody nauczyciel.|Це молодий учитель.|Młodzi ludzie szukają pracy.|Молоді люди шукають роботу.|Młody nauczyciel uczy nas piosenek.|Молодий учитель вчить нас пісень.
+stary|старий|To bardzo stary dom.|Це дуже старий будинок.|Mój pies jest już stary.|Мій собака вже старий.|W ogrodzie rośnie stary dąb.|У саду росте старий дуб.
+żonaty|одружений|Czy on jest żonaty?|Він одружений?|Jestem żonaty od trzech lat.|Я одружений три роки.|Paweł jest żonaty od pięciu lat.|Павел одружений п'ять років.
+samotny|самотній|Czuję się tu samotny.|Я почуваюся тут самотнім.|Samotny człowiek często dzwoni do radia.|Самотня людина часто дзвонить на радіо.|Po śmierci żony czuł się samotny.|Після смерті дружини він почувався самотнім.
+poznać|познайомитися, пізнати|Chcę poznać nowych ludzi.|Я хочу познайомитися з новими людьми.|Miło mi pana poznać.|Приємно з вами познайомитися.|Chciałbym lepiej poznać Warszawę.|Я хотів би краще пізнати Варшаву.
+nazywać się|називатися, мати прізвище|Nazywam się Kowalski.|Моє прізвище Ковальський.|Jak się pani nazywa?|Як ваше прізвище?|Nazywam się Kowalski, a pan?|Моє прізвище Ковальський, а ваше?
+urodzić się|народитися|Urodziłem się we Lwowie.|Я народився у Львові.|Gdzie się urodziłaś?|Де ти народилася?|Moja siostra urodziła się w lipcu.|Моя сестра народилася в липні.
 # Дім і кімната
-dom|дім, будинок|Wracam do domu o szóstej.|Я повертаюся додому о шостій.|Nasz dom stoi przy lesie.|Наш будинок стоїть біля лісу.
-mieszkanie|квартира|Szukam taniego mieszkania.|Я шукаю дешеву квартиру.|To mieszkanie ma dwa pokoje.|У цій квартирі дві кімнати.
-pokój|кімната|Mój pokój jest mały, ale jasny.|Моя кімната мала, але світла.|Czy macie wolny pokój?|У вас є вільна кімната?
-kuchnia|кухня|Mama jest w kuchni.|Мама на кухні.|Bardzo lubię polską kuchnię.|Я дуже люблю польську кухню.
-łazienka|ванна кімната|Łazienka jest po lewej stronie.|Ванна кімната ліворуч.|Kto jest w łazience?|Хто у ванній?
-sypialnia|спальня|W sypialni stoi duże łóżko.|У спальні стоїть велике ліжко.|Sypialnia jest na górze.|Спальня нагорі.
-salon|вітальня|Oglądamy telewizję w salonie.|Ми дивимося телевізор у вітальні.|Salon łączy się z kuchnią.|Вітальня поєднана з кухнею.
-drzwi|двері|Zamknij drzwi, proszę.|Зачини двері, будь ласка.|Ktoś puka do drzwi.|Хтось стукає у двері.
-okno|вікно|Otwórz okno, jest gorąco.|Відчини вікно, жарко.|Z okna widać park.|З вікна видно парк.
-ściana|стіна|Na ścianie wisi obraz.|На стіні висить картина.|Pomalowaliśmy ściany na biało.|Ми пофарбували стіни в білий.
-podłoga|підлога|Klucze leżą na podłodze.|Ключі лежать на підлозі.|Muszę umyć podłogę.|Мені треба помити підлогу.
-sufit|стеля|Lampa wisi pod sufitem.|Лампа висить під стелею.|Mamy bardzo wysoki sufit.|У нас дуже висока стеля.
-dach|дах|Na dachu siedzi kot.|На даху сидить кіт.|Dach wymaga naprawy.|Дах потребує ремонту.
-schody|сходи|Uważaj na schodach.|Обережно на сходах.|Wchodzę po schodach na trzecie piętro.|Я піднімаюся сходами на третій поверх.
-piętro|поверх|Mieszkam na drugim piętrze.|Я живу на другому поверсі.|Na którym piętrze jest biuro?|На якому поверсі офіс?
-winda|ліфт|Winda nie działa.|Ліфт не працює.|Jedźmy windą.|Поїдьмо ліфтом.
-klucz|ключ|Nie mogę znaleźć klucza.|Я не можу знайти ключ.|Zostawiłem klucze w pracy.|Я залишив ключі на роботі.
-stół|стіл|Obiad jest na stole.|Обід на столі.|Kupiliśmy okrągły stół.|Ми купили круглий стіл.
-krzesło|стілець|To krzesło jest wygodne.|Цей стілець зручний.|Brakuje jednego krzesła.|Бракує одного стільця.
-łóżko|ліжко|Dzieci są już w łóżku.|Діти вже в ліжку.|Potrzebuję nowego łóżka.|Мені потрібне нове ліжко.
-szafa|шафа|Powieś kurtkę w szafie.|Повісь куртку в шафу.|W szafie nie ma miejsca.|У шафі немає місця.
-półka|полиця|Książka stoi na półce.|Книжка стоїть на полиці.|Zamontowałem dwie półki.|Я встановив дві полиці.
-biurko|письмовий стіл|Siedzę przy biurku cały dzień.|Я сиджу за столом цілий день.|Na biurku leży laptop.|На столі лежить ноутбук.
-lustro|дзеркало|Patrzy w lustro.|Він дивиться в дзеркало.|Lustro wisi w przedpokoju.|Дзеркало висить у передпокої.
-lodówka|холодильник|W lodówce jest mleko.|У холодильнику є молоко.|Lodówka jest pusta.|Холодильник порожній.
-pralka|пральна машина|Pralka się zepsuła.|Пральна машина зламалася.|Włóż ubrania do pralki.|Поклади одяг у пральну машину.
-kuchenka|плита|Zupa stoi na kuchence.|Суп стоїть на плиті.|Wyłącz kuchenkę!|Вимкни плиту!
-ręcznik|рушник|Gdzie jest czysty ręcznik?|Де чистий рушник?|Weź ręcznik na basen.|Візьми рушник у басейн.
-poduszka|подушка|Śpię na twardej poduszce.|Я сплю на твердій подушці.|Kupiłam dwie poduszki.|Я купила дві подушки.
-koc|плед, ковдра|Przykryj się kocem.|Накрийся пледом.|Ten koc jest bardzo ciepły.|Цей плед дуже теплий.
-światło|світло|Zgaś światło.|Вимкни світло.|W kuchni nie ma światła.|На кухні немає світла.
-śmieci|сміття|Wynieś śmieci, proszę.|Винеси сміття, будь ласка.|Segregujemy śmieci.|Ми сортуємо сміття.
-czynsz|орендна плата|Czynsz płacę do dziesiątego.|Оренду я плачу до десятого.|Czynsz znowu wzrósł.|Орендна плата знову зросла.
-wynajmować|орендувати, здавати|Wynajmuję pokój blisko uczelni.|Я орендую кімнату біля університету.|Wynajmują mieszkanie studentom.|Вони здають квартиру студентам.
-sprzątać|прибирати|W sobotę sprzątam mieszkanie.|У суботу я прибираю квартиру.|Nie lubię sprzątać łazienki.|Я не люблю прибирати ванну.
-prać|прати|Piorę ubrania raz w tygodniu.|Я перу одяг раз на тиждень.|Tę bluzkę trzeba prać ręcznie.|Цю блузку треба прати вручну.
-przeprowadzić się|переїхати|Przeprowadziliśmy się do Poznania.|Ми переїхали до Познані.|Chcę przeprowadzić się bliżej centrum.|Я хочу переїхати ближче до центру.
+dom|дім, будинок|Wracam do domu o szóstej.|Я повертаюся додому о шостій.|Nasz dom stoi przy lesie.|Наш будинок стоїть біля лісу.|Budują dom z drewna nad jeziorem.|Вони будують дерев'яний дім біля озера.
+mieszkanie|квартира|Szukam taniego mieszkania.|Я шукаю дешеву квартиру.|To mieszkanie ma dwa pokoje.|У цій квартирі дві кімнати.|Mieszkanie Oli ma widok na park.|Квартира Олі має вид на парк.
+pokój|кімната|Mój pokój jest mały, ale jasny.|Моя кімната мала, але світла.|Czy macie wolny pokój?|У вас є вільна кімната?|W moim pokoju jest za gorąco.|У моїй кімнаті надто спекотно.
+kuchnia|кухня|Mama jest w kuchni.|Мама на кухні.|Bardzo lubię polską kuchnię.|Я дуже люблю польську кухню.|Z kuchni pachnie świeżym chlebem.|З кухні пахне свіжим хлібом.
+łazienka|ванна кімната|Łazienka jest po lewej stronie.|Ванна кімната ліворуч.|Kto jest w łazience?|Хто у ванній?|W łazience nie ma ciepłej wody.|У ванній немає теплої води.
+sypialnia|спальня|W sypialni stoi duże łóżko.|У спальні стоїть велике ліжко.|Sypialnia jest na górze.|Спальня нагорі.|Sypialnia rodziców jest na górze.|Спальня батьків нагорі.
+salon|вітальня|Oglądamy telewizję w salonie.|Ми дивимося телевізор у вітальні.|Salon łączy się z kuchnią.|Вітальня поєднана з кухнею.|Wieczorem siedzimy w salonie przy kominku.|Увечері ми сидимо у вітальні біля каміна.
+drzwi|двері|Zamknij drzwi, proszę.|Зачини двері, будь ласка.|Ktoś puka do drzwi.|Хтось стукає у двері.|Zamknij drzwi, bo jest przeciąg.|Зачини двері, бо протяг.
+okno|вікно|Otwórz okno, jest gorąco.|Відчини вікно, жарко.|Z okna widać park.|З вікна видно парк.|Kot patrzy przez okno na ptaki.|Кіт дивиться у вікно на птахів.
+ściana|стіна|Na ścianie wisi obraz.|На стіні висить картина.|Pomalowaliśmy ściany na biało.|Ми пофарбували стіни в білий.|Na ścianie wisi stary zegar.|На стіні висить старий годинник.
+podłoga|підлога|Klucze leżą na podłodze.|Ключі лежать на підлозі.|Muszę umyć podłogę.|Мені треба помити підлогу.|Dzieci rysują kredą po podłodze.|Діти малюють крейдою на підлозі.
+sufit|стеля|Lampa wisi pod sufitem.|Лампа висить під стелею.|Mamy bardzo wysoki sufit.|У нас дуже висока стеля.|Z sufitu kapie woda.|Зі стелі капає вода.
+dach|дах|Na dachu siedzi kot.|На даху сидить кіт.|Dach wymaga naprawy.|Дах потребує ремонту.|Bocian zrobił gniazdo na dachu.|Лелека звив гніздо на даху.
+schody|сходи|Uważaj na schodach.|Обережно на сходах.|Wchodzę po schodach na trzecie piętro.|Я піднімаюся сходами на третій поверх.|Uważaj, schody są śliskie.|Обережно, сходи слизькі.
+piętro|поверх|Mieszkam na drugim piętrze.|Я живу на другому поверсі.|Na którym piętrze jest biuro?|На якому поверсі офіс?|Na którym piętrze mieszka Marek?|На якому поверсі живе Марек?
+winda|ліфт|Winda nie działa.|Ліфт не працює.|Jedźmy windą.|Поїдьмо ліфтом.|Winda znowu stoi, musimy iść pieszo.|Ліфт знову стоїть, треба йти пішки.
+klucz|ключ|Nie mogę znaleźć klucza.|Я не можу знайти ключ.|Zostawiłem klucze w pracy.|Я залишив ключі на роботі.|Ten klucz nie pasuje do zamka.|Цей ключ не підходить до замка.
+stół|стіл|Obiad jest na stole.|Обід на столі.|Kupiliśmy okrągły stół.|Ми купили круглий стіл.|Połóż gazetę na stół.|Поклади газету на стіл.
+krzesło|стілець|To krzesło jest wygodne.|Цей стілець зручний.|Brakuje jednego krzesła.|Бракує одного стільця.|Przynieś jeszcze jedno krzesło dla Oli.|Принеси ще один стілець для Олі.
+łóżko|ліжко|Dzieci są już w łóżku.|Діти вже в ліжку.|Potrzebuję nowego łóżka.|Мені потрібне нове ліжко.|Rano nie chce mi się wstać z łóżka.|Уранці мені не хочеться вставати з ліжка.
+szafa|шафа|Powieś kurtkę w szafie.|Повісь куртку в шафу.|W szafie nie ma miejsca.|У шафі немає місця.|Płaszcz wisi w szafie po lewej.|Пальто висить у шафі ліворуч.
+półka|полиця|Książka stoi na półce.|Книжка стоїть на полиці.|Zamontowałem dwie półki.|Я встановив дві полиці.|Słownik stoi na najwyższej półce.|Словник стоїть на найвищій полиці.
+biurko|письмовий стіл|Siedzę przy biurku cały dzień.|Я сиджу за столом цілий день.|Na biurku leży laptop.|На столі лежить ноутбук.|Na moim biurku panuje bałagan.|На моєму столі панує безлад.
+lustro|дзеркало|Patrzy w lustro.|Він дивиться в дзеркало.|Lustro wisi w przedpokoju.|Дзеркало висить у передпокої.|Stoi przed lustrem i czesze włosy.|Вона стоїть перед дзеркалом і розчісує волосся.
+lodówka|холодильник|W lodówce jest mleko.|У холодильнику є молоко.|Lodówka jest pusta.|Холодильник порожній.|Lody są w lodówce na dole.|Морозиво в холодильнику внизу.
+pralka|пральна машина|Pralka się zepsuła.|Пральна машина зламалася.|Włóż ubrania do pralki.|Поклади одяг у пральну машину.|Pralka skończy za dziesięć minut.|Пралка закінчить за десять хвилин.
+kuchenka|плита|Zupa stoi na kuchence.|Суп стоїть на плиті.|Wyłącz kuchenkę!|Вимкни плиту!|Garnek stoi jeszcze na kuchence.|Каструля ще стоїть на плиті.
+ręcznik|рушник|Gdzie jest czysty ręcznik?|Де чистий рушник?|Weź ręcznik na basen.|Візьми рушник у басейн.|Na plażę weź duży ręcznik.|На пляж візьми великий рушник.
+poduszka|подушка|Śpię na twardej poduszce.|Я сплю на твердій подушці.|Kupiłam dwie poduszki.|Я купила дві подушки.|Śpię tylko na twardej poduszce.|Я сплю лише на твердій подушці.
+koc|плед, ковдра|Przykryj się kocem.|Накрийся пледом.|Ten koc jest bardzo ciepły.|Цей плед дуже теплий.|Przykryj dziecko ciepłym kocem.|Накрий дитину теплим пледом.
+światło|світло|Zgaś światło.|Вимкни світло.|W kuchni nie ma światła.|На кухні немає світла.|Zgaś światło, kiedy wyjdziesz.|Вимкни світло, коли виходитимеш.
+śmieci|сміття|Wynieś śmieci, proszę.|Винеси сміття, будь ласка.|Segregujemy śmieci.|Ми сортуємо сміття.|Kto dzisiaj wynosi śmieci?|Хто сьогодні виносить сміття?
+czynsz|орендна плата|Czynsz płacę do dziesiątego.|Оренду я плачу до десятого.|Czynsz znowu wzrósł.|Орендна плата знову зросла.|Od stycznia czynsz będzie wyższy.|Від січня орендна плата буде вища.
+wynajmować|орендувати, здавати|Wynajmuję pokój blisko uczelni.|Я орендую кімнату біля університету.|Wynajmują mieszkanie studentom.|Вони здають квартиру студентам.|Studenci wynajmują pokój blisko uczelni.|Студенти орендують кімнату біля вишу.
+sprzątać|прибирати|W sobotę sprzątam mieszkanie.|У суботу я прибираю квартиру.|Nie lubię sprzątać łazienki.|Я не люблю прибирати ванну.|W sobotę sprzątamy całe mieszkanie.|У суботу ми прибираємо всю квартиру.
+prać|прати|Piorę ubrania raz w tygodniu.|Я перу одяг раз на тиждень.|Tę bluzkę trzeba prać ręcznie.|Цю блузку треба прати вручну.|Ten sweter trzeba prać ręcznie.|Цей светр треба прати вручну.
+przeprowadzić się|переїхати|Przeprowadziliśmy się do Poznania.|Ми переїхали до Познані.|Chcę przeprowadzić się bliżej centrum.|Я хочу переїхати ближче до центру.|Ola przeprowadziła się do Gdańska.|Оля переїхала до Гданська.
 # Їжа і напої
-chleb|хліб|Kupię świeży chleb.|Я куплю свіжий хліб.|Jem chleb z masłem.|Я їм хліб з маслом.
-bułka|булочка|Proszę dwie bułki.|Дві булочки, будь ласка.|Na śniadanie jem bułkę z serem.|На сніданок я їм булочку із сиром.
-masło|масло|Masło jest w lodówce.|Масло в холодильнику.|Dodaj trochę masła.|Додай трохи масла.
-ser|сир|Lubię żółty ser.|Я люблю твердий сир.|Poproszę dwieście gramów sera.|Двісті грамів сиру, будь ласка.
-mleko|молоко|Piję kawę z mlekiem.|Я п'ю каву з молоком.|Mleko jest zepsute.|Молоко зіпсоване.
-jajko|яйце|Na śniadanie jem dwa jajka.|На сніданок я їм два яйця.|Ugotuj jajko na twardo.|Звари яйце круто.
-mięso|м'ясо|Nie jem mięsa.|Я не їм м'яса.|To mięso jest bardzo dobre.|Це м'ясо дуже смачне.
-kurczak|курка|Na obiad jest kurczak z ryżem.|На обід курка з рисом.|Upiekę kurczaka w piekarniku.|Я запечу курку в духовці.
-ryba|риба|W piątek jemy rybę.|У п'ятницю ми їмо рибу.|Świeża ryba nie pachnie mocno.|Свіжа риба не пахне сильно.
-szynka|шинка|Kanapka z szynką i serem.|Бутерброд із шинкою та сиром.|Ta szynka jest za słona.|Ця шинка надто солона.
-kiełbasa|ковбаса|Grillujemy kiełbasę.|Ми смажимо ковбасу на грилі.|Kupiłem kiełbasę na targu.|Я купив ковбасу на ринку.
-ziemniak|картопля|Obierz pięć ziemniaków.|Почисти п'ять картоплин.|Ziemniaki są już ugotowane.|Картопля вже зварена.
-ryż|рис|Wolę ryż niż makaron.|Мені більше подобається рис, ніж макарони.|Ryż gotuje się piętnaście minut.|Рис вариться п'ятнадцять хвилин.
-makaron|макарони|Makaron z sosem jest gotowy.|Макарони з соусом готові.|Ile makaronu ugotować?|Скільки макаронів зварити?
-zupa|суп|Zupa jest za gorąca.|Суп надто гарячий.|Na pierwsze danie jest zupa pomidorowa.|На перше томатний суп.
-warzywa|овочі|Jedz więcej warzyw.|Їж більше овочів.|Kupuję warzywa na rynku.|Я купую овочі на ринку.
-owoce|фрукти|Latem owoce są tanie.|Влітку фрукти дешеві.|Jakie owoce lubisz?|Які фрукти ти любиш?
-pomidor|помідор|Sałatka z pomidorów i cebuli.|Салат із помідорів і цибулі.|Ten pomidor jest dojrzały.|Цей помідор стиглий.
-ogórek|огірок|Kiszone ogórki są pyszne.|Квашені огірки дуже смачні.|Pokrój ogórek w plasterki.|Поріж огірок скибочками.
-cebula|цибуля|Od cebuli płaczę.|Від цибулі я плачу.|Podsmaż cebulę na oleju.|Підсмаж цибулю на олії.
-czosnek|часник|Dodaj ząbek czosnku.|Додай зубчик часнику.|Czosnek ma mocny zapach.|Часник має сильний запах.
-marchewka|морква|Królik je marchewkę.|Кролик їсть моркву.|Zetrzyj marchewkę na tarce.|Натри моркву на тертці.
-kapusta|капуста|Robię pierogi z kapustą.|Я роблю вареники з капустою.|Bigos to danie z kapusty.|Бігос це страва з капусти.
-jabłko|яблуко|Te jabłka są słodkie.|Ці яблука солодкі.|Codziennie jem jedno jabłko.|Щодня я їм одне яблуко.
-truskawka|полуниця|Truskawki najlepsze są w czerwcu.|Полуниця найкраща в червні.|Kupiłam kilogram truskawek.|Я купила кілограм полуниць.
-cukier|цукор|Piję herbatę bez cukru.|Я п'ю чай без цукру.|Skończył się cukier.|Цукор закінчився.
-sól|сіль|Podaj mi sól, proszę.|Передай мені сіль, будь ласка.|W zupie jest za mało soli.|У супі замало солі.
-olej|олія|Wlej olej na patelnię.|Налий олію на сковорідку.|Butelka oleju kosztuje osiem złotych.|Пляшка олії коштує вісім злотих.
-woda|вода|Poproszę wodę bez gazu.|Воду без газу, будь ласка.|Pij dużo wody.|Пий багато води.
-herbata|чай|Napijesz się herbaty?|Вип'єш чаю?|Herbata z cytryną pomaga na przeziębienie.|Чай з лимоном допомагає при застуді.
-kawa|кава|Rano piję czarną kawę.|Зранку я п'ю чорну каву.|Idziemy na kawę?|Йдемо на каву?
-sok|сік|Sok pomarańczowy, proszę.|Апельсиновий сік, будь ласка.|Dzieci piją sok jabłkowy.|Діти п'ють яблучний сік.
-piwo|пиво|Dwa piwa, proszę.|Два пива, будь ласка.|Nie piję piwa.|Я не п'ю пива.
-wino|вино|Do ryby pasuje białe wino.|До риби пасує біле вино.|Przynieśli butelkę wina.|Вони принесли пляшку вина.
-śniadanie|сніданок|Śniadanie jem o ósmej.|Я снідаю о восьмій.|Co było na śniadanie?|Що було на сніданок?
-obiad|обід|Obiad jemy o drugiej.|Ми обідаємо о другій.|Zapraszam na obiad.|Запрошую на обід.
-kolacja|вечеря|Kolacja jest gotowa.|Вечеря готова.|Na kolację robię sałatkę.|На вечерю я роблю салат.
-deser|десерт|Na deser jest sernik.|На десерт сирник.|Zamawiamy deser?|Замовляємо десерт?
-ciasto|пиріг, тісто|To ciasto upiekła babcia.|Цей пиріг спекла бабуся.|Ciasto musi wyrosnąć.|Тісто має піднятися.
-lody|морозиво|Lody waniliowe są najlepsze.|Ванільне морозиво найкраще.|Dzieci chcą lodów.|Діти хочуть морозива.
-smaczny|смачний|Obiad był bardzo smaczny.|Обід був дуже смачний.|Szukam smacznej i taniej restauracji.|Шукаю смачний і недорогий ресторан.
-głodny|голодний|Jestem głodny jak wilk.|Я голодний як вовк.|Głodne dziecko płacze.|Голодна дитина плаче.
-gotować|готувати, варити|Kto dziś gotuje?|Хто сьогодні готує?|Lubię gotować dla przyjaciół.|Я люблю готувати для друзів.
-smażyć|смажити|Smażę jajka na patelni.|Я смажу яйця на сковорідці.|Smaż rybę pięć minut.|Смаж рибу п'ять хвилин.
-kroić|різати|Kroję chleb.|Я ріжу хліб.|Ostrożnie krój warzywa.|Обережно ріж овочі.
-rachunek|рахунок|Poproszę rachunek.|Рахунок, будь ласка.|Rachunek za prąd jest wysoki.|Рахунок за світло великий.
-zamówić|замовити|Chcę zamówić pizzę.|Я хочу замовити піцу.|Czy mogę już zamówić?|Можна вже замовити?
+chleb|хліб|Kupię świeży chleb.|Я куплю свіжий хліб.|Jem chleb z masłem.|Я їм хліб з маслом.|Na śniadanie jem chleb z miodem.|На сніданок я їм хліб із медом.
+bułka|булочка|Proszę dwie bułki.|Дві булочки, будь ласка.|Na śniadanie jem bułkę z serem.|На сніданок я їм булочку із сиром.|Bułki z tej piekarni są jeszcze ciepłe.|Булочки з цієї пекарні ще теплі.
+masło|масло|Masło jest w lodówce.|Масло в холодильнику.|Dodaj trochę masła.|Додай трохи масла.|Rozpuść masło na małym ogniu.|Розтопи масло на малому вогні.
+ser|сир|Lubię żółty ser.|Я люблю твердий сир.|Poproszę dwieście gramów sera.|Двісті грамів сиру, будь ласка.|Mysz zjadła cały ser.|Миша з'їла весь сир.
+mleko|молоко|Piję kawę z mlekiem.|Я п'ю каву з молоком.|Mleko jest zepsute.|Молоко зіпсоване.|Kot pije mleko z miski.|Кіт п'є молоко з миски.
+jajko|яйце|Na śniadanie jem dwa jajka.|На сніданок я їм два яйця.|Ugotuj jajko na twardo.|Звари яйце круто.|Usmażę sobie dwa jajka z cebulą.|Посмажу собі два яйця з цибулею.
+mięso|м'ясо|Nie jem mięsa.|Я не їм м'яса.|To mięso jest bardzo dobre.|Це м'ясо дуже смачне.|Od roku Paweł nie je mięsa.|Уже рік Павел не їсть м'яса.
+kurczak|курка|Na obiad jest kurczak z ryżem.|На обід курка з рисом.|Upiekę kurczaka w piekarniku.|Я запечу курку в духовці.|Kurczak piecze się w piekarniku.|Курка печеться в духовці.
+ryba|риба|W piątek jemy rybę.|У п'ятницю ми їмо рибу.|Świeża ryba nie pachnie mocno.|Свіжа риба не пахне сильно.|Dziadek złowił wielką rybę.|Дідусь зловив велику рибу.
+szynka|шинка|Kanapka z szynką i serem.|Бутерброд із шинкою та сиром.|Ta szynka jest za słona.|Ця шинка надто солона.|Kanapka z szynką kosztuje osiem złotych.|Канапка з шинкою коштує вісім злотих.
+kiełbasa|ковбаса|Grillujemy kiełbasę.|Ми смажимо ковбасу на грилі.|Kupiłem kiełbasę na targu.|Я купив ковбасу на ринку.|Nad ogniskiem pieczemy kiełbasę.|Над вогнищем ми печемо ковбасу.
+ziemniak|картопля|Obierz pięć ziemniaków.|Почисти п'ять картоплин.|Ziemniaki są już ugotowane.|Картопля вже зварена.|Ziemniaki trzeba najpierw obrać.|Картоплю треба спершу почистити.
+ryż|рис|Wolę ryż niż makaron.|Мені більше подобається рис, ніж макарони.|Ryż gotuje się piętnaście minut.|Рис вариться п'ятнадцять хвилин.|Do kurczaka ugotuję biały ryż.|До курки я зварю білий рис.
+makaron|макарони|Makaron z sosem jest gotowy.|Макарони з соусом готові.|Ile makaronu ugotować?|Скільки макаронів зварити?|Dzieci chcą makaron z sosem pomidorowym.|Діти хочуть макарони з томатним соусом.
+zupa|суп|Zupa jest za gorąca.|Суп надто гарячий.|Na pierwsze danie jest zupa pomidorowa.|На перше томатний суп.|Zimą najlepsza jest gorąca zupa.|Узимку найкращий гарячий суп.
+warzywa|овочі|Jedz więcej warzyw.|Їж більше овочів.|Kupuję warzywa na rynku.|Я купую овочі на ринку.|Warzywa z ogrodu smakują lepiej.|Овочі з городу смачніші.
+owoce|фрукти|Latem owoce są tanie.|Влітку фрукти дешеві.|Jakie owoce lubisz?|Які фрукти ти любиш?|Na deser zjemy świeże owoce.|На десерт ми з'їмо свіжі фрукти.
+pomidor|помідор|Sałatka z pomidorów i cebuli.|Салат із помідорів і цибулі.|Ten pomidor jest dojrzały.|Цей помідор стиглий.|Pokrój pomidor w cienkie plasterki.|Наріж помідор тонкими скибочками.
+ogórek|огірок|Kiszone ogórki są pyszne.|Квашені огірки дуже смачні.|Pokrój ogórek w plasterki.|Поріж огірок скибочками.|Do sałatki dodaj jeden ogórek.|До салату додай один огірок.
+cebula|цибуля|Od cebuli płaczę.|Від цибулі я плачу.|Podsmaż cebulę na oleju.|Підсмаж цибулю на олії.|Od cebuli lecą mi łzy.|Від цибулі в мене течуть сльози.
+czosnek|часник|Dodaj ząbek czosnku.|Додай зубчик часнику.|Czosnek ma mocny zapach.|Часник має сильний запах.|Czosnek pomaga na przeziębienie.|Часник допомагає від застуди.
+marchewka|морква|Królik je marchewkę.|Кролик їсть моркву.|Zetrzyj marchewkę na tarce.|Натри моркву на тертці.|Królik chrupie marchewkę.|Кролик хрумтить морквою.
+kapusta|капуста|Robię pierogi z kapustą.|Я роблю вареники з капустою.|Bigos to danie z kapusty.|Бігос це страва з капусти.|Babcia kisi kapustę w beczce.|Бабуся квасить капусту в бочці.
+jabłko|яблуко|Te jabłka są słodkie.|Ці яблука солодкі.|Codziennie jem jedno jabłko.|Щодня я їм одне яблуко.|Jedno jabłko dziennie wystarczy.|Одного яблука на день вистачить.
+truskawka|полуниця|Truskawki najlepsze są w czerwcu.|Полуниця найкраща в червні.|Kupiłam kilogram truskawek.|Я купила кілограм полуниць.|W czerwcu zbieramy truskawki.|У червні ми збираємо полуниці.
+cukier|цукор|Piję herbatę bez cukru.|Я п'ю чай без цукру.|Skończył się cukier.|Цукор закінчився.|Piję kawę bez cukru.|Я п'ю каву без цукру.
+sól|сіль|Podaj mi sól, proszę.|Передай мені сіль, будь ласка.|W zupie jest za mało soli.|У супі замало солі.|Zupa jest za słona, dałeś za dużo soli.|Суп пересолений, ти поклав забагато солі.
+olej|олія|Wlej olej na patelnię.|Налий олію на сковорідку.|Butelka oleju kosztuje osiem złotych.|Пляшка олії коштує вісім злотих.|Na patelnię wlej trochę oleju.|Налий на сковорідку трохи олії.
+woda|вода|Poproszę wodę bez gazu.|Воду без газу, будь ласка.|Pij dużo wody.|Пий багато води.|W upał trzeba pić dużo wody.|У спеку треба пити багато води.
+herbata|чай|Napijesz się herbaty?|Вип'єш чаю?|Herbata z cytryną pomaga na przeziębienie.|Чай з лимоном допомагає при застуді.|Napijesz się herbaty z cytryną?|Вип'єш чаю з лимоном?
+kawa|кава|Rano piję czarną kawę.|Зранку я п'ю чорну каву.|Idziemy na kawę?|Йдемо на каву?|Po obiedzie zawsze piję czarną kawę.|Після обіду я завжди п'ю чорну каву.
+sok|сік|Sok pomarańczowy, proszę.|Апельсиновий сік, будь ласка.|Dzieci piją sok jabłkowy.|Діти п'ють яблучний сік.|Dla Kasi poproszę sok jabłkowy.|Для Касі, будь ласка, яблучний сік.
+piwo|пиво|Dwa piwa, proszę.|Два пива, будь ласка.|Nie piję piwa.|Я не п'ю пива.|Po pracy poszli na zimne piwo.|Після роботи вони пішли на холодне пиво.
+wino|вино|Do ryby pasuje białe wino.|До риби пасує біле вино.|Przynieśli butelkę wina.|Вони принесли пляшку вина.|Na kolację otworzymy czerwone wino.|На вечерю відкриємо червоне вино.
+śniadanie|сніданок|Śniadanie jem o ósmej.|Я снідаю о восьмій.|Co było na śniadanie?|Що було на сніданок?|Bez śniadania nie wychodzę z domu.|Без сніданку я не виходжу з дому.
+obiad|обід|Obiad jemy o drugiej.|Ми обідаємо о другій.|Zapraszam na obiad.|Запрошую на обід.|Obiad będzie gotowy o drugiej.|Обід буде готовий о другій.
+kolacja|вечеря|Kolacja jest gotowa.|Вечеря готова.|Na kolację robię sałatkę.|На вечерю я роблю салат.|Po kolacji idziemy na spacer.|Після вечері ми йдемо на прогулянку.
+deser|десерт|Na deser jest sernik.|На десерт сирник.|Zamawiamy deser?|Замовляємо десерт?|Mam jeszcze miejsce na mały deser.|У мене ще є місце на маленький десерт.
+ciasto|пиріг, тісто|To ciasto upiekła babcia.|Цей пиріг спекла бабуся.|Ciasto musi wyrosnąć.|Тісто має піднятися.|Upiekłam ciasto ze śliwkami.|Я спекла пиріг зі сливами.
+lody|морозиво|Lody waniliowe są najlepsze.|Ванільне морозиво найкраще.|Dzieci chcą lodów.|Діти хочуть морозива.|Kupimy lody na rynku?|Купимо морозиво на площі?
+smaczny|смачний|Obiad był bardzo smaczny.|Обід був дуже смачний.|Szukam smacznej i taniej restauracji.|Шукаю смачний і недорогий ресторан.|Ten rosół jest naprawdę smaczny.|Цей бульйон справді смачний.
+głodny|голодний|Jestem głodny jak wilk.|Я голодний як вовк.|Głodne dziecko płacze.|Голодна дитина плаче.|Głodny wilk podszedł pod wieś.|Голодний вовк підійшов до села.
+gotować|готувати, варити|Kto dziś gotuje?|Хто сьогодні готує?|Lubię gotować dla przyjaciół.|Я люблю готувати для друзів.|Mój mąż umie gotować tylko jajka.|Мій чоловік уміє варити лише яйця.
+smażyć|смажити|Smażę jajka na patelni.|Я смажу яйця на сковорідці.|Smaż rybę pięć minut.|Смаж рибу п'ять хвилин.|Kto smaży naleśniki, ten ma przyjaciół.|Хто смажить млинці, у того є друзі.
+kroić|різати|Kroję chleb.|Я ріжу хліб.|Ostrożnie krój warzywa.|Обережно ріж овочі.|Tym nożem kroję tylko chleb.|Цим ножем я ріжу лише хліб.
+rachunek|рахунок|Poproszę rachunek.|Рахунок, будь ласка.|Rachunek za prąd jest wysoki.|Рахунок за світло великий.|Kelner pomylił nasz rachunek.|Офіціант переплутав наш рахунок.
+zamówić|замовити|Chcę zamówić pizzę.|Я хочу замовити піцу.|Czy mogę już zamówić?|Можна вже замовити?|Marek zamówił dwie pizze przez telefon.|Марек замовив телефоном дві піци.

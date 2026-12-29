@@ -1,97 +1,97 @@
 # Дім і побут 3
-strych|горище|Na strychu są stare meble.|На горищі старі меблі.|Boję się iść na strych.|Боюся йти на горище.
-korytarz|коридор|Buty stoją w korytarzu.|Взуття стоїть у коридорі.|Toaleta jest na końcu korytarza.|Туалет у кінці коридору.
-parter|перший (нижній) поверх|Mieszkam na parterze.|Я живу на нижньому поверсі.|Sklep jest na parterze.|Крамниця на нижньому поверсі.
-zasłona|штора|Zasłoń zasłony.|Засунь штори.|Kupiliśmy nowe zasłony.|Ми купили нові штори.
-żarówka|лампочка|Żarówka się przepaliła.|Лампочка перегоріла.|Trzeba wymienić żarówkę.|Треба замінити лампочку.
-pościel|постільна білизна|Zmieniam pościel co tydzień.|Щотижня міняю постіль.|Pościel jest w szafie.|Постільна білизна в шафі.
-materac|матрац|Ten materac jest twardy.|Цей матрац твердий.|Śpię na materacu.|Я сплю на матраці.
-kołdra|ковдра|Zimą śpię pod ciepłą kołdrą.|Узимку сплю під теплою ковдрою.|Kołdra jest za krótka.|Ковдра закоротка.
-wieszak|вішак, плічка|Powieś płaszcz na wieszaku.|Повісь пальто на вішак.|Brakuje wieszaków w szafie.|У шафі бракує плічок.
-szuflada|шухляда|Sztućce są w szufladzie.|Прибори в шухляді.|Szuflada się zacięła.|Шухляду заклинило.
-zmywarka|посудомийна машина|Zmywarka jest pełna.|Посудомийка повна.|Włącz zmywarkę na noc.|Увімкни посудомийку на ніч.
-mikrofalówka|мікрохвильовка|Podgrzej zupę w mikrofalówce.|Підігрій суп у мікрохвильовці.|Mikrofalówka się zepsuła.|Мікрохвильовка зламалася.
-sztućce|столові прибори|Podaj sztućce, proszę.|Подай прибори, будь ласка.|Sztućce leżą obok talerza.|Прибори лежать біля тарілки.
-ścierka|ганчірка, рушник|Wytrzyj stół ścierką.|Витри стіл ганчіркою.|Ścierka wisi przy zlewie.|Рушник висить біля мийки.
-wiadro|відро|Nalej wody do wiadra.|Налий води у відро.|Wiadro stoi w piwnicy.|Відро стоїть у підвалі.
-miotła|мітла|Miotła stoi za drzwiami.|Мітла стоїть за дверима.|Zamieć podłogę miotłą.|Підмети підлогу мітлою.
-proszek do prania|пральний порошок|Skończył się proszek do prania.|Закінчився пральний порошок.|Kup proszek do prania.|Купи прального порошку.
-młotek|молоток|Podaj mi młotek.|Подай мені молоток.|Uderzyłem się młotkiem w palec.|Я вдарив себе молотком по пальцю.
-gwóźdź|цвях|Wbij gwóźdź w ścianę.|Забий цвях у стіну.|Obraz wisi na gwoździu.|Картина висить на цвяху.
-śrubokręt|викрутка|Potrzebuję małego śrubokręta.|Мені потрібна маленька викрутка.|Śrubokręt leży w szufladzie.|Викрутка лежить у шухляді.
-drabina|драбина|Wejdź na drabinę ostrożnie.|Обережно залазь на драбину.|Drabina jest w garażu.|Драбина в гаражі.
-garaż|гараж|Samochód stoi w garażu.|Авто стоїть у гаражі.|W garażu trzymam rower.|У гаражі тримаю велосипед.
-płot|паркан|Płot jest z drewna.|Паркан дерев'яний.|Kot siedzi na płocie.|Кіт сидить на паркані.
-podwórko|подвір'я|Dzieci bawią się na podwórku.|Діти граються на подвір'ї.|Na podwórku rośnie jabłoń.|На подвір'ї росте яблуня.
-dzwonek|дзвінок|Dzwonek nie działa.|Дзвінок не працює.|Zadzwonił dzwonek na przerwę.|Задзвонив дзвінок на перерву.
-awaria|аварія, поломка|Mamy awarię prądu.|У нас аварія зі світлом.|Zgłosiłem awarię windy.|Я повідомив про поломку ліфта.
-prąd|електрика, струм|Nie ma prądu od rana.|Зранку немає світла.|Rachunek za prąd jest wysoki.|Рахунок за світло високий.
-licznik|лічильник|Proszę odczytać licznik.|Прошу зняти показники лічильника.|Licznik jest w piwnicy.|Лічильник у підвалі.
-hydraulik|сантехнік|Hydraulik naprawił kran.|Сантехнік полагодив кран.|Muszę wezwać hydraulika.|Мушу викликати сантехніка.
-elektryk|електрик|Elektryk przyjdzie jutro.|Електрик прийде завтра.|Mój wujek jest elektrykiem.|Мій дядько електрик.
+strych|горище|Na strychu są stare meble.|На горищі старі меблі.|Boję się iść na strych.|Боюся йти на горище.|Na strychu mieszkają nietoperze.|На горищі живуть кажани.
+korytarz|коридор|Buty stoją w korytarzu.|Взуття стоїть у коридорі.|Toaleta jest na końcu korytarza.|Туалет у кінці коридору.|Szpitalny korytarz jest pusty.|Лікарняний коридор порожній.
+parter|перший (нижній) поверх|Mieszkam na parterze.|Я живу на нижньому поверсі.|Sklep jest na parterze.|Крамниця на нижньому поверсі.|Fryzjer ma salon na parterze.|Перукар має салон на першому поверсі.
+zasłona|штора|Zasłoń zasłony.|Засунь штори.|Kupiliśmy nowe zasłony.|Ми купили нові штори.|Zasłoń zasłony, słońce świeci w ekran.|Затягни штори, сонце світить в екран.
+żarówka|лампочка|Żarówka się przepaliła.|Лампочка перегоріла.|Trzeba wymienić żarówkę.|Треба замінити лампочку.|W piwnicy świeci tylko jedna żarówka.|У підвалі світить лише одна лампочка.
+pościel|постільна білизна|Zmieniam pościel co tydzień.|Щотижня міняю постіль.|Pościel jest w szafie.|Постільна білизна в шафі.|Świeża pościel pachnie wiatrem.|Свіжа постіль пахне вітром.
+materac|матрац|Ten materac jest twardy.|Цей матрац твердий.|Śpię na materacu.|Я сплю на матраці.|Śpimy na materacu na podłodze.|Ми спимо на матраці на підлозі.
+kołdra|ковдра|Zimą śpię pod ciepłą kołdrą.|Узимку сплю під теплою ковдрою.|Kołdra jest za krótka.|Ковдра закоротка.|Pod tą kołdrą jest za gorąco.|Під цією ковдрою надто жарко.
+wieszak|вішак, плічка|Powieś płaszcz na wieszaku.|Повісь пальто на вішак.|Brakuje wieszaków w szafie.|У шафі бракує плічок.|Powieś marynarkę na wieszaku.|Повісь піджак на плічка.
+szuflada|шухляда|Sztućce są w szufladzie.|Прибори в шухляді.|Szuflada się zacięła.|Шухляду заклинило.|Skarpetki są w drugiej szufladzie.|Шкарпетки в другій шухляді.
+zmywarka|посудомийна машина|Zmywarka jest pełna.|Посудомийка повна.|Włącz zmywarkę na noc.|Увімкни посудомийку на ніч.|Wstaw kubki do zmywarki.|Постав чашки в посудомийку.
+mikrofalówka|мікрохвильовка|Podgrzej zupę w mikrofalówce.|Підігрій суп у мікрохвильовці.|Mikrofalówka się zepsuła.|Мікрохвильовка зламалася.|Nie wkładaj metalu do mikrofalówki.|Не клади металу в мікрохвильовку.
+sztućce|столові прибори|Podaj sztućce, proszę.|Подай прибори, будь ласка.|Sztućce leżą obok talerza.|Прибори лежать біля тарілки.|Na pikniku mieliśmy plastikowe sztućce.|На пікніку в нас були пластикові прибори.
+ścierka|ганчірка, рушник|Wytrzyj stół ścierką.|Витри стіл ганчіркою.|Ścierka wisi przy zlewie.|Рушник висить біля мийки.|Wytrzyj stół mokrą ścierką.|Витри стіл мокрою ганчіркою.
+wiadro|відро|Nalej wody do wiadra.|Налий води у відро.|Wiadro stoi w piwnicy.|Відро стоїть у підвалі.|Kot wpadł do wiadra z wodą.|Кіт упав у відро з водою.
+miotła|мітла|Miotła stoi za drzwiami.|Мітла стоїть за дверима.|Zamieć podłogę miotłą.|Підмети підлогу мітлою.|Babcia przegoniła psa miotłą.|Бабуся прогнала пса мітлою.
+proszek do prania|пральний порошок|Skończył się proszek do prania.|Закінчився пральний порошок.|Kup proszek do prania.|Купи прального порошку.|Proszek do prania stoi na pralce.|Пральний порошок стоїть на пралці.
+młotek|молоток|Podaj mi młotek.|Подай мені молоток.|Uderzyłem się młotkiem w palec.|Я вдарив себе молотком по пальцю.|Dziadek trzyma młotek w piwnicy.|Дідусь тримає молоток у підвалі.
+gwóźdź|цвях|Wbij gwóźdź w ścianę.|Забий цвях у стіну.|Obraz wisi na gwoździu.|Картина висить на цвяху.|Z deski wystaje gwóźdź.|З дошки стирчить цвях.
+śrubokręt|викрутка|Potrzebuję małego śrubokręta.|Мені потрібна маленька викрутка.|Śrubokręt leży w szufladzie.|Викрутка лежить у шухляді.|Do tej śruby trzeba innego śrubokręta.|До цього гвинта потрібна інша викрутка.
+drabina|драбина|Wejdź na drabinę ostrożnie.|Обережно залазь на драбину.|Drabina jest w garażu.|Драбина в гаражі.|Potrzymaj drabinę, wejdę na dach.|Потримай драбину, я залізу на дах.
+garaż|гараж|Samochód stoi w garażu.|Авто стоїть у гаражі.|W garażu trzymam rower.|У гаражі тримаю велосипед.|W garażu nie ma miejsca na auto.|У гаражі немає місця для авто.
+płot|паркан|Płot jest z drewna.|Паркан дерев'яний.|Kot siedzi na płocie.|Кіт сидить на паркані.|Pies przeskoczył przez płot.|Пес перестрибнув паркан.
+podwórko|подвір'я|Dzieci bawią się na podwórku.|Діти граються на подвір'ї.|Na podwórku rośnie jabłoń.|На подвір'ї росте яблуня.|Na podwórku stoi stara studnia.|На подвір'ї стоїть стара криниця.
+dzwonek|дзвінок|Dzwonek nie działa.|Дзвінок не працює.|Zadzwonił dzwonek na przerwę.|Задзвонив дзвінок на перерву.|Rower Oli ma głośny dzwonek.|Велосипед Олі має гучний дзвінок.
+awaria|аварія, поломка|Mamy awarię prądu.|У нас аварія зі світлом.|Zgłosiłem awarię windy.|Я повідомив про поломку ліфта.|Awaria trwała całą noc.|Аварія тривала цілу ніч.
+prąd|електрика, струм|Nie ma prądu od rana.|Зранку немає світла.|Rachunek za prąd jest wysoki.|Рахунок за світло високий.|Prąd wróci około północy.|Світло дадуть близько півночі.
+licznik|лічильник|Proszę odczytać licznik.|Прошу зняти показники лічильника.|Licznik jest w piwnicy.|Лічильник у підвалі.|Licznik gazu jest w korytarzu.|Лічильник газу в коридорі.
+hydraulik|сантехнік|Hydraulik naprawił kran.|Сантехнік полагодив кран.|Muszę wezwać hydraulika.|Мушу викликати сантехніка.|Hydraulik przyjdzie między ósmą a dziesiątą.|Сантехнік прийде між восьмою й десятою.
+elektryk|електрик|Elektryk przyjdzie jutro.|Електрик прийде завтра.|Mój wujek jest elektrykiem.|Мій дядько електрик.|Elektryk wymienił wszystkie kable.|Електрик замінив усі кабелі.
 # Їжа 3
-brzoskwinia|персик|Ta brzoskwinia jest słodka.|Цей персик солодкий.|Dżem z brzoskwiń jest pyszny.|Варення з персиків смачнюче.
-morela|абрикос|Morele dojrzewają w lipcu.|Абрикоси достигають у липні.|Lubię suszone morele.|Люблю сушені абрикоси.
-jagoda|чорниця|Zbieramy jagody w lesie.|Ми збираємо чорниці в лісі.|Pierogi z jagodami to mój ulubiony deser.|Пироги з чорницями: мій улюблений десерт.
-porzeczka|смородина|Porzeczki są kwaśne.|Смородина кисла.|Sok z czarnej porzeczki.|Сік із чорної смородини.
-dynia|гарбуз|Zupa z dyni jest pomarańczowa.|Гарбузовий суп помаранчевий.|Jesienią kupuję dynię.|Восени купую гарбуз.
-kalafior|цвітна капуста|Kalafior gotuje się krótko.|Цвітна капуста вариться недовго.|Dzieci nie lubią kalafiora.|Діти не люблять цвітної капусти.
-kukurydza|кукурудза|Jemy gotowaną kukurydzę.|Ми їмо варену кукурудзу.|Pole kukurydzy jest wysokie.|Кукурудзяне поле високе.
-groszek|горошок|Dodaj groszek do sałatki.|Додай горошок у салат.|Zupa z groszku.|Суп із горошку.
-rzodkiewka|редиска|Rzodkiewka jest ostra.|Редиска гостра.|Kanapka z rzodkiewką.|Бутерброд із редискою.
-koperek|кріп|Posyp ziemniaki koperkiem.|Посип картоплю кропом.|Zupa pachnie koperkiem.|Суп пахне кропом.
-pietruszka|петрушка|Dodaj posiekaną pietruszkę.|Додай посічену петрушку.|Pietruszka ma dużo witamin.|У петрушці багато вітамінів.
-barszcz|борщ|Barszcz czerwony na Wigilię.|Червоний борщ на Святвечір.|Polski barszcz jest inny niż ukraiński.|Польський борщ інакший, ніж український.
-żurek|журек (кислий суп)|Żurek podaje się z jajkiem.|Журек подають з яйцем.|Na Wielkanoc jemy żurek.|На Великдень їмо журек.
-kotlet schabowy|свиняча відбивна|Poproszę kotlet schabowy z ziemniakami.|Мені відбивну з картоплею.|Babcia robi najlepsze kotlety schabowe.|Бабуся робить найкращі відбивні.
-gołąbki|голубці|Gołąbki to kapusta z mięsem i ryżem.|Голубці: це капуста з м'ясом і рисом.|Mama gotuje gołąbki w niedzielę.|Мама готує голубці в неділю.
-bigos|бігос|Bigos smakuje lepiej następnego dnia.|Бігос смачніший наступного дня.|W bigosie jest kapusta i mięso.|У бігосі капуста й м'ясо.
-placki ziemniaczane|деруни|Placki ziemniaczane ze śmietaną.|Деруни зі сметаною.|Usmażyłem placki ziemniaczane.|Я насмажив дерунів.
-naleśnik|млинець|Naleśniki z serem są słodkie.|Млинці з сиром солодкі.|Dzieci kochają naleśniki.|Діти обожнюють млинці.
-sernik|сирник, чізкейк|Sernik babci jest najlepszy.|Бабусин сирник найкращий.|Poproszę kawałek sernika.|Мені шматок сирника.
-szarlotka|яблучний пиріг|Szarlotka na ciepło z lodami.|Теплий яблучний пиріг із морозивом.|Upiekłam szarlotkę.|Я спекла яблучний пиріг.
-pączek|пончик|W tłusty czwartek jemy pączki.|У жирний четвер їмо пончики.|Pączek z różą jest pyszny.|Пончик із трояндою смачнючий.
-ogórek kiszony|квашений огірок|Do obiadu są ogórki kiszone.|До обіду квашені огірки.|Zupa z ogórków kiszonych.|Суп із квашених огірків.
-kiszona kapusta|квашена капуста|Kiszona kapusta jest zdrowa.|Квашена капуста корисна.|Pierogi z kiszoną kapustą.|Вареники з квашеною капустою.
-masło orzechowe|арахісова паста|Kanapka z masłem orzechowym.|Бутерброд з арахісовою пастою.|Masło orzechowe jest kaloryczne.|Арахісова паста калорійна.
-drożdże|дріжджі|Do ciasta potrzebne są drożdże.|Для тіста потрібні дріжджі.|Kup świeże drożdże.|Купи свіжих дріжджів.
-czekoladowy|шоколадний|Lody czekoladowe, proszę.|Шоколадне морозиво, прошу.|Upiekłem tort czekoladowy.|Я спік шоколадний торт.
-tłusty|жирний|To mięso jest za tłuste.|Це м'ясо надто жирне.|Unikam tłustych potraw.|Я уникаю жирних страв.
-dieta|дієта|Jestem na diecie.|Я на дієті.|Zdrowa dieta to podstawa.|Здорова дієта: основа.
-kawa z mlekiem|кава з молоком|Poproszę kawę z mlekiem.|Каву з молоком, будь ласка.|Zawsze piję kawę z mlekiem.|Завжди п'ю каву з молоком.
+brzoskwinia|персик|Ta brzoskwinia jest słodka.|Цей персик солодкий.|Dżem z brzoskwiń jest pyszny.|Варення з персиків смачнюче.|Sok z brzoskwini jest gęsty.|Персиковий сік густий.
+morela|абрикос|Morele dojrzewają w lipcu.|Абрикоси достигають у липні.|Lubię suszone morele.|Люблю сушені абрикоси.|Suszone morele są zdrowe.|Сушені абрикоси корисні.
+jagoda|чорниця|Zbieramy jagody w lesie.|Ми збираємо чорниці в лісі.|Pierogi z jagodami to mój ulubiony deser.|Пироги з чорницями: мій улюблений десерт.|Mam język niebieski od jagód.|У мене синій язик від чорниць.
+porzeczka|смородина|Porzeczki są kwaśne.|Смородина кисла.|Sok z czarnej porzeczki.|Сік із чорної смородини.|Czarna porzeczka ma dużo witamin.|Чорна смородина має багато вітамінів.
+dynia|гарбуз|Zupa z dyni jest pomarańczowa.|Гарбузовий суп помаранчевий.|Jesienią kupuję dynię.|Восени купую гарбуз.|Z dyni zrobiliśmy lampion.|З гарбуза ми зробили ліхтар.
+kalafior|цвітна капуста|Kalafior gotuje się krótko.|Цвітна капуста вариться недовго.|Dzieci nie lubią kalafiora.|Діти не люблять цвітної капусти.|Kalafior gotuję w osolonej wodzie.|Цвітну капусту я варю в солоній воді.
+kukurydza|кукурудза|Jemy gotowaną kukurydzę.|Ми їмо варену кукурудзу.|Pole kukurydzy jest wysokie.|Кукурудзяне поле високе.|W kinie pachnie kukurydzą.|У кіно пахне кукурудзою.
+groszek|горошок|Dodaj groszek do sałatki.|Додай горошок у салат.|Zupa z groszku.|Суп із горошку.|Zupa z groszku jest zielona.|Суп із горошку зелений.
+rzodkiewka|редиска|Rzodkiewka jest ostra.|Редиска гостра.|Kanapka z rzodkiewką.|Бутерброд із редискою.|Rzodkiewka rośnie bardzo szybko.|Редиска росте дуже швидко.
+koperek|кріп|Posyp ziemniaki koperkiem.|Посип картоплю кропом.|Zupa pachnie koperkiem.|Суп пахне кропом.|Młode ziemniaki posyp koperkiem.|Молоду картоплю посип кропом.
+pietruszka|петрушка|Dodaj posiekaną pietruszkę.|Додай посічену петрушку.|Pietruszka ma dużo witamin.|У петрушці багато вітамінів.|Do rosołu wrzuć pietruszkę.|До бульйону кинь петрушку.
+barszcz|борщ|Barszcz czerwony na Wigilię.|Червоний борщ на Святвечір.|Polski barszcz jest inny niż ukraiński.|Польський борщ інакший, ніж український.|Barszcz podajemy z uszkami.|Борщ ми подаємо з вушками.
+żurek|журек (кислий суп)|Żurek podaje się z jajkiem.|Журек подають з яйцем.|Na Wielkanoc jemy żurek.|На Великдень їмо журек.|Żurek najlepszy jest z jajkiem.|Журек найкращий з яйцем.
+kotlet schabowy|свиняча відбивна|Poproszę kotlet schabowy z ziemniakami.|Мені відбивну з картоплею.|Babcia robi najlepsze kotlety schabowe.|Бабуся робить найкращі відбивні.|Na obiad był kotlet schabowy z kapustą.|На обід була свиняча відбивна з капустою.
+gołąbki|голубці|Gołąbki to kapusta z mięsem i ryżem.|Голубці: це капуста з м'ясом і рисом.|Mama gotuje gołąbki w niedzielę.|Мама готує голубці в неділю.|Gołąbki babci są najlepsze na świecie.|Бабусині голубці найкращі у світі.
+bigos|бігос|Bigos smakuje lepiej następnego dnia.|Бігос смачніший наступного дня.|W bigosie jest kapusta i mięso.|У бігосі капуста й м'ясо.|Bigos gotuje się trzy dni.|Бігос вариться три дні.
+placki ziemniaczane|деруни|Placki ziemniaczane ze śmietaną.|Деруни зі сметаною.|Usmażyłem placki ziemniaczane.|Я насмажив дерунів.|Placki ziemniaczane jem ze śmietaną.|Деруни я їм зі сметаною.
+naleśnik|млинець|Naleśniki z serem są słodkie.|Млинці з сиром солодкі.|Dzieci kochają naleśniki.|Діти обожнюють млинці.|Naleśnik przykleił się do patelni.|Млинець прилип до сковорідки.
+sernik|сирник, чізкейк|Sernik babci jest najlepszy.|Бабусин сирник найкращий.|Poproszę kawałek sernika.|Мені шматок сирника.|Kroję sernik gorącym nożem.|Я ріжу сирник гарячим ножем.
+szarlotka|яблучний пиріг|Szarlotka na ciepło z lodami.|Теплий яблучний пиріг із морозивом.|Upiekłam szarlotkę.|Я спекла яблучний пиріг.|Szarlotka z lodami, proszę.|Яблучний пиріг із морозивом, будь ласка.
+pączek|пончик|W tłusty czwartek jemy pączki.|У жирний четвер їмо пончики.|Pączek z różą jest pyszny.|Пончик із трояндою смачнючий.|Zjadłem trzy pączki i boli mnie brzuch.|Я з'їв три пончики, і в мене болить живіт.
+ogórek kiszony|квашений огірок|Do obiadu są ogórki kiszone.|До обіду квашені огірки.|Zupa z ogórków kiszonych.|Суп із квашених огірків.|Do żurku podaj ogórek kiszony.|До журека подай квашений огірок.
+kiszona kapusta|квашена капуста|Kiszona kapusta jest zdrowa.|Квашена капуста корисна.|Pierogi z kiszoną kapustą.|Вареники з квашеною капустою.|Pierogi z kiszoną kapustą są pyszne.|Вареники з квашеною капустою дуже смачні.
+masło orzechowe|арахісова паста|Kanapka z masłem orzechowym.|Бутерброд з арахісовою пастою.|Masło orzechowe jest kaloryczne.|Арахісова паста калорійна.|Ania je masło orzechowe łyżką.|Аня їсть арахісову пасту ложкою.
+drożdże|дріжджі|Do ciasta potrzebne są drożdże.|Для тіста потрібні дріжджі.|Kup świeże drożdże.|Купи свіжих дріжджів.|Kup świeże drożdże na chleb.|Купи свіжі дріжджі на хліб.
+czekoladowy|шоколадний|Lody czekoladowe, proszę.|Шоколадне морозиво, прошу.|Upiekłem tort czekoladowy.|Я спік шоколадний торт.|Dla Tomka tort czekoladowy.|Для Томека шоколадний торт.
+tłusty|жирний|To mięso jest za tłuste.|Це м'ясо надто жирне.|Unikam tłustych potraw.|Я уникаю жирних страв.|Ten sos jest dla mnie za tłusty.|Цей соус для мене зажирний.
+dieta|дієта|Jestem na diecie.|Я на дієті.|Zdrowa dieta to podstawa.|Здорова дієта: основа.|Dieta bez cukru jest trudna.|Дієта без цукру важка.
+kawa z mlekiem|кава з молоком|Poproszę kawę z mlekiem.|Каву з молоком, будь ласка.|Zawsze piję kawę z mlekiem.|Завжди п'ю каву з молоком.|Dwie kawy z mlekiem na wynos.|Дві кави з молоком із собою.
 # Люди, тіло, здоров'я 3
-ramię|плече, рука|Boli mnie ramię.|У мене болить плече.|Podał jej ramię.|Він подав їй руку.
-łokieć|лікоть|Uderzyłem się w łokieć.|Я вдарився ліктем.|Nie trzymaj łokci na stole.|Не тримай ліктів на столі.
-stopa|ступня|Mam zimne stopy.|У мене холодні ступні.|Bolą mnie stopy po spacerze.|Після прогулянки болять ступні.
-kciuk|великий палець|Skaleczyłem się w kciuk.|Я поранив великий палець.|Kciuk w górę!|Палець угору!
-paznokieć|ніготь|Obcinam paznokcie.|Я підстригаю нігті.|Nie obgryzaj paznokci!|Не гризи нігтів!
-szyja|шия|Mam sztywną szyję.|У мене затерпла шия.|Żyrafa ma długą szyję.|У жирафа довга шия.
-czoło|чоло|Dotknęła jego czoła.|Вона торкнулася його чола.|Ma gorące czoło.|У нього гаряче чоло.
-policzek|щока|Pocałował ją w policzek.|Він поцілував її в щоку.|Ma czerwone policzki.|У неї червоні щоки.
-podbródek|підборіддя|Dotknij podbródka.|Торкнися підборіддя.|Skaleczył podbródek przy goleniu.|Він порізав підборіддя, голячись.
-płuco|легеня|Palenie niszczy płuca.|Куріння нищить легені.|Oddychaj pełnymi płucami.|Дихай на повні груди.
-wątroba|печінка|Alkohol szkodzi wątrobie.|Алкоголь шкодить печінці.|Badanie wątroby jest potrzebne.|Потрібне обстеження печінки.
-mózg|мозок|Mózg potrzebuje snu.|Мозок потребує сну.|Rusz mózgiem!|Поворуши мізками!
-kość|кістка|Złamał kość ręki.|Він зламав кістку руки.|Pies gryzie kość.|Собака гризе кістку.
-mięsień|м'яз|Bolą mnie mięśnie.|У мене болять м'язи.|Pływanie wzmacnia mięśnie.|Плавання зміцнює м'язи.
-oddychać|дихати|Oddychaj głęboko.|Дихай глибоко.|Trudno mi oddychać.|Мені важко дихати.
-kichać|чхати|Kicham od rana.|Чхаю зранку.|Kot kichnął.|Кіт чхнув.
-kaszleć|кашляти|On kaszle całą noc.|Він кашляє всю ніч.|Przestań kaszleć na mnie.|Не кашляй на мене.
-zemdleć|знепритомніти|Zemdlała z gorąca.|Вона знепритомніла від спеки.|Prawie zemdlałem.|Я мало не знепритомнів.
-skaleczyć się|порізатися|Skaleczyłem się nożem.|Я порізався ножем.|Uważaj, bo się skaleczysz.|Обережно, бо поріжешся.
-złamanie|перелом|To jest złamanie nogi.|Це перелом ноги.|Złamanie goi się sześć tygodni.|Перелом гоїться шість тижнів.
-gips|гіпс|Mam rękę w gipsie.|Моя рука в гіпсі.|Kiedy zdejmą mi gips?|Коли мені знімуть гіпс?
-zastrzyk|укол|Boję się zastrzyków.|Я боюся уколів.|Pielęgniarka zrobiła zastrzyk.|Медсестра зробила укол.
-szczepienie|щеплення|Mam szczepienie w środę.|У середу в мене щеплення.|Szczepienie jest bezpłatne.|Щеплення безплатне.
-badanie krwi|аналіз крові|Proszę zrobić badanie krwi.|Прошу зробити аналіз крові.|Badanie krwi robi się na czczo.|Аналіз крові роблять натще.
-operacja|операція|Operacja trwała trzy godziny.|Операція тривала три години.|Czeka go operacja kolana.|На нього чекає операція коліна.
-pacjent|пацієнт|Pacjent czeka na lekarza.|Пацієнт чекає на лікаря.|W poczekalni jest wielu pacjentów.|У приймальні багато пацієнтів.
-pielęgniarka|медсестра|Pielęgniarka jest bardzo miła.|Медсестра дуже мила.|Ona pracuje jako pielęgniarka.|Вона працює медсестрою.
-przychodnia|поліклініка|Przychodnia jest otwarta do 18.|Поліклініка відчинена до 18.|Zapisałem się do przychodni.|Я записався до поліклініки.
-rejestracja|реєстратура|Proszę podejść do rejestracji.|Прошу підійти до реєстратури.|Rejestracja jest na parterze.|Реєстратура на нижньому поверсі.
-uczulenie|алергія|Mam uczulenie na orzechy.|У мене алергія на горіхи.|Czy ma pan uczulenie na leki?|Чи маєте ви алергію на ліки?
-maść|мазь|Posmaruj kolano maścią.|Помаж коліно маззю.|Ta maść jest na oparzenia.|Ця мазь від опіків.
-bandaż|бинт|Potrzebny jest bandaż.|Потрібен бинт.|Owinął rękę bandażem.|Він обмотав руку бинтом.
-plaster|пластир|Masz plaster?|Маєш пластир?|Przyklej plaster na ranę.|Наклей пластир на рану.
-ciśnienie|тиск|Mam wysokie ciśnienie.|У мене високий тиск.|Zmierzę panu ciśnienie.|Я поміряю вам тиск.
-odporność|імунітет|Czosnek wzmacnia odporność.|Часник зміцнює імунітет.|Mam słabą odporność.|У мене слабкий імунітет.
+ramię|плече, рука|Boli mnie ramię.|У мене болить плече.|Podał jej ramię.|Він подав їй руку.|Papuga siedzi mu na ramieniu.|Папуга сидить у нього на плечі.
+łokieć|лікоть|Uderzyłem się w łokieć.|Я вдарився ліктем.|Nie trzymaj łokci na stole.|Не тримай ліктів на столі.|Mam plaster na łokciu.|У мене пластир на лікті.
+stopa|ступня|Mam zimne stopy.|У мене холодні ступні.|Bolą mnie stopy po spacerze.|Після прогулянки болять ступні.|Pocałował ją w stopy, bo wygrała, a stopa bolała po biegu.|Після забігу в неї боліла ступня.
+kciuk|великий палець|Skaleczyłem się w kciuk.|Я поранив великий палець.|Kciuk w górę!|Палець угору!|But jest mały, boli mnie stopa.|Черевик малий, у мене болить ступня.
+paznokieć|ніготь|Obcinam paznokcie.|Я підстригаю нігті.|Nie obgryzaj paznokci!|Не гризи нігтів!|Złamał mi się paznokieć.|У мене зламався ніготь.
+szyja|шия|Mam sztywną szyję.|У мене затерпла шия.|Żyrafa ma długą szyję.|У жирафа довга шия.|Łabędź ma długą szyję.|Лебідь має довгу шию.
+czoło|чоло|Dotknęła jego czoła.|Вона торкнулася його чола.|Ma gorące czoło.|У нього гаряче чоло.|Pocałowała syna w czoło.|Вона поцілувала сина в чоло.
+policzek|щока|Pocałował ją w policzek.|Він поцілував її в щоку.|Ma czerwone policzki.|У неї червоні щоки.|Masz krem na policzku.|У тебе крем на щоці.
+podbródek|підборіддя|Dotknij podbródka.|Торкнися підборіддя.|Skaleczył podbródek przy goleniu.|Він порізав підборіддя, голячись.|Broda zakrywa mu podbródek.|Борода закриває йому підборіддя.
+płuco|легеня|Palenie niszczy płuca.|Куріння нищить легені.|Oddychaj pełnymi płucami.|Дихай на повні груди.|Lekarz słucha moich płuc.|Лікар слухає мої легені.
+wątroba|печінка|Alkohol szkodzi wątrobie.|Алкоголь шкодить печінці.|Badanie wątroby jest potrzebne.|Потрібне обстеження печінки.|Badanie wątroby jest w środę.|Обстеження печінки в середу.
+mózg|мозок|Mózg potrzebuje snu.|Мозок потребує сну.|Rusz mózgiem!|Поворуши мізками!|Szachy ćwiczą mózg.|Шахи тренують мозок.
+kość|кістка|Złamał kość ręki.|Він зламав кістку руки.|Pies gryzie kość.|Собака гризе кістку.|Pies zakopał kość w ogrodzie.|Пес закопав кістку в саду.
+mięsień|м'яз|Bolą mnie mięśnie.|У мене болять м'язи.|Pływanie wzmacnia mięśnie.|Плавання зміцнює м'язи.|Skurcz mięśnia bardzo boli.|Судома м'яза дуже болить.
+oddychać|дихати|Oddychaj głęboko.|Дихай глибоко.|Trudno mi oddychać.|Мені важко дихати.|W tym dymie nie da się oddychać.|У цьому диму не можна дихати.
+kichać|чхати|Kicham od rana.|Чхаю зранку.|Kot kichnął.|Кіт чхнув.|Kot kicha od perfum.|Кіт чхає від парфумів.
+kaszleć|кашляти|On kaszle całą noc.|Він кашляє всю ніч.|Przestań kaszleć na mnie.|Не кашляй на мене.|Kto tak kaszle w teatrze?|Хто це так кашляє в театрі?
+zemdleć|знепритомніти|Zemdlała z gorąca.|Вона знепритомніла від спеки.|Prawie zemdlałem.|Я мало не знепритомнів.|Na widok krwi mogę zemdleć.|Побачивши кров, я можу знепритомніти.
+skaleczyć się|порізатися|Skaleczyłem się nożem.|Я порізався ножем.|Uważaj, bo się skaleczysz.|Обережно, бо поріжешся.|Uważaj, możesz się skaleczyć szkłem.|Обережно, можеш порізатися склом.
+złamanie|перелом|To jest złamanie nogi.|Це перелом ноги.|Złamanie goi się sześć tygodni.|Перелом гоїться шість тижнів.|Rentgen pokazał złamanie.|Рентген показав перелом.
+gips|гіпс|Mam rękę w gipsie.|Моя рука в гіпсі.|Kiedy zdejmą mi gips?|Коли мені знімуть гіпс?|Koledzy podpisali mi się na gipsie.|Приятелі розписалися в мене на гіпсі.
+zastrzyk|укол|Boję się zastrzyków.|Я боюся уколів.|Pielęgniarka zrobiła zastrzyk.|Медсестра зробила укол.|Po zastrzyku dziecko dostało naklejkę.|Після уколу дитина отримала наліпку.
+szczepienie|щеплення|Mam szczepienie w środę.|У середу в мене щеплення.|Szczepienie jest bezpłatne.|Щеплення безплатне.|Szczepienie psa jest obowiązkowe.|Щеплення собаки обов'язкове.
+badanie krwi|аналіз крові|Proszę zrobić badanie krwi.|Прошу зробити аналіз крові.|Badanie krwi robi się na czczo.|Аналіз крові роблять натще.|Badanie krwi robimy na czczo.|Аналіз крові роблять натще.
+operacja|операція|Operacja trwała trzy godziny.|Операція тривала три години.|Czeka go operacja kolana.|На нього чекає операція коліна.|Operacja serca trwała pięć godzin.|Операція на серці тривала п'ять годин.
+pacjent|пацієнт|Pacjent czeka na lekarza.|Пацієнт чекає на лікаря.|W poczekalni jest wielu pacjentów.|У приймальні багато пацієнтів.|Pacjent spod okna już wyszedł.|Пацієнт біля вікна вже виписався.
+pielęgniarka|медсестра|Pielęgniarka jest bardzo miła.|Медсестра дуже мила.|Ona pracuje jako pielęgniarka.|Вона працює медсестрою.|Pielęgniarka zmienia bandaż.|Медсестра міняє бинт.
+przychodnia|поліклініка|Przychodnia jest otwarta do 18.|Поліклініка відчинена до 18.|Zapisałem się do przychodni.|Я записався до поліклініки.|Przychodnia jest za rogiem.|Поліклініка за рогом.
+rejestracja|реєстратура|Proszę podejść do rejestracji.|Прошу підійти до реєстратури.|Rejestracja jest na parterze.|Реєстратура на нижньому поверсі.|W rejestracji nikt nie odbiera.|У реєстратурі ніхто не бере слухавку.
+uczulenie|алергія|Mam uczulenie na orzechy.|У мене алергія на горіхи.|Czy ma pan uczulenie na leki?|Чи маєте ви алергію на ліки?|Kasia ma uczulenie na koty.|У Касі алергія на котів.
+maść|мазь|Posmaruj kolano maścią.|Помаж коліно маззю.|Ta maść jest na oparzenia.|Ця мазь від опіків.|Posmaruj kolano tą maścią.|Помасти коліно цією маззю.
+bandaż|бинт|Potrzebny jest bandaż.|Потрібен бинт.|Owinął rękę bandażem.|Він обмотав руку бинтом.|Potrzebny jest długi bandaż.|Потрібен довгий бинт.
+plaster|пластир|Masz plaster?|Маєш пластир?|Przyklej plaster na ranę.|Наклей пластир на рану.|Naklej plaster na palec.|Наклей пластир на палець.
+ciśnienie|тиск|Mam wysokie ciśnienie.|У мене високий тиск.|Zmierzę panu ciśnienie.|Я поміряю вам тиск.|Kawa podnosi ciśnienie.|Кава підвищує тиск.
+odporność|імунітет|Czosnek wzmacnia odporność.|Часник зміцнює імунітет.|Mam słabą odporność.|У мене слабкий імунітет.|Sport poprawia odporność dzieci.|Спорт покращує імунітет дітей.

@@ -1,130 +1,130 @@
 # Місто і дорога
-ulica|вулиця|Mieszkam na cichej ulicy.|Я живу на тихій вулиці.|Ta ulica prowadzi do rynku.|Ця вулиця веде до ринкової площі.
-plac|площа|Spotkajmy się na placu.|Зустріньмося на площі.|Na placu stoi pomnik.|На площі стоїть пам'ятник.
-most|міст|Przejdź przez most.|Перейди через міст.|Z mostu widać zamek.|З мосту видно замок.
-skrzyżowanie|перехрестя|Na skrzyżowaniu skręć w prawo.|На перехресті поверни праворуч.|To niebezpieczne skrzyżowanie.|Це небезпечне перехрестя.
-światła|світлофор|Za światłami jest apteka.|За світлофором аптека.|Zatrzymaj się na światłach.|Зупинися на світлофорі.
-sklep|магазин|Sklep jest otwarty do dziesiątej.|Магазин працює до десятої.|Idę do sklepu po chleb.|Я йду в магазин по хліб.
-apteka|аптека|Gdzie jest najbliższa apteka?|Де найближча аптека?|Kupiłem lek w aptece.|Я купив ліки в аптеці.
-szpital|лікарня|Zawieźli go do szpitala.|Його відвезли до лікарні.|Szpital jest blisko dworca.|Лікарня близько від вокзалу.
-bank|банк|Muszę iść do banku.|Мені треба піти в банк.|Bank zamykają o siedemnastej.|Банк зачиняють о сімнадцятій.
-poczta|пошта|Wyślę paczkę na poczcie.|Я надішлю посилку на пошті.|Poczta jest za rogiem.|Пошта за рогом.
-urząd|установа, управління|Jutro idę do urzędu po dokumenty.|Завтра я йду в установу по документи.|W urzędzie była długa kolejka.|В установі була довга черга.
-kościół|костел, церква|Ten kościół ma sześćset lat.|Цьому костелу шістсот років.|W niedzielę chodzą do kościoła.|У неділю вони ходять до церкви.
-muzeum|музей|Muzeum jest zamknięte w poniedziałki.|Музей зачинений щопонеділка.|Byliśmy wczoraj w muzeum.|Учора ми були в музеї.
-rynek|ринкова площа, ринок|Rynek w Krakowie jest ogromny.|Ринкова площа в Кракові величезна.|Sytuacja na rynku pracy się poprawia.|Ситуація на ринку праці покращується.
-dzielnica|район|To spokojna dzielnica.|Це спокійний район.|W jakiej dzielnicy mieszkasz?|У якому районі ти живеш?
-centrum|центр|Hotel jest w centrum.|Готель у центрі.|Do centrum jedzie tramwaj numer pięć.|До центру їде трамвай номер п'ять.
-przystanek|зупинка|Wysiadam na następnym przystanku.|Я виходжу на наступній зупинці.|Na przystanku nikogo nie ma.|На зупинці нікого немає.
-dworzec|вокзал|Jak dojść na dworzec?|Як пройти на вокзал?|Czekam na ciebie na dworcu.|Я чекаю на тебе на вокзалі.
-lotnisko|аеропорт|Na lotnisko jedziemy taksówką.|В аеропорт ми їдемо на таксі.|Lotnisko jest daleko od miasta.|Аеропорт далеко від міста.
-pociąg|поїзд|Pociąg odjeżdża z peronu drugiego.|Поїзд відправляється з другої платформи.|Wolę jeździć pociągiem.|Мені більше подобається їздити поїздом.
-autobus|автобус|Autobus się spóźnia.|Автобус запізнюється.|Jeżdżę do pracy autobusem.|Я їжджу на роботу автобусом.
-tramwaj|трамвай|W tramwaju było dużo ludzi.|У трамваї було багато людей.|Tramwaj jedzie prosto na dworzec.|Трамвай їде прямо на вокзал.
-samochód|автомобіль|Mój samochód jest w naprawie.|Моя машина в ремонті.|Umiesz prowadzić samochód?|Ти вмієш водити машину?
-rower|велосипед|Latem jeżdżę na rowerze.|Влітку я їжджу на велосипеді.|Ukradli mi rower.|У мене вкрали велосипед.
-samolot|літак|Samolot ląduje o północy.|Літак приземляється опівночі.|Boję się latać samolotem.|Я боюся літати літаком.
-bilet|квиток|Poproszę bilet do Warszawy.|Квиток до Варшави, будь ласка.|Skasuj bilet w autobusie.|Прокомпостуй квиток в автобусі.
-peron|платформа|Z którego peronu odjeżdża pociąg?|З якої платформи відправляється поїзд?|Czekamy na peronie trzecim.|Ми чекаємо на третій платформі.
-korek|затор; корок|Stoję w korku.|Я стою в заторі.|Rano zawsze są korki.|Зранку завжди затори.
-kierowca|водій|Kierowca czeka przed domem.|Водій чекає перед будинком.|Zapytaj kierowcę o przystanek.|Спитай водія про зупинку.
-pieszy|пішохід|Pieszy ma pierwszeństwo na pasach.|Пішохід має перевагу на переході.|To droga tylko dla pieszych.|Це дорога лише для пішоходів.
-mapa|карта|Pokaż mi to na mapie.|Покажи мені це на карті.|Mam mapę miasta w telefonie.|У мене є карта міста в телефоні.
-blisko|близько|Szkoła jest blisko domu.|Школа близько від дому.|Mieszkamy blisko siebie.|Ми живемо близько одне від одного.
-daleko|далеко|Czy to daleko stąd?|Це далеко звідси?|Praca jest daleko od domu.|Робота далеко від дому.
-prosto|прямо|Idź prosto, a potem w lewo.|Іди прямо, а потім ліворуч.|Proszę iść cały czas prosto.|Ідіть увесь час прямо.
-skręcić|повернути|Skręć w lewo za bankiem.|Поверни ліворуч за банком.|Musimy skręcić na światłach.|Нам треба повернути на світлофорі.
-wsiadać|сідати (у транспорт)|Wsiadamy do autobusu.|Ми сідаємо в автобус.|Proszę wsiadać, drzwi się zamykają.|Прошу сідати, двері зачиняються.
-wysiadać|виходити (з транспорту)|Gdzie pan wysiada?|Де ви виходите?|Wysiadamy na ostatnim przystanku.|Ми виходимо на останній зупинці.
-przesiadka|пересадка|Jadę do Wrocławia z jedną przesiadką.|Я їду до Вроцлава з однією пересадкою.|Mam tylko pięć minut na przesiadkę.|На пересадку в мене лише п'ять хвилин.
-opóźnienie|запізнення|Pociąg ma godzinę opóźnienia.|Поїзд запізнюється на годину.|Przepraszamy za opóźnienie.|Перепрошуємо за затримку.
-zgubić się|заблукати|Zgubiłem się w starym mieście.|Я заблукав у старому місті.|Łatwo się tu zgubić.|Тут легко заблукати.
+ulica|вулиця|Mieszkam na cichej ulicy.|Я живу на тихій вулиці.|Ta ulica prowadzi do rynku.|Ця вулиця веде до ринкової площі.|Dzieci bawią się na cichej ulicy.|Діти граються на тихій вулиці.
+plac|площа|Spotkajmy się na placu.|Зустріньмося на площі.|Na placu stoi pomnik.|На площі стоїть пам'ятник.|Na placu stoi wysoka choinka.|На площі стоїть висока ялинка.
+most|міст|Przejdź przez most.|Перейди через міст.|Z mostu widać zamek.|З мосту видно замок.|Pod mostem płynie Wisła.|Під мостом тече Вісла.
+skrzyżowanie|перехрестя|Na skrzyżowaniu skręć w prawo.|На перехресті поверни праворуч.|To niebezpieczne skrzyżowanie.|Це небезпечне перехрестя.|Na skrzyżowaniu doszło do wypadku.|На перехресті сталася аварія.
+światła|світлофор|Za światłami jest apteka.|За світлофором аптека.|Zatrzymaj się na światłach.|Зупинися на світлофорі.|Poczekaj, światła są jeszcze czerwone.|Зачекай, на світлофорі ще червоне.
+sklep|магазин|Sklep jest otwarty do dziesiątej.|Магазин працює до десятої.|Idę do sklepu po chleb.|Я йду в магазин по хліб.|Sklep za rogiem jest otwarty do północy.|Магазин за рогом відчинений до півночі.
+apteka|аптека|Gdzie jest najbliższa apteka?|Де найближча аптека?|Kupiłem lek w aptece.|Я купив ліки в аптеці.|W aptece kupiłem syrop na kaszel.|В аптеці я купив сироп від кашлю.
+szpital|лікарня|Zawieźli go do szpitala.|Його відвезли до лікарні.|Szpital jest blisko dworca.|Лікарня близько від вокзалу.|Babcia leży w szpitalu od środy.|Бабуся лежить у лікарні від середи.
+bank|банк|Muszę iść do banku.|Мені треба піти в банк.|Bank zamykają o siedemnastej.|Банк зачиняють о сімнадцятій.|Bank zamyka się o siedemnastej.|Банк зачиняється о сімнадцятій.
+poczta|пошта|Wyślę paczkę na poczcie.|Я надішлю посилку на пошті.|Poczta jest za rogiem.|Пошта за рогом.|Na poczcie zawsze czekam pół godziny.|На пошті я завжди чекаю пів години.
+urząd|установа, управління|Jutro idę do urzędu po dokumenty.|Завтра я йду в установу по документи.|W urzędzie była długa kolejka.|В установі була довга черга.|W urzędzie musisz pobrać numerek.|В установі треба взяти талончик.
+kościół|костел, церква|Ten kościół ma sześćset lat.|Цьому костелу шістсот років.|W niedzielę chodzą do kościoła.|У неділю вони ходять до церкви.|Z wieży kościoła widać całe miasto.|З вежі костелу видно все місто.
+muzeum|музей|Muzeum jest zamknięte w poniedziałki.|Музей зачинений щопонеділка.|Byliśmy wczoraj w muzeum.|Учора ми були в музеї.|W poniedziałki muzeum jest zamknięte.|У понеділки музей зачинений.
+rynek|ринкова площа, ринок|Rynek w Krakowie jest ogromny.|Ринкова площа в Кракові величезна.|Sytuacja na rynku pracy się poprawia.|Ситуація на ринку праці покращується.|Na rynku w Krakowie karmią gołębie.|На ринковій площі в Кракові годують голубів.
+dzielnica|район|To spokojna dzielnica.|Це спокійний район.|W jakiej dzielnicy mieszkasz?|У якому районі ти живеш?|W naszej dzielnicy budują nową szkołę.|У нашому районі будують нову школу.
+centrum|центр|Hotel jest w centrum.|Готель у центрі.|Do centrum jedzie tramwaj numer pięć.|До центру їде трамвай номер п'ять.|Do centrum dojedziesz tramwajem.|До центру доїдеш трамваєм.
+przystanek|зупинка|Wysiadam na następnym przystanku.|Я виходжу на наступній зупинці.|Na przystanku nikogo nie ma.|На зупинці нікого немає.|Wysiądź na trzecim przystanku.|Вийди на третій зупинці.
+dworzec|вокзал|Jak dojść na dworzec?|Як пройти на вокзал?|Czekam na ciebie na dworcu.|Я чекаю на тебе на вокзалі.|Dworzec jest dziesięć minut stąd.|Вокзал за десять хвилин звідси.
+lotnisko|аеропорт|Na lotnisko jedziemy taksówką.|В аеропорт ми їдемо на таксі.|Lotnisko jest daleko od miasta.|Аеропорт далеко від міста.|Taksówka na lotnisko już czeka.|Таксі в аеропорт уже чекає.
+pociąg|поїзд|Pociąg odjeżdża z peronu drugiego.|Поїзд відправляється з другої платформи.|Wolę jeździć pociągiem.|Мені більше подобається їздити поїздом.|Pociąg do Łodzi stoi na torze drugim.|Поїзд до Лодзі стоїть на другій колії.
+autobus|автобус|Autobus się spóźnia.|Автобус запізнюється.|Jeżdżę do pracy autobusem.|Я їжджу на роботу автобусом.|Ostatni autobus odjeżdża o północy.|Останній автобус відходить опівночі.
+tramwaj|трамвай|W tramwaju było dużo ludzi.|У трамваї було багато людей.|Tramwaj jedzie prosto na dworzec.|Трамвай їде прямо на вокзал.|Tramwaj numer pięć dziś nie jeździ.|Трамвай номер п'ять сьогодні не ходить.
+samochód|автомобіль|Mój samochód jest w naprawie.|Моя машина в ремонті.|Umiesz prowadzić samochód?|Ти вмієш водити машину?|Tomek myje samochód w każdą sobotę.|Томек миє авто щосуботи.
+rower|велосипед|Latem jeżdżę na rowerze.|Влітку я їжджу на велосипеді.|Ukradli mi rower.|У мене вкрали велосипед.|Do pracy Ola jeździ rowerem.|На роботу Оля їздить велосипедом.
+samolot|літак|Samolot ląduje o północy.|Літак приземляється опівночі.|Boję się latać samolotem.|Я боюся літати літаком.|Samolot spóźnił się dwie godziny.|Літак запізнився на дві години.
+bilet|квиток|Poproszę bilet do Warszawy.|Квиток до Варшави, будь ласка.|Skasuj bilet w autobusie.|Прокомпостуй квиток в автобусі.|Bilet kupisz w automacie.|Квиток купиш в автоматі.
+peron|платформа|Z którego peronu odjeżdża pociąg?|З якої платформи відправляється поїзд?|Czekamy na peronie trzecim.|Ми чекаємо на третій платформі.|Na peronie wieje zimny wiatr.|На платформі дме холодний вітер.
+korek|затор; корок|Stoję w korku.|Я стою в заторі.|Rano zawsze są korki.|Зранку завжди затори.|Przez korek spóźniłam się na rozmowę.|Через затор я запізнилася на співбесіду.
+kierowca|водій|Kierowca czeka przed domem.|Водій чекає перед будинком.|Zapytaj kierowcę o przystanek.|Спитай водія про зупинку.|Kierowca zamknął drzwi i ruszył.|Водій зачинив двері й рушив.
+pieszy|пішохід|Pieszy ma pierwszeństwo na pasach.|Пішохід має перевагу на переході.|To droga tylko dla pieszych.|Це дорога лише для пішоходів.|Pieszy ma tu pierwszeństwo.|Пішохід тут має перевагу.
+mapa|карта|Pokaż mi to na mapie.|Покажи мені це на карті.|Mam mapę miasta w telefonie.|У мене є карта міста в телефоні.|Zaznacz nasz hotel na mapie.|Познач наш готель на карті.
+blisko|близько|Szkoła jest blisko domu.|Школа близько від дому.|Mieszkamy blisko siebie.|Ми живемо близько одне від одного.|Do morza mamy blisko, tylko kilometr.|До моря нам близько, лише кілометр.
+daleko|далеко|Czy to daleko stąd?|Це далеко звідси?|Praca jest daleko od domu.|Робота далеко від дому.|Z domu do szkoły nie jest daleko.|Від дому до школи недалеко.
+prosto|прямо|Idź prosto, a potem w lewo.|Іди прямо, а потім ліворуч.|Proszę iść cały czas prosto.|Ідіть увесь час прямо.|Proszę iść prosto do kościoła.|Ідіть прямо до костелу.
+skręcić|повернути|Skręć w lewo za bankiem.|Поверни ліворуч за банком.|Musimy skręcić na światłach.|Нам треба повернути на світлофорі.|Za apteką musisz skręcić w lewo.|За аптекою треба повернути ліворуч.
+wsiadać|сідати (у транспорт)|Wsiadamy do autobusu.|Ми сідаємо в автобус.|Proszę wsiadać, drzwi się zamykają.|Прошу сідати, двері зачиняються.|Babcia wolno wsiada do autobusu.|Бабуся повільно сідає в автобус.
+wysiadać|виходити (з транспорту)|Gdzie pan wysiada?|Де ви виходите?|Wysiadamy na ostatnim przystanku.|Ми виходимо на останній зупинці.|Wysiadamy na następnej stacji.|Ми виходимо на наступній станції.
+przesiadka|пересадка|Jadę do Wrocławia z jedną przesiadką.|Я їду до Вроцлава з однією пересадкою.|Mam tylko pięć minut na przesiadkę.|На пересадку в мене лише п'ять хвилин.|Mam jedną przesiadkę w Poznaniu.|У мене одна пересадка в Познані.
+opóźnienie|запізнення|Pociąg ma godzinę opóźnienia.|Поїзд запізнюється на годину.|Przepraszamy za opóźnienie.|Перепрошуємо за затримку.|Przepraszamy za opóźnienie pociągu.|Перепрошуємо за запізнення поїзда.
+zgubić się|заблукати|Zgubiłem się w starym mieście.|Я заблукав у старому місті.|Łatwo się tu zgubić.|Тут легко заблукати.|W tym lesie łatwo się zgubić.|У цьому лісі легко заблукати.
 # Покупки і гроші
-pieniądze|гроші|Nie mam przy sobie pieniędzy.|У мене немає з собою грошей.|Oszczędzam pieniądze na wakacje.|Я заощаджую гроші на відпустку.
-gotówka|готівка|Płacę gotówką.|Я плачу готівкою.|Czy można tu wypłacić gotówkę?|Чи можна тут зняти готівку?
-karta|картка|Mogę zapłacić kartą?|Можна заплатити карткою?|Zgubiłem kartę do bankomatu.|Я загубив картку для банкомата.
-cena|ціна|Jaka jest cena tego telefonu?|Яка ціна цього телефона?|Ceny znowu rosną.|Ціни знову ростуть.
-zniżka|знижка|Studenci mają zniżkę.|Студенти мають знижку.|Dostałam dziesięć procent zniżki.|Я отримала десять відсотків знижки.
-promocja|акція|Ta kawa jest w promocji.|Ця кава за акцією.|Promocja trwa do niedzieli.|Акція триває до неділі.
-paragon|чек|Zachowaj paragon.|Збережи чек.|Bez paragonu nie przyjmą zwrotu.|Без чека повернення не приймуть.
-reszta|решта|Reszty nie trzeba.|Решти не треба.|Proszę, oto pana reszta.|Прошу, ось ваша решта.
-kasa|каса|Proszę zapłacić przy kasie.|Заплатіть, будь ласка, на касі.|Kasa numer dwa jest wolna.|Каса номер два вільна.
-kolejka|черга|Kto jest ostatni w kolejce?|Хто останній у черзі?|Stałam w kolejce pół godziny.|Я стояла в черзі пів години.
-koszyk|кошик|Weź koszyk przy wejściu.|Візьми кошик біля входу.|Dodałem książkę do koszyka.|Я додав книжку в кошик.
-torba|сумка|Ta torba jest bardzo ciężka.|Ця сумка дуже важка.|Potrzebuje pani torby?|Вам потрібен пакет?
-rozmiar|розмір|Jaki rozmiar pan nosi?|Який розмір ви носите?|Czy jest większy rozmiar?|Чи є більший розмір?
-przymierzalnia|примірювальна|Gdzie jest przymierzalnia?|Де примірювальна?|Przymierzalnia jest zajęta.|Примірювальна зайнята.
-sprzedawca|продавець|Sprzedawca był bardzo uprzejmy.|Продавець був дуже ввічливий.|Zapytaj sprzedawcę o cenę.|Спитай у продавця ціну.
-klient|клієнт, покупець|Klient chce zwrócić buty.|Покупець хоче повернути взуття.|Mamy wielu stałych klientów.|У нас багато постійних клієнтів.
-tani|дешевий|Znalazłem tani hotel.|Я знайшов дешевий готель.|Tanie rzeczy szybko się psują.|Дешеві речі швидко псуються.
-drogi|дорогий|Ten płaszcz jest za drogi.|Це пальто надто дороге.|To droga dzielnica.|Це дорогий район.
-kosztować|коштувати|Ile to kosztuje?|Скільки це коштує?|Bilety kosztują trzydzieści złotych.|Квитки коштують тридцять злотих.
-płacić|платити|Kto płaci za obiad?|Хто платить за обід?|Płacę za internet co miesiąc.|Я плачу за інтернет щомісяця.
-kupować|купувати|Kupuję ubrania w internecie.|Я купую одяг в інтернеті.|Nie kupuj tego, to za drogo.|Не купуй цього, це задорого.
-sprzedawać|продавати|Sprzedaję stary rower.|Я продаю старий велосипед.|Tu sprzedają świeże ryby.|Тут продають свіжу рибу.
-zwrócić|повернути|Chcę zwrócić te spodnie.|Я хочу повернути ці штани.|Zwróć mi książkę do piątku.|Поверни мені книжку до п'ятниці.
-wymienić|обміняти|Czy mogę wymienić to na inny kolor?|Чи можу я обміняти це на інший колір?|Muszę wymienić euro na złote.|Мені треба обміняти євро на злоті.
-pożyczyć|позичити|Pożyczysz mi sto złotych?|Позичиш мені сто злотих?|Pożyczyłem parasol od sąsiada.|Я позичив парасольку в сусіда.
-oszczędzać|заощаджувати|Oszczędzamy na mieszkanie.|Ми заощаджуємо на квартиру.|Trzeba oszczędzać wodę.|Треба економити воду.
-wydawać|витрачати|Wydaję za dużo na jedzenie.|Я витрачаю забагато на їжу.|Ile wydajesz na transport?|Скільки ти витрачаєш на транспорт?
-konto|рахунок (банківський)|Chcę otworzyć konto.|Я хочу відкрити рахунок.|Pieniądze są już na koncie.|Гроші вже на рахунку.
+pieniądze|гроші|Nie mam przy sobie pieniędzy.|У мене немає з собою грошей.|Oszczędzam pieniądze na wakacje.|Я заощаджую гроші на відпустку.|Pieniądze leżą w szufladzie.|Гроші лежать у шухляді.
+gotówka|готівка|Płacę gotówką.|Я плачу готівкою.|Czy można tu wypłacić gotówkę?|Чи можна тут зняти готівку?|Na targu przyjmują tylko gotówkę.|На ринку приймають лише готівку.
+karta|картка|Mogę zapłacić kartą?|Можна заплатити карткою?|Zgubiłem kartę do bankomatu.|Я загубив картку для банкомата.|Czy mogę zapłacić kartą?|Можна заплатити карткою?
+cena|ціна|Jaka jest cena tego telefonu?|Яка ціна цього телефона?|Ceny znowu rosną.|Ціни знову ростуть.|Cena masła znowu wzrosła.|Ціна масла знову зросла.
+zniżka|знижка|Studenci mają zniżkę.|Студенти мають знижку.|Dostałam dziesięć procent zniżki.|Я отримала десять відсотків знижки.|Dla studentów mamy zniżkę.|Для студентів у нас знижка.
+promocja|акція|Ta kawa jest w promocji.|Ця кава за акцією.|Promocja trwa do niedzieli.|Акція триває до неділі.|W tym tygodniu jest promocja na kawę.|Цього тижня акція на каву.
+paragon|чек|Zachowaj paragon.|Збережи чек.|Bez paragonu nie przyjmą zwrotu.|Без чека повернення не приймуть.|Na paragonie jest zła cena.|На чеку неправильна ціна.
+reszta|решта|Reszty nie trzeba.|Решти не треба.|Proszę, oto pana reszta.|Прошу, ось ваша решта.|Reszty nie trzeba, dziękuję.|Решти не треба, дякую.
+kasa|каса|Proszę zapłacić przy kasie.|Заплатіть, будь ласка, на касі.|Kasa numer dwa jest wolna.|Каса номер два вільна.|Druga kasa już otwarta, zapraszam.|Друга каса вже відкрита, прошу.
+kolejka|черга|Kto jest ostatni w kolejce?|Хто останній у черзі?|Stałam w kolejce pół godziny.|Я стояла в черзі пів години.|Kolejka do lekarza jest bardzo długa.|Черга до лікаря дуже довга.
+koszyk|кошик|Weź koszyk przy wejściu.|Візьми кошик біля входу.|Dodałem książkę do koszyka.|Я додав книжку в кошик.|Włóż mleko do koszyka.|Поклади молоко в кошик.
+torba|сумка|Ta torba jest bardzo ciężka.|Ця сумка дуже важка.|Potrzebuje pani torby?|Вам потрібен пакет?|Ta torba waży dwadzieścia kilo.|Ця сумка важить двадцять кіло.
+rozmiar|розмір|Jaki rozmiar pan nosi?|Який розмір ви носите?|Czy jest większy rozmiar?|Чи є більший розмір?|Jaki rozmiar buta pan nosi?|Який розмір взуття ви носите?
+przymierzalnia|примірювальна|Gdzie jest przymierzalnia?|Де примірювальна?|Przymierzalnia jest zajęta.|Примірювальна зайнята.|Przymierzalnia jest obok kasy.|Примірювальна біля каси.
+sprzedawca|продавець|Sprzedawca był bardzo uprzejmy.|Продавець був дуже ввічливий.|Zapytaj sprzedawcę o cenę.|Спитай у продавця ціну.|Sprzedawca zapakował mi prezent.|Продавець запакував мені подарунок.
+klient|клієнт, покупець|Klient chce zwrócić buty.|Покупець хоче повернути взуття.|Mamy wielu stałych klientów.|У нас багато постійних клієнтів.|Klient ma zawsze rację.|Клієнт завжди має рацію.
+tani|дешевий|Znalazłem tani hotel.|Я знайшов дешевий готель.|Tanie rzeczy szybko się psują.|Дешеві речі швидко псуються.|Znalazłem tani hotel nad morzem.|Я знайшов дешевий готель біля моря.
+drogi|дорогий|Ten płaszcz jest za drogi.|Це пальто надто дороге.|To droga dzielnica.|Це дорогий район.|Ten pierścionek jest dla mnie za drogi.|Ця каблучка для мене задорога.
+kosztować|коштувати|Ile to kosztuje?|Скільки це коштує?|Bilety kosztują trzydzieści złotych.|Квитки коштують тридцять злотих.|Ile kosztuje bilet do Wrocławia?|Скільки коштує квиток до Вроцлава?
+płacić|платити|Kto płaci za obiad?|Хто платить за обід?|Płacę za internet co miesiąc.|Я плачу за інтернет щомісяця.|Kto dzisiaj płaci za obiad?|Хто сьогодні платить за обід?
+kupować|купувати|Kupuję ubrania w internecie.|Я купую одяг в інтернеті.|Nie kupuj tego, to za drogo.|Не купуй цього, це задорого.|Warzywa kupujemy na targu.|Овочі ми купуємо на ринку.
+sprzedawać|продавати|Sprzedaję stary rower.|Я продаю старий велосипед.|Tu sprzedają świeże ryby.|Тут продають свіжу рибу.|Sąsiad sprzedaje miód z własnej pasieki.|Сусід продає мед із власної пасіки.
+zwrócić|повернути|Chcę zwrócić te spodnie.|Я хочу повернути ці штани.|Zwróć mi książkę do piątku.|Поверни мені книжку до п'ятниці.|Muszę zwrócić książki do piątku.|Мені треба повернути книжки до п'ятниці.
+wymienić|обміняти|Czy mogę wymienić to na inny kolor?|Чи можу я обміняти це на інший колір?|Muszę wymienić euro na złote.|Мені треба обміняти євро на злоті.|Chcę wymienić euro na złote.|Хочу обміняти євро на злоті.
+pożyczyć|позичити|Pożyczysz mi sto złotych?|Позичиш мені сто злотих?|Pożyczyłem parasol od sąsiada.|Я позичив парасольку в сусіда.|Pożyczysz mi dwadzieścia złotych?|Позичиш мені двадцять злотих?
+oszczędzać|заощаджувати|Oszczędzamy na mieszkanie.|Ми заощаджуємо на квартиру.|Trzeba oszczędzać wodę.|Треба економити воду.|Oszczędzamy na nowy samochód.|Ми заощаджуємо на нове авто.
+wydawać|витрачати|Wydaję za dużo na jedzenie.|Я витрачаю забагато на їжу.|Ile wydajesz na transport?|Скільки ти витрачаєш на транспорт?|Marek wydaje za dużo na gry.|Марек витрачає забагато на ігри.
+konto|рахунок (банківський)|Chcę otworzyć konto.|Я хочу відкрити рахунок.|Pieniądze są już na koncie.|Гроші вже на рахунку.|Pensja wpływa na konto dziesiątego.|Зарплата надходить на рахунок десятого.
 # Одяг і кольори
-ubranie|одяг|Potrzebuję ciepłych ubrań.|Мені потрібен теплий одяг.|To ubranie jest brudne.|Цей одяг брудний.
-koszula|сорочка|Biała koszula pasuje do garnituru.|Біла сорочка пасує до костюма.|Wyprasuj mi koszulę.|Випрасуй мені сорочку.
-koszulka|футболка|Kupiłem dwie koszulki.|Я купив дві футболки.|Ta koszulka jest za mała.|Ця футболка замала.
-spodnie|штани|Te spodnie są za długie.|Ці штани задовгі.|Noszę czarne spodnie.|Я ношу чорні штани.
-sukienka|сукня|Jaka ładna sukienka!|Яка гарна сукня!|Szukam sukienki na wesele.|Я шукаю сукню на весілля.
-spódnica|спідниця|Ta spódnica jest z wełny.|Ця спідниця з вовни.|Do biura noszę spódnicę.|В офіс я ношу спідницю.
-sweter|светр|Załóż sweter, jest zimno.|Одягни светр, холодно.|Babcia zrobiła mi sweter.|Бабуся сплела мені светр.
-kurtka|куртка|Zapomniałem kurtki.|Я забув куртку.|Ta kurtka jest nieprzemakalna.|Ця куртка непромокальна.
-płaszcz|пальто|Zimą chodzę w płaszczu.|Взимку я ходжу в пальті.|Powieś płaszcz w szafie.|Повісь пальто в шафу.
-buty|взуття|Zdejmij buty przy wejściu.|Зніми взуття біля входу.|Kupiłam wygodne buty.|Я купила зручне взуття.
-skarpetki|шкарпетки|Nie mogę znaleźć drugiej skarpetki.|Не можу знайти другу шкарпетку.|Skarpetki są w szufladzie.|Шкарпетки в шухляді.
-czapka|шапка|Weź czapkę, pada śnieg.|Візьми шапку, йде сніг.|Dziecko zgubiło czapkę.|Дитина загубила шапку.
-szalik|шарф|Dostałam szalik na święta.|Я отримала шарф на свята.|Ten szalik jest bardzo miękki.|Цей шарф дуже м'який.
-rękawiczki|рукавички|W rękawiczkach nie mogę pisać.|У рукавичках я не можу писати.|Kup ciepłe rękawiczki.|Купи теплі рукавички.
-okulary|окуляри|Bez okularów nic nie widzę.|Без окулярів я нічого не бачу.|Nosi okulary od dziecka.|Він носить окуляри з дитинства.
-kieszeń|кишеня|Telefon mam w kieszeni.|Телефон у мене в кишені.|Ta kurtka ma cztery kieszenie.|У цій куртці чотири кишені.
-kolor|колір|Jaki kolor lubisz najbardziej?|Який колір ти любиш найбільше?|Ten kolor ci pasuje.|Цей колір тобі пасує.
-biały|білий|Na stole leży biały obrus.|На столі лежить біла скатертина.|Biały śnieg pokrył miasto.|Білий сніг укрив місто.
-czarny|чорний|Mam czarnego kota.|У мене чорний кіт.|Czarne chmury oznaczają deszcz.|Чорні хмари означають дощ.
-czerwony|червоний|Czerwone światło znaczy stój.|Червоне світло означає стій.|Kupiła czerwone jabłka.|Вона купила червоні яблука.
-niebieski|синій, голубий|Ma niebieskie oczy.|У нього блакитні очі.|Niebieska teczka jest moja.|Синя папка моя.
-zielony|зелений|Lubię zieloną herbatę.|Я люблю зелений чай.|Przechodzimy na zielonym świetle.|Ми переходимо на зелене світло.
-żółty|жовтий|Jesienią liście są żółte.|Восени листя жовте.|Żółty autobus wiezie dzieci do szkoły.|Жовтий автобус везе дітей до школи.
-szary|сірий|Niebo jest dziś szare.|Небо сьогодні сіре.|Nosi szary garnitur.|Він носить сірий костюм.
-brązowy|коричневий|Pies jest brązowy.|Собака коричневий.|Kupiłem brązowe buty.|Я купив коричневе взуття.
-nosić|носити|Nie noszę krawata.|Я не ношу краватки.|Ona zawsze nosi sukienki.|Вона завжди носить сукні.
-założyć|одягнути|Co założysz na egzamin?|Що ти одягнеш на іспит?|Założyła nowy płaszcz.|Вона одягла нове пальто.
-zdjąć|зняти|Proszę zdjąć kurtkę.|Зніміть, будь ласка, куртку.|Zdjął buty i usiadł.|Він зняв взуття й сів.
-przymierzyć|приміряти|Chciałabym przymierzyć tę sukienkę.|Я хотіла б приміряти цю сукню.|Przymierz większy rozmiar.|Приміряй більший розмір.
+ubranie|одяг|Potrzebuję ciepłych ubrań.|Мені потрібен теплий одяг.|To ubranie jest brudne.|Цей одяг брудний.|Mokre ubranie powieś w łazience.|Мокрий одяг повісь у ванній.
+koszula|сорочка|Biała koszula pasuje do garnituru.|Біла сорочка пасує до костюма.|Wyprasuj mi koszulę.|Випрасуй мені сорочку.|Do garnituru włóż białą koszulę.|До костюма одягни білу сорочку.
+koszulka|футболка|Kupiłem dwie koszulki.|Я купив дві футболки.|Ta koszulka jest za mała.|Ця футболка замала.|Kupiłem synowi koszulkę z lwem.|Я купив синові футболку з левом.
+spodnie|штани|Te spodnie są za długie.|Ці штани задовгі.|Noszę czarne spodnie.|Я ношу чорні штани.|Te spodnie są na mnie za krótkie.|Ці штани на мене закороткі.
+sukienka|сукня|Jaka ładna sukienka!|Яка гарна сукня!|Szukam sukienki na wesele.|Я шукаю сукню на весілля.|Ola szuka sukienki na wesele.|Оля шукає сукню на весілля.
+spódnica|спідниця|Ta spódnica jest z wełny.|Ця спідниця з вовни.|Do biura noszę spódnicę.|В офіс я ношу спідницю.|Spódnica ma dwie małe kieszenie.|Спідниця має дві маленькі кишені.
+sweter|светр|Załóż sweter, jest zimno.|Одягни светр, холодно.|Babcia zrobiła mi sweter.|Бабуся сплела мені светр.|Babcia zrobiła mi wełniany sweter.|Бабуся зв'язала мені вовняний светр.
+kurtka|куртка|Zapomniałem kurtki.|Я забув куртку.|Ta kurtka jest nieprzemakalna.|Ця куртка непромокальна.|Weź kurtkę, wieczorem będzie chłodno.|Візьми куртку, увечері буде прохолодно.
+płaszcz|пальто|Zimą chodzę w płaszczu.|Взимку я ходжу в пальті.|Powieś płaszcz w szafie.|Повісь пальто в шафу.|Zimowy płaszcz oddałam do pralni.|Зимове пальто я віддала в хімчистку.
+buty|взуття|Zdejmij buty przy wejściu.|Зніми взуття біля входу.|Kupiłam wygodne buty.|Я купила зручне взуття.|Buty zostaw przy drzwiach.|Взуття залиш біля дверей.
+skarpetki|шкарпетки|Nie mogę znaleźć drugiej skarpetki.|Не можу знайти другу шкарпетку.|Skarpetki są w szufladzie.|Шкарпетки в шухляді.|Mam dziurę w skarpetce.|У мене дірка в шкарпетці.
+czapka|шапка|Weź czapkę, pada śnieg.|Візьми шапку, йде сніг.|Dziecko zgubiło czapkę.|Дитина загубила шапку.|Mróz! Gdzie jest moja czapka?|Мороз! Де моя шапка?
+szalik|шарф|Dostałam szalik na święta.|Я отримала шарф на свята.|Ten szalik jest bardzo miękki.|Цей шарф дуже м'який.|Owiń szyję szalikiem.|Обмотай шию шарфом.
+rękawiczki|рукавички|W rękawiczkach nie mogę pisać.|У рукавичках я не можу писати.|Kup ciepłe rękawiczki.|Купи теплі рукавички.|Zgubiłem jedną rękawiczkę.|Я загубив одну рукавичку.
+okulary|окуляри|Bez okularów nic nie widzę.|Без окулярів я нічого не бачу.|Nosi okulary od dziecka.|Він носить окуляри з дитинства.|Dziadek szuka okularów, a ma je na nosie.|Дідусь шукає окуляри, а вони в нього на носі.
+kieszeń|кишеня|Telefon mam w kieszeni.|Телефон у мене в кишені.|Ta kurtka ma cztery kieszenie.|У цій куртці чотири кишені.|Klucze są w kieszeni kurtki.|Ключі в кишені куртки.
+kolor|колір|Jaki kolor lubisz najbardziej?|Який колір ти любиш найбільше?|Ten kolor ci pasuje.|Цей колір тобі пасує.|Jaki kolor lubi twoja mama?|Який колір любить твоя мама?
+biały|білий|Na stole leży biały obrus.|На столі лежить біла скатертина.|Biały śnieg pokrył miasto.|Білий сніг укрив місто.|Biały kot śpi na parapecie.|Білий кіт спить на підвіконні.
+czarny|чорний|Mam czarnego kota.|У мене чорний кіт.|Czarne chmury oznaczają deszcz.|Чорні хмари означають дощ.|Poproszę czarną kawę.|Чорну каву, будь ласка.
+czerwony|червоний|Czerwone światło znaczy stój.|Червоне світло означає стій.|Kupiła czerwone jabłka.|Вона купила червоні яблука.|Czerwony tramwaj właśnie odjechał.|Червоний трамвай щойно від'їхав.
+niebieski|синій, голубий|Ma niebieskie oczy.|У нього блакитні очі.|Niebieska teczka jest moja.|Синя папка моя.|Kasia ma niebieskie oczy.|У Касі сині очі.
+zielony|зелений|Lubię zieloną herbatę.|Я люблю зелений чай.|Przechodzimy na zielonym świetle.|Ми переходимо на зелене світло.|Wolę zieloną herbatę.|Я волію зелений чай.
+żółty|жовтий|Jesienią liście są żółte.|Восени листя жовте.|Żółty autobus wiezie dzieci do szkoły.|Жовтий автобус везе дітей до школи.|Jesienią liście robią się żółte.|Восени листя жовтіє.
+szary|сірий|Niebo jest dziś szare.|Небо сьогодні сіре.|Nosi szary garnitur.|Він носить сірий костюм.|Dziś niebo jest szare i smutne.|Сьогодні небо сіре й сумне.
+brązowy|коричневий|Pies jest brązowy.|Собака коричневий.|Kupiłem brązowe buty.|Я купив коричневе взуття.|Lubię brązowy chleb z ziarnami.|Я люблю темний хліб із зернами.
+nosić|носити|Nie noszę krawata.|Я не ношу краватки.|Ona zawsze nosi sukienki.|Вона завжди носить сукні.|Tata nosi wąsy od dwudziestu lat.|Тато носить вуса двадцять років.
+założyć|одягнути|Co założysz na egzamin?|Що ти одягнеш на іспит?|Założyła nowy płaszcz.|Вона одягла нове пальто.|Muszę założyć coś cieplejszego.|Мені треба вдягти щось тепліше.
+zdjąć|зняти|Proszę zdjąć kurtkę.|Зніміть, будь ласка, куртку.|Zdjął buty i usiadł.|Він зняв взуття й сів.|Zdejmij buty w przedpokoju.|Зніми взуття в передпокої.
+przymierzyć|приміряти|Chciałabym przymierzyć tę sukienkę.|Я хотіла б приміряти цю сукню.|Przymierz większy rozmiar.|Приміряй більший розмір.|Czy mogę przymierzyć te buty?|Можна приміряти ці черевики?
 # Час і календар
-czas|час|Nie mam teraz czasu.|Я зараз не маю часу.|Czas szybko mija.|Час швидко минає.
-godzina|година|Która jest godzina?|Котра година?|Lekcja trwa godzinę.|Урок триває годину.
-minuta|хвилина|Będę za pięć minut.|Я буду за п'ять хвилин.|Poczekaj minutę.|Почекай хвилину.
-dzień|день|Jaki dziś dzień?|Який сьогодні день?|Pracuję osiem godzin na dzień.|Я працюю вісім годин на день.
-noc|ніч|Pracował całą noc.|Він працював усю ніч.|W nocy było bardzo zimno.|Вночі було дуже холодно.
-rano|зранку; ранок|Rano zawsze się spieszę.|Зранку я завжди поспішаю.|Wstaję wcześnie rano.|Я встаю рано-вранці.
-wieczór|вечір|Wieczorem oglądam filmy.|Увечері я дивлюся фільми.|To był miły wieczór.|Це був приємний вечір.
-tydzień|тиждень|W przyszłym tygodniu mam egzamin.|Наступного тижня в мене іспит.|Tydzień ma siedem dni.|Тиждень має сім днів.
-miesiąc|місяць|Mieszkam tu od miesiąca.|Я живу тут місяць.|W tym miesiącu mam dużo pracy.|Цього місяця в мене багато роботи.
-rok|рік|Uczę się polskiego od roku.|Я вчу польську рік.|W przyszłym roku zacznę studia.|Наступного року я почну навчання.
-dzisiaj|сьогодні|Dzisiaj jest piątek.|Сьогодні п'ятниця.|Co robisz dzisiaj po pracy?|Що ти робиш сьогодні після роботи?
-jutro|завтра|Jutro nie idę do pracy.|Завтра я не йду на роботу.|Zadzwonię do ciebie jutro.|Я подзвоню тобі завтра.
-wczoraj|учора|Wczoraj byłem w kinie.|Учора я був у кіно.|Co robiłaś wczoraj wieczorem?|Що ти робила вчора ввечері?
-teraz|зараз|Teraz uczę się słówek.|Зараз я вчу слова.|Nie mogę teraz rozmawiać.|Я не можу зараз говорити.
-zawsze|завжди|Zawsze piję kawę rano.|Я завжди п'ю каву зранку.|Ona zawsze się uśmiecha.|Вона завжди усміхається.
-często|часто|Często chodzę do biblioteki.|Я часто ходжу в бібліотеку.|Jak często ćwiczysz?|Як часто ти тренуєшся?
-czasami|іноді|Czasami gotuję ukraiński barszcz.|Іноді я готую український борщ.|Czasami trudno go zrozumieć.|Іноді його важко зрозуміти.
-rzadko|рідко|Rzadko oglądam telewizję.|Я рідко дивлюся телевізор.|Rzadko się widujemy.|Ми рідко бачимося.
-nigdy|ніколи|Nigdy nie byłem w Hiszpanii.|Я ніколи не був в Іспанії.|Nigdy nie mów nigdy.|Ніколи не кажи ніколи.
-wcześnie|рано|Przyszedłeś za wcześnie.|Ти прийшов зарано.|Jutro muszę wcześnie wstać.|Завтра мені треба рано встати.
-późno|пізно|Jest już późno, idę spać.|Уже пізно, я йду спати.|Lepiej późno niż wcale.|Краще пізно, ніж ніколи.
-wiosna|весна|Wiosną wszystko kwitnie.|Навесні все цвіте.|Czekam na wiosnę.|Я чекаю на весну.
-lato|літо|Lato w tym roku jest gorące.|Літо цього року спекотне.|Latem jeździmy nad morze.|Влітку ми їздимо на море.
-jesień|осінь|Jesienią często pada.|Восени часто дощить.|Lubię złotą jesień.|Я люблю золоту осінь.
-zima|зима|Zimą jeżdżę na nartach.|Взимку я катаюся на лижах.|Tej zimy nie było śniegu.|Цієї зими не було снігу.
-początek|початок|Na początku było trudno.|Спочатку було важко.|To dopiero początek.|Це тільки початок.
-koniec|кінець|Zostałem do końca filmu.|Я залишився до кінця фільму.|Na końcu ulicy jest park.|У кінці вулиці парк.
-trwać|тривати|Film trwa dwie godziny.|Фільм триває дві години.|Jak długo trwa kurs?|Як довго триває курс?
-spóźnić się|запізнитися|Przepraszam, spóźniłem się.|Перепрошую, я запізнився.|Nie spóźnij się na pociąg.|Не запізнися на поїзд.
+czas|час|Nie mam teraz czasu.|Я зараз не маю часу.|Czas szybko mija.|Час швидко минає.|Nie mam dziś czasu na kino.|Сьогодні я не маю часу на кіно.
+godzina|година|Która jest godzina?|Котра година?|Lekcja trwa godzinę.|Урок триває годину.|O której godzinie kończysz?|О котрій годині ти закінчуєш?
+minuta|хвилина|Będę za pięć minut.|Я буду за п'ять хвилин.|Poczekaj minutę.|Почекай хвилину.|Zaraz wracam, daj mi minutę.|Зараз повернуся, дай мені хвилину.
+dzień|день|Jaki dziś dzień?|Який сьогодні день?|Pracuję osiem godzin na dzień.|Я працюю вісім годин на день.|Dzień dobry, w czym mogę pomóc?|Добрий день, чим можу допомогти?
+noc|ніч|Pracował całą noc.|Він працював усю ніч.|W nocy było bardzo zimno.|Вночі було дуже холодно.|W nocy słychać tylko sowy.|Уночі чути лише сов.
+rano|зранку; ранок|Rano zawsze się spieszę.|Зранку я завжди поспішаю.|Wstaję wcześnie rano.|Я встаю рано-вранці.|Rano piję szklankę wody.|Зранку я п'ю склянку води.
+wieczór|вечір|Wieczorem oglądam filmy.|Увечері я дивлюся фільми.|To był miły wieczór.|Це був приємний вечір.|Wieczorem w domu jest spokojnie.|Увечері вдома спокійно.
+tydzień|тиждень|W przyszłym tygodniu mam egzamin.|Наступного тижня в мене іспит.|Tydzień ma siedem dni.|Тиждень має сім днів.|Kurs trwa cały tydzień.|Курс триває цілий тиждень.
+miesiąc|місяць|Mieszkam tu od miesiąca.|Я живу тут місяць.|W tym miesiącu mam dużo pracy.|Цього місяця в мене багато роботи.|Za miesiąc jedziemy w góry.|За місяць їдемо в гори.
+rok|рік|Uczę się polskiego od roku.|Я вчу польську рік.|W przyszłym roku zacznę studia.|Наступного року я почну навчання.|W tym roku kończę trzydzieści lat.|Цього року мені виповнюється тридцять.
+dzisiaj|сьогодні|Dzisiaj jest piątek.|Сьогодні п'ятниця.|Co robisz dzisiaj po pracy?|Що ти робиш сьогодні після роботи?|Dzisiaj gotuje tata.|Сьогодні готує тато.
+jutro|завтра|Jutro nie idę do pracy.|Завтра я не йду на роботу.|Zadzwonię do ciebie jutro.|Я подзвоню тобі завтра.|Jutro Marek ma egzamin.|Завтра в Марека іспит.
+wczoraj|учора|Wczoraj byłem w kinie.|Учора я був у кіно.|Co robiłaś wczoraj wieczorem?|Що ти робила вчора ввечері?|Wczoraj padało przez cały dzień.|Учора цілий день дощило.
+teraz|зараз|Teraz uczę się słówek.|Зараз я вчу слова.|Nie mogę teraz rozmawiać.|Я не можу зараз говорити.|Teraz nie mogę rozmawiać.|Зараз я не можу розмовляти.
+zawsze|завжди|Zawsze piję kawę rano.|Я завжди п'ю каву зранку.|Ona zawsze się uśmiecha.|Вона завжди усміхається.|Ola zawsze się uśmiecha.|Оля завжди усміхається.
+często|часто|Często chodzę do biblioteki.|Я часто ходжу в бібліотеку.|Jak często ćwiczysz?|Як часто ти тренуєшся?|Jak często chodzisz na basen?|Як часто ти ходиш у басейн?
+czasami|іноді|Czasami gotuję ukraiński barszcz.|Іноді я готую український борщ.|Czasami trudno go zrozumieć.|Іноді його важко зрозуміти.|Czasami jemy obiad w pracy.|Іноді ми обідаємо на роботі.
+rzadko|рідко|Rzadko oglądam telewizję.|Я рідко дивлюся телевізор.|Rzadko się widujemy.|Ми рідко бачимося.|Paweł rzadko ogląda telewizję.|Павел рідко дивиться телевізор.
+nigdy|ніколи|Nigdy nie byłem w Hiszpanii.|Я ніколи не був в Іспанії.|Nigdy nie mów nigdy.|Ніколи не кажи ніколи.|Nigdy nie byłem w Paryżu.|Я ніколи не був у Парижі.
+wcześnie|рано|Przyszedłeś za wcześnie.|Ти прийшов зарано.|Jutro muszę wcześnie wstać.|Завтра мені треба рано встати.|Zimą wcześnie robi się ciemno.|Узимку рано темніє.
+późno|пізно|Jest już późno, idę spać.|Уже пізно, я йду спати.|Lepiej późno niż wcale.|Краще пізно, ніж ніколи.|Jest już późno, chodźmy spać.|Уже пізно, ходімо спати.
+wiosna|весна|Wiosną wszystko kwitnie.|Навесні все цвіте.|Czekam na wiosnę.|Я чекаю на весну.|Wiosną sadzimy pomidory.|Навесні ми садимо помідори.
+lato|літо|Lato w tym roku jest gorące.|Літо цього року спекотне.|Latem jeździmy nad morze.|Влітку ми їздимо на море.|Lato spędzamy u dziadków.|Літо ми проводимо в дідуся з бабусею.
+jesień|осінь|Jesienią często pada.|Восени часто дощить.|Lubię złotą jesień.|Я люблю золоту осінь.|Jesień w Tatrach jest złota.|Осінь у Татрах золота.
+zima|зима|Zimą jeżdżę na nartach.|Взимку я катаюся на лижах.|Tej zimy nie było śniegu.|Цієї зими не було снігу.|Zimą dokarmiamy ptaki.|Узимку ми підгодовуємо птахів.
+początek|початок|Na początku było trudno.|Спочатку було важко.|To dopiero początek.|Це тільки початок.|Początek filmu był nudny.|Початок фільму був нудний.
+koniec|кінець|Zostałem do końca filmu.|Я залишився до кінця фільму.|Na końcu ulicy jest park.|У кінці вулиці парк.|Na koniec zaśpiewali wszyscy.|Наприкінці заспівали всі.
+trwać|тривати|Film trwa dwie godziny.|Фільм триває дві години.|Jak długo trwa kurs?|Як довго триває курс?|Lekcja trwa czterdzieści pięć minut.|Урок триває сорок п'ять хвилин.
+spóźnić się|запізнитися|Przepraszam, spóźniłem się.|Перепрошую, я запізнився.|Nie spóźnij się na pociąg.|Не запізнися на поїзд.|Pospiesz się, bo spóźnimy się na pociąg!|Поквапся, бо запізнимося на поїзд!

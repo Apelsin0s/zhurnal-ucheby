@@ -1,93 +1,93 @@
 # People and character
-reliable|надійний|She is reliable and never misses a deadline.|Вона надійна і ніколи не пропускає термінів.|We need a reliable car for the trip.|Нам потрібна надійна машина для поїздки.
-stubborn|упертий|He is too stubborn to admit he was wrong.|Він надто впертий, щоб визнати помилку.|My stubborn dog refuses to walk in the rain.|Мій упертий собака відмовляється гуляти під дощем.
-generous|щедрий|It was generous of you to pay for dinner.|Було щедро з твого боку заплатити за вечерю.|Our neighbours are very generous people.|Наші сусіди дуже щедрі люди.
-selfish|егоїстичний|It is selfish to take the last seat.|Егоїстично займати останнє місце.|He made a selfish decision.|Він ухвалив егоїстичне рішення.
-confident|упевнений|I feel confident about the exam.|Я почуваюся впевнено щодо іспиту.|She gave a confident answer.|Вона дала впевнену відповідь.
-ambitious|амбітний|He is ambitious and wants to run his own firm.|Він амбітний і хоче мати власну фірму.|That is an ambitious plan for one year.|Це амбітний план як на один рік.
-modest|скромний|Despite his success, he is modest.|Попри успіх, він скромний.|They live in a modest flat.|Вони живуть у скромній квартирі.
-considerate|уважний до інших|Be considerate and turn the music down.|Май повагу до інших і зроби музику тихіше.|A considerate driver let us cross.|Уважний водій пропустив нас.
-bossy|владний, любить командувати|My older sister can be bossy.|Моя старша сестра буває владною.|Nobody likes a bossy colleague.|Ніхто не любить колегу, який командує.
-open-minded|відкритий до нового|Travel makes people more open-minded.|Подорожі роблять людей відкритішими до нового.|We want an open-minded team member.|Ми шукаємо людину в команду, відкриту до нового.
-narrow-minded|обмежений у поглядах|It is narrow-minded to judge by accent.|Судити за акцентом це обмеженість.|He left his narrow-minded village.|Він поїхав зі свого обмеженого в поглядах села.
-sensitive|чутливий|My skin is sensitive to the sun.|Моя шкіра чутлива до сонця.|This is a sensitive topic for him.|Для нього це болюча тема.
-sensible|розсудливий|Wear sensible shoes for the walk.|Взуй практичне взуття для прогулянки.|It was a sensible decision to wait.|Зачекати було розсудливим рішенням.
-stubbornness|упертість|His stubbornness cost him the job.|Упертість коштувала йому роботи.|I admire her stubbornness.|Я захоплююся її впертістю.
-outgoing|товариський|She is outgoing and makes friends easily.|Вона товариська і легко знаходить друзів.|The job suits an outgoing person.|Ця робота підходить товариській людині.
-moody|з мінливим настроєм|Teenagers are often moody.|Підлітки часто мають мінливий настрій.|He gets moody when he is tired.|Він стає похмурим, коли втомлений.
-trustworthy|вартий довіри|Is this website trustworthy?|Цьому сайту можна довіряти?|We need a trustworthy accountant.|Нам потрібен бухгалтер, якому можна довіряти.
-get on with|ладнати з кимось|I get on with most of my colleagues.|Я ладнаю з більшістю колег.|Do you get on with your brother?|Ти ладнаєш із братом?
-fall out with|посваритися з кимось|I fell out with my flatmate over money.|Я посварився із сусідом по квартирі через гроші.|They fell out with each other last year.|Вони посварилися торік.
-make up|помиритися; вигадати|They argued but soon made up.|Вони посварилися, але швидко помирилися.|He made up an excuse.|Він вигадав відмовку.
-look up to|захоплюватися кимось|I have always looked up to my grandfather.|Я завжди захоплювався дідусем.|Children look up to athletes.|Діти захоплюються спортсменами.
-take after|бути схожим на (рідних)|She takes after her mother.|Вона схожа на матір.|He takes after his father in character.|Характером він у батька.
-bring up|виховувати; порушити тему|She was brought up by her aunt.|Її виховала тітка.|Don't bring up politics at dinner.|Не заводь за вечерею розмови про політику.
-grow up|вирости|I grew up in a small town.|Я виріс у маленькому місті.|What do you want to be when you grow up?|Ким ти хочеш стати, коли виростеш?
-acquaintance|знайомий|He is an acquaintance, not a close friend.|Він знайомий, а не близький друг.|I ran into an old acquaintance.|Я випадково зустрів давнього знайомого.
-relative|родич|We visit our relatives at Christmas.|Ми відвідуємо родичів на Різдво.|She is a distant relative of mine.|Вона моя далека родичка.
-upbringing|виховання|He had a strict upbringing.|Він мав суворе виховання.|Her upbringing shaped her values.|Виховання сформувало її цінності.
-sibling|брат або сестра|Do you have any siblings?|У тебе є брати чи сестри?|Siblings often share a room.|Брати й сестри часто живуть в одній кімнаті.
-behaviour|поведінка|His behaviour surprised everyone.|Його поведінка здивувала всіх.|Good behaviour is rewarded here.|Тут винагороджують гарну поведінку.
-attitude|ставлення|She has a positive attitude to work.|Вона позитивно ставиться до роботи.|Change your attitude and try again.|Зміни своє ставлення і спробуй ще.
+reliable|надійний|She is reliable and never misses a deadline.|Вона надійна і ніколи не пропускає термінів.|We need a reliable car for the trip.|Нам потрібна надійна машина для поїздки.|You need reliable friends in life.|У житті потрібні надійні друзі.
+stubborn|упертий|He is too stubborn to admit he was wrong.|Він надто впертий, щоб визнати помилку.|My stubborn dog refuses to walk in the rain.|Мій упертий собака відмовляється гуляти під дощем.|My grandfather is as stubborn as a mule.|Мій дідусь упертий, як віслюк.
+generous|щедрий|It was generous of you to pay for dinner.|Було щедро з твого боку заплатити за вечерю.|Our neighbours are very generous people.|Наші сусіди дуже щедрі люди.|It was generous of you to help us.|Щедро з твого боку було нам допомогти.
+selfish|егоїстичний|It is selfish to take the last seat.|Егоїстично займати останнє місце.|He made a selfish decision.|Він ухвалив егоїстичне рішення.|Don't be selfish, share your sweets.|Не будь егоїстом, поділися цукерками.
+confident|упевнений|I feel confident about the exam.|Я почуваюся впевнено щодо іспиту.|She gave a confident answer.|Вона дала впевнену відповідь.|He gave a confident answer.|Він дав упевнену відповідь.
+ambitious|амбітний|He is ambitious and wants to run his own firm.|Він амбітний і хоче мати власну фірму.|That is an ambitious plan for one year.|Це амбітний план як на один рік.|Our plans for this year are very ambitious.|Наші плани на цей рік дуже амбітні.
+modest|скромний|Despite his success, he is modest.|Попри успіх, він скромний.|They live in a modest flat.|Вони живуть у скромній квартирі.|She is modest about her success.|Вона скромно говорить про свій успіх.
+considerate|уважний до інших|Be considerate and turn the music down.|Май повагу до інших і зроби музику тихіше.|A considerate driver let us cross.|Уважний водій пропустив нас.|A considerate driver lets people cross.|Уважний водій пропускає пішоходів.
+bossy|владний, любить командувати|My older sister can be bossy.|Моя старша сестра буває владною.|Nobody likes a bossy colleague.|Ніхто не любить колегу, який командує.|My older sister used to be so bossy.|Моя старша сестра так любила командувати.
+open-minded|відкритий до нового|Travel makes people more open-minded.|Подорожі роблять людей відкритішими до нового.|We want an open-minded team member.|Ми шукаємо людину в команду, відкриту до нового.|Travelling makes you more open-minded.|Подорожі роблять тебе відкритішим.
+narrow-minded|обмежений у поглядах|It is narrow-minded to judge by accent.|Судити за акцентом це обмеженість.|He left his narrow-minded village.|Він поїхав зі свого обмеженого в поглядах села.|I don't want to sound narrow-minded.|Не хочу здатися обмеженим.
+sensitive|чутливий|My skin is sensitive to the sun.|Моя шкіра чутлива до сонця.|This is a sensitive topic for him.|Для нього це болюча тема.|My teeth are sensitive to cold water.|Мої зуби чутливі до холодної води.
+sensible|розсудливий|Wear sensible shoes for the walk.|Взуй практичне взуття для прогулянки.|It was a sensible decision to wait.|Зачекати було розсудливим рішенням.|It would be sensible to leave early.|Було б розсудливо вийти раніше.
+stubbornness|упертість|His stubbornness cost him the job.|Упертість коштувала йому роботи.|I admire her stubbornness.|Я захоплююся її впертістю.|Stubbornness can cost you a friend.|Упертість може коштувати тобі друга.
+outgoing|товариський|She is outgoing and makes friends easily.|Вона товариська і легко знаходить друзів.|The job suits an outgoing person.|Ця робота підходить товариській людині.|We need an outgoing person for this job.|Для цієї роботи нам потрібна товариська людина.
+moody|з мінливим настроєм|Teenagers are often moody.|Підлітки часто мають мінливий настрій.|He gets moody when he is tired.|Він стає похмурим, коли втомлений.|He gets moody when he is hungry.|Коли він голодний, у нього псується настрій.
+trustworthy|вартий довіри|Is this website trustworthy?|Цьому сайту можна довіряти?|We need a trustworthy accountant.|Нам потрібен бухгалтер, якому можна довіряти.|Tom is trustworthy, tell him everything.|Том вартий довіри, розкажи йому все.
+get on with|ладнати з кимось|I get on with most of my colleagues.|Я ладнаю з більшістю колег.|Do you get on with your brother?|Ти ладнаєш із братом?|Do you get on with your neighbours?|Ти ладнаєш із сусідами?
+fall out with|посваритися з кимось|I fell out with my flatmate over money.|Я посварився із сусідом по квартирі через гроші.|They fell out with each other last year.|Вони посварилися торік.|I don't want to fall out with you.|Я не хочу з тобою сваритися.
+make up|помиритися; вигадати|They argued but soon made up.|Вони посварилися, але швидко помирилися.|He made up an excuse.|Він вигадав відмовку.|Let's make up and forget it.|Давай помиримося й забудемо.
+look up to|захоплюватися кимось|I have always looked up to my grandfather.|Я завжди захоплювався дідусем.|Children look up to athletes.|Діти захоплюються спортсменами.|Children often look up to their teachers.|Діти часто захоплюються своїми вчителями.
+take after|бути схожим на (рідних)|She takes after her mother.|Вона схожа на матір.|He takes after his father in character.|Характером він у батька.|In character I take after my father.|Характером я схожий на батька.
+bring up|виховувати; порушити тему|She was brought up by her aunt.|Її виховала тітка.|Don't bring up politics at dinner.|Не заводь за вечерею розмови про політику.|She brought up three children alone.|Вона сама виховала трьох дітей.
+grow up|вирости|I grew up in a small town.|Я виріс у маленькому місті.|What do you want to be when you grow up?|Ким ти хочеш стати, коли виростеш?|I grew up in a house by the river.|Я виріс у домі біля річки.
+acquaintance|знайомий|He is an acquaintance, not a close friend.|Він знайомий, а не близький друг.|I ran into an old acquaintance.|Я випадково зустрів давнього знайомого.|We have a mutual acquaintance.|У нас є спільний знайомий.
+relative|родич|We visit our relatives at Christmas.|Ми відвідуємо родичів на Різдво.|She is a distant relative of mine.|Вона моя далека родичка.|All my relatives came to the wedding.|На весілля приїхали всі мої родичі.
+upbringing|виховання|He had a strict upbringing.|Він мав суворе виховання.|Her upbringing shaped her values.|Виховання сформувало її цінності.|Good manners are part of your upbringing.|Гарні манери це частина виховання.
+sibling|брат або сестра|Do you have any siblings?|У тебе є брати чи сестри?|Siblings often share a room.|Брати й сестри часто живуть в одній кімнаті.|All three siblings play the piano.|Усі троє братів і сестер грають на піаніно.
+behaviour|поведінка|His behaviour surprised everyone.|Його поведінка здивувала всіх.|Good behaviour is rewarded here.|Тут винагороджують гарну поведінку.|The teacher praised their behaviour.|Учитель похвалив їхню поведінку.
+attitude|ставлення|She has a positive attitude to work.|Вона позитивно ставиться до роботи.|Change your attitude and try again.|Зміни своє ставлення і спробуй ще.|I like your positive attitude.|Мені подобається твоє позитивне ставлення.
 # Feelings and reactions
-disappointed|розчарований|I was disappointed with the result.|Я був розчарований результатом.|Don't be disappointed if it rains.|Не засмучуйся, якщо піде дощ.
-relieved|полегшено|I was relieved to hear she was safe.|Мені полегшало, коли я почув, що вона в безпеці.|He looked relieved after the test.|Після тесту він мав полегшений вигляд.
-anxious|тривожний|She feels anxious before flights.|Вона тривожиться перед польотами.|Anxious parents waited outside.|Стривожені батьки чекали надворі.
-frustrated|роздратований невдачею|He was frustrated by the slow internet.|Його дратував повільний інтернет.|I get frustrated when nobody listens.|Мене дратує, коли ніхто не слухає.
-overwhelmed|перевантажений (емоціями, справами)|I feel overwhelmed by all this work.|Я почуваюся перевантаженим усією цією роботою.|She was overwhelmed with joy.|Її переповнювала радість.
-astonished|вражений, здивований|We were astonished by the view.|Нас вразив краєвид.|I am astonished that he agreed.|Я вражений, що він погодився.
-embarrassed|збентежений|I was embarrassed when I forgot her name.|Мені стало ніяково, коли я забув її ім'я.|He gave an embarrassed smile.|Він зніяковіло усміхнувся.
-grateful|вдячний|I am grateful for your help.|Я вдячний за твою допомогу.|She was grateful to the doctors.|Вона була вдячна лікарям.
-jealous|заздрісний, ревнивий|He is jealous of his brother's success.|Він заздрить успіху брата.|Don't be jealous, it is only a friend.|Не ревнуй, це лише друг.
-exhausted|виснажений|I was exhausted after the night shift.|Я був виснажений після нічної зміни.|The exhausted runner sat down.|Виснажений бігун сів.
-be fed up with|бути ситим по горло|I am fed up with this weather.|Мені набридла ця погода.|She is fed up with waiting.|Їй набридло чекати.
-cheer up|підбадьорити|A walk will cheer you up.|Прогулянка тебе підбадьорить.|Cheer up, it is Friday!|Не сумуй, сьогодні п'ятниця!
-calm down|заспокоїтися|Calm down and tell me what happened.|Заспокойся й розкажи, що сталося.|It took him an hour to calm down.|Йому знадобилася година, щоб заспокоїтися.
-regret|шкодувати|I regret not learning to drive.|Я шкодую, що не навчився водити.|You won't regret this decision.|Ти не пошкодуєш про це рішення.
-admire|захоплюватися|I admire her patience.|Я захоплююся її терпінням.|We stopped to admire the sunset.|Ми зупинилися помилуватися заходом сонця.
-envy|заздрити|I envy your free time.|Я заздрю твоєму вільному часу.|His new bike was the envy of the street.|Його новому велосипеду заздрила вся вулиця.
-mood|настрій|She is in a good mood today.|Вона сьогодні в гарному настрої.|I am not in the mood for a party.|Я не маю настрою для вечірки.
+disappointed|розчарований|I was disappointed with the result.|Я був розчарований результатом.|Don't be disappointed if it rains.|Не засмучуйся, якщо піде дощ.|Please don't be disappointed.|Будь ласка, не засмучуйся.
+relieved|полегшено|I was relieved to hear she was safe.|Мені полегшало, коли я почув, що вона в безпеці.|He looked relieved after the test.|Після тесту він мав полегшений вигляд.|Everyone was relieved when the plane landed.|Усі відчули полегшення, коли літак сів.
+anxious|тривожний|She feels anxious before flights.|Вона тривожиться перед польотами.|Anxious parents waited outside.|Стривожені батьки чекали надворі.|I feel anxious before every exam.|Я тривожуся перед кожним іспитом.
+frustrated|роздратований невдачею|He was frustrated by the slow internet.|Його дратував повільний інтернет.|I get frustrated when nobody listens.|Мене дратує, коли ніхто не слухає.|She got frustrated and closed the book.|Вона роздратувалася й закрила книжку.
+overwhelmed|перевантажений (емоціями, справами)|I feel overwhelmed by all this work.|Я почуваюся перевантаженим усією цією роботою.|She was overwhelmed with joy.|Її переповнювала радість.|Take a break if you feel overwhelmed.|Зроби перерву, якщо почуваєшся перевантаженим.
+astonished|вражений, здивований|We were astonished by the view.|Нас вразив краєвид.|I am astonished that he agreed.|Я вражений, що він погодився.|I was astonished by the price.|Мене вразила ціна.
+embarrassed|збентежений|I was embarrassed when I forgot her name.|Мені стало ніяково, коли я забув її ім'я.|He gave an embarrassed smile.|Він зніяковіло усміхнувся.|He was embarrassed by his mistake.|Йому було ніяково через свою помилку.
+grateful|вдячний|I am grateful for your help.|Я вдячний за твою допомогу.|She was grateful to the doctors.|Вона була вдячна лікарям.|We are grateful to all our teachers.|Ми вдячні всім нашим учителям.
+jealous|заздрісний, ревнивий|He is jealous of his brother's success.|Він заздрить успіху брата.|Don't be jealous, it is only a friend.|Не ревнуй, це лише друг.|Are you jealous of my new job?|Ти заздриш моїй новій роботі?
+exhausted|виснажений|I was exhausted after the night shift.|Я був виснажений після нічної зміни.|The exhausted runner sat down.|Виснажений бігун сів.|You look exhausted, go to bed.|Ти маєш виснажений вигляд, лягай спати.
+be fed up with|бути ситим по горло|I am fed up with this weather.|Мені набридла ця погода.|She is fed up with waiting.|Їй набридло чекати.|We are fed up with this weather.|Нам набридла ця погода.
+cheer up|підбадьорити|A walk will cheer you up.|Прогулянка тебе підбадьорить.|Cheer up, it is Friday!|Не сумуй, сьогодні п'ятниця!|This song always cheers me up.|Ця пісня завжди мене підбадьорює.
+calm down|заспокоїтися|Calm down and tell me what happened.|Заспокойся й розкажи, що сталося.|It took him an hour to calm down.|Йому знадобилася година, щоб заспокоїтися.|Take a deep breath and calm down.|Глибоко вдихни й заспокойся.
+regret|шкодувати|I regret not learning to drive.|Я шкодую, що не навчився водити.|You won't regret this decision.|Ти не пошкодуєш про це рішення.|Tom regrets selling his old guitar.|Том шкодує, що продав стару гітару.
+admire|захоплюватися|I admire her patience.|Я захоплююся її терпінням.|We stopped to admire the sunset.|Ми зупинилися помилуватися заходом сонця.|Many people admire her courage.|Багато хто захоплюється її сміливістю.
+envy|заздрити|I envy your free time.|Я заздрю твоєму вільному часу.|His new bike was the envy of the street.|Його новому велосипеду заздрила вся вулиця.|I envy people who can sing.|Я заздрю людям, які вміють співати.
+mood|настрій|She is in a good mood today.|Вона сьогодні в гарному настрої.|I am not in the mood for a party.|Я не маю настрою для вечірки.|Music can change your mood.|Музика може змінити настрій.
 # Work and career
-deadline|кінцевий термін|The deadline is next Friday.|Кінцевий термін наступної п'ятниці.|We met the deadline just in time.|Ми ледве вклалися в термін.
-employer|роботодавець|My employer pays for the course.|Мій роботодавець оплачує курс.|Employers value soft skills.|Роботодавці цінують м'які навички.
-employee|працівник|Every employee gets a laptop.|Кожен працівник отримує ноутбук.|The firm has forty employees.|У фірмі сорок працівників.
-applicant|кандидат|Over fifty applicants wanted the job.|Понад п'ятдесят кандидатів хотіли цю роботу.|Successful applicants will be contacted.|З успішними кандидатами зв'яжуться.
-apply for|подаватися на|I applied for a job at a bank.|Я подався на роботу в банк.|You can apply for a grant online.|На грант можна податися онлайн.
-qualification|кваліфікація|What qualifications do you have?|Яка у вас кваліфікація?|This qualification is recognised abroad.|Цю кваліфікацію визнають за кордоном.
-workload|обсяг роботи|My workload has doubled.|Обсяг моєї роботи подвоївся.|We need to share the workload.|Нам треба розподілити навантаження.
-shift|зміна (робоча)|I work the night shift this week.|Цього тижня я працюю в нічну зміну.|Her shift ends at six.|Її зміна закінчується о шостій.
-wage|заробітна плата (погодинна)|The minimum wage went up in April.|Мінімальна зарплата зросла у квітні.|Wages are paid every Friday.|Зарплату платять щоп'ятниці.
-promotion|підвищення; реклама|She got a promotion after two years.|Вона отримала підвищення за два роки.|There is a promotion on coffee.|На каву є акція.
-resign|звільнитися (самому)|He resigned because of stress.|Він звільнився через стрес.|The minister was forced to resign.|Міністра змусили піти у відставку.
-retire|вийти на пенсію|My father will retire next year.|Мій батько наступного року вийде на пенсію.|She retired at sixty-five.|Вона вийшла на пенсію в шістдесят п'ять.
-be made redundant|потрапити під скорочення|He was made redundant in March.|У березні його скоротили.|Two hundred workers were made redundant.|Двісті працівників скоротили.
-take on|узяти на роботу; узяти на себе|The shop is taking on new staff.|Магазин набирає нових працівників.|Don't take on too much work.|Не бери на себе забагато роботи.
-carry out|виконувати, проводити|They carried out a survey.|Вони провели опитування.|Who will carry out the repairs?|Хто виконає ремонт?
-deal with|мати справу, впоратися|I deal with customers every day.|Я щодня маю справу з клієнтами.|How do you deal with stress?|Як ти справляєшся зі стресом?
-put off|відкласти|Don't put off your homework.|Не відкладай домашнє завдання.|The meeting was put off until Monday.|Нараду відклали до понеділка.
-call off|скасувати|The match was called off because of snow.|Матч скасували через сніг.|They called off the wedding.|Вони скасували весілля.
-set up|заснувати, налаштувати|She set up her own business.|Вона заснувала власну справу.|Can you set up the printer?|Можеш налаштувати принтер?
-experience|досвід|I have three years of experience in sales.|У мене три роки досвіду в продажах.|It was an unforgettable experience.|Це був незабутній досвід.
-teamwork|командна робота|Good teamwork saved the project.|Гарна командна робота врятувала проєкт.|The game teaches teamwork.|Гра вчить командної роботи.
-rewarding|що дає задоволення|Teaching is a rewarding job.|Викладання це робота, що дає задоволення.|It was hard but rewarding.|Було важко, але воно того варте.
-demanding|вимогливий, напружений|Nursing is a demanding profession.|Робота медсестри напружена.|Our boss is demanding but fair.|Наш начальник вимогливий, але справедливий.
-work-life balance|баланс роботи й життя|Remote work improved my work-life balance.|Віддалена робота поліпшила мій баланс роботи й життя.|Work-life balance matters more than money to her.|Для неї баланс важливіший за гроші.
-self-employed|самозайнятий|My uncle is a self-employed plumber.|Мій дядько самозайнятий сантехнік.|Self-employed people pay their own tax.|Самозайняті самі платять податки.
-colleague|колега|A colleague gave me a lift home.|Колега підвіз мене додому.|I had lunch with my colleagues.|Я пообідав із колегами.
+deadline|кінцевий термін|The deadline is next Friday.|Кінцевий термін наступної п'ятниці.|We met the deadline just in time.|Ми ледве вклалися в термін.|Can we move the deadline?|Чи можемо ми перенести кінцевий термін?
+employer|роботодавець|My employer pays for the course.|Мій роботодавець оплачує курс.|Employers value soft skills.|Роботодавці цінують м'які навички.|Her employer pays for the course.|Курс оплачує її роботодавець.
+employee|працівник|Every employee gets a laptop.|Кожен працівник отримує ноутбук.|The firm has forty employees.|У фірмі сорок працівників.|Each employee has a personal card.|Кожен працівник має особисту картку.
+applicant|кандидат|Over fifty applicants wanted the job.|Понад п'ятдесят кандидатів хотіли цю роботу.|Successful applicants will be contacted.|З успішними кандидатами зв'яжуться.|The best applicant got the job.|Роботу отримав найкращий кандидат.
+apply for|подаватися на|I applied for a job at a bank.|Я подався на роботу в банк.|You can apply for a grant online.|На грант можна податися онлайн.|Why did you apply for this position?|Чому ви подалися на цю посаду?
+qualification|кваліфікація|What qualifications do you have?|Яка у вас кваліфікація?|This qualification is recognised abroad.|Цю кваліфікацію визнають за кордоном.|Her qualifications impressed the manager.|Її кваліфікація вразила менеджера.
+workload|обсяг роботи|My workload has doubled.|Обсяг моєї роботи подвоївся.|We need to share the workload.|Нам треба розподілити навантаження.|We share the workload equally.|Ми ділимо роботу порівну.
+shift|зміна (робоча)|I work the night shift this week.|Цього тижня я працюю в нічну зміну.|Her shift ends at six.|Її зміна закінчується о шостій.|My shift ends at six.|Моя зміна закінчується о шостій.
+wage|заробітна плата (погодинна)|The minimum wage went up in April.|Мінімальна зарплата зросла у квітні.|Wages are paid every Friday.|Зарплату платять щоп'ятниці.|The minimum wage went up in January.|Мінімальна заробітна плата зросла в січні.
+promotion|підвищення; реклама|She got a promotion after two years.|Вона отримала підвищення за два роки.|There is a promotion on coffee.|На каву є акція.|He hopes for a promotion this year.|Він сподівається на підвищення цього року.
+resign|звільнитися (самому)|He resigned because of stress.|Він звільнився через стрес.|The minister was forced to resign.|Міністра змусили піти у відставку.|The manager had to resign.|Менеджерові довелося звільнитися.
+retire|вийти на пенсію|My father will retire next year.|Мій батько наступного року вийде на пенсію.|She retired at sixty-five.|Вона вийшла на пенсію в шістдесят п'ять.|My parents will retire next year.|Мої батьки наступного року вийдуть на пенсію.
+be made redundant|потрапити під скорочення|He was made redundant in March.|У березні його скоротили.|Two hundred workers were made redundant.|Двісті працівників скоротили.|Fifty workers were made redundant.|П'ятдесят працівників скоротили.
+take on|узяти на роботу; узяти на себе|The shop is taking on new staff.|Магазин набирає нових працівників.|Don't take on too much work.|Не бери на себе забагато роботи.|The farm takes on extra people in summer.|Улітку ферма бере додаткових людей.
+carry out|виконувати, проводити|They carried out a survey.|Вони провели опитування.|Who will carry out the repairs?|Хто виконає ремонт?|Students carried out a small survey.|Студенти провели невелике опитування.
+deal with|мати справу, впоратися|I deal with customers every day.|Я щодня маю справу з клієнтами.|How do you deal with stress?|Як ти справляєшся зі стресом?|I will deal with it tomorrow.|Я розберуся з цим завтра.
+put off|відкласти|Don't put off your homework.|Не відкладай домашнє завдання.|The meeting was put off until Monday.|Нараду відклали до понеділка.|Never put off important things.|Ніколи не відкладай важливих справ.
+call off|скасувати|The match was called off because of snow.|Матч скасували через сніг.|They called off the wedding.|Вони скасували весілля.|They called off the match because of rain.|Матч скасували через дощ.
+set up|заснувати, налаштувати|She set up her own business.|Вона заснувала власну справу.|Can you set up the printer?|Можеш налаштувати принтер?|Can you help me set up the printer?|Допоможеш мені налаштувати принтер?
+experience|досвід|I have three years of experience in sales.|У мене три роки досвіду в продажах.|It was an unforgettable experience.|Це був незабутній досвід.|Tom has ten years of teaching experience.|Том має десять років досвіду викладання.
+teamwork|командна робота|Good teamwork saved the project.|Гарна командна робота врятувала проєкт.|The game teaches teamwork.|Гра вчить командної роботи.|Good teamwork saves time.|Добра командна робота заощаджує час.
+rewarding|що дає задоволення|Teaching is a rewarding job.|Викладання це робота, що дає задоволення.|It was hard but rewarding.|Було важко, але воно того варте.|Working with children is rewarding.|Робота з дітьми дає задоволення.
+demanding|вимогливий, напружений|Nursing is a demanding profession.|Робота медсестри напружена.|Our boss is demanding but fair.|Наш начальник вимогливий, але справедливий.|Our new teacher is quite demanding.|Наш новий учитель досить вимогливий.
+work-life balance|баланс роботи й життя|Remote work improved my work-life balance.|Віддалена робота поліпшила мій баланс роботи й життя.|Work-life balance matters more than money to her.|Для неї баланс важливіший за гроші.|Work-life balance matters to young people.|Баланс роботи й життя важливий для молоді.
+self-employed|самозайнятий|My uncle is a self-employed plumber.|Мій дядько самозайнятий сантехнік.|Self-employed people pay their own tax.|Самозайняті самі платять податки.|My brother is self-employed.|Мій брат самозайнятий.
+colleague|колега|A colleague gave me a lift home.|Колега підвіз мене додому.|I had lunch with my colleagues.|Я пообідав із колегами.|I had lunch with a colleague.|Я пообідав із колегою.
 # Education
-assignment|письмове завдання|The assignment is due on Monday.|Завдання треба здати в понеділок.|I got a good mark for my assignment.|Я отримав гарну оцінку за завдання.
-degree|диплом, ступінь; градус|She has a degree in economics.|Вона має диплом з економіки.|It is thirty degrees outside.|Надворі тридцять градусів.
-undergraduate|студент бакалаврату|He is an undergraduate at Leeds.|Він навчається на бакалавраті в Лідсі.|Undergraduates pay lower fees.|Студенти бакалаврату платять менше.
-tuition fees|плата за навчання|Tuition fees have risen again.|Плата за навчання знову зросла.|A scholarship covers my tuition fees.|Стипендія покриває мою плату за навчання.
-scholarship|стипендія|She won a scholarship to study abroad.|Вона виграла стипендію на навчання за кордоном.|Scholarships are given for good results.|Стипендії дають за гарні результати.
-lecture|лекція|The lecture starts at nine.|Лекція починається о дев'ятій.|I took notes during the lecture.|Я конспектував під час лекції.
-revise|повторювати матеріал|I need to revise for my exam.|Мені треба повторити матеріал до іспиту.|She revises with flashcards.|Вона повторює за картками.
-knowledge|знання|His knowledge of history is impressive.|Його знання історії вражають.|Knowledge comes with practice.|Знання приходять із практикою.
-curriculum|навчальна програма|Coding is now part of the curriculum.|Програмування тепер частина навчальної програми.|The curriculum changes every few years.|Програма змінюється кожні кілька років.
-attend|відвідувати|You must attend all classes.|Ти мусиш відвідувати всі заняття.|Two hundred people attended the event.|Подію відвідали двісті людей.
-drop out|кинути навчання|He dropped out of university.|Він кинув університет.|Fewer students drop out now.|Тепер менше студентів кидає навчання.
-keep up with|встигати за|It is hard to keep up with the class.|Важко встигати за групою.|I keep up with the news online.|Я стежу за новинами в інтернеті.
-fall behind|відставати|If you miss lessons, you will fall behind.|Якщо пропускатимеш уроки, відстанеш.|We have fallen behind schedule.|Ми відстали від графіка.
-hand in|здати (роботу)|Hand in your essays by noon.|Здайте есе до полудня.|She forgot to hand in the form.|Вона забула здати бланк.
-learn by heart|вивчити напам'ять|We learned the poem by heart.|Ми вивчили вірш напам'ять.|Don't learn answers by heart.|Не вчи відповіді напам'ять.
-approach|підхід|We need a new approach to teaching.|Нам потрібен новий підхід до викладання.|Her approach works well.|Її підхід добре працює.
+assignment|письмове завдання|The assignment is due on Monday.|Завдання треба здати в понеділок.|I got a good mark for my assignment.|Я отримав гарну оцінку за завдання.|The assignment is due on Friday.|Завдання треба здати до п'ятниці.
+degree|диплом, ступінь; градус|She has a degree in economics.|Вона має диплом з економіки.|It is thirty degrees outside.|Надворі тридцять градусів.|You need a degree for this job.|Для цієї роботи потрібен диплом.
+undergraduate|студент бакалаврату|He is an undergraduate at Leeds.|Він навчається на бакалавраті в Лідсі.|Undergraduates pay lower fees.|Студенти бакалаврату платять менше.|As an undergraduate, I lived in a dormitory.|Студентом бакалаврату я жив у гуртожитку.
+tuition fees|плата за навчання|Tuition fees have risen again.|Плата за навчання знову зросла.|A scholarship covers my tuition fees.|Стипендія покриває мою плату за навчання.|How will you pay your tuition fees?|Як ти платитимеш за навчання?
+scholarship|стипендія|She won a scholarship to study abroad.|Вона виграла стипендію на навчання за кордоном.|Scholarships are given for good results.|Стипендії дають за гарні результати.|She won a scholarship to Oxford.|Вона виборола стипендію в Оксфорд.
+lecture|лекція|The lecture starts at nine.|Лекція починається о дев'ятій.|I took notes during the lecture.|Я конспектував під час лекції.|I fell asleep during the lecture.|Я заснув на лекції.
+revise|повторювати матеріал|I need to revise for my exam.|Мені треба повторити матеріал до іспиту.|She revises with flashcards.|Вона повторює за картками.|I need to revise irregular verbs.|Мені треба повторити неправильні дієслова.
+knowledge|знання|His knowledge of history is impressive.|Його знання історії вражають.|Knowledge comes with practice.|Знання приходять із практикою.|Test your knowledge with this quiz.|Перевір свої знання цим тестом.
+curriculum|навчальна програма|Coding is now part of the curriculum.|Програмування тепер частина навчальної програми.|The curriculum changes every few years.|Програма змінюється кожні кілька років.|The new curriculum includes coding.|Нова програма включає програмування.
+attend|відвідувати|You must attend all classes.|Ти мусиш відвідувати всі заняття.|Two hundred people attended the event.|Подію відвідали двісті людей.|Did you attend the meeting?|Ти був на зустрічі?
+drop out|кинути навчання|He dropped out of university.|Він кинув університет.|Fewer students drop out now.|Тепер менше студентів кидає навчання.|He dropped out after the first year.|Він кинув навчання після першого курсу.
+keep up with|встигати за|It is hard to keep up with the class.|Важко встигати за групою.|I keep up with the news online.|Я стежу за новинами в інтернеті.|You walk too fast, I can't keep up with you.|Ти йдеш зашвидко, я не встигаю за тобою.
+fall behind|відставати|If you miss lessons, you will fall behind.|Якщо пропускатимеш уроки, відстанеш.|We have fallen behind schedule.|Ми відстали від графіка.|If you fall behind, ask for help.|Якщо відстаєш, попроси допомоги.
+hand in|здати (роботу)|Hand in your essays by noon.|Здайте есе до полудня.|She forgot to hand in the form.|Вона забула здати бланк.|Please hand in your essays by Monday.|Будь ласка, здайте есе до понеділка.
+learn by heart|вивчити напам'ять|We learned the poem by heart.|Ми вивчили вірш напам'ять.|Don't learn answers by heart.|Не вчи відповіді напам'ять.|Actors learn their roles by heart.|Актори вчать ролі напам'ять.
+approach|підхід|We need a new approach to teaching.|Нам потрібен новий підхід до викладання.|Her approach works well.|Її підхід добре працює.|Let's try a new approach.|Спробуймо новий підхід.

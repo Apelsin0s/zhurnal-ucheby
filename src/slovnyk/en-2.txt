@@ -1,87 +1,87 @@
 # Health
-symptom|симптом|A high temperature is a common symptom.|Висока температура це поширений симптом.|Tell the doctor about your symptoms.|Розкажи лікареві про симптоми.
-treatment|лікування|The treatment takes six weeks.|Лікування триває шість тижнів.|She is responding well to treatment.|Вона добре реагує на лікування.
-injury|травма|He missed the match because of an injury.|Він пропустив матч через травму.|Knee injuries heal slowly.|Травми коліна гояться повільно.
-recover|одужати|She recovered quickly after surgery.|Вона швидко одужала після операції.|The economy is starting to recover.|Економіка починає відновлюватися.
-prescription|рецепт (лікарський)|You need a prescription for this medicine.|На ці ліки потрібен рецепт.|The doctor wrote me a prescription.|Лікар виписав мені рецепт.
-allergic|алергічний|I am allergic to nuts.|У мене алергія на горіхи.|She had an allergic reaction.|У неї була алергічна реакція.
-balanced diet|збалансоване харчування|A balanced diet includes vegetables.|Збалансоване харчування містить овочі.|Exercise and a balanced diet keep you fit.|Вправи й збалансоване харчування тримають у формі.
-well-being|добробут, самопочуття|Sleep is vital for your well-being.|Сон життєво важливий для самопочуття.|The company cares about staff well-being.|Компанія дбає про добробут працівників.
-cut down on|зменшити споживання|I am trying to cut down on sugar.|Я намагаюся їсти менше цукру.|He cut down on coffee.|Він став пити менше кави.
-give up|кинути, здатися|My dad gave up smoking.|Мій тато кинув курити.|Never give up on your dreams.|Ніколи не відмовляйся від своїх мрій.
-work out|тренуватися; вирахувати|I work out three times a week.|Я тренуюся тричі на тиждень.|I can't work out the answer.|Я не можу знайти відповідь.
-come down with|захворіти на|I think I am coming down with a cold.|Здається, я застуджуюся.|She came down with flu on holiday.|Вона захворіла на грип у відпустці.
-get over|одужати, пережити|It took a week to get over the flu.|Тиждень пішов на те, щоб одужати від грипу.|He never got over the loss.|Він так і не пережив утрати.
-pass out|знепритомніти|He passed out in the heat.|Він знепритомнів від спеки.|If you feel you may pass out, sit down.|Якщо відчуваєш, що непритомнієш, сядь.
-painful|болісний|The injection was not painful.|Укол не був болісним.|It was a painful decision.|Це було болісне рішення.
-life expectancy|тривалість життя|Life expectancy has increased.|Тривалість життя зросла.|Women have a higher life expectancy.|У жінок вища тривалість життя.
-obesity|ожиріння|Obesity is a growing problem.|Ожиріння це проблема, що зростає.|Fast food is linked to obesity.|Фастфуд пов'язаний з ожирінням.
+symptom|симптом|A high temperature is a common symptom.|Висока температура це поширений симптом.|Tell the doctor about your symptoms.|Розкажи лікареві про симптоми.|What are your symptoms?|Які у вас симптоми?
+treatment|лікування|The treatment takes six weeks.|Лікування триває шість тижнів.|She is responding well to treatment.|Вона добре реагує на лікування.|The treatment takes two weeks.|Лікування триває два тижні.
+injury|травма|He missed the match because of an injury.|Він пропустив матч через травму.|Knee injuries heal slowly.|Травми коліна гояться повільно.|A knee injury ended his career.|Травма коліна завершила його кар'єру.
+recover|одужати|She recovered quickly after surgery.|Вона швидко одужала після операції.|The economy is starting to recover.|Економіка починає відновлюватися.|She is slowly recovering at home.|Вона потроху одужує вдома.
+prescription|рецепт (лікарський)|You need a prescription for this medicine.|На ці ліки потрібен рецепт.|The doctor wrote me a prescription.|Лікар виписав мені рецепт.|You can't buy it without a prescription.|Без рецепта цього не купиш.
+allergic|алергічний|I am allergic to nuts.|У мене алергія на горіхи.|She had an allergic reaction.|У неї була алергічна реакція.|My son is allergic to nuts.|Мій син має алергію на горіхи.
+balanced diet|збалансоване харчування|A balanced diet includes vegetables.|Збалансоване харчування містить овочі.|Exercise and a balanced diet keep you fit.|Вправи й збалансоване харчування тримають у формі.|Fruit is part of a balanced diet.|Фрукти це частина збалансованого харчування.
+well-being|добробут, самопочуття|Sleep is vital for your well-being.|Сон життєво важливий для самопочуття.|The company cares about staff well-being.|Компанія дбає про добробут працівників.|A short walk improves your well-being.|Коротка прогулянка покращує самопочуття.
+cut down on|зменшити споживання|I am trying to cut down on sugar.|Я намагаюся їсти менше цукру.|He cut down on coffee.|Він став пити менше кави.|I'm trying to cut down on coffee.|Я намагаюся пити менше кави.
+give up|кинути, здатися|My dad gave up smoking.|Мій тато кинув курити.|Never give up on your dreams.|Ніколи не відмовляйся від своїх мрій.|Don't give up, you are almost there.|Не здавайся, ти майже досяг мети.
+work out|тренуватися; вирахувати|I work out three times a week.|Я тренуюся тричі на тиждень.|I can't work out the answer.|Я не можу знайти відповідь.|We need to work out the total price.|Нам треба вирахувати загальну ціну.
+come down with|захворіти на|I think I am coming down with a cold.|Здається, я застуджуюся.|She came down with flu on holiday.|Вона захворіла на грип у відпустці.|Half the class came down with flu.|Півкласу захворіло на грип.
+get over|одужати, пережити|It took a week to get over the flu.|Тиждень пішов на те, щоб одужати від грипу.|He never got over the loss.|Він так і не пережив утрати.|It took her a month to get over the illness.|Їй знадобився місяць, щоб оговтатися від хвороби.
+pass out|знепритомніти|He passed out in the heat.|Він знепритомнів від спеки.|If you feel you may pass out, sit down.|Якщо відчуваєш, що непритомнієш, сядь.|It was so hot that he passed out.|Було так спекотно, що він знепритомнів.
+painful|болісний|The injection was not painful.|Укол не був болісним.|It was a painful decision.|Це було болісне рішення.|It was a painful lesson.|Це був болісний урок.
+life expectancy|тривалість життя|Life expectancy has increased.|Тривалість життя зросла.|Women have a higher life expectancy.|У жінок вища тривалість життя.|Life expectancy is higher in Japan.|У Японії тривалість життя вища.
+obesity|ожиріння|Obesity is a growing problem.|Ожиріння це проблема, що зростає.|Fast food is linked to obesity.|Фастфуд пов'язаний з ожирінням.|Obesity can cause heart disease.|Ожиріння може спричинити хвороби серця.
 # Home and city life
-neighbourhood|район, сусідство|We live in a quiet neighbourhood.|Ми живемо в тихому районі.|The whole neighbourhood helped.|Допоміг увесь район.
-suburb|передмістя|They moved to the suburbs.|Вони переїхали в передмістя.|Our suburb has good schools.|У нашому передмісті гарні школи.
-rent|оренда; орендувати|The rent is due on the first.|Оренду треба платити першого числа.|We rent a flat near the station.|Ми орендуємо квартиру біля станції.
-landlord|орендодавець|The landlord fixed the heating.|Орендодавець полагодив опалення.|My landlord lives downstairs.|Мій орендодавець живе поверхом нижче.
-tenant|орендар|The previous tenant left some furniture.|Попередній орендар залишив меблі.|Tenants must pay a deposit.|Орендарі мусять сплатити заставу.
-spacious|просторий|The kitchen is bright and spacious.|Кухня світла й простора.|We need a more spacious office.|Нам потрібен просторіший офіс.
-household chores|хатні справи|We share the household chores.|Ми ділимо хатні справи.|Household chores take up my Sunday.|Хатні справи забирають мою неділю.
-convenient|зручний|The shop is in a convenient location.|Магазин у зручному місці.|Is Tuesday convenient for you?|Вівторок тобі зручний?
-crowded|переповнений|The bus was too crowded.|Автобус був надто переповнений.|I avoid crowded beaches.|Я уникаю людних пляжів.
-facilities|умови, заклади|The town has excellent sports facilities.|У місті чудові спортивні заклади.|The hotel facilities include a pool.|Серед зручностей готелю є басейн.
-public transport|громадський транспорт|Public transport is cheap here.|Громадський транспорт тут дешевий.|I use public transport every day.|Я щодня користуюся громадським транспортом.
-traffic jam|затор|We were stuck in a traffic jam.|Ми застрягли в заторі.|Leave early to avoid traffic jams.|Виїжджай рано, щоб уникнути заторів.
-pedestrian|пішохід|This street is for pedestrians only.|Ця вулиця лише для пішоходів.|A pedestrian stepped into the road.|Пішохід ступив на дорогу.
-move in|заселитися|We moved in last week.|Ми заселилися минулого тижня.|When can we move in?|Коли ми можемо заселитися?
-settle down|осісти, заспокоїтися|They settled down in Bristol.|Вони осіли в Бристолі.|The children finally settled down.|Діти нарешті заспокоїлися.
-do up|відремонтувати|We are doing up an old house.|Ми ремонтуємо старий будинок.|Do up your coat, it is cold.|Застебни пальто, холодно.
-run out of|вичерпати запас|We have run out of milk.|У нас закінчилося молоко.|The car ran out of petrol.|У машині закінчився бензин.
-housing|житло|Affordable housing is hard to find.|Доступне житло важко знайти.|The council builds social housing.|Рада будує соціальне житло.
-inhabitant|мешканець|The village has ninety inhabitants.|У селі дев'яносто мешканців.|Local inhabitants protested.|Місцеві мешканці протестували.
+neighbourhood|район, сусідство|We live in a quiet neighbourhood.|Ми живемо в тихому районі.|The whole neighbourhood helped.|Допоміг увесь район.|Our neighbourhood has a small library.|У нашому районі є маленька бібліотека.
+suburb|передмістя|They moved to the suburbs.|Вони переїхали в передмістя.|Our suburb has good schools.|У нашому передмісті гарні школи.|They moved from the city to a suburb.|Вони переїхали з міста в передмістя.
+rent|оренда; орендувати|The rent is due on the first.|Оренду треба платити першого числа.|We rent a flat near the station.|Ми орендуємо квартиру біля станції.|How much is the rent?|Скільки коштує оренда?
+landlord|орендодавець|The landlord fixed the heating.|Орендодавець полагодив опалення.|My landlord lives downstairs.|Мій орендодавець живе поверхом нижче.|The landlord raised the rent again.|Орендодавець знову підняв оренду.
+tenant|орендар|The previous tenant left some furniture.|Попередній орендар залишив меблі.|Tenants must pay a deposit.|Орендарі мусять сплатити заставу.|Every tenant gets two keys.|Кожен орендар отримує два ключі.
+spacious|просторий|The kitchen is bright and spacious.|Кухня світла й простора.|We need a more spacious office.|Нам потрібен просторіший офіс.|Tom needs a spacious office.|Томові потрібен просторий кабінет.
+household chores|хатні справи|We share the household chores.|Ми ділимо хатні справи.|Household chores take up my Sunday.|Хатні справи забирають мою неділю.|We do the household chores together.|Ми робимо хатні справи разом.
+convenient|зручний|The shop is in a convenient location.|Магазин у зручному місці.|Is Tuesday convenient for you?|Вівторок тобі зручний?|Is Monday convenient for you?|Понеділок тобі зручний?
+crowded|переповнений|The bus was too crowded.|Автобус був надто переповнений.|I avoid crowded beaches.|Я уникаю людних пляжів.|The bus was too crowded to get on.|Автобус був такий повний, що не сісти.
+facilities|умови, заклади|The town has excellent sports facilities.|У місті чудові спортивні заклади.|The hotel facilities include a pool.|Серед зручностей готелю є басейн.|The hotel has great sports facilities.|Готель має чудові умови для спорту.
+public transport|громадський транспорт|Public transport is cheap here.|Громадський транспорт тут дешевий.|I use public transport every day.|Я щодня користуюся громадським транспортом.|Public transport is cheaper than a car.|Громадський транспорт дешевший за авто.
+traffic jam|затор|We were stuck in a traffic jam.|Ми застрягли в заторі.|Leave early to avoid traffic jams.|Виїжджай рано, щоб уникнути заторів.|We sat in a traffic jam for an hour.|Ми годину простояли в заторі.
+pedestrian|пішохід|This street is for pedestrians only.|Ця вулиця лише для пішоходів.|A pedestrian stepped into the road.|Пішохід ступив на дорогу.|A car stopped to let the pedestrian cross.|Авто зупинилося, щоб пропустити пішохода.
+move in|заселитися|We moved in last week.|Ми заселилися минулого тижня.|When can we move in?|Коли ми можемо заселитися?|Our new neighbours moved in on Sunday.|Наші нові сусіди заселилися в неділю.
+settle down|осісти, заспокоїтися|They settled down in Bristol.|Вони осіли в Бристолі.|The children finally settled down.|Діти нарешті заспокоїлися.|He wants to settle down and start a family.|Він хоче осісти й завести сім'ю.
+do up|відремонтувати|We are doing up an old house.|Ми ремонтуємо старий будинок.|Do up your coat, it is cold.|Застебни пальто, холодно.|They did up an old farmhouse.|Вони відремонтували старий фермерський дім.
+run out of|вичерпати запас|We have run out of milk.|У нас закінчилося молоко.|The car ran out of petrol.|У машині закінчився бензин.|We ran out of milk this morning.|Сьогодні вранці в нас скінчилося молоко.
+housing|житло|Affordable housing is hard to find.|Доступне житло важко знайти.|The council builds social housing.|Рада будує соціальне житло.|Housing is expensive in the capital.|Житло в столиці дороге.
+inhabitant|мешканець|The village has ninety inhabitants.|У селі дев'яносто мешканців.|Local inhabitants protested.|Місцеві мешканці протестували.|The island has only fifty inhabitants.|На острові лише п'ятдесят мешканців.
 # Travel
-destination|місце призначення|Lisbon is a popular destination.|Лісабон це популярний напрямок.|We reached our destination at midnight.|Ми дісталися до місця опівночі.
-journey|поїздка|The journey takes four hours.|Поїздка триває чотири години.|Have a safe journey home.|Безпечної дороги додому.
-accommodation|житло (в подорожі)|Accommodation is included in the price.|Проживання входить у вартість.|We booked accommodation near the beach.|Ми забронювали житло біля пляжу.
-delay|затримка|There is a delay of two hours.|Затримка дві години.|Our flight was delayed by fog.|Наш рейс затримали через туман.
-luggage|багаж|My luggage was lost in Rome.|Мій багаж загубився в Римі.|You may bring one piece of luggage.|Можна взяти одне місце багажу.
-sightseeing|огляд пам'яток|We went sightseeing on the first day.|Першого дня ми оглядали пам'ятки.|Sightseeing in summer is tiring.|Оглядати пам'ятки влітку втомливо.
-abroad|за кордоном|Have you ever lived abroad?|Ти колись жив за кордоном?|She is studying abroad this year.|Цього року вона навчається за кордоном.
-set off|вирушити|We set off before sunrise.|Ми вирушили до світанку.|What time shall we set off?|О котрій вирушаємо?
-check in|зареєструватися|You can check in online.|Зареєструватися можна онлайн.|We checked in at the hotel at three.|Ми заселилися в готель о третій.
-see off|провести (в дорогу)|My parents came to see me off.|Батьки прийшли мене провести.|We saw her off at the airport.|Ми провели її в аеропорту.
-get away|вирватися, відпочити|I need to get away for a few days.|Мені треба вирватися на кілька днів.|The thief got away.|Злодій утік.
-remote|віддалений|They live on a remote island.|Вони живуть на віддаленому острові.|I found a remote job.|Я знайшов віддалену роботу.
-scenery|краєвиди|The scenery in Scotland is stunning.|Краєвиди в Шотландії приголомшливі.|We stopped to enjoy the scenery.|Ми зупинилися помилуватися краєвидом.
-breathtaking|що перехоплює подих|The view was breathtaking.|Від краєвиду перехоплювало подих.|They performed breathtaking stunts.|Вони виконували неймовірні трюки.
-off the beaten track|далеко від туристичних стежок|We prefer places off the beaten track.|Нам подобаються місця далеко від туристів.|The hostel is off the beaten track.|Хостел далеко від популярних маршрутів.
+destination|місце призначення|Lisbon is a popular destination.|Лісабон це популярний напрямок.|We reached our destination at midnight.|Ми дісталися до місця опівночі.|Paris is a popular tourist destination.|Париж популярне місце для туристів.
+journey|поїздка|The journey takes four hours.|Поїздка триває чотири години.|Have a safe journey home.|Безпечної дороги додому.|The journey takes about four hours.|Поїздка триває близько чотирьох годин.
+accommodation|житло (в подорожі)|Accommodation is included in the price.|Проживання входить у вартість.|We booked accommodation near the beach.|Ми забронювали житло біля пляжу.|Breakfast is included in the accommodation.|Сніданок входить у вартість житла.
+delay|затримка|There is a delay of two hours.|Затримка дві години.|Our flight was delayed by fog.|Наш рейс затримали через туман.|We apologise for the delay.|Перепрошуємо за затримку.
+luggage|багаж|My luggage was lost in Rome.|Мій багаж загубився в Римі.|You may bring one piece of luggage.|Можна взяти одне місце багажу.|Where can I leave my luggage?|Де я можу залишити багаж?
+sightseeing|огляд пам'яток|We went sightseeing on the first day.|Першого дня ми оглядали пам'ятки.|Sightseeing in summer is tiring.|Оглядати пам'ятки влітку втомливо.|We spent the morning sightseeing.|Ми весь ранок оглядали пам'ятки.
+abroad|за кордоном|Have you ever lived abroad?|Ти колись жив за кордоном?|She is studying abroad this year.|Цього року вона навчається за кордоном.|My daughter studies abroad.|Моя донька навчається за кордоном.
+set off|вирушити|We set off before sunrise.|Ми вирушили до світанку.|What time shall we set off?|О котрій вирушаємо?|Let's set off early to avoid the traffic.|Вирушмо рано, щоб уникнути заторів.
+check in|зареєструватися|You can check in online.|Зареєструватися можна онлайн.|We checked in at the hotel at three.|Ми заселилися в готель о третій.|We checked in and went to our room.|Ми зареєструвалися й пішли в номер.
+see off|провести (в дорогу)|My parents came to see me off.|Батьки прийшли мене провести.|We saw her off at the airport.|Ми провели її в аеропорту.|My parents saw me off at the airport.|Батьки провели мене в аеропорту.
+get away|вирватися, відпочити|I need to get away for a few days.|Мені треба вирватися на кілька днів.|The thief got away.|Злодій утік.|The mountains are perfect to get away from work.|Гори ідеальні, щоб відпочити від роботи.
+remote|віддалений|They live on a remote island.|Вони живуть на віддаленому острові.|I found a remote job.|Я знайшов віддалену роботу.|They live in a remote village.|Вони живуть у віддаленому селі.
+scenery|краєвиди|The scenery in Scotland is stunning.|Краєвиди в Шотландії приголомшливі.|We stopped to enjoy the scenery.|Ми зупинилися помилуватися краєвидом.|The train window is good for watching the scenery.|З вікна потяга добре дивитися на краєвиди.
+breathtaking|що перехоплює подих|The view was breathtaking.|Від краєвиду перехоплювало подих.|They performed breathtaking stunts.|Вони виконували неймовірні трюки.|The view from the top was breathtaking.|Краєвид із вершини перехоплював подих.
+off the beaten track|далеко від туристичних стежок|We prefer places off the beaten track.|Нам подобаються місця далеко від туристів.|The hostel is off the beaten track.|Хостел далеко від популярних маршрутів.|I prefer places off the beaten track.|Мені більше до душі місця далеко від туристів.
 # Environment
-pollution|забруднення|Air pollution is worse in winter.|Забруднення повітря взимку гірше.|New laws aim to reduce pollution.|Нові закони мають зменшити забруднення.
-climate change|зміна клімату|Climate change affects everyone.|Зміна клімату впливає на всіх.|Scientists warn about climate change.|Учені попереджають про зміну клімату.
-renewable energy|відновлювана енергія|Wind is a source of renewable energy.|Вітер це джерело відновлюваної енергії.|The country invests in renewable energy.|Країна інвестує у відновлювану енергію.
-waste|відходи; марнувати|We recycle most of our waste.|Ми переробляємо більшість відходів.|Don't waste water.|Не марнуй воду.
-recycle|переробляти|Do you recycle glass?|Ви здаєте скло на переробку?|This bag is made of recycled plastic.|Ця сумка з переробленого пластику.
-endangered species|вид під загрозою зникнення|The tiger is an endangered species.|Тигр це вид під загрозою зникнення.|The park protects endangered species.|Парк захищає рідкісні види.
-drought|посуха|The drought destroyed the crops.|Посуха знищила врожай.|Farmers fear another drought.|Фермери бояться ще однієї посухи.
-flood|повінь|The flood damaged many homes.|Повінь пошкодила багато будинків.|The river floods every spring.|Річка розливається щовесни.
-sustainable|сталий, екологічний|We need a sustainable way of living.|Нам потрібен екологічний спосіб життя.|The hotel uses sustainable materials.|Готель використовує екологічні матеріали.
-carbon footprint|вуглецевий слід|Flying increases your carbon footprint.|Польоти збільшують твій вуглецевий слід.|The firm reduced its carbon footprint.|Фірма зменшила свій вуглецевий слід.
-harmful|шкідливий|Smoking is harmful to your health.|Куріння шкідливе для здоров'я.|These chemicals are harmful to fish.|Ці хімікати шкідливі для риб.
-wildlife|дика природа|The forest is rich in wildlife.|Ліс багатий на диких тварин.|Tourism can harm wildlife.|Туризм може шкодити дикій природі.
-throw away|викидати|Don't throw away old clothes.|Не викидай старий одяг.|We throw away too much food.|Ми викидаємо забагато їжі.
-die out|вимерти|Dinosaurs died out long ago.|Динозаври вимерли давно.|Some languages are dying out.|Деякі мови вимирають.
-shortage|нестача|There is a shortage of clean water.|Є нестача чистої води.|A shortage of nurses worries hospitals.|Нестача медсестер турбує лікарні.
+pollution|забруднення|Air pollution is worse in winter.|Забруднення повітря взимку гірше.|New laws aim to reduce pollution.|Нові закони мають зменшити забруднення.|Noise pollution is a problem near airports.|Шумове забруднення проблема біля аеропортів.
+climate change|зміна клімату|Climate change affects everyone.|Зміна клімату впливає на всіх.|Scientists warn about climate change.|Учені попереджають про зміну клімату.|Climate change affects farmers first.|Зміна клімату насамперед впливає на фермерів.
+renewable energy|відновлювана енергія|Wind is a source of renewable energy.|Вітер це джерело відновлюваної енергії.|The country invests in renewable energy.|Країна інвестує у відновлювану енергію.|The village runs on renewable energy.|Село живе на відновлюваній енергії.
+waste|відходи; марнувати|We recycle most of our waste.|Ми переробляємо більшість відходів.|Don't waste water.|Не марнуй воду.|Don't waste your money.|Не марнуй грошей.
+recycle|переробляти|Do you recycle glass?|Ви здаєте скло на переробку?|This bag is made of recycled plastic.|Ця сумка з переробленого пластику.|We recycle glass and paper.|Ми здаємо на переробку скло й папір.
+endangered species|вид під загрозою зникнення|The tiger is an endangered species.|Тигр це вид під загрозою зникнення.|The park protects endangered species.|Парк захищає рідкісні види.|The zoo protects endangered species.|Зоопарк захищає види під загрозою зникнення.
+drought|посуха|The drought destroyed the crops.|Посуха знищила врожай.|Farmers fear another drought.|Фермери бояться ще однієї посухи.|After months of drought, it finally rained.|Після місяців посухи нарешті пішов дощ.
+flood|повінь|The flood damaged many homes.|Повінь пошкодила багато будинків.|The river floods every spring.|Річка розливається щовесни.|The flood damaged many houses.|Повінь пошкодила багато будинків.
+sustainable|сталий, екологічний|We need a sustainable way of living.|Нам потрібен екологічний спосіб життя.|The hotel uses sustainable materials.|Готель використовує екологічні матеріали.|We need more sustainable cities.|Нам потрібні екологічніші міста.
+carbon footprint|вуглецевий слід|Flying increases your carbon footprint.|Польоти збільшують твій вуглецевий слід.|The firm reduced its carbon footprint.|Фірма зменшила свій вуглецевий слід.|Flying leaves a big carbon footprint.|Перельоти лишають великий вуглецевий слід.
+harmful|шкідливий|Smoking is harmful to your health.|Куріння шкідливе для здоров'я.|These chemicals are harmful to fish.|Ці хімікати шкідливі для риб.|Too much sun is harmful to your skin.|Забагато сонця шкодить шкірі.
+wildlife|дика природа|The forest is rich in wildlife.|Ліс багатий на диких тварин.|Tourism can harm wildlife.|Туризм може шкодити дикій природі.|Please do not feed the wildlife.|Будь ласка, не годуйте диких тварин.
+throw away|викидати|Don't throw away old clothes.|Не викидай старий одяг.|We throw away too much food.|Ми викидаємо забагато їжі.|Don't throw away this box.|Не викидай цю коробку.
+die out|вимерти|Dinosaurs died out long ago.|Динозаври вимерли давно.|Some languages are dying out.|Деякі мови вимирають.|Old traditions are slowly dying out.|Старі традиції поволі вимирають.
+shortage|нестача|There is a shortage of clean water.|Є нестача чистої води.|A shortage of nurses worries hospitals.|Нестача медсестер турбує лікарні.|There is a shortage of doctors.|Не вистачає лікарів.
 # Technology and media
-device|пристрій|Turn off all electronic devices.|Вимкніть усі електронні пристрої.|This device measures your pulse.|Цей пристрій вимірює пульс.
-artificial intelligence|штучний інтелект|Artificial intelligence is changing jobs.|Штучний інтелект змінює роботу.|The app uses artificial intelligence.|Застосунок використовує штучний інтелект.
-privacy|приватність|I worry about my privacy online.|Я турбуюся про свою приватність в інтернеті.|Please respect her privacy.|Поважайте, будь ласка, її приватність.
-reliable source|надійне джерело|Always check a reliable source.|Завжди перевіряй надійне джерело.|The report quotes a reliable source.|Звіт цитує надійне джерело.
-headline|заголовок|The headline caught my attention.|Заголовок привернув мою увагу.|I only read the headlines.|Я читаю лише заголовки.
-broadcast|транслювати|The match was broadcast live.|Матч транслювали наживо.|The BBC broadcasts in many languages.|BBC мовить багатьма мовами.
-audience|аудиторія, глядачі|The audience clapped for five minutes.|Глядачі аплодували п'ять хвилин.|The show attracts a young audience.|Передача приваблює молоду аудиторію.
-influence|вплив; впливати|Parents have a strong influence on children.|Батьки мають сильний вплив на дітей.|Adverts influence what we buy.|Реклама впливає на те, що ми купуємо.
-up to date|сучасний, оновлений|Keep your software up to date.|Оновлюй програми вчасно.|The website is not up to date.|Сайт застарів.
-breakthrough|прорив|It was a breakthrough in medicine.|Це був прорив у медицині.|Scientists announced a breakthrough.|Учені оголосили про прорив.
-log in|увійти в систему|I can't log in to my account.|Я не можу ввійти у свій акаунт.|Log in with your email.|Увійди за допомогою пошти.
-break down|зламатися|My car broke down on the way.|Моя машина зламалася дорогою.|The talks broke down.|Переговори зірвалися.
-come up with|придумати|She came up with a clever idea.|Вона придумала розумну ідею.|We must come up with a solution.|Ми маємо придумати рішення.
-turn out|виявитися|It turned out to be true.|Виявилося, що це правда.|Everything turned out fine.|Усе склалося добре.
-addicted|залежний|Many teenagers are addicted to their phones.|Багато підлітків залежні від телефонів.|I am addicted to this series.|Я не можу відірватися від цього серіалу.
-misleading|оманливий|The advert was misleading.|Реклама була оманливою.|Misleading numbers confuse readers.|Оманливі цифри плутають читачів.
+device|пристрій|Turn off all electronic devices.|Вимкніть усі електронні пристрої.|This device measures your pulse.|Цей пристрій вимірює пульс.|Turn off the device before you clean it.|Вимкни пристрій, перш ніж чистити.
+artificial intelligence|штучний інтелект|Artificial intelligence is changing jobs.|Штучний інтелект змінює роботу.|The app uses artificial intelligence.|Застосунок використовує штучний інтелект.|Artificial intelligence is changing education.|Штучний інтелект змінює освіту.
+privacy|приватність|I worry about my privacy online.|Я турбуюся про свою приватність в інтернеті.|Please respect her privacy.|Поважайте, будь ласка, її приватність.|Everyone has a right to privacy.|Кожен має право на приватність.
+reliable source|надійне джерело|Always check a reliable source.|Завжди перевіряй надійне джерело.|The report quotes a reliable source.|Звіт цитує надійне джерело.|A friend's story is not a reliable source.|Розповідь друга не є надійним джерелом.
+headline|заголовок|The headline caught my attention.|Заголовок привернув мою увагу.|I only read the headlines.|Я читаю лише заголовки.|I only had time to read the headlines.|Я встиг прочитати лише заголовки.
+broadcast|транслювати|The match was broadcast live.|Матч транслювали наживо.|The BBC broadcasts in many languages.|BBC мовить багатьма мовами.|The final was broadcast in fifty countries.|Фінал транслювали в п'ятдесяти країнах.
+audience|аудиторія, глядачі|The audience clapped for five minutes.|Глядачі аплодували п'ять хвилин.|The show attracts a young audience.|Передача приваблює молоду аудиторію.|The audience laughed loudly.|Глядачі голосно сміялися.
+influence|вплив; впливати|Parents have a strong influence on children.|Батьки мають сильний вплив на дітей.|Adverts influence what we buy.|Реклама впливає на те, що ми купуємо.|Parents influence their children.|Батьки впливають на дітей.
+up to date|сучасний, оновлений|Keep your software up to date.|Оновлюй програми вчасно.|The website is not up to date.|Сайт застарів.|Is this timetable up to date?|Цей розклад актуальний?
+breakthrough|прорив|It was a breakthrough in medicine.|Це був прорив у медицині.|Scientists announced a breakthrough.|Учені оголосили про прорив.|Scientists are close to a breakthrough.|Науковці близькі до прориву.
+log in|увійти в систему|I can't log in to my account.|Я не можу ввійти у свій акаунт.|Log in with your email.|Увійди за допомогою пошти.|Log in with your email and password.|Увійдіть за допомогою пошти й пароля.
+break down|зламатися|My car broke down on the way.|Моя машина зламалася дорогою.|The talks broke down.|Переговори зірвалися.|Our car broke down on the motorway.|Наше авто зламалося на трасі.
+come up with|придумати|She came up with a clever idea.|Вона придумала розумну ідею.|We must come up with a solution.|Ми маємо придумати рішення.|Who came up with this idea?|Хто придумав цю ідею?
+turn out|виявитися|It turned out to be true.|Виявилося, що це правда.|Everything turned out fine.|Усе склалося добре.|The exam turned out to be easy.|Іспит виявився легким.
+addicted|залежний|Many teenagers are addicted to their phones.|Багато підлітків залежні від телефонів.|I am addicted to this series.|Я не можу відірватися від цього серіалу.|Some teenagers are addicted to games.|Деякі підлітки залежні від ігор.
+misleading|оманливий|The advert was misleading.|Реклама була оманливою.|Misleading numbers confuse readers.|Оманливі цифри плутають читачів.|The title of the article is misleading.|Заголовок статті оманливий.

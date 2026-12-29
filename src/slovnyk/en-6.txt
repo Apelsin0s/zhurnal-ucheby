@@ -1,169 +1,169 @@
 # Adjectives C1
-accurate|точний|The report is accurate.|Звіт точний.|We need accurate figures.|Нам потрібні точні цифри.
-adequate|достатній|The room is small but adequate.|Кімната мала, але достатня.|We don't have adequate time.|У нас недостатньо часу.
-ambiguous|двозначний|The question is ambiguous.|Запитання двозначне.|He gave an ambiguous answer.|Він дав двозначну відповідь.
-apparent|очевидний, позірний|It soon became apparent.|Невдовзі це стало очевидним.|She left for no apparent reason.|Вона пішла без видимої причини.
-appropriate|доречний, відповідний|Is this dress appropriate?|Ця сукня доречна?|Choose an appropriate title.|Обери відповідний заголовок.
-aware|свідомий, обізнаний|I'm aware of the risk.|Я свідомий ризику.|Were you aware of the change?|Ти знав про зміну?
-complicated|складний, заплутаний|The rules are complicated.|Правила заплутані.|It's a complicated story.|Це складна історія.
-comprehensive|вичерпний, всебічний|We need a comprehensive plan.|Нам потрібен всебічний план.|The guide is comprehensive.|Довідник вичерпний.
-consistent|послідовний, стабільний|His results are consistent.|Його результати стабільні.|Be consistent with your habits.|Будь послідовним у звичках.
-crucial|вирішальний|Sleep is crucial for learning.|Сон вирішальний для навчання.|This is a crucial moment.|Це вирішальний момент.
-current|поточний, теперішній|What is your current job?|Яка твоя теперішня робота?|The current situation is unclear.|Поточна ситуація незрозуміла.
-decent|пристойний|He earns a decent salary.|Він заробляє пристойну зарплату.|We had a decent meal.|Ми пристойно поїли.
-diverse|різноманітний|Our team is very diverse.|Наша команда дуже різноманітна.|The city has a diverse population.|Місто має різноманітне населення.
-eager|охочий, нетерплячий|I'm eager to learn.|Я охоче вчуся.|The children were eager to start.|Діти не могли дочекатися початку.
-efficient|ефективний, продуктивний|The new engine is efficient.|Новий двигун ефективний.|She is an efficient worker.|Вона продуктивна працівниця.
-effective|дієвий|The medicine is effective.|Ці ліки дієві.|Find an effective way to revise.|Знайди дієвий спосіб повторювати.
-evident|очевидний|It is evident that prices will rise.|Очевидно, що ціни зростуть.|His fear was evident.|Його страх був очевидний.
-excessive|надмірний|Excessive noise is not allowed.|Надмірний шум заборонено.|The price seems excessive.|Ціна здається надмірною.
-fundamental|основоположний|This is a fundamental principle.|Це основоположний принцип.|There is a fundamental difference.|Є принципова різниця.
-genuine|справжній, щирий|Her smile was genuine.|Її усмішка була щира.|Is this a genuine painting?|Це справжня картина?
-inevitable|неминучий|Change is inevitable.|Зміни неминучі.|The defeat was inevitable.|Поразка була неминуча.
-initial|початковий|My initial reaction was fear.|Моєю початковою реакцією був страх.|The initial cost is high.|Початкові витрати високі.
-likely|імовірний|It is likely to rain.|Імовірно, буде дощ.|A strike is likely.|Страйк імовірний.
-mutual|взаємний|We have a mutual friend.|У нас є спільний друг.|Trust must be mutual.|Довіра має бути взаємною.
-negligible|мізерний|The difference is negligible.|Різниця мізерна.|The risk is negligible.|Ризик мізерний.
-obvious|очевидний, явний|The answer is obvious.|Відповідь очевидна.|He made an obvious mistake.|Він зробив явну помилку.
-overall|загальний|The overall result was good.|Загальний результат був добрий.|What is the overall cost?|Яка загальна вартість?
-plausible|правдоподібний|That is a plausible explanation.|Це правдоподібне пояснення.|His story sounds plausible.|Його історія звучить правдоподібно.
-precise|точний, чіткий|Give me a precise answer.|Дай мені чітку відповідь.|The measurements are precise.|Виміри точні.
-previous|попередній|Her previous job was better.|Її попередня робота була кращою.|See the previous page.|Дивись попередню сторінку.
-prominent|видатний, помітний|She is a prominent economist.|Вона видатна економістка.|The logo is too prominent.|Логотип занадто помітний.
-relevant|доречний, що стосується справи|Is this relevant to the question?|Це стосується питання?|Use only relevant examples.|Використовуй лише доречні приклади.
-reluctant|неохочий|He was reluctant to answer.|Він неохоче відповідав.|I'm reluctant to sign.|Мені не хочеться підписувати.
-severe|суворий, тяжкий|The storm caused severe damage.|Буря завдала тяжких збитків.|He has a severe headache.|У нього сильний головний біль.
-significant|значний, суттєвий|There was a significant increase.|Було значне зростання.|The change is not significant.|Зміна несуттєва.
-subsequent|подальший|Subsequent events proved him right.|Подальші події довели, що він мав рацію.|See the subsequent chapters.|Дивись подальші розділи.
-subtle|тонкий, ледь помітний|There is a subtle difference.|Є ледь помітна різниця.|The hint was too subtle.|Натяк був занадто тонкий.
-sufficient|достатній (офіційно)|We have sufficient evidence.|У нас достатньо доказів.|Is one hour sufficient?|Однієї години достатньо?
-thorough|ретельний|She did a thorough check.|Вона зробила ретельну перевірку.|His research is thorough.|Його дослідження ретельне.
-valid|чинний, обґрунтований|Your passport is still valid.|Твій паспорт іще чинний.|That is a valid point.|Це обґрунтований аргумент.
-vague|розмитий, нечіткий|His answer was vague.|Його відповідь була нечітка.|I have a vague memory of it.|У мене про це розмитий спогад.
-vast|величезний|The desert is vast.|Пустеля величезна.|The vast majority agreed.|Переважна більшість погодилася.
-vulnerable|вразливий|Old people are more vulnerable.|Літні люди вразливіші.|The economy is vulnerable to shocks.|Економіка вразлива до потрясінь.
-widespread|поширений|Corruption is widespread.|Корупція поширена.|There is widespread support for the plan.|План має широку підтримку.
+accurate|точний|The report is accurate.|Звіт точний.|We need accurate figures.|Нам потрібні точні цифри.|Is this clock accurate?|Цей годинник точний?
+adequate|достатній|The room is small but adequate.|Кімната мала, але достатня.|We don't have adequate time.|У нас недостатньо часу.|We need adequate time to prepare.|Нам потрібно достатньо часу на підготовку.
+ambiguous|двозначний|The question is ambiguous.|Запитання двозначне.|He gave an ambiguous answer.|Він дав двозначну відповідь.|His answer was ambiguous.|Його відповідь була двозначною.
+apparent|очевидний, позірний|It soon became apparent.|Невдовзі це стало очевидним.|She left for no apparent reason.|Вона пішла без видимої причини.|He left for no apparent reason.|Він пішов без видимої причини.
+appropriate|доречний, відповідний|Is this dress appropriate?|Ця сукня доречна?|Choose an appropriate title.|Обери відповідний заголовок.|Jeans are not appropriate for a wedding.|Джинси не годяться для весілля.
+aware|свідомий, обізнаний|I'm aware of the risk.|Я свідомий ризику.|Were you aware of the change?|Ти знав про зміну?|Are you aware of the risks?|Ти знаєш про ризики?
+complicated|складний, заплутаний|The rules are complicated.|Правила заплутані.|It's a complicated story.|Це складна історія.|The rules of this game are complicated.|Правила цієї гри складні.
+comprehensive|вичерпний, всебічний|We need a comprehensive plan.|Нам потрібен всебічний план.|The guide is comprehensive.|Довідник вичерпний.|This is a comprehensive guide to Japan.|Це вичерпний путівник Японією.
+consistent|послідовний, стабільний|His results are consistent.|Його результати стабільні.|Be consistent with your habits.|Будь послідовним у звичках.|Be consistent and practise every day.|Будь послідовним і вправляйся щодня.
+crucial|вирішальний|Sleep is crucial for learning.|Сон вирішальний для навчання.|This is a crucial moment.|Це вирішальний момент.|The next few days are crucial.|Наступні кілька днів вирішальні.
+current|поточний, теперішній|What is your current job?|Яка твоя теперішня робота?|The current situation is unclear.|Поточна ситуація незрозуміла.|What is your current address?|Яка ваша теперішня адреса?
+decent|пристойний|He earns a decent salary.|Він заробляє пристойну зарплату.|We had a decent meal.|Ми пристойно поїли.|Everyone deserves a decent salary.|Кожен заслуговує на гідну платню.
+diverse|різноманітний|Our team is very diverse.|Наша команда дуже різноманітна.|The city has a diverse population.|Місто має різноманітне населення.|Our menu is really diverse.|Наше меню справді різноманітне.
+eager|охочий, нетерплячий|I'm eager to learn.|Я охоче вчуся.|The children were eager to start.|Діти не могли дочекатися початку.|She is eager to learn.|Вона охоче вчиться.
+efficient|ефективний, продуктивний|The new engine is efficient.|Новий двигун ефективний.|She is an efficient worker.|Вона продуктивна працівниця.|This heater is very efficient.|Цей обігрівач дуже ефективний.
+effective|дієвий|The medicine is effective.|Ці ліки дієві.|Find an effective way to revise.|Знайди дієвий спосіб повторювати.|Is this cream effective against insects?|Цей крем дієвий проти комах?
+evident|очевидний|It is evident that prices will rise.|Очевидно, що ціни зростуть.|His fear was evident.|Його страх був очевидний.|It was evident that he was lying.|Було очевидно, що він бреше.
+excessive|надмірний|Excessive noise is not allowed.|Надмірний шум заборонено.|The price seems excessive.|Ціна здається надмірною.|Excessive exercise can be dangerous.|Надмірні тренування можуть бути небезпечні.
+fundamental|основоположний|This is a fundamental principle.|Це основоположний принцип.|There is a fundamental difference.|Є принципова різниця.|Trust is fundamental to friendship.|Довіра це основа дружби.
+genuine|справжній, щирий|Her smile was genuine.|Її усмішка була щира.|Is this a genuine painting?|Це справжня картина?|Is this a genuine leather bag?|Це сумка зі справжньої шкіри?
+inevitable|неминучий|Change is inevitable.|Зміни неминучі.|The defeat was inevitable.|Поразка була неминуча.|With so much ice, an accident was inevitable.|З такою ожеледдю аварія була неминуча.
+initial|початковий|My initial reaction was fear.|Моєю початковою реакцією був страх.|The initial cost is high.|Початкові витрати високі.|The initial price was much higher.|Початкова ціна була значно вищою.
+likely|імовірний|It is likely to rain.|Імовірно, буде дощ.|A strike is likely.|Страйк імовірний.|It is likely to snow tonight.|Сьогодні вночі, імовірно, піде сніг.
+mutual|взаємний|We have a mutual friend.|У нас є спільний друг.|Trust must be mutual.|Довіра має бути взаємною.|Their respect was mutual.|Їхня повага була взаємною.
+negligible|мізерний|The difference is negligible.|Різниця мізерна.|The risk is negligible.|Ризик мізерний.|The difference in price is negligible.|Різниця в ціні мізерна.
+obvious|очевидний, явний|The answer is obvious.|Відповідь очевидна.|He made an obvious mistake.|Він зробив явну помилку.|It's obvious that you like him.|Очевидно, що він тобі подобається.
+overall|загальний|The overall result was good.|Загальний результат був добрий.|What is the overall cost?|Яка загальна вартість?|What is the overall cost of the trip?|Яка загальна вартість поїздки?
+plausible|правдоподібний|That is a plausible explanation.|Це правдоподібне пояснення.|His story sounds plausible.|Його історія звучить правдоподібно.|That sounds like a plausible excuse.|Це схоже на правдоподібне виправдання.
+precise|точний, чіткий|Give me a precise answer.|Дай мені чітку відповідь.|The measurements are precise.|Виміри точні.|Please be more precise.|Будь ласка, точніше.
+previous|попередній|Her previous job was better.|Її попередня робота була кращою.|See the previous page.|Дивись попередню сторінку.|Do you have any previous experience?|Маєте попередній досвід?
+prominent|видатний, помітний|She is a prominent economist.|Вона видатна економістка.|The logo is too prominent.|Логотип занадто помітний.|She is a prominent scientist.|Вона видатна науковиця.
+relevant|доречний, що стосується справи|Is this relevant to the question?|Це стосується питання?|Use only relevant examples.|Використовуй лише доречні приклади.|Only send relevant documents.|Надсилайте лише потрібні документи.
+reluctant|неохочий|He was reluctant to answer.|Він неохоче відповідав.|I'm reluctant to sign.|Мені не хочеться підписувати.|I was reluctant to lend him money.|Я неохоче позичав йому гроші.
+severe|суворий, тяжкий|The storm caused severe damage.|Буря завдала тяжких збитків.|He has a severe headache.|У нього сильний головний біль.|We had a severe winter.|У нас була сувора зима.
+significant|значний, суттєвий|There was a significant increase.|Було значне зростання.|The change is not significant.|Зміна несуттєва.|There was a significant improvement.|Було суттєве покращення.
+subsequent|подальший|Subsequent events proved him right.|Подальші події довели, що він мав рацію.|See the subsequent chapters.|Дивись подальші розділи.|The first test was easy, the subsequent ones were not.|Перший тест був легкий, а подальші ні.
+subtle|тонкий, ледь помітний|There is a subtle difference.|Є ледь помітна різниця.|The hint was too subtle.|Натяк був занадто тонкий.|There is a subtle difference in taste.|Є ледь помітна різниця в смаку.
+sufficient|достатній (офіційно)|We have sufficient evidence.|У нас достатньо доказів.|Is one hour sufficient?|Однієї години достатньо?|Do we have sufficient food for everyone?|У нас достатньо їжі для всіх?
+thorough|ретельний|She did a thorough check.|Вона зробила ретельну перевірку.|His research is thorough.|Його дослідження ретельне.|The police made a thorough search.|Поліція провела ретельний обшук.
+valid|чинний, обґрунтований|Your passport is still valid.|Твій паспорт іще чинний.|That is a valid point.|Це обґрунтований аргумент.|My passport is valid until May.|Мій паспорт дійсний до травня.
+vague|розмитий, нечіткий|His answer was vague.|Його відповідь була нечітка.|I have a vague memory of it.|У мене про це розмитий спогад.|I have only a vague memory of it.|Я лише невиразно це пам'ятаю.
+vast|величезний|The desert is vast.|Пустеля величезна.|The vast majority agreed.|Переважна більшість погодилася.|Canada is a vast country.|Канада величезна країна.
+vulnerable|вразливий|Old people are more vulnerable.|Літні люди вразливіші.|The economy is vulnerable to shocks.|Економіка вразлива до потрясінь.|Old people are more vulnerable to flu.|Літні люди вразливіші до грипу.
+widespread|поширений|Corruption is widespread.|Корупція поширена.|There is widespread support for the plan.|План має широку підтримку.|The storm caused widespread damage.|Буря завдала повсюдної шкоди.
 # Adverbs and linking
-nevertheless|проте, тим не менш|It was late. Nevertheless, we stayed.|Було пізно. Проте ми залишилися.|It is risky but nevertheless worth it.|Це ризиковано, але все ж варте того.
-moreover|до того ж|Moreover, the price is low.|До того ж ціна низька.|It is fast and, moreover, cheap.|Це швидко і до того ж дешево.
-consequently|отже, як наслідок|Demand fell. Consequently, prices dropped.|Попит упав. Як наслідок, ціни знизилися.|He was ill and consequently missed the exam.|Він хворів і тому пропустив іспит.
-meanwhile|тим часом|Meanwhile, the water boiled.|Тим часом вода закипіла.|She cooked. Meanwhile, I cleaned.|Вона готувала. Тим часом я прибирав.
-otherwise|інакше|Hurry up, otherwise we'll be late.|Поспішай, інакше запізнимося.|Write it down, otherwise you'll forget.|Запиши, інакше забудеш.
-instead|натомість|I didn't call. I wrote instead.|Я не дзвонив. Натомість я написав.|Let's walk instead.|Краще ходімо пішки.
-regardless of|незалежно від|We go regardless of the weather.|Ми йдемо незалежно від погоди.|Everyone pays regardless of age.|Усі платять незалежно від віку.
-due to|через|The flight was late due to fog.|Рейс запізнився через туман.|Prices rose due to high demand.|Ціни зросли через високий попит.
-owing to|завдяки, через|Owing to the strike, trains stopped.|Через страйк поїзди зупинилися.|The match was cancelled owing to rain.|Матч скасували через дощ.
-in spite of|незважаючи на|In spite of the rain, we went out.|Незважаючи на дощ, ми вийшли.|He passed in spite of everything.|Він склав попри все.
-as long as|за умови що, доки|You can stay as long as you are quiet.|Можеш залишитися, якщо поводитимешся тихо.|I'll wait as long as it takes.|Я чекатиму, скільки знадобиться.
-provided that|за умови що|You can go provided that you call me.|Можеш іти за умови, що подзвониш мені.|We'll win provided that we focus.|Ми виграємо за умови, що зосередимося.
-in case|на випадок якщо|Take an umbrella in case it rains.|Візьми парасольку на випадок дощу.|I saved a copy just in case.|Я зберіг копію про всяк випадок.
-in terms of|з погляду|In terms of price, it's the best.|З погляду ціни це найкраще.|Think in terms of years.|Мисли роками.
-as a result|у результаті|As a result, we lost the game.|У результаті ми програли гру.|Sales grew as a result.|У результаті продажі зросли.
-according to|згідно з|According to the report, trade grew.|Згідно зі звітом, торгівля зросла.|Everything went according to plan.|Усе пройшло за планом.
-approximately|приблизно|It takes approximately an hour.|Це займає приблизно годину.|Approximately half agreed.|Погодилася приблизно половина.
-barely|ледве|I barely slept last night.|Минулої ночі я ледве спав.|We could barely see the road.|Ми ледве бачили дорогу.
-eventually|зрештою|Eventually we found the hotel.|Зрештою ми знайшли готель.|You will eventually get used to it.|Зрештою ти до цього звикнеш.
-gradually|поступово|The pain gradually disappeared.|Біль поступово зник.|Prices are gradually falling.|Ціни поступово падають.
-hardly ever|майже ніколи|I hardly ever eat meat.|Я майже ніколи не їм м’яса.|It hardly ever snows here.|Тут майже ніколи не буває снігу.
-merely|лише, просто|It was merely a suggestion.|Це була лише пропозиція.|He is merely tired.|Він просто втомлений.
-presumably|мабуть, імовірно|Presumably he missed the bus.|Мабуть, він запізнився на автобус.|She knows, presumably.|Вона, мабуть, знає.
-previously|раніше|I previously worked in a bank.|Раніше я працював у банку.|It costs more than previously.|Це коштує більше, ніж раніше.
-relatively|відносно|The test was relatively easy.|Тест був відносно легкий.|Rent is relatively low here.|Оренда тут відносно низька.
-roughly|приблизно, грубо|Roughly speaking, it doubled.|Грубо кажучи, це подвоїлося.|It weighs roughly a kilo.|Це важить приблизно кілограм.
-sharply|різко|Prices rose sharply.|Ціни різко зросли.|The road turns sharply left.|Дорога різко повертає ліворуч.
-steadily|стабільно, неухильно|Sales are growing steadily.|Продажі стабільно зростають.|He works slowly but steadily.|Він працює повільно, але неухильно.
-thereby|тим самим|He resigned, thereby ending the crisis.|Він пішов у відставку, тим самим завершивши кризу.|We cut costs, thereby raising profit.|Ми скоротили витрати, тим самим підвищивши прибуток.
-ultimately|врешті-решт|Ultimately, the choice is yours.|Врешті-решт, вибір за тобою.|The plan ultimately failed.|Врешті-решт план провалився.
+nevertheless|проте, тим не менш|It was late. Nevertheless, we stayed.|Було пізно. Проте ми залишилися.|It is risky but nevertheless worth it.|Це ризиковано, але все ж варте того.|It was risky; nevertheless, she tried.|Було ризиковано, проте вона спробувала.
+moreover|до того ж|Moreover, the price is low.|До того ж ціна низька.|It is fast and, moreover, cheap.|Це швидко і до того ж дешево.|The house is old. Moreover, it has no garden.|Дім старий. До того ж без саду.
+consequently|отже, як наслідок|Demand fell. Consequently, prices dropped.|Попит упав. Як наслідок, ціни знизилися.|He was ill and consequently missed the exam.|Він хворів і тому пропустив іспит.|Sales fell; consequently, two shops closed.|Продажі впали, і, як наслідок, дві крамниці закрилися.
+meanwhile|тим часом|Meanwhile, the water boiled.|Тим часом вода закипіла.|She cooked. Meanwhile, I cleaned.|Вона готувала. Тим часом я прибирав.|Cook the rice; meanwhile, cut the vegetables.|Зваріть рис, а тим часом наріжте овочі.
+otherwise|інакше|Hurry up, otherwise we'll be late.|Поспішай, інакше запізнимося.|Write it down, otherwise you'll forget.|Запиши, інакше забудеш.|Hurry up, otherwise we'll miss the bus.|Поквапся, інакше ми пропустимо автобус.
+instead|натомість|I didn't call. I wrote instead.|Я не дзвонив. Натомість я написав.|Let's walk instead.|Краще ходімо пішки.|Let's walk instead of driving.|Ходімо пішки замість їхати.
+regardless of|незалежно від|We go regardless of the weather.|Ми йдемо незалежно від погоди.|Everyone pays regardless of age.|Усі платять незалежно від віку.|Everyone is welcome, regardless of age.|Раді всім, незалежно від віку.
+due to|через|The flight was late due to fog.|Рейс запізнився через туман.|Prices rose due to high demand.|Ціни зросли через високий попит.|The match was cancelled due to snow.|Матч скасовано через сніг.
+owing to|завдяки, через|Owing to the strike, trains stopped.|Через страйк поїзди зупинилися.|The match was cancelled owing to rain.|Матч скасували через дощ.|Owing to illness, the singer stayed home.|Через хворобу співак лишився вдома.
+in spite of|незважаючи на|In spite of the rain, we went out.|Незважаючи на дощ, ми вийшли.|He passed in spite of everything.|Він склав попри все.|In spite of the rain, we had fun.|Незважаючи на дощ, ми гарно провели час.
+as long as|за умови що, доки|You can stay as long as you are quiet.|Можеш залишитися, якщо поводитимешся тихо.|I'll wait as long as it takes.|Я чекатиму, скільки знадобиться.|You can stay as long as you like.|Можеш лишатися, скільки захочеш.
+provided that|за умови що|You can go provided that you call me.|Можеш іти за умови, що подзвониш мені.|We'll win provided that we focus.|Ми виграємо за умови, що зосередимося.|You can go, provided that you call me.|Можеш іти за умови, що подзвониш мені.
+in case|на випадок якщо|Take an umbrella in case it rains.|Візьми парасольку на випадок дощу.|I saved a copy just in case.|Я зберіг копію про всяк випадок.|Take a map in case you get lost.|Візьми карту на випадок, якщо заблукаєш.
+in terms of|з погляду|In terms of price, it's the best.|З погляду ціни це найкраще.|Think in terms of years.|Мисли роками.|In terms of quality, this one is better.|З погляду якості цей кращий.
+as a result|у результаті|As a result, we lost the game.|У результаті ми програли гру.|Sales grew as a result.|У результаті продажі зросли.|He trained hard and, as a result, he won.|Він багато тренувався й у результаті переміг.
+according to|згідно з|According to the report, trade grew.|Згідно зі звітом, торгівля зросла.|Everything went according to plan.|Усе пройшло за планом.|According to the timetable, it leaves at six.|Згідно з розкладом, він відходить о шостій.
+approximately|приблизно|It takes approximately an hour.|Це займає приблизно годину.|Approximately half agreed.|Погодилася приблизно половина.|It costs approximately fifty euros.|Це коштує приблизно п'ятдесят євро.
+barely|ледве|I barely slept last night.|Минулої ночі я ледве спав.|We could barely see the road.|Ми ледве бачили дорогу.|I could barely hear you.|Я ледве тебе чув.
+eventually|зрештою|Eventually we found the hotel.|Зрештою ми знайшли готель.|You will eventually get used to it.|Зрештою ти до цього звикнеш.|Eventually they found the right road.|Зрештою вони знайшли потрібну дорогу.
+gradually|поступово|The pain gradually disappeared.|Біль поступово зник.|Prices are gradually falling.|Ціни поступово падають.|It is gradually getting warmer.|Поступово теплішає.
+hardly ever|майже ніколи|I hardly ever eat meat.|Я майже ніколи не їм м’яса.|It hardly ever snows here.|Тут майже ніколи не буває снігу.|We hardly ever eat out.|Ми майже ніколи не їмо в ресторанах.
+merely|лише, просто|It was merely a suggestion.|Це була лише пропозиція.|He is merely tired.|Він просто втомлений.|I was merely joking.|Я просто жартував.
+presumably|мабуть, імовірно|Presumably he missed the bus.|Мабуть, він запізнився на автобус.|She knows, presumably.|Вона, мабуть, знає.|Presumably, he forgot about the meeting.|Мабуть, він забув про зустріч.
+previously|раніше|I previously worked in a bank.|Раніше я працював у банку.|It costs more than previously.|Це коштує більше, ніж раніше.|She previously worked in a bank.|Раніше вона працювала в банку.
+relatively|відносно|The test was relatively easy.|Тест був відносно легкий.|Rent is relatively low here.|Оренда тут відносно низька.|Houses are relatively cheap in this area.|У цьому районі будинки відносно дешеві.
+roughly|приблизно, грубо|Roughly speaking, it doubled.|Грубо кажучи, це подвоїлося.|It weighs roughly a kilo.|Це важить приблизно кілограм.|It takes roughly an hour to get there.|Дорога туди займає приблизно годину.
+sharply|різко|Prices rose sharply.|Ціни різко зросли.|The road turns sharply left.|Дорога різко повертає ліворуч.|The road turns sharply to the left.|Дорога різко повертає ліворуч.
+steadily|стабільно, неухильно|Sales are growing steadily.|Продажі стабільно зростають.|He works slowly but steadily.|Він працює повільно, але неухильно.|Her English is improving steadily.|Її англійська стабільно покращується.
+thereby|тим самим|He resigned, thereby ending the crisis.|Він пішов у відставку, тим самим завершивши кризу.|We cut costs, thereby raising profit.|Ми скоротили витрати, тим самим підвищивши прибуток.|He sold his car, thereby saving money.|Він продав авто, тим самим заощадивши гроші.
+ultimately|врешті-решт|Ultimately, the choice is yours.|Врешті-решт, вибір за тобою.|The plan ultimately failed.|Врешті-решт план провалився.|They argued a lot but ultimately stayed friends.|Вони багато сперечалися, але врешті лишилися друзями.
 # Idioms and collocations
-break the ice|розтопити лід|A joke can break the ice.|Жарт може розтопити лід.|He broke the ice with a question.|Він розтопив лід запитанням.
-bear in mind|мати на увазі|Bear in mind that shops close early.|Май на увазі, що крамниці рано зачиняються.|We must bear in mind the cost.|Ми мусимо мати на увазі вартість.
-piece of cake|раз плюнути|The exam was a piece of cake.|Іспит був дуже легкий.|Don't worry, it's a piece of cake.|Не хвилюйся, це раз плюнути.
-once in a blue moon|дуже рідко|We meet once in a blue moon.|Ми бачимося дуже рідко.|Once in a blue moon I eat meat.|Дуже рідко я їм м’ясо.
-under the weather|нездужати|I feel a bit under the weather.|Я трохи нездужаю.|She is under the weather today.|Вона сьогодні нездужає.
-cost a fortune|коштувати цілий статок|The wedding cost a fortune.|Весілля коштувало цілий статок.|It must cost a fortune.|Це, мабуть, коштує цілий статок.
-make ends meet|зводити кінці з кінцями|They can hardly make ends meet.|Вони ледве зводять кінці з кінцями.|I work two jobs to make ends meet.|Я працюю на двох роботах, щоб звести кінці з кінцями.
-keep an eye on|наглядати за|Keep an eye on my bag, please.|Наглянь за моєю сумкою, будь ласка.|I'll keep an eye on the soup.|Я нагляну за супом.
-get the hang of|призвичаїтися, набити руку|You'll soon get the hang of it.|Ти скоро призвичаїшся.|I can't get the hang of driving.|Я ніяк не навчуся водити.
-come to terms with|змиритися з|He came to terms with his illness.|Він змирився зі своєю хворобою.|It's hard to come to terms with loss.|Важко змиритися із втратою.
-take for granted|сприймати як належне|Don't take your health for granted.|Не сприймай здоров’я як належне.|We take clean water for granted.|Ми сприймаємо чисту воду як належне.
-make up your mind|вирішити|Make up your mind quickly.|Вирішуй швидко.|I can't make up my mind.|Я не можу вирішити.
-have second thoughts|засумніватися|I'm having second thoughts about the job.|Я засумнівався щодо цієї роботи.|She had second thoughts and stayed.|Вона передумала й залишилася.
-on purpose|навмисно|He did it on purpose.|Він зробив це навмисно.|I didn't break it on purpose.|Я розбив це ненавмисно.
-by accident|випадково|We met by accident.|Ми зустрілися випадково.|I deleted the file by accident.|Я випадково видалив файл.
-in advance|заздалегідь|Book your ticket in advance.|Забронюй квиток заздалегідь.|Thank you in advance.|Дякую заздалегідь.
-at short notice|без попередження, терміново|He had to leave at short notice.|Він мусив терміново поїхати.|Sorry for asking at short notice.|Вибачте, що прошу так терміново.
-have a say|мати право голосу|Workers want to have a say.|Працівники хочуть мати право голосу.|Do I have a say in this?|Я маю тут право голосу?
-play a role|відігравати роль|Luck played a role in his success.|У його успіху відіграла роль удача.|Schools play an important role.|Школи відіграють важливу роль.
-meet a deadline|вкластися в термін|We worked all night to meet the deadline.|Ми працювали всю ніч, щоб вкластися в термін.|She always meets her deadlines.|Вона завжди вкладається в терміни.
-raise awareness|підвищувати обізнаність|The campaign raises awareness of cancer.|Кампанія підвищує обізнаність про рак.|We want to raise awareness.|Ми хочемо підвищити обізнаність.
-reach an agreement|дійти згоди|They finally reached an agreement.|Вони нарешті дійшли згоди.|It took months to reach an agreement.|Щоб дійти згоди, знадобилися місяці.
-draw attention to|привертати увагу до|The film draws attention to poverty.|Фільм привертає увагу до бідності.|Don't draw attention to yourself.|Не привертай до себе уваги.
-take into account|враховувати|Take the weather into account.|Врахуй погоду.|We took into account all the costs.|Ми врахували всі витрати.
-have an effect on|впливати на|Stress has an effect on sleep.|Стрес впливає на сон.|The new law had no effect on prices.|Новий закон не вплинув на ціни.
-do research|проводити дослідження|She does research at a university.|Вона проводить дослідження в університеті.|Do some research before you buy.|Дослідь питання, перш ніж купувати.
-gain experience|здобувати досвід|I want to gain experience abroad.|Хочу здобути досвід за кордоном.|She gained experience as a waiter.|Вона здобула досвід, працюючи офіціанткою.
-lose track of time|втратити лік часу|I lost track of time.|Я втратив лік часу.|It's easy to lose track of time here.|Тут легко втратити лік часу.
-sooner or later|рано чи пізно|Sooner or later he will find out.|Рано чи пізно він дізнається.|Sooner or later prices will fall.|Рано чи пізно ціни впадуть.
-so far|досі, поки що|So far, so good.|Поки що все добре.|I've learned a hundred words so far.|Поки що я вивчив сто слів.
+break the ice|розтопити лід|A joke can break the ice.|Жарт може розтопити лід.|He broke the ice with a question.|Він розтопив лід запитанням.|He told a joke to break the ice.|Він розповів жарт, щоб розтопити лід.
+bear in mind|мати на увазі|Bear in mind that shops close early.|Май на увазі, що крамниці рано зачиняються.|We must bear in mind the cost.|Ми мусимо мати на увазі вартість.|You must bear in mind the time difference.|Треба мати на увазі різницю в часі.
+piece of cake|раз плюнути|The exam was a piece of cake.|Іспит був дуже легкий.|Don't worry, it's a piece of cake.|Не хвилюйся, це раз плюнути.|Don't worry, the test is a piece of cake.|Не хвилюйся, тест раз плюнути.
+once in a blue moon|дуже рідко|We meet once in a blue moon.|Ми бачимося дуже рідко.|Once in a blue moon I eat meat.|Дуже рідко я їм м’ясо.|We go to the cinema once in a blue moon.|Ми ходимо в кіно дуже рідко.
+under the weather|нездужати|I feel a bit under the weather.|Я трохи нездужаю.|She is under the weather today.|Вона сьогодні нездужає.|You look a bit under the weather.|Ти маєш трохи хворобливий вигляд.
+cost a fortune|коштувати цілий статок|The wedding cost a fortune.|Весілля коштувало цілий статок.|It must cost a fortune.|Це, мабуть, коштує цілий статок.|This handbag cost a fortune.|Ця сумка коштувала цілий статок.
+make ends meet|зводити кінці з кінцями|They can hardly make ends meet.|Вони ледве зводять кінці з кінцями.|I work two jobs to make ends meet.|Я працюю на двох роботах, щоб звести кінці з кінцями.|Many families struggle to make ends meet.|Багато родин ледве зводять кінці з кінцями.
+keep an eye on|наглядати за|Keep an eye on my bag, please.|Наглянь за моєю сумкою, будь ласка.|I'll keep an eye on the soup.|Я нагляну за супом.|Could you keep an eye on the soup?|Можеш наглянути за супом?
+get the hang of|призвичаїтися, набити руку|You'll soon get the hang of it.|Ти скоро призвичаїшся.|I can't get the hang of driving.|Я ніяк не навчуся водити.|Skiing is fun once you get the hang of it.|Лижі це весело, щойно призвичаїшся.
+come to terms with|змиритися з|He came to terms with his illness.|Він змирився зі своєю хворобою.|It's hard to come to terms with loss.|Важко змиритися із втратою.|She came to terms with the loss.|Вона змирилася з утратою.
+take for granted|сприймати як належне|Don't take your health for granted.|Не сприймай здоров’я як належне.|We take clean water for granted.|Ми сприймаємо чисту воду як належне.|You took my help for granted.|Ти сприймав мою допомогу як належне.
+make up your mind|вирішити|Make up your mind quickly.|Вирішуй швидко.|I can't make up my mind.|Я не можу вирішити.|Hurry, make up your mind!|Швидше, вирішуй!
+have second thoughts|засумніватися|I'm having second thoughts about the job.|Я засумнівався щодо цієї роботи.|She had second thoughts and stayed.|Вона передумала й залишилася.|I'm having second thoughts about the trip.|Я починаю сумніватися щодо поїздки.
+on purpose|навмисно|He did it on purpose.|Він зробив це навмисно.|I didn't break it on purpose.|Я розбив це ненавмисно.|Did you do that on purpose?|Ти зробив це навмисно?
+by accident|випадково|We met by accident.|Ми зустрілися випадково.|I deleted the file by accident.|Я випадково видалив файл.|We met by accident at the station.|Ми випадково зустрілися на вокзалі.
+in advance|заздалегідь|Book your ticket in advance.|Забронюй квиток заздалегідь.|Thank you in advance.|Дякую заздалегідь.|Buy your tickets in advance.|Купуйте квитки заздалегідь.
+at short notice|без попередження, терміново|He had to leave at short notice.|Він мусив терміново поїхати.|Sorry for asking at short notice.|Вибачте, що прошу так терміново.|Thank you for coming at short notice.|Дякую, що прийшли без попередження.
+have a say|мати право голосу|Workers want to have a say.|Працівники хочуть мати право голосу.|Do I have a say in this?|Я маю тут право голосу?|Children should have a say too.|Діти теж повинні мати право голосу.
+play a role|відігравати роль|Luck played a role in his success.|У його успіху відіграла роль удача.|Schools play an important role.|Школи відіграють важливу роль.|Luck played a role in our success.|У нашому успіху відіграла роль удача.
+meet a deadline|вкластися в термін|We worked all night to meet the deadline.|Ми працювали всю ніч, щоб вкластися в термін.|She always meets her deadlines.|Вона завжди вкладається в терміни.|If we hurry, we can still meet the deadline.|Якщо поквапимося, ще вкладемося в термін.
+raise awareness|підвищувати обізнаність|The campaign raises awareness of cancer.|Кампанія підвищує обізнаність про рак.|We want to raise awareness.|Ми хочемо підвищити обізнаність.|The concert raised awareness of the problem.|Концерт підвищив обізнаність про проблему.
+reach an agreement|дійти згоди|They finally reached an agreement.|Вони нарешті дійшли згоди.|It took months to reach an agreement.|Щоб дійти згоди, знадобилися місяці.|The two sides reached an agreement.|Обидві сторони дійшли згоди.
+draw attention to|привертати увагу до|The film draws attention to poverty.|Фільм привертає увагу до бідності.|Don't draw attention to yourself.|Не привертай до себе уваги.|The sign draws attention to the danger.|Знак привертає увагу до небезпеки.
+take into account|враховувати|Take the weather into account.|Врахуй погоду.|We took into account all the costs.|Ми врахували всі витрати.|Take into account the cost of petrol.|Врахуй вартість пального.
+have an effect on|впливати на|Stress has an effect on sleep.|Стрес впливає на сон.|The new law had no effect on prices.|Новий закон не вплинув на ціни.|The weather has an effect on my mood.|Погода впливає на мій настрій.
+do research|проводити дослідження|She does research at a university.|Вона проводить дослідження в університеті.|Do some research before you buy.|Дослідь питання, перш ніж купувати.|I need to do research for my essay.|Мені треба провести дослідження для есе.
+gain experience|здобувати досвід|I want to gain experience abroad.|Хочу здобути досвід за кордоном.|She gained experience as a waiter.|Вона здобула досвід, працюючи офіціанткою.|You will gain experience in our team.|У нашій команді ти здобудеш досвід.
+lose track of time|втратити лік часу|I lost track of time.|Я втратив лік часу.|It's easy to lose track of time here.|Тут легко втратити лік часу.|We were talking and lost track of time.|Ми розмовляли й втратили лік часу.
+sooner or later|рано чи пізно|Sooner or later he will find out.|Рано чи пізно він дізнається.|Sooner or later prices will fall.|Рано чи пізно ціни впадуть.|Sooner or later, the truth comes out.|Рано чи пізно правда виходить назовні.
+so far|досі, поки що|So far, so good.|Поки що все добре.|I've learned a hundred words so far.|Поки що я вивчив сто слів.|So far, everything is going well.|Поки що все йде добре.
 # People and daily life B2-C1
-empathy|емпатія, співчуття|A good doctor has empathy.|Добрий лікар має емпатію.|He showed no empathy.|Він не виявив співчуття.
-resilient|стійкий|Children are often resilient.|Діти часто стійкі.|We need a resilient economy.|Нам потрібна стійка економіка.
-arrogant|зарозумілий|He sounds arrogant.|Він здається зарозумілим.|An arrogant boss loses good people.|Зарозумілий начальник втрачає добрих людей.
-humble|скромний, простий|She stayed humble after her success.|Після успіху вона залишилася скромною.|He comes from a humble family.|Він із простої родини.
-easy-going|легкий у спілкуванні|My flatmate is easy-going.|Мій сусід легкий у спілкуванні.|She has an easy-going nature.|У неї легка вдача.
-self-disciplined|самодисциплінований|You must be self-disciplined to work at home.|Щоб працювати вдома, треба бути самодисциплінованим.|He isn't self-disciplined enough.|Йому бракує самодисципліни.
-short-tempered|запальний|He is short-tempered when tired.|Він запальний, коли втомлений.|Our short-tempered neighbour shouted again.|Наш запальний сусід знову кричав.
-down-to-earth|приземлений, без пихи|She is famous but down-to-earth.|Вона відома, але без пихи.|I like his down-to-earth advice.|Мені подобаються його практичні поради.
-peer|одноліток, рівний|Teenagers listen to their peers.|Підлітки слухають однолітків.|He is respected by his peers.|Його поважають колеги.
-spouse|чоловік або дружина|Bring your spouse to the party.|Приведи на вечірку чоловіка чи дружину.|My spouse works abroad.|Моя дружина працює за кордоном.
-peer pressure|тиск однолітків|He started smoking because of peer pressure.|Він почав курити через тиск однолітків.|Peer pressure is strong at school.|У школі тиск однолітків сильний.
-role model|приклад для наслідування|My mother is my role model.|Мама для мене приклад для наслідування.|Athletes are often role models.|Спортсмени часто є прикладом для наслідування.
-breadwinner|годувальник родини|She is the breadwinner in the family.|Вона годувальниця родини.|He lost his job as the breadwinner.|Він, годувальник родини, втратив роботу.
-stressful|стресовий|Moving house is stressful.|Переїзд це стрес.|I had a stressful week.|У мене був стресовий тиждень.
-burnout|вигорання|Burnout is common among doctors.|Вигорання поширене серед лікарів.|Rest helps to prevent burnout.|Відпочинок допомагає запобігти вигоранню.
-procrastinate|відкладати на потім|I always procrastinate before exams.|Перед іспитами я завжди все відкладаю.|Stop procrastinating and start.|Перестань відкладати й починай.
-habit|звичка|Reading is a good habit.|Читання це гарна звичка.|It's hard to break a habit.|Важко позбутися звички.
-routine|розпорядок|My morning routine takes an hour.|Мій ранковий розпорядок займає годину.|I need a change of routine.|Мені потрібна зміна розпорядку.
-commute|їздити на роботу|I commute by train.|Я їжджу на роботу поїздом.|The commute takes forty minutes.|Дорога на роботу займає сорок хвилин.
-errand|дрібна справа, доручення|I have to run an errand.|Мені треба зробити одну справу.|He's out running errands.|Він пішов у справах.
-essentials|найнеобхідніше|Pack only the essentials.|Бери лише найнеобхідніше.|We ran out of essentials.|У нас закінчилося найнеобхідніше.
-affordable|доступний за ціною|The city needs affordable housing.|Місту потрібне доступне житло.|The course is affordable.|Курс доступний за ціною.
-second-hand|уживаний|I bought a second-hand car.|Я купив уживану машину.|Second-hand books are cheaper.|Уживані книжки дешевші.
-refund|повернення грошей|I'd like a refund, please.|Я хотів би повернути гроші.|They refused to give me a refund.|Мені відмовилися повернути гроші.
-warranty|гарантія|The laptop has a two-year warranty.|На ноутбук дворічна гарантія.|The warranty has expired.|Гарантія закінчилася.
-subscription|підписка|I cancelled my subscription.|Я скасував підписку.|The subscription costs five pounds.|Підписка коштує п’ять фунтів.
-bill|рахунок, законопроєкт|The electricity bill is huge.|Рахунок за електрику величезний.|Parliament passed the bill.|Парламент ухвалив законопроєкт.
-appointment|запис, домовлена зустріч|I have an appointment at the dentist.|Я записаний до стоматолога.|Can I make an appointment?|Можна записатися на прийом?
-queue|черга|The queue was very long.|Черга була дуже довга.|We queued for an hour.|Ми простояли в черзі годину.
-nuisance|прикрість, набридливість|The noise is a nuisance.|Цей шум дошкуляє.|What a nuisance!|Яка прикрість!
+empathy|емпатія, співчуття|A good doctor has empathy.|Добрий лікар має емпатію.|He showed no empathy.|Він не виявив співчуття.|Doctors need empathy.|Лікарям потрібна емпатія.
+resilient|стійкий|Children are often resilient.|Діти часто стійкі.|We need a resilient economy.|Нам потрібна стійка економіка.|Children are often very resilient.|Діти часто дуже стійкі.
+arrogant|зарозумілий|He sounds arrogant.|Він здається зарозумілим.|An arrogant boss loses good people.|Зарозумілий начальник втрачає добрих людей.|He became arrogant after he won.|Після перемоги він став зарозумілим.
+humble|скромний, простий|She stayed humble after her success.|Після успіху вона залишилася скромною.|He comes from a humble family.|Він із простої родини.|She stayed humble despite her fame.|Попри славу вона лишилася скромною.
+easy-going|легкий у спілкуванні|My flatmate is easy-going.|Мій сусід легкий у спілкуванні.|She has an easy-going nature.|У неї легка вдача.|Our boss is easy-going and friendly.|Наш начальник легкий у спілкуванні й привітний.
+self-disciplined|самодисциплінований|You must be self-disciplined to work at home.|Щоб працювати вдома, треба бути самодисциплінованим.|He isn't self-disciplined enough.|Йому бракує самодисципліни.|Athletes are usually very self-disciplined.|Спортсмени зазвичай дуже самодисципліновані.
+short-tempered|запальний|He is short-tempered when tired.|Він запальний, коли втомлений.|Our short-tempered neighbour shouted again.|Наш запальний сусід знову кричав.|I get short-tempered when I'm tired.|Коли я втомлений, стаю запальним.
+down-to-earth|приземлений, без пихи|She is famous but down-to-earth.|Вона відома, але без пихи.|I like his down-to-earth advice.|Мені подобаються його практичні поради.|She is famous but very down-to-earth.|Вона відома, але без жодної пихи.
+peer|одноліток, рівний|Teenagers listen to their peers.|Підлітки слухають однолітків.|He is respected by his peers.|Його поважають колеги.|Children learn a lot from their peers.|Діти багато вчаться в однолітків.
+spouse|чоловік або дружина|Bring your spouse to the party.|Приведи на вечірку чоловіка чи дружину.|My spouse works abroad.|Моя дружина працює за кордоном.|You may bring your spouse to the party.|Можете прийти на вечірку з чоловіком або дружиною.
+peer pressure|тиск однолітків|He started smoking because of peer pressure.|Він почав курити через тиск однолітків.|Peer pressure is strong at school.|У школі тиск однолітків сильний.|Peer pressure is strong at this age.|У цьому віці тиск однолітків сильний.
+role model|приклад для наслідування|My mother is my role model.|Мама для мене приклад для наслідування.|Athletes are often role models.|Спортсмени часто є прикладом для наслідування.|A good teacher is a role model.|Добрий учитель це приклад для наслідування.
+breadwinner|годувальник родини|She is the breadwinner in the family.|Вона годувальниця родини.|He lost his job as the breadwinner.|Він, годувальник родини, втратив роботу.|My mother was the breadwinner.|Годувальницею родини була моя мама.
+stressful|стресовий|Moving house is stressful.|Переїзд це стрес.|I had a stressful week.|У мене був стресовий тиждень.|Moving house is always stressful.|Переїзд завжди стрес.
+burnout|вигорання|Burnout is common among doctors.|Вигорання поширене серед лікарів.|Rest helps to prevent burnout.|Відпочинок допомагає запобігти вигоранню.|Take a holiday before you reach burnout.|Візьми відпустку, доки не вигорів.
+procrastinate|відкладати на потім|I always procrastinate before exams.|Перед іспитами я завжди все відкладаю.|Stop procrastinating and start.|Перестань відкладати й починай.|Stop procrastinating and clean your room!|Годі зволікати, прибери в кімнаті!
+habit|звичка|Reading is a good habit.|Читання це гарна звичка.|It's hard to break a habit.|Важко позбутися звички.|Reading in bed is my favourite habit.|Читати в ліжку моя улюблена звичка.
+routine|розпорядок|My morning routine takes an hour.|Мій ранковий розпорядок займає годину.|I need a change of routine.|Мені потрібна зміна розпорядку.|A morning routine helps me start the day.|Ранковий розпорядок допомагає мені почати день.
+commute|їздити на роботу|I commute by train.|Я їжджу на роботу поїздом.|The commute takes forty minutes.|Дорога на роботу займає сорок хвилин.|I commute to work by train.|Я їжджу на роботу потягом.
+errand|дрібна справа, доручення|I have to run an errand.|Мені треба зробити одну справу.|He's out running errands.|Він пішов у справах.|I have to run a few errands.|Мені треба залагодити кілька дрібних справ.
+essentials|найнеобхідніше|Pack only the essentials.|Бери лише найнеобхідніше.|We ran out of essentials.|У нас закінчилося найнеобхідніше.|We only had money for the essentials.|Грошей у нас було лише на найнеобхідніше.
+affordable|доступний за ціною|The city needs affordable housing.|Місту потрібне доступне житло.|The course is affordable.|Курс доступний за ціною.|We are looking for an affordable flat.|Ми шукаємо доступну квартиру.
+second-hand|уживаний|I bought a second-hand car.|Я купив уживану машину.|Second-hand books are cheaper.|Уживані книжки дешевші.|I bought a second-hand bike.|Я купив уживаний велосипед.
+refund|повернення грошей|I'd like a refund, please.|Я хотів би повернути гроші.|They refused to give me a refund.|Мені відмовилися повернути гроші.|The shop refused to give me a refund.|Крамниця відмовилася повернути мені гроші.
+warranty|гарантія|The laptop has a two-year warranty.|На ноутбук дворічна гарантія.|The warranty has expired.|Гарантія закінчилася.|The washing machine is still under warranty.|Пральна машина ще на гарантії.
+subscription|підписка|I cancelled my subscription.|Я скасував підписку.|The subscription costs five pounds.|Підписка коштує п’ять фунтів.|My gym subscription ends in June.|Мій абонемент у спортзал закінчується в червні.
+bill|рахунок, законопроєкт|The electricity bill is huge.|Рахунок за електрику величезний.|Parliament passed the bill.|Парламент ухвалив законопроєкт.|Can we have the bill, please?|Можна рахунок, будь ласка?
+appointment|запис, домовлена зустріч|I have an appointment at the dentist.|Я записаний до стоматолога.|Can I make an appointment?|Можна записатися на прийом?|I'd like to make an appointment.|Я хотів би записатися на прийом.
+queue|черга|The queue was very long.|Черга була дуже довга.|We queued for an hour.|Ми простояли в черзі годину.|There was a long queue at the bakery.|У пекарні була довга черга.
+nuisance|прикрість, набридливість|The noise is a nuisance.|Цей шум дошкуляє.|What a nuisance!|Яка прикрість!|Mosquitoes are a real nuisance.|Комарі це справжнє лихо.
 # Society and world C1
-democracy|демократія|Democracy depends on free media.|Демократія залежить від вільних медіа.|They fight for democracy.|Вони борються за демократію.
-election|вибори|The election is in autumn.|Вибори восени.|She won the election.|Вона виграла вибори.
-policy|політика, курс дій|The policy has failed.|Ця політика провалилася.|What is your refund policy?|Які у вас правила повернення грошей?
-authority|влада, орган влади|The local authority closed the bridge.|Місцева влада закрила міст.|He has no authority here.|Він тут не має влади.
-legislation|законодавство|New legislation protects tenants.|Нове законодавство захищає орендарів.|The legislation is out of date.|Законодавство застаріло.
-regulation|регулювання, правило|Banks need strict regulation.|Банкам потрібне суворе регулювання.|It's against regulations.|Це проти правил.
-corruption|корупція|Corruption slows growth.|Корупція гальмує зростання.|He was accused of corruption.|Його звинуватили в корупції.
-bureaucracy|бюрократія|There is too much bureaucracy.|Забагато бюрократії.|Bureaucracy kills good ideas.|Бюрократія губить добрі ідеї.
-immigrant|іммігрант|My neighbour is an immigrant.|Мій сусід іммігрант.|Immigrants often start firms.|Іммігранти часто відкривають фірми.
-discrimination|дискримінація|Discrimination is illegal.|Дискримінація незаконна.|She faced discrimination at work.|На роботі вона зіткнулася з дискримінацією.
-prejudice|упередження|Prejudice comes from fear.|Упередження походить від страху.|We must fight prejudice.|Ми мусимо боротися з упередженнями.
-minority|меншість|Only a minority voted against.|Проти проголосувала лише меншість.|The law protects every minority.|Закон захищає кожну меншість.
-majority|більшість|The majority supports the reform.|Більшість підтримує реформу.|In the majority of cases it works.|У більшості випадків це працює.
-population|населення|The population is ageing.|Населення старіє.|The population doubled in a century.|За століття населення подвоїлося.
-urbanisation|урбанізація|Urbanisation changes the countryside.|Урбанізація змінює село.|Rapid urbanisation creates problems.|Швидка урбанізація створює проблеми.
-infrastructure|інфраструктура|The country needs better infrastructure.|Країні потрібна краща інфраструктура.|They invest in infrastructure.|Вони інвестують в інфраструктуру.
-globalisation|глобалізація|Globalisation connects markets.|Глобалізація з’єднує ринки.|Not everyone likes globalisation.|Глобалізація подобається не всім.
-sanction|санкція|The sanctions hit exports.|Санкції вдарили по експорту.|A new sanction was announced.|Оголосили нову санкцію.
-treaty|договір (міжнародний)|Both countries signed the treaty.|Обидві країни підписали договір.|The treaty ended the war.|Договір завершив війну.
-conflict|конфлікт|The conflict lasted ten years.|Конфлікт тривав десять років.|Try to avoid conflict at work.|Намагайся уникати конфліктів на роботі.
-humanitarian aid|гуманітарна допомога|Humanitarian aid arrived on time.|Гуманітарна допомога прибула вчасно.|They need humanitarian aid.|Їм потрібна гуманітарна допомога.
-fossil fuel|викопне паливо|Coal is a fossil fuel.|Вугілля це викопне паливо.|We burn too much fossil fuel.|Ми спалюємо забагато викопного палива.
-emission|викид|The factory cut its emissions.|Фабрика скоротила викиди.|Carbon emission is a global problem.|Викиди вуглецю це світова проблема.
-greenhouse effect|парниковий ефект|Gases cause the greenhouse effect.|Гази спричиняють парниковий ефект.|The greenhouse effect warms the planet.|Парниковий ефект нагріває планету.
-biodiversity|біорізноманіття|Forests protect biodiversity.|Ліси оберігають біорізноманіття.|We are losing biodiversity.|Ми втрачаємо біорізноманіття.
-deforestation|вирубування лісів|Deforestation destroys habitats.|Вирубування лісів руйнує середовище існування.|Deforestation must stop.|Вирубування лісів треба зупинити.
-innovation|інновація|Innovation drives growth.|Інновації рухають зростання.|This is a real innovation.|Це справжня інновація.
-automation|автоматизація|Automation replaces some jobs.|Автоматизація витісняє деякі професії.|They invested in automation.|Вони інвестували в автоматизацію.
-cutting-edge|передовий|The lab uses cutting-edge technology.|Лабораторія використовує передову технологію.|It's a cutting-edge design.|Це передовий дизайн.
-obsolete|застарілий|This model is obsolete.|Ця модель застаріла.|Skills become obsolete quickly.|Навички швидко застарівають.
+democracy|демократія|Democracy depends on free media.|Демократія залежить від вільних медіа.|They fight for democracy.|Вони борються за демократію.|In a democracy, people choose their leaders.|У демократії люди обирають своїх лідерів.
+election|вибори|The election is in autumn.|Вибори восени.|She won the election.|Вона виграла вибори.|Who will win the election?|Хто переможе на виборах?
+policy|політика, курс дій|The policy has failed.|Ця політика провалилася.|What is your refund policy?|Які у вас правила повернення грошей?|The shop has a strict return policy.|У крамниці суворі правила повернення.
+authority|влада, орган влади|The local authority closed the bridge.|Місцева влада закрила міст.|He has no authority here.|Він тут не має влади.|The local authority repaired the road.|Місцева влада відремонтувала дорогу.
+legislation|законодавство|New legislation protects tenants.|Нове законодавство захищає орендарів.|The legislation is out of date.|Законодавство застаріло.|The country needs new tax legislation.|Країні потрібне нове податкове законодавство.
+regulation|регулювання, правило|Banks need strict regulation.|Банкам потрібне суворе регулювання.|It's against regulations.|Це проти правил.|Safety regulations must be followed.|Правил безпеки треба дотримуватися.
+corruption|корупція|Corruption slows growth.|Корупція гальмує зростання.|He was accused of corruption.|Його звинуватили в корупції.|Corruption destroys trust in the state.|Корупція руйнує довіру до держави.
+bureaucracy|бюрократія|There is too much bureaucracy.|Забагато бюрократії.|Bureaucracy kills good ideas.|Бюрократія губить добрі ідеї.|I spent weeks fighting bureaucracy.|Я тижнями боровся з бюрократією.
+immigrant|іммігрант|My neighbour is an immigrant.|Мій сусід іммігрант.|Immigrants often start firms.|Іммігранти часто відкривають фірми.|Many immigrants open small businesses.|Багато іммігрантів відкривають невеликі бізнеси.
+discrimination|дискримінація|Discrimination is illegal.|Дискримінація незаконна.|She faced discrimination at work.|На роботі вона зіткнулася з дискримінацією.|The law forbids discrimination at work.|Закон забороняє дискримінацію на роботі.
+prejudice|упередження|Prejudice comes from fear.|Упередження походить від страху.|We must fight prejudice.|Ми мусимо боротися з упередженнями.|Education helps to fight prejudice.|Освіта допомагає боротися з упередженнями.
+minority|меншість|Only a minority voted against.|Проти проголосувала лише меншість.|The law protects every minority.|Закон захищає кожну меншість.|Only a small minority disagreed.|Не погодилася лише невелика меншість.
+majority|більшість|The majority supports the reform.|Більшість підтримує реформу.|In the majority of cases it works.|У більшості випадків це працює.|The majority voted for the change.|Більшість проголосувала за зміну.
+population|населення|The population is ageing.|Населення старіє.|The population doubled in a century.|За століття населення подвоїлося.|The population of the town is falling.|Населення містечка зменшується.
+urbanisation|урбанізація|Urbanisation changes the countryside.|Урбанізація змінює село.|Rapid urbanisation creates problems.|Швидка урбанізація створює проблеми.|Urbanisation changed the countryside.|Урбанізація змінила сільську місцевість.
+infrastructure|інфраструктура|The country needs better infrastructure.|Країні потрібна краща інфраструктура.|They invest in infrastructure.|Вони інвестують в інфраструктуру.|Good infrastructure attracts investors.|Добра інфраструктура приваблює інвесторів.
+globalisation|глобалізація|Globalisation connects markets.|Глобалізація з’єднує ринки.|Not everyone likes globalisation.|Глобалізація подобається не всім.|Globalisation connects distant markets.|Глобалізація поєднує віддалені ринки.
+sanction|санкція|The sanctions hit exports.|Санкції вдарили по експорту.|A new sanction was announced.|Оголосили нову санкцію.|The sanctions hurt the economy.|Санкції вдарили по економіці.
+treaty|договір (міжнародний)|Both countries signed the treaty.|Обидві країни підписали договір.|The treaty ended the war.|Договір завершив війну.|The peace treaty ended the war.|Мирний договір завершив війну.
+conflict|конфлікт|The conflict lasted ten years.|Конфлікт тривав десять років.|Try to avoid conflict at work.|Намагайся уникати конфліктів на роботі.|We should solve this conflict peacefully.|Нам слід мирно розв'язати цей конфлікт.
+humanitarian aid|гуманітарна допомога|Humanitarian aid arrived on time.|Гуманітарна допомога прибула вчасно.|They need humanitarian aid.|Їм потрібна гуманітарна допомога.|Humanitarian aid arrived by plane.|Гуманітарна допомога прибула літаком.
+fossil fuel|викопне паливо|Coal is a fossil fuel.|Вугілля це викопне паливо.|We burn too much fossil fuel.|Ми спалюємо забагато викопного палива.|Burning fossil fuel pollutes the air.|Спалювання викопного палива забруднює повітря.
+emission|викид|The factory cut its emissions.|Фабрика скоротила викиди.|Carbon emission is a global problem.|Викиди вуглецю це світова проблема.|Electric cars produce fewer emissions.|Електромобілі дають менше викидів.
+greenhouse effect|парниковий ефект|Gases cause the greenhouse effect.|Гази спричиняють парниковий ефект.|The greenhouse effect warms the planet.|Парниковий ефект нагріває планету.|Trees help to reduce the greenhouse effect.|Дерева допомагають зменшити парниковий ефект.
+biodiversity|біорізноманіття|Forests protect biodiversity.|Ліси оберігають біорізноманіття.|We are losing biodiversity.|Ми втрачаємо біорізноманіття.|Rainforests are rich in biodiversity.|Дощові ліси багаті на біорізноманіття.
+deforestation|вирубування лісів|Deforestation destroys habitats.|Вирубування лісів руйнує середовище існування.|Deforestation must stop.|Вирубування лісів треба зупинити.|Deforestation leaves animals without a home.|Вирубування лісів лишає тварин без дому.
+innovation|інновація|Innovation drives growth.|Інновації рухають зростання.|This is a real innovation.|Це справжня інновація.|The wheel was a great innovation.|Колесо було великою інновацією.
+automation|автоматизація|Automation replaces some jobs.|Автоматизація витісняє деякі професії.|They invested in automation.|Вони інвестували в автоматизацію.|Automation will change many jobs.|Автоматизація змінить багато професій.
+cutting-edge|передовий|The lab uses cutting-edge technology.|Лабораторія використовує передову технологію.|It's a cutting-edge design.|Це передовий дизайн.|The hospital uses cutting-edge equipment.|Лікарня користується найновішим обладнанням.
+obsolete|застарілий|This model is obsolete.|Ця модель застаріла.|Skills become obsolete quickly.|Навички швидко застарівають.|My old phone is completely obsolete.|Мій старий телефон цілком застарів.
