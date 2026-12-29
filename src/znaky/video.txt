@@ -1,4 +1,4 @@
-# Відео вчителів: «урок.пункт ID мова назва». u українською, e англійською, j японською.
+# Відео вчителів: «урок.пункт ID мова назва». u українською, p польською, e англійською, j японською, r без слів, x мову не підписано.
 jp172.1 lcTk2bFtaVw u Що це за мова: перший урок з нуля
 jp172.2 gUWR0ya0Ey0 u Як влаштоване японське письмо
 jp172.3 LfLvxCUJeEA u Дві абетки: хірагана і катакана
@@ -534,3 +534,1633 @@ jp119.2 KAmxei8Vj4w j Слова N3: тренувальний тест
 jp119.3 7_gHKh8mFOU j Завдання із зірочкою: як складати речення
 jp119.4 PaVGk9_11Xg j Аудіювання N3: повний тест
 jp119.5 LhRF1tf6ycw e План підготовки до N2
+pl1.1 DkIDut3Qefw u Як читати польською: алфавіт українською
+pl1.1 fBYBo0Y0Kr0 x Наголос у польських словах, 2 хвилини
+pl1.1 KdDCmBjLPCA u Наголос у польській мові
+pl1.1 mUcL54ZQ0k0 x Accent in Polish
+pl1.1 -xPmITVZsYc u Наголос в польській мові
+pl1.2 CTxZb4sRk6U u Як вимовляти складні польські звуки
+pl1.2 cB50bb4qRPk x Звуки C, Ć, CZ
+pl1.2 wJIg_gyCu60 x Літери cz, sz, dz, dż, ż/rz, h/ch, u/ó
+pl1.2 Yn6AJQxfFY8 x CH, SZ, CZ, RZ, DŻ, DŹ... Jak to się wymawia?
+pl1.3 GSTGU04VlHc x Звуки S, Ś, SZ
+pl1.3 Zhbg7U2KFjE x Звуки Z, Ź, Ż
+pl1.3 CTxZb4sRk6U u Як вимовляти складні польські звуки
+pl1.4 LpNLM-UZ-f4 x Звуки Ą, Ę
+pl1.4 Wu2TijqK3uo u ę та ą: як вимовляти залежно від позиції в слові | прості правила + приклади
+pl1.5 nvyQ980T_0k u Польський алфавіт. Як правильно читати складні польські букви та вимовляти складні польські…
+pl1.6 UkwZrmdVOLU u Урок польської мови. Знайомимося польською. Zapoznajemy się.
+pl1.6 XM1ztNQ6SsU u Як правильно вітатися польською мовою. Офіційний і неофіційний варіант. Урок польської мови
+pl2.1 adxWWQ37bNk u Відмінювання дієслова «być». Урок польської мови
+pl2.1 r_YLNMKy_d0 u Найважливіше слово польської мови. Без нього нікуди.
+pl2.2 IvF43E4VQ4k u Урок польської мови. Роди іменника. Rodzaje rzeczownika
+pl2.3 MOekIYcCn2o u Польське слово SĄ
+pl2.3 P8VizNUsRQE p Język Polski. "Jest" i "są"
+pl2.4 Fjyr1u6jGRM u Польська мова. Урок 16. Заперечення, відмова / Zaprzeczenie, odmowa
+pl2.4 wMmSOvJnky4 x Questions in Polish | CO, KTO, GDZIE, JAK, ...
+pl2.5 F0i2Xzlu6Ec u Назви країн і національностій в польській мові | Kanapka
+pl2.5 x1lYsh0LSLo u Польська мова з нуля
+pl3.1 TsRwAWSXXok u Koniugacje w języku polskim! Польська мова. Дієвідміни. Polishglots
+pl3.1 5zAs5ooN2wg x Learn Polish conjugation - Ę - ESZ | Verb conjugation
+pl3.2 2TaPfDlp7bQ x Conjugation - Ę - ISZ / - YSZ in Polish | Conjugation - Ę - ISZ
+pl3.3 LZRDOymL9qw x Conjugation - M - SZ in Polish | Conjugation - M - SZ in Polish (A1)
+pl3.3 kMPyH80GyFU u Як розрізняти польські дієвідміни (koniugacje)?
+pl3.4 iv_BecCmqYI u Польська по плейлистах A1 | Урок 48 | Регулярні дієслова -eć (umieć, rozumieć)
+pl3.5 ERv-nmzAKIo u Що таке się в польській мові: правила використання
+pl3.5 JBmlnsgCjes u Польська по плейлистах A1 | Урок 59 | Прислівники частотності
+pl4.1 679B6TaUHdc u Орудний відмінок в польській мові (ким? чим?)
+pl4.2 3y1iYdGCvbA u Narzędnik. Орудний відмінок однини і множини
+pl4.2 PwnVqSviUOc p Narzędnik - liczba pojedyncza i mnoga
+pl4.3 3y1iYdGCvbA u Narzędnik. Орудний відмінок однини і множини
+pl4.4 q_VSoezAHsk x Polish Instrumental Case: Adjectives and Nouns | Grammar Lesson
+pl4.5 p_fQAht4jYU x Polish Prepositions with Instrumental Case | Polskie Przyimki, Narzędnik
+pl5.1 NJhrj1KZPKg u Знахідний відмінок (biernik) в польській мові (кого? що?) НАЙПРОСТІШЕ ПОЯСНЕННЯ
+pl5.2 ATTf0J53lAM p Biernik - liczba pojedyncza
+pl5.3 P2e6xC5YcY8 u Biernik. Знахідний відмінок однини
+pl5.4 mmRlGg4D5pc u Вчимося рахувати польською
+pl5.5 K1NeVrqMl_M u Уроки польської: гроші польською мовою. Польська для початківців
+pl6.1 xFI1R8elf6s x Genitive singular (Dopełniacz) in Polish
+pl6.2 xFI1R8elf6s u Родовий відмінок (Dopełniacz) однини в польській мові
+pl6.2 qK5a4f_UFHc p Polski z Beatą lekcja 17 - Dopełniacz liczba pojedyncza część 1
+pl6.3 S2FXH1qlG80 u Dopełniacz. Родовий відмінок однини
+pl6.3 2qlHaDghiGA p Dopełniacz - liczba pojedyncza
+pl6.4 mULtWpLSKmA p Dopełniacz rzeczowników rodzaju męskiego
+pl6.5 rXjJ2DsQvMw x There is | JEST, NIE MA
+pl6.5 389AZ57pjSo p Co w mowie piszczy - Negacja
+pl7.1 dzO0yVG9bfg u Урок польської мови. Роди прикметника. Rodzaje przymiotnika
+pl7.2 5x6nxIJ-dZ4 x Polish Adjectives | Speak more naturally! A2+ Grammar
+pl7.3 YPrlsTDRd7w u To jest mój syn, a to twoja córka.Присвійні займенники у польській мові
+pl7.3 hdO36ei5aEg u Присвійні займенники у польській мові. Їх відмінювання.
+pl7.4 R0oONESteMU u УРОК 3 - Множина іменників і прикметників
+pl7.4 B4BkAPHTKIU u Форми прикметників у множині (чоловічоособова категорія)
+pl7.5 ZhSlrjU2-iw u Польська по плейлистах A1 | Урок 16 | Члени родини (частина 1)
+pl7.5 StmLBIKkN6k u Польська мова для початківців: Родина польською мовою. Як буде польською кожен член сім'ї
+pl8.1 m0MRXFvnekg u Miejscownik в польській мові
+pl8.1 aQYVoRTjFbo u Коли вживати Miejscownik? Польська граматика: місцевий відмінок (де? про кого?)
+pl8.2 FJ7MKYS6aeQ x LOCATIVE. We practice ALTERNATIONS together.
+pl8.3 blDjF81wBSY x LOCATIVE CASE: -U vs. -E Endings
+pl8.4 BuW2sAoWbFw u W, na, do, nad, u? Які польські прийменники вживати з назвами місць, міст, країн, річок тощо?
+pl8.5 GEs2bpat-VI u Як запитати дорогу польською? Польська мова для українців
+pl9.1 83GJGujvOEk u Години польською
+pl9.2 DoRS627g2Ng u Котра година ? О котрій годині ?
+pl9.3 fo4U_HH0GVc u Дні тижня на польській мові. Відео-урок польської мови для початківців
+pl9.4 Daj2zSSKnqY u Польська по плейлистах A1 | Урок 49 | Модальні дієслова (móc, musieć, chcieć)
+pl9.4 0rIvhAQHyhU x You need to know these verbs in Polish: móc, musieć, powinien, potrzebować, mieć coś zrobić.
+pl9.5 UR1s0gtXaDE x Polish by Playlists A1 | Lesson 89 | Impersonal constructions — można, trzeba
+pl9.5 uGl-qNuXmuA x TRZEBA, MOŻNA, WOLNO, WARTO, POWINNO SIĘ | Polish impersonal forms explained
+pl10.1 SrPyCmSEYSI u Минулий час в польській мові? Як правильно утворити?
+pl10.2 cXcXtcqsOYo x Was, were | BYŁ, BYŁA, BYŁO (past tense)
+pl10.3 _7An-EX_VBE p Chcieliście czy chciałyście? (czasowniki -EĆ)
+pl10.3 uA4CaGQlzpk x 19. N. Past tense, regular verbs ending in -eć /Past tense
+pl10.4 WJ6Cgcao054 p Szedł, szli, szła
+pl10.5 rEEp8ccm6uQ u Польська по плейлистах A1 | Урок 76 | Минулий час — введення
+pl10.5 0RHxzm_FndY x KIEDY? 10 LAT TEMU... When? 10 years ago... Learn Polish on your own! SHORT POLISH LESSON…
+pl11.1 2KiRiKUDIMQ p ONI czy ONE? - oto jest pytanie!
+pl11.2 bIKV-SdTyWw u Простий спосіб + схема
+pl11.3 XhHho0w4lks p Wzięli - chcieli
+pl11.3 SAv985Bf6JI p Czas przeszły czasowników zakończonych na -eć, -ąć
+pl11.4 WJ6Cgcao054 p Szedł, szli, szła
+pl11.4 G8Izy37KhHQ p Czas przeszły czasowników o trudnej odmianie
+pl11.5 iwlXADAou_M p Наголос у pisaliśmy, czytałyśmy
+pl11.5 CW8IDA8RedY p Mówiąc Inaczej: про наголос
+pl11.5 -xPmITVZsYc u Наголос в польській мові
+pl11.5 YPYiXvPX0IE u Польською про подорож: розмовна польська мова, прислівники
+pl12.1 3dxpmWYcgt0 u Доконаний і недоконаний вид дієслів в польській мові
+pl12.2 VLIjMK8HmAk x 6. Imperfect/ Perfect forms of verbs. / Polski z Anią. 6. Aspekt czasownika.
+pl12.3 ERQRNF58Dao x Verbs MÓWIĆ, POWIEDZIEĆ, ROZMAWIAĆ, OPOWIADAĆ (Updated)
+pl12.4 ayORIjMdd1A x Understand how all Polish tenses and aspects work!
+pl12.5 UIXPSLZFQmo p Aspekt dokonany i niedokonany
+pl12.5 Z7-KuCt0BJo x Aspekty - o co w nich chodzi? Jak to zrozumieć?
+pl13.1 jaW_dyKp6FA u Урок польської мови: майбутній час
+pl13.2 BoH2-HotIjQ u Майбутній час| Czas przyszły - Polishglots
+pl13.3 eXxiFm4bTAE x 20.N. Future Tense A2-B1
+pl13.4 FdbQ7J4IwVI p Nie będę mogła przyjść! (czasownik MÓC)
+pl13.5 acsiLrb6lKw p When, if | kiedy, gdy, jak, jeśli, jeżeli, gdyby
+pl14.1 PU59heHK28o u Celownik (давальний відмінок) в польській мові
+pl14.2 _NSgAC_EyKE p Celownik - liczba pojedyncza i mnoga
+pl14.2 awQPI_frhHY p Celownik - najrzadszy przypadek (końcówki)
+pl14.3 kb0y9ybrfIs u Займенники в польській: види, відмінювання, типові помилки
+pl14.4 rgh1w0xByOQ x Verbs 'to like', 'to love' | LUBIĆ, PODOBAĆ SIĘ, KOCHAĆ
+pl14.5 -AJvWSlUlp8 x Dative case | Celownik
+pl15.1 Ovep0H29Wug u Польська по плейлистах A1 | Урок 34 | Дієслова руху (iść, jechać)
+pl15.2 PbYC7rxGF7M x Polish lesson with Dorota: Czasowniki ruchu (iść, chodzić, jechać, jeździć) A1-A2 level
+pl15.3 WOZf31BcX_g x Verb 'to go' | IŚĆ, CHODZIĆ
+pl15.4 rToVJsfcEiQ p Czym jeździsz do pracy? (NARZĘDNIK i środki transportu)
+pl15.5 XC7WyByRB7k u Польська по плейлистах A1 | Урок 64 | На вокзалі | Moja Karta Polaka
+pl15.5 gV2J-KhHdgI u Польська для українців: квиток на поїзд і перон
+pl16.1 aSW6O33bEfc u Вивчаємо називний відмінок множини | Урок 14
+pl16.1 slr3DOCsM4o u Mianownik (Biernik) l. mn. Називний і знахідний відмінки множини
+pl16.2 wtWyhYWZIOA p LICZBA MNOGA (1)
+pl16.3 AMxXgkdYi2Q p Mianownik i biernik - liczba mnoga, rodzaj niemęskoosobowy
+pl16.4 ceaJ_3hvdOU x Learn Polish Grammar | Plural Adjectives Explained
+pl16.5 iuE9alCM6Po u Польська по плейлистах A1 | Урок 42 | В магазині — основні фрази
+pl16.5 U2Eg87LY3zc u На закупах в Польщі: потрібні слова і фрази
+pl17.1 5PqaljkVs5Y u Відмінювання в польській мові: родовий множини
+pl17.2 VMBePUxuVQo p Dopełniacz - liczba mnoga
+pl17.3 Mf3Qj1IVp1w p Polski z Beatą Lekcja 21 - Dopełniacz liczba mnoga część 1
+pl17.3 VMBePUxuVQo p Dopełniacz - liczba mnoga
+pl17.4 uJLroARtnN0 x O co chodzi? Chodzi o pieniądze! Jak się odmienia to słowo? Posłuchaj!
+pl17.4 vttGIhqix6I x DZIECI
+pl17.5 INXFaYUbjvM x Making pierogi for Christmas | easy Polish
+pl17.5 ymjriWDKw68 u Польські слова на тему кухні
+pl18.1 TApQPaXElto u Польська по плейлистах A1 | Урок 58 | Ступені порівняння прикметників — основи
+pl18.1 hf9GMXYIIDA p Stopniowanie przymiotników
+pl18.2 kqMwJMq8fFI x Comparison of adjectives in Polish | Stopniowanie przysłówków
+pl18.3 ip38rJUMYGk p GRAMATYKA: Stopniowanie (1)
+pl18.4 5O3sRScP2rg p GRAMATYKA: Stopniowanie (2)
+pl18.5 9YgYJviNyEE x Comparative & Superlative Polish – A2 B1 Grammar Guide
+pl19.1 CFv7B_nK3Eo u Як в польській мові утворити наказовий спосіб?
+pl19.1 VZTIWNwAweM p GRAMATYKA: Tryb rozkazujący (1)
+pl19.2 -pfTsgBUmYc p GRAMATYKA: Tryb rozkazujący (2)
+pl19.3 yyimcpIE8XM p GRAMATYKA: Tryb rozkazujący (3)
+pl19.4 FsB81kfYCZE p Imperative mood explained - Part 1 (Rób/Zrób), A2-B1 level
+pl19.4 xUIC-zgSJN0 p Imperative mood explained - Part 2 (Nie rób! Nie pisz! Nie pij!) A2-B1 level
+pl19.5 wS1ziNVIrQQ u Що запитає Вас лікар в Польщі?
+pl19.5 g_yIJdCFtZI u Візит до лікаря - Wizyta u lekarza | Уроки польської мови від UA24.tv
+pl20.1 ERv-nmzAKIo u Що таке się в польській мові: правила використання
+pl20.2 blkUCSKUunk p SIĘ w języku polskim
+pl20.3 J3-u9Qs8sdk p Się, siebie, sobie, sobą | Jak poprawnie używać ZAIMKÓW ZWROTNYCH?
+pl20.3 YH-CY3Cd5Y0 p Sobą siebie sobie
+pl20.4 CnU0K1xft8Q x When do we use the pronoun "SWÓJ" in Polish?
+pl20.5 SXsbMPAokkQ u Як описати свої емоції польською мовою?
+pl21.1 NpbR0H7QAHM u Польська по плейлистах A1 | Урок 54 | Прийменники напрямку (do, z, od)
+pl21.1 wwWeXRMIdu0 x Prepositions DO, NA, W i NAD in dynamic situations
+pl21.2 MNrg9jziFgM x Jest U MNIE siostra.
+pl21.2 IZzKCpRMShM x Dialog U lekarza
+pl21.3 wwWeXRMIdu0 x Prepositions DO, NA, W i NAD in dynamic situations
+pl21.3 LR7bkC4oFbU x Prepositions W, NA, U i NAD in static situations
+pl21.4 M0fUFsACHBc x Lekcja języka polskiego
+pl21.4 JY9UPgisti0 p Rekcja przyimków
+pl21.5 lSZvWMo4FZo u 55 польських фраз В УЖЕНДІ || Оформлення документів та візити до держустанов
+pl22.1 f4PghIB6NjU u Відмінки в польській мові: вступ
+pl22.2 UG0QHPGuGgg x The noun and its declension
+pl22.3 2MGb-JLp6rQ x Polish cases | PRZYPADKI
+pl22.3 UG0QHPGuGgg x The noun and its declension
+pl22.4 xK7ROxuhWeg x The adjective and its declination
+pl22.5 iWJnEx0wRJc u Погода. Pogoda
+pl22.5 36iXyDRHvas u Поговоримо про погоду.Польська для початківців. Польська для новачків
+pl23.1 61bYGzYIq0U p Lubię ich! Lubię je! (rodzaj męsko- i niemęskoosobowy)
+pl23.2 uCaB8CaQmQ0 p Mianownik - liczba mnoga, rodzaj męskoosobowy
+pl23.2 nDh9g3cBOPw x 15. Plural Masculine Personal Gender - Nominative Case - B1
+pl23.3 3Qg_dD0HBuw p A2 Liczba mnoga przymiotników rodzaju męskoosobowego
+pl23.4 2KiRiKUDIMQ p ONI czy ONE? - oto jest pytanie!
+pl23.5 4fCWYCFb-JM x 18. Genitive & Accusative (virile/masculine-personal). PLURAL
+pl24.1 -YwQwAhm1RE p Dwa I Dwóch I Dwaj - Jak używać? Kiedy używać?
+pl24.2 etxc-4gGvcQ p LICZEBNIKI W ZDANIU (składnia liczebników)
+pl24.2 1rCiNFp5OiY p LICZEBNIKI I Policz ze mną pięć i więcej I Polska gramatyka
+pl24.3 PGEnXpCSCqQ x Ile masz dzieci? (DWOJE, TROJE, CZWORO)
+pl24.3 hHECuYJ42_A x 33: Collective Numerals 33: Collective Numerals
+pl24.4 CcqR6LtZPHk p 31: Odmiana liczebników głównych od 1 do 4 31: Declining Cardinal Numbers 1–4
+pl24.4 NJvt5n4I_78 x 32: Declension of Cardinal Numbers from 5 Upwards
+pl24.5 85--YhPtM_A u Дати польською мовою. Daty po polsku.
+pl25.1 zUgZ_XduU70 u Творення умовного способу в польській мові
+pl25.2 1V7DMeg15Ak p GRAMATYKA: Tryb przypuszczający (1)
+pl25.3 FFHiVfQYUxM u Чи вмієте ви просити правильно та ввічливо, щоб вам хотіли допомогти?
+pl25.3 90ArRuXTWJM p Czy może mi Pani pomóc? (czasownik MÓC)
+pl25.4 TApHmDfpgGY p Na jej miejscu spróbowałabym jeszcze raz!
+pl25.5 uQVCJGBzDyI x Sentences with ŻEBY to / in order to in Polish | Zdania z ŻEBY
+pl25.5 TO7bBaorOYQ x 9. Sentences with "żeby" in order to/to. / Polski z Anią. 9. Zdania z "żeby"
+pl26.1 acsiLrb6lKw p When, if | kiedy, gdy, jak, jeśli, jeżeli, gdyby
+pl26.2 D9_yVFzMhKo p 10. Conditional for unreal situations / Polski z Anią. Zdania w trybie warunkowym.
+pl26.3 1Bj6WZR1JGg p Tryb przypuszczający
+pl26.3 D9_yVFzMhKo p 10. Conditional for unreal situations / Polski z Anią. Zdania w trybie warunkowym.
+pl26.4 -ehAsR03Jx0 u Сполучники в польській мові: więc, lecz, jeśli, ponieważ
+pl26.5 ntPknSJBhU0 x PISANIE: Kiedy stawiamy przecinek?
+pl27.1 ogCZv1vD0nY u Керування дієслів в польській мові
+pl27.1 1yHtow6GlTs p Czego często szukasz? Leksyka A1. Dopełniacz.
+pl27.2 Px7FMTE4Kwc p zajmować się/ opiekować się/ dbać o
+pl27.3 I_APv48YmTQ x Asking for help in Polish | POMOC, POMÓC
+pl27.3 awQPI_frhHY p Celownik - najrzadszy przypadek (końcówki)
+pl27.4 fF9REcAmleg x Biernik - rekcja
+pl27.5 ERfAQvNY_go u Польські слова про Instagram. Лайк, підписник, коментар. Як сказати польською мовою. Базові…
+pl27.5 HA78STbcEMM p Media społecznościowe
+pl28.1 SaUNXJ_IeVA x O CO?
+pl28.1 f9MwPOH2DCY p Proszę O PODWYŻKĘ
+pl28.2 C_AIHSvy0qA x 20 useful Polish phrases with preposition "o"
+pl28.3 yslzbP0ndYc x Prepositions in Polish | Przyimek Z
+pl28.3 -ohmuaYPJnk x Prepositions in Polish | Przyimek OD
+pl28.4 p_fQAht4jYU x Polish Prepositions with Instrumental Case | Polskie Przyimki, Narzędnik
+pl28.5 LmdAyOUIlBI u 50 польських фраз ДЛЯ РОБОТИ роботи та спілкування з колегами
+pl28.5 BB48nO9qAcg u Без цих польських фраз в офісі ніяк
+pl29.1 kMRlh68vHlc x Common verbs with prefixes based on pisać, part 1 (odpisać, wpisać, podpisać)
+pl29.1 cmRgmL_-QGA x przePISAĆ, oPISAĆ, zaPISAĆ? Zrozum ze mną róże formy! I Polish grammar
+pl29.2 Nt-rO0SWmo8 x Prefixes in verbs | DO-, NA-, PO-, WY-, Z-, ZA-, …
+pl29.2 5pm-yfkbnsk x Polish Prefixes Explained | Super Easy Polish 46
+pl29.3 4T9JeUQ1jnc x 11. Verb Aspect (Advanced Level)
+pl29.4 Evxw8EVi2-w u 15 польських слів, які українці часто розуміють неправильно
+pl29.5 QHHNc6pKnTU x Polski praktyczny — W urzędzie: meldunek i PESEL | Polish B1/B2 + napisy
+pl30.1 MVcdkxoXDZc x Verbs of motion with prefixes in Polish
+pl30.2 wnLbc1irdXM x 22. N. Semantyka prefiksów w czasownikach ruchu. B1/B2 /Verbs of motion "to go" with…
+pl30.3 JdXhSr3oJ4E x Learn Polish Czasowniki ruchu Wejsc i Wyjsc - Verbs moving in and out.
+pl30.4 Pl8R0s1CWqE x Verb WYCHODZIĆ in Polish | Czasownik WYCHODZIĆ
+pl30.5 m-6EjkxoSM4 x Pojechać, zajechać, objechać... Jaka jest różnica??? Sprawdź to ze mną! I Nauka języka…
+pl30.6 wZhYKbNwjes x Polish lesson with Dorota: Czasowniki ruchu we wszytkich czasach (B1-B2 level)
+pl31.1 ICDkR4aFLBM x Direct and indirect speech (with examples)
+pl31.2 FEgsSXvFGQ0 p GRAMATYKA: Zdania z ŻEBY (prośby, propozycje)
+pl31.3 uQVCJGBzDyI x Sentences with ŻEBY to / in order to in Polish | Zdania z ŻEBY
+pl31.4 Qdfoojp8Ue4 x Learn Polish Reported Speech for Beginners | Basic Verbs | A2
+pl31.5 ERQRNF58Dao x Verbs MÓWIĆ, POWIEDZIEĆ, ROZMAWIAĆ, OPOWIADAĆ (Updated)
+pl31.6 0PTMMgDDJcI x Reported speech and direct speech
+pl32.1 k0qrtIdX-pk p KTÓRE i KTÓRZY (część 1)
+pl32.2 agRXw7rRkuA p KTÓRE i KTÓRZY (część 2)
+pl32.3 HVSL5bNz-Iw p Spójniki i zaimki względne
+pl32.3 96Qzwk2vdbI x The difference between KTO and KÓRY in Polish | KTO vs KÓRY
+pl32.4 ZKBfun4j0CA x Czyj? Czyja? Czyje? — Whose Is It? | Polish in Polish
+pl32.5 -L2Q37l47YY p CERTYFIKAT B1: Jak napisać recenzję?
+pl32.6 oBVGtLUgxPw p RECENZJA (3) Rozwinięcie i opis filmu
+pl33.1 uGl-qNuXmuA x TRZEBA, MOŻNA, WOLNO, WARTO, POWINNO SIĘ | Polish impersonal forms explained
+pl33.2 Izz-lVuNbds x What’s the difference between „widać” and „widzieć”?
+pl33.2 kBQERzZNPEE p Co słychać? (słychać, słyszeć, słuchać)
+pl33.3 UR1s0gtXaDE x Polish by Playlists A1 | Lesson 89 | Impersonal constructions — można, trzeba
+pl33.3 HJR-b8dgrIM x 30: Impersonal Verb Forms
+pl33.4 HJR-b8dgrIM x 30: Impersonal Verb Forms
+pl33.4 EwHIiod01IQ p STRONA BIERNA i nie tylko (część 2: Odebrano paczkę)
+pl33.5 _48WneL554U x Weather in Polish | Jaka jest pogoda?
+pl33.6 aBP5rabjghU u Фрази для подорожі Польщею
+pl33.6 fqJrmoMNkkw x 50 Useful Phrases in Polish for Tourists
+pl34.1 xNeZH_J0muc x Polish via Playlists A1 | Lesson 87 | Indefinite Pronouns — ktoś, coś, jakiś
+pl34.2 xNeZH_J0muc x Polish via Playlists A1 | Lesson 87 | Indefinite Pronouns — ktoś, coś, jakiś
+pl34.3 6JsGy5YTFZs p Nigdy tam nie byłam! (NIC, NIKT, NIGDY, NIGDZIE)
+pl34.3 1FR_Z5v_JNQ p NIKT, NIC, ŻADEN – Gramatyka Języka Polskiego A2/B1
+pl34.4 VkynQonw-8s x DUŻO or WIELE? Common mistake in Polish explained
+pl34.5 RWCdVF3LQgI p Czy wszyscy zrozumieli? (WSZYSCY, WSZYSTKIE, WSZYSTKO)
+pl34.6 Www2RQHw1MU u Як поляки готуються до Різдвяних Свят і їх святкують
+pl34.6 v375wZ6IFhg p Święta i tradycje polskie | Mówienie
+pl35.1 djmuMGHSKL4 p STRONA BIERNA (część 1: Paczka została odebrana)
+pl35.1 PIKxZALxoE4 x Passive voice in Polish. Everything you need to know! | Strona bierna (A2)
+pl35.2 ITGkgt4X3Gs p 26. Imiesłowy przymiotnikowe 26. Creating Adjectival Participles
+pl35.3 nkDsXSeIcXg x Strona bierna... Czyli jaka?
+pl35.4 RbQh6GLURjc x 29. Passive Voice
+pl35.5 EwHIiod01IQ p STRONA BIERNA i nie tylko (część 2: Odebrano paczkę)
+pl35.6 SevlYqjqRBw x Daily News in Easy Polish - December 01, 2026
+pl36.1 QGZylXlnatM p Lekcja 29 - imiesłów przymiotnikowy czynny
+pl36.2 OBh0iCOaWhI p Lekcja 30 - imiesłów przymiotnikowy bierny
+pl36.3 pFYdwJQoYok p Imiesłowy przymiotnikowe i przysłówkowe
+pl36.4 r1wNtRNtTPY p Zdania złożone WYPOWIEDZENIA WIELOKROTNIE ZŁOŻONE (wykresy) 5/5
+pl36.5 ngzIMxsLVXo x Adjectival Participles: Between Attributes and Equivalents
+pl36.6 BGN1talqYf0 p Jak wyrazić opinię? Jak coś powiedzieć? I Egzamin B1 - mówienie
+pl37.1 ym0SwdRufko x Bo, ponieważ, gdyż, or bowiem? How to say "because" in Polish. Polish language lessons
+pl37.1 xU3pKFlW028 u Потрібні фрази польською: чому, через що, навіщо (В2)
+pl37.2 -ehAsR03Jx0 u Сполучники в польській мові: więc, lecz, jeśli, ponieważ
+pl37.3 IACgXdKLeCc x All you need to know about "chociaż/choć" in Polish A1-B1
+pl37.4 26EYfc0iegA u ТОП-15 польських сполучників (а, але, тому що, проте)
+pl37.5 UBFD9wir5TY p ZARÓWNO... JAK I...
+pl37.5 NdWypXeOP3g x Coordinate complex sentences (graphs)
+pl37.6 ntPknSJBhU0 x PISANIE: Kiedy stawiamy przecinek?
+pl37.6 -12oLD0TgY8 x Where to put commas? (punctuation)
+pl38.1 O7oVwcgbOwM x How to write a letter for the B1 exam? Formal or informal letter?
+pl38.1 HIw9YelV1uM p Jak napisać list tradycyjny? (egzamin B1)
+pl38.2 IW30X96F65M x ETYKIETA: Pisz e-maile!
+pl38.2 Z7UGJiNVixk p Piszemy przykładowy e-mail (egzamin B1)
+pl38.3 Fx8bLSaK1Og p Egzamin B1 - Dłuższa Forma Pisemna - List Motywacyjny
+pl38.3 VBryJM-Fvbg u Пошук роботи в Польщі. Супровідний лист польською. Szukamy pracy w Polsce. Układamy list…
+pl38.4 _C4WWI0k2kQ p Jak odpowiadać na rozmowie o pracę?
+pl38.5 WAnv6xnf4Ww p PISANIE: Wasz czy Państwa?
+pl38.6 lkR7w0ezNNc u Польська мова для співбесіди
+pl38.6 8oeDuO2m4KM u Співбесіда на роботу польською. Rozmowa kwalifikacyjna: jak zrobić najlepsze wrażenie?
+pl39.1 6cUn7fYK390 x Everything About Polish Language Exams: State Exam vs. TELC
+pl39.1 GNpolY-8f20 p Jak wygląda egzamin B1?
+pl39.2 dpv2Tbf7DLU p GRAMATYKA na egzaminie B1 - cz.1 | TEORIA i wskazówki
+pl39.2 kCgiG7G9X9M p GRAMATYKA na egzaminie B1 (część 1)
+pl39.3 ogCZv1vD0nY u Керування дієслів в польській мові
+pl39.3 Bi3tTVLN7ew p GRAMATYKA na egzaminie B1 (część 2)
+pl39.4 5p1LMWVYN-c p CERTYFIKAT B1: Pisanie na egzaminie
+pl39.4 QQRXdSTLN8g p Egzamin B1 | Pisanie Na Przykładzie
+pl39.5 xgaFxWcdWng u Іспит з польської мови B1: Як ідеально описати місто та людей на фото? План та фрази
+pl39.5 T2NqJ7GuC7s p CERTYFIKAT B1: Mówienie - opis zdjęcia
+pl39.6 v3sB3zzIm4o u 10 помилок, які роблять 90% українців у польській
+pl39.6 _QtFauSW880 u Вчимо польську мову: розбір типових помилок (серія 9)
+pl40.1 HsLzFu_TRRQ u Що таке czekając, robiąc? Польський дієприслівник за 3 хвилини
+pl40.1 TQq3yRZlOA8 p 27. Imiesłowy przysłówkowe 27. Creating Adverbial Participles
+pl40.2 TQq3yRZlOA8 p 27. Imiesłowy przysłówkowe 27. Creating Adverbial Participles
+pl40.3 FS3z2iPQ4ek p 9. Imiesłowowy równoważnik zdania
+pl40.4 pFYdwJQoYok x Adjectival and adverbial participles
+pl40.5 wi-zvKjfrOI p Imiesłowowe równoważniki zdania. Jak je rozpoznać i jak sobie z nimi radzić?
+pl40.6 5CyaDHIwz8Y u Риси характеру польською мовою! Cechy charakteru | podcast
+pl40.6 nMjhRsouU5s p PD067 Jak opisywać charakter po polsku?
+pl41.1 XJB9nDofIHg x Imiesłowy - to proste! polski z pasją
+pl41.2 OkPvJAuwPDg p Gramatyka: imiesłowy
+pl41.3 ngzIMxsLVXo x Adjectival Participles: Between Attributes and Equivalents
+pl41.4 v7tWDSBwbo8 p Wiliam SZEKSPIR - życiorys, BIOGRAFIA, najważniejsze informacje
+pl41.5 K-f1tTJWaGc p Daty. W którym roku...? A2
+pl41.5 WlnRxSMdq00 p OD którego roku?
+pl41.6 6MCqaM2bdYw x Charakterystyka mojej mamy
+pl42.1 yjnosef2mGY x Formy bezosobowe
+pl42.1 HJR-b8dgrIM x 30: Impersonal Verb Forms
+pl42.2 EwHIiod01IQ p STRONA BIERNA i nie tylko (część 2: Odebrano paczkę)
+pl42.3 HJR-b8dgrIM x 30: Impersonal Verb Forms
+pl42.4 5rpXjTznZCg x Passive voice. Impersonal forms: -no, -to, and "się"
+pl42.5 JjJMe_hVkjU p STRONA BIERNA i aspekt (część 3: Paczka została czy zostanie odebrana?)
+pl42.6 DuBvqMe_F4Y p Top 10 polskich wynalazków które zmieniły świat
+pl43.1 plXkvBI2V-s p Polski z Beatą Lekcja 64 Rzeczowniki odczasownikowe
+pl43.1 gL90ASox2B8 x Verbal Nouns in Polish | Rzeczowniki Odczasownikowe
+pl43.2 KVffnmUUFMg p GRAMATYKA: rzeczowniki odczasownikowe
+pl43.3 ukurlucQecU x Rzeczownik odczasownikowy - Verbs
+pl43.4 gL90ASox2B8 x Verbal Nouns in Polish | Rzeczowniki Odczasownikowe
+pl43.5 zg97NMvvgAo x Rzeczowniki Odczasownikowe. Czy Rzeczownik To Część Mowy Nazywająca Także Czynności?…
+pl43.6 BcTdLgGp5BE u Про роботу польською
+pl44.1 JY9UPgisti0 p Rekcja przyimków
+pl44.2 -AJvWSlUlp8 x Dative case | Celownik
+pl44.2 awQPI_frhHY p Celownik - najrzadszy przypadek (końcówki)
+pl44.3 9elTAwdXg0w x 5. Polish with Ania. Prepositions
+pl44.4 xU3pKFlW028 u Потрібні фрази польською: чому, через що, навіщо (В2)
+pl44.5 zZjD9OvptOw x How to Talk About Money in Polish | Polish Idioms & Expressions
+pl44.6 T_HndW1cM3E p GRAMATYKA na egzaminie B1 - CZ.2 | PRAKTYKA
+pl45.1 UIXPSLZFQmo p Aspekt dokonany i niedokonany
+pl45.2 dVZoHh8ef70 x ASPEKT – niedokonany vs. dokonany UNDERSTAND POLISH! All about Polish grammar (B2/C1)
+pl45.3 YEnrWPjZbw0 p Aspekt w czasie przeszłym
+pl45.3 OMenZXumKoU p Co wczoraj robiłaś? (czas przeszły DLA SŁOWIAN)
+pl45.4 nv5dNw6Tr38 p ASPEKT: zaprosić, zapraszać, poprosić, prosić
+pl45.5 -s6rLlZbLvE p Przeczytać, wyczytać, doczytać... Czasownik czytać z prefiksami. B2
+pl45.6 ayORIjMdd1A x Understand how all Polish tenses and aspects work!
+pl46.1 VZTIWNwAweM p GRAMATYKA: Tryb rozkazujący (1)
+pl46.2 xUIC-zgSJN0 p Imperative mood explained - Part 2 (Nie rób! Nie pisz! Nie pij!) A2-B1 level
+pl46.3 1QH7BnJtz00 x NIE ZAPOMNIJ!
+pl46.4 YEnrWPjZbw0 p Aspekt w czasie przeszłym
+pl46.5 63ccCQYd8XU x Mam, muszę czy powinnam? Jak to powiedzieć?
+pl46.6 -pfTsgBUmYc p GRAMATYKA: Tryb rozkazujący (2)
+pl46.6 qpN8uT1r0WE p Tryb rozkazujący
+pl47.1 acsiLrb6lKw p When, if | kiedy, gdy, jak, jeśli, jeżeli, gdyby
+pl47.2 fFbeUhDaXuM x The Conditional Mood in Polish | Conditional Mood
+pl47.3 1V7DMeg15Ak p GRAMATYKA: Tryb przypuszczający (1)
+pl47.4 ZC8po5bd5Os x The conditional mood in Polish
+pl47.5 D9_yVFzMhKo p 10. Conditional for unreal situations / Polski z Anią. Zdania w trybie warunkowym.
+pl47.6 J7l91i6aD-4 x Polish B1–B2: 15 fixed expressions and idioms for free communication.
+pl48.1 LVqsLtfkt-A u Як правильно виразити свою думку польською мовою.Uważam, sądzę, myślę, mam zdanie
+pl48.1 BlERKctoUmk p WYDAJE mi się, że...
+pl48.2 0rIvhAQHyhU x You need to know these verbs in Polish: móc, musieć, powinien, potrzebować, mieć coś zrobić.
+pl48.3 sDME3stNvwM p Jak rozpoznać i zweryfikować fake newsy?
+pl48.4 LVqsLtfkt-A u Як правильно виразити свою думку польською мовою.Uważam, sądzę, myślę, mam zdanie
+pl48.5 epNwB6YJ-tQ x Persuasion, manipulation and provocation
+pl48.5 z9oiUsDtAaI p PD044 Jak reklamy nami manipulują? O reklamach w Polsce i nie tylko
+pl48.6 ICDkR4aFLBM x Direct and indirect speech (with examples)
+pl49.1 0Ls4hzYNzdk u Як будувати польські речення — зрозуміє навіть дитина ;)
+pl49.1 2zE7ROV4Avs x Szyk zdania po polsku / WORD ORDER in Polish [all levels, subtitles]
+pl49.2 d6R0at99klk p GDZIE JEST SIĘ? (miejsce SIĘ w zdaniu)
+pl49.3 5x6nxIJ-dZ4 x Polish Adjectives | Speak more naturally! A2+ Grammar
+pl49.4 CW8IDA8RedY p Mówiąc Inaczej. Może porozmaWIAlibyśmy o akcentach? Odc. 3
+pl49.5 B9oMPQM_RXQ p Retoryka i chwyty retoryczne
+pl49.5 DJIKB04uWu8 x Exam speech
+pl49.6 exHzMI7i9mk p Jak pisać? Przemówienie krok po kroku
+pl50.1 26EYfc0iegA u ТОП-15 польських сполучників (а, але, тому що, проте)
+pl50.2 -ehAsR03Jx0 u Сполучники в польській мові: więc, lecz, jeśli, ponieważ
+pl50.3 IACgXdKLeCc x All you need to know about "chociaż/choć" in Polish A1-B1
+pl50.4 ym0SwdRufko x Bo, ponieważ, gdyż, or bowiem? How to say "because" in Polish. Polish language lessons
+pl50.5 8JHJNOo2NPE p Rozprawka maturalna - przydatne zwroty
+pl50.6 ler7YJwUD_g p Jak napisać rozprawkę za i przeciw na maturze? matura 2019
+pl51.1 wK1gK5BnPqU p Rozprawka z tezą
+pl51.2 fxxDb-z3rpY x Jak Zacząć Pisanie Rozprawki? Błędy we Wstępie i Idealna TEZA (Matura)
+pl51.3 WO9hNgKjWFs p Jak skonstruować argument w rozprawce?
+pl51.4 gDZH3JYCSs8 p Rozprawka - argument a przykład
+pl51.5 2SrVRuvZuQk p Jak napisać dobre zakończenie w rozprawce maturalnej?
+pl51.6 KITajVdDSTs p Zwroty i słowa przydatne w rozprawce. Egzamin ósmoklasisty z polskiego.
+pl52.1 cw3s9OUBg-M x Useful Polish idioms with body parts
+pl52.2 cw3s9OUBg-M x Useful Polish idioms with body parts
+pl52.2 gRqmt05jRpA p Dlaczego trzymamy akurat kciuki i bywamy w siódmym niebie, czyli o powiedzeniach. MI, odc. 144
+pl52.3 XP5gEXz0bas u Корисні фрази та звороти із словом oko в польській мові
+pl52.3 TI98Fs4wa_A p miód na czyjeś serce i serce rośnie
+pl52.4 iP_juMg__Fo x Speak Polish Like a Native: Top Animal Idioms Explained!
+pl52.4 fJVQHFTk2II x 7 useful Polish idioms with animals
+pl52.5 ZEeEfRFLjYU u 45 польських дієслів про почуття та емоції
+pl52.5 pu6pSF9vs4c p Robić na złość
+pl52.6 x7yT9Ak7aTQ p Związki frazeologiczne
+pl53.1 V0gYOXrT7ds p Kawa na ławę
+pl53.1 RfcM9E7qCuI p Wisienka na torcie
+pl53.2 zZjD9OvptOw x How to Talk About Money in Polish | Polish Idioms & Expressions
+pl53.2 VL8sFB-rITs u 7 польських фразеологізмів про гроші, які варто знати кожному
+pl53.3 7ZODc-uRCSk x Zimowe powiedzenia- znasz je wszystkie?
+pl53.3 skuzFJA5rnA p 25 fascynujących historii popularnych powiedzeń
+pl53.4 AQA2dtrOGTA p Czym się różni ironia od sarkazmu. Mówiąc Inaczej, odc. 137
+pl53.5 XUAfJljzwmc u Польські прислів'я та приказки: чергова порція знань! Далі буде...
+pl53.5 t1S3kitIIT4 u Польські приказки на КОЖЕН ДЕНЬ. Польські фрази для спілкування: польські прислівʼя
+pl53.6 E0VQGjrr3N0 p 21. Budowa i pochodzenie związków frazeologicznych. Błędy frazeologiczne
+pl54.1 l6LQA6emGEw u «ФАЛЬШИВІ ДРУЗІ ПЕРЕКЛАДАЧА» | схожі слова у різних мовах
+pl54.1 Evxw8EVi2-w u 15 польських слів, які українці часто розуміють неправильно
+pl54.2 DIvxotzTVzk u ТИ НЕПРАВИЛЬНО ГОВОРИШ ПОЛЬСЬКОЮ. Фальшиві друзі перекладача. Уроки польської мови
+pl54.3 9_jOeWGx-ig u 3 дієслова польською, які плутають 90% початківців. Уроки польської мови
+pl54.4 dha2GUx_G5g u Як осоромитись, говорячи польською? Які кальки з української звучать смішно, а інколи…
+pl54.5 --dWvwkHb3c u Вчимо польську мову: розбір типових помилок (серія 5)
+pl54.6 vCF6-1Bk56c p Różnice kulturowe Polski i Ukrainy
+pl54.6 C-sAhx1J5HA p Najśmieszniejsze STEREOTYPY o POLAKACH które musisz znać!
+pl55.1 hHECuYJ42_A x 33: Collective Numerals 33: Collective Numerals
+pl55.2 NJvt5n4I_78 x 32: Declension of Cardinal Numbers from 5 Upwards
+pl55.3 UQDFquFJHpU p Liczebniki ułamkowe
+pl55.4 Uhv7EI-_VD4 p STAŁAM w korku półtorej godziny!
+pl55.4 CFptmlvzCKA p „Spotkania z językiem”: Półtora czy półtorej?
+pl55.5 9awg2DaYV9M p Jak dobrze wykonać i opisać wykres
+pl55.6 etxc-4gGvcQ p LICZEBNIKI W ZDANIU (składnia liczebników)
+pl56.1 XlD7QFu2dCc p 3 irregular nouns explained: zwierzę, oko, ręka (B1/B2)
+pl56.2 DDZHyY9xYzU p Odmiana trudnych rzeczowników
+pl56.2 YJjY1M2Q_TM p Za miesiąc lub za dwa miesiące (rzeczownik MIESIĄC)
+pl56.3 j6w3vlevukM p 3 irregular nouns explained: imię, brat, przyjaciel (B1/B2)
+pl56.4 U7PD1s8P_l8 p W moim mieście są ciekawe muzea (rzeczownik MUZEUM)
+pl56.4 0eDC5hC7wfA p Odmiana rzeczowników rodzaju nijakiego typu: niebo, pole, muzeum w liczbie pojedynczej
+pl56.5 HoVIU8nA83Q p Marcin jest świetnym PROGRAMISTĄ
+pl56.6 t-Wb1W9TvNc x RECENZJA (1) Co to jest recenzja?
+pl57.1 4ld9Za0svxs p Nazwiska (obiecuję, że) po raz ostatni! Mówiąc Inaczej, odc. 42
+pl57.2 xl6aEOZurYU p czy i jak odmieniamy nazwiska w języku polskim?
+pl57.3 kgTjHQ-eNmY u Назви регіонів, міст, гір, рік Польщі та як їх відміняти
+pl57.3 m7Q_X068CC8 p Co w mowie piszczy - Nazwy miejscowości
+pl57.4 UP2hWvJymPM x Learn over 30 pluralia tantum Polish words (A2-C1)
+pl57.4 ASvwW8EJM3M x Byłeś we Włoszech? (WŁOCHY, NIEMCY, WĘGRY)
+pl57.5 BuW2sAoWbFw u W, na, do, nad, u? Які польські прийменники вживати з назвами місць, міст, країн, річок тощо?
+pl57.5 LR7bkC4oFbU x Prepositions W, NA, U i NAD in static situations
+pl57.6 T0GzZe0uDlY p PODRÓŻUJĘ po Polsce
+pl58.1 1mG2D-Rynws p Jak napisać podanie?
+pl58.1 30wlM-7d6GU x Application (with examples)
+pl58.2 8bYQbTTJ6Rw p Nie odpisali? PRZEGRALI sprawę! Jak napisać reklamację
+pl58.3 RDBPGkpXa-8 p Zwrot a reklamacja
+pl58.4 gMNTsJVaq6k p Jak napisać odwołanie od decyzji administracyjnej? Termin, elementy i błędy
+pl58.5 O8pGeRxnkz8 p Język urzędowy | Przejrzysty Ojczysty, seria 2, odc. 4
+pl58.6 51aiis_Fu74 x PISANIE (2) Szanowna Pani!
+pl59.1 jw3HZIeM7yc p Jak napisać oficjalny mail?
+pl59.1 dTdbzF4GreU u Як правильно писати мейли й чати польською | приклади ввічливих формул
+pl59.2 -m1EO_pPl74 u Польська мова для бізнесу. 150+ необхідних фраз
+pl59.3 xajLa0EdSGA p 11 najlepszych technik negocjacji wyjaśnione w 10 minut
+pl59.4 f-HP2R2QpYE p Jak negocjować i uzyskiwać ustępstwa? 3 zasady skutecznej rozmowy [
+pl59.5 -m1EO_pPl74 u Польська мова для бізнесу. 150+ необхідних фраз
+pl59.6 cNuXQNVxpNY p Protokół ze spotkania | Jak pisać protokół ze spotkania
+pl60.1 NBHZoyiLGks x 10 Filler Words in Polish | YYY, NO, PO PROSTU, W SUMIE, ...
+pl60.1 N1KxiUHxWCQ x 10 Polish filler phrases you have to know!
+pl60.2 IqWnYTpXMoI u Топ 10 польських молодіжних слів (сленг) ч. 1
+pl60.3 gNSO3XKCQR8 u Що означає ds., m.in., bm. та інші скорочення в польській мові?
+pl60.3 xFJv6o4eUi4 x 7 essential abbreviations you need to know if you live in Poland
+pl60.4 u-wGDA7q8V8 u Розмовні фрази польською: як говорять самі поляки
+pl60.5 2FIOjLCTo-4 u Літературна чи розмовна польська? 16 прикладів у різних ситуаціях!
+pl60.6 ehZOmPuPh5M x How to swear in Polish in a polite way? | KANAPKA
+pl60.6 MRI60o98GgE u Неввічлива польська: 11 фраз, які варто знати, але не завжди використовувати
+pl61.1 lQD7Cqt6t1k u Маленькі польські слова: як утворити zdrobnienia w języku polskim?
+pl61.1 GDhsOyFQxRk x Zdrobnienia w Języku Polskim | Polish Diminutives
+pl61.2 GDhsOyFQxRk x Zdrobnienia w Języku Polskim | Polish Diminutives
+pl61.3 c3KFOaH6L8U p Po polsku | odc. 3 Katarzyna czy Kasia? 100 najbardziej popularnych polskich imion.
+pl61.4 X7jHcutjays p Środki stylistyczne: zdrobnienie i zgrubienie
+pl61.5 lQD7Cqt6t1k u Маленькі польські слова: як утворити zdrobnienia w języku polskim?
+pl61.6 9be3NCeEtsA x Jak to powiedzieć: pieniążki, masełko i bułeczki - nieznośne zdrobnienia
+pl62.1 5syvG_4DmvY x 34: Słowotwórstwo. Nazwy cech abstrakcyjnych 34: Word Formation: Names of Abstract Qualities
+pl62.2 gSa0NUv1wHk x Word formation (in a nutshell)
+pl62.3 o7qDQ95BT6I p Żeńskie nazwy zawodów i funkcji. Feminatywy. Feminatives. Feminative. 1
+pl62.4 4H5aT2bAlCQ x Basics of word formation
+pl62.5 v4eC2aNvUHE p Słowotwórstwo część 3 - Rodzaje formantów
+pl62.6 BGN1talqYf0 p Jak wyrazić opinię? Jak coś powiedzieć? I Egzamin B1 - mówienie
+pl63.1 Hjxs45XVplQ x RZ and Ż (spelling rules)
+pl63.2 60OqbaV9UNY x Ó and U (spelling rules)
+pl63.3 qcLfDQtdtSQ x Ch and h (spelling rules)
+pl63.4 -12oLD0TgY8 x Where to put commas? (punctuation)
+pl63.5 D1_GiXeZRdQ x No - together and separately (spelling rules)
+pl63.6 EkWXDAwDfAk x Book review
+pl64.1 xnxdxYWISeQ p Jak wygląda egzamin na poziomie B2?
+pl64.2 Kw8NdCJannk p Moduł 2 egzaminu pisemnego: rozumienie tekstów pisanych. Egzamin TELC POLSKI DUAL B1/B2
+pl64.3 NOp58k8bOHs p Słuchanie Ćwiczenia do egzaminu TELC POLSKI B1-B2. Dialogi.
+pl64.4 P2TRtYBhvMU p B1 czy B2?
+pl64.5 mq_e1WlBD4g p Jak pisać? Streszczenie tekstu na egzaminie ósmoklasisty
+pl64.6 IvRUFA1XKnU p Żeby zdać egzamin na B2 musisz koniecznie opanować te umiejętności
+pl65.1 VgEOubdjc9A p Mówienie na egzaminie - poziom B2 (wprowadzenie)
+pl65.2 jcMnGxMKVJA p Jak wygląda MÓWIENIE na poziomie B2?
+pl65.3 P2TRtYBhvMU p B1 czy B2?
+pl65.4 lm_iUc08NBA u Як підготуватися до письмової частини екзамену з польської на рівні С1, В2?
+pl65.5 UovSh7kBfO0 p MÓWIENIE B2 - zadanie 1
+pl65.6 NAV7gPTQJ4A p Egzamin C1 - jak wygląda?
+pl66.1 4_zW0loSmXU x Functional styles (colloquial, artistic, scientific, journalistic, official style)
+pl66.2 O8pGeRxnkz8 p Język urzędowy | Przejrzysty Ojczysty, seria 2, odc. 4
+pl66.3 Q5WPZPnXk68 p Jak napisać artykuł naukowy: struktura, język, narzędzia
+pl66.4 fuXTkELfAI8 p Prasa, podział prasy i gatunków prasowych
+pl66.5 0M2Z1DmHWwc p Słowa, wyrażenia, zwroty, które wydają się poprawne, ale takie nie są… Mówiąc Inaczej, odc. 91
+pl66.6 4xzNK5_ZDFI p Korzenie Polskiego Języka —
+pl67.1 h326RRwETf8 p Zdania złożone podrzędnie (wykresy)
+pl67.2 XsUAFTCNsAw p Zdania podrzędne okolicznikowe, teoria i ćwiczenia.
+pl67.3 c9WLrTIvirE p 32. Zdania podrzędne. Klasówka z polskiego, egzamin ósmoklasisty z języka polskiego.
+pl67.4 KR1us7Tl_9Y p Zdania złożone podrzędnie. Ćwiczenia i przykłady.
+pl67.5 cJmF2C-qz4Y p Zdania złożone podrzędnie okolicznikowe
+pl67.6 Z6qqyPeMYKk p Zdania wielokrotnie złożone (wykresy)
+pl68.1 LVqsLtfkt-A u Як правильно виразити свою думку польською мовою.Uważam, sądzę, myślę, mam zdanie
+pl68.2 63ccCQYd8XU x Mam, muszę czy powinnam? Jak to powiedzieć?
+pl68.3 tCjvVSWqQIg x 50 Sentences With the Verb ”MIEĆ” (To Have) | Super Easy Polish 70
+pl68.4 0rIvhAQHyhU x You need to know these verbs in Polish: móc, musieć, powinien, potrzebować, mieć coś zrobić.
+pl68.5 jRzgS6ow5p8 u Як правильно складати привітання польською мовою?
+pl68.6 ykLQzsZZaB8 p Dlaczego trudno zrozumieć prawników? Język prawny i język prawniczy
+pl69.1 umiILKeE5tE x 3. Genitive case (singular). / Polski z Anią. 3. Dopełniacz (liczba pojedyncza).
+pl69.2 awQPI_frhHY p Celownik - najrzadszy przypadek (końcówki)
+pl69.3 bM-Uzgy225A x 1. Instrumental Case / Polski z Ania. 1. Instrumental
+pl69.4 fF9REcAmleg x Biernik - rekcja
+pl69.5 aKetPwEGhxc x Advanced phrases with prepositions (B1/B2)
+pl69.6 yMOIgRAvVQI p Jak napisać artykuł?
+pl70.1 OBzyhcfONPs x Where did idioms come from? I guarantee you'll be surprised. Mówiąc Inaczej, ep. 69
+pl70.2 2r9aBuf5zJo p Najczęściej cytowane teksty z kultowych polskich komedii
+pl70.2 Zh-kStmzvDk x Scena z filmu "Rejs" - 50 lat Studia Filmowego TOR
+pl70.3 9gmagxBwwjk p BIBLIZMY - przykłady i znaczenie
+pl70.3 8i9c1ZXBOWQ p PD020 Wyrażenia z Biblii w języku polskim, czyli niewierny Tomasz vs. miłosierny Samarytanin
+pl70.4 x7yT9Ak7aTQ x Phraseological units
+pl70.5 p2_CTWkxcX0 p 25. Jak napisać recenzję. Warto wiedzieć przed egzaminem ósmoklasisty z polskiego.
+pl70.6 o4nVXpjaPjo p RECENZJA (4) Rozwinięcie i opinia
+pl71.1 90eeb331WXo p Archaizmy i neologizmy
+pl71.2 ihI1ggUkhXo p Zapożyczenia językowe (z przykładami)
+pl71.3 3PRwtl9B62E p Jak obce słowa wskakują do polszczyzny, a my nawet o tym nie wiemy. Mówiąc Inaczej, odc. 108
+pl71.4 4xzNK5_ZDFI p Korzenie Polskiego Języka —
+pl71.5 6VGLGEdZSdc x 7. Tenses in Polish / Polski z Ania. 7. Tenses in Polish
+pl71.6 svekxPKoABk p ESEJ i MONOLOG (jak lepiej pisać i mówić)
+pl72.1 AQA2dtrOGTA p Czym się różni ironia od sarkazmu. Mówiąc Inaczej, odc. 137
+pl72.2 SONnKoW1awg x Neutral and expressive words (and euphemisms and vulgarisms)
+pl72.3 RS3t6Z62NTc u Польські слова, які однаково звучать, але мають різне значення!
+pl72.4 WTyHamEPLrU p Matura z języka polskiego: groteska-podstawowe elementy
+pl72.5 z9oiUsDtAaI p PD044 Jak reklamy nami manipulują? O reklamach w Polsce i nie tylko
+pl72.6 rp0IfsprSSE p Adam Szostkiewicz o felietonie i dziennikarstwie pisanym
+pl73.1 Q5WPZPnXk68 p Jak napisać artykuł naukowy: struktura, język, narzędzia
+pl73.2 7NVPymdiInU p Przypisy w pracy licencjackiej-7 najważniejszych zasad
+pl73.3 X4LpOHfMXpU x What is a citation and how do you write one? (Basic rules)
+pl73.4 -8kKCGDo68U x Przypisy, bibliografia, parafrazowanie | podcast TO JEST DO OBRONY
+pl73.5 4_zW0loSmXU p Style funkcjonalne (styl potoczny, artystyczny, naukowy, publicystyczny, urzędowy)
+pl73.6 TzBF8t9i8ko p Jak napisać streszczenie pracy dyplomowej lub artykułu naukowego?
+pl74.1 CW0bR9qyH_c p Dlaczego twoje argumenty nie przekonują? (logos–etos–patos)
+pl74.2 Rg85rSjUQSc p Środki stylistyczne (z przykładami z literatury)
+pl74.3 IglJMwmqygs p 8 technik, którymi wygrasz każdą dyskusję
+pl74.4 YR8nDrM10-k p Każdy Błąd Logiczny OPISANY W 10 Minut
+pl74.5 0Ux8T3Dsme0 p Kontrargument – jak odpowiedzieć na najmocniejszy punkt drugiej strony
+pl74.6 exHzMI7i9mk p Jak pisać? Przemówienie krok po kroku
+pl75.1 xeAF5KqZubo p Synonimy, antonimy, homonimy i homofony
+pl75.1 TnAq7PO569s p PD087 Mów jeszcze ładniej! Synonimy popularnych słów
+pl75.2 ZEeEfRFLjYU u 45 польських дієслів про почуття та емоції
+pl75.3 Af4r8goBCWk p 40 słów, które poprawią Twoją elokwencję. Mówiąc Inaczej, odc. 154
+pl75.4 IlUUZtDS_G0 p Bynajmniej czy przynajmniej? Poznaj paronimy, czyli słowa często mylone
+pl75.5 Ej5ppFmhvck p Mówiąc Inaczej. Masło maślane, czyli pleonazmy i tautologie. Odc. 4
+pl75.6 etNJNyBatf8 p Jak samodzielnie poprawić własny tekst
+pl76.1 aqErRze4bRg x Are Regionalisms Mistakes? In Other Words, Episode 189
+pl76.1 SVPdorlacWI p PD050 Czy wszyscy Polacy mówią tak samo Rozmowa o regionalizmach
+pl76.2 -3OZLAnSB_c p Dialekt Śląski | Czy Polak, Czech i Kaszub zrozumieją?
+pl76.3 20OQD-aH7Ww p Scheda z Nutką - odcinek 10: "Ło gwarze górolskij w gminie Rajca "
+pl76.4 NdDemeH3S9k x (5) HOW TO LEARN: What to listen to and how to listen?
+pl76.5 Oc64ya_FbQ8 p Jak napisać reportaż? - "Idę w miasto" - Olga Gitkiewicz / film instruktażowy
+pl76.6 AmPUVB15f0Q p Zróżnicowanie polszczyzny (język ogólnonarodowy, dialekty, gwary)
+pl77.1 bhez5730kCg p 50 błędów językowych! Który z nich popełniasz? Mówiąc Inaczej, odc. 172
+pl77.2 c3gxgF3iMEI p Najczęstsze potknięcia językowe - cz.1 | Błędy Fleksyjne
+pl77.3 YAQmbshrmvE p Zrobię Wam tym filmem dzień, czyli irytujące kalki językowe. Mówiąc Inaczej, odc. 84
+pl77.4 -rCWfs1kKH8 u Як правильно писати польською мовою? частина 2
+pl77.5 yMOIgRAvVQI p Jak napisać artykuł?
+pl77.6 VEFLJ-IWG10 p Jak za darmo sprawdzić i poprawić tekst - TOP 10 sposobów
+pl78.1 NAV7gPTQJ4A p Egzamin C1 - jak wygląda?
+pl78.2 McmrK_o2b3c p Egzamin C1 - jak wygląda MÓWIENIE?
+pl78.3 Pyk0Oisfl5g p Jakie błędy popełniłem z polskiego C1?
+pl78.4 oe2XopnwBKs p (3) JAK SIĘ UCZYĆ: Słuchaj, czytaj, oglądaj!
+pl78.5 r_PaemHZkFI u Польська граматика, яка суперечить українській інтуїції
+pl78.5 d_wFzcozRTo u [ФАЛЬШИВІ ДРУЗІ] Польська / Українська
+pl78.6 TnAq7PO569s p PD087 Mów jeszcze ładniej! Synonimy popularnych słów
+pl79.1 41LJgB2oJcU u Особові займенники польською + як їх відмінювати
+pl79.2 r6ZqJxdFwTs x Go, jego, niego, mu, jemu, niemu, nim
+pl79.2 y42RLNeBI60 p Ty, ci, cię, ciebie, tobie, tobą
+pl79.3 sDmJZD7SpJ4 p Wiesz, o kim mówię? O nim! | Zaimek ON: jego, go, niego, mu, nim
+pl79.3 xgHGOy_Nrwk x GO - JEGO - NIEGO
+pl79.4 0QuaP1uw530 p ICH czy JE?
+pl79.5 d6R0at99klk p GDZIE JEST SIĘ? (miejsce SIĘ w zdaniu)
+pl80.1 yvzr9l3h2OY u Польська по плейлистах A1 | Урок 85 | Порядкові числівники | Moja Karta Polaka
+pl80.2 85--YhPtM_A u Дати польською мовою. Daty po polsku.
+pl80.3 uQjL5z0aod8 x Years, Months and Days in Polish | Dates in Polish
+pl80.4 g1CtPgk-NFs u Пори року на польській мові: вимова місяців та дат польською для початківців
+pl80.5 1nNJu0u-zAU p Jak określać wieki?
+pl80.6 K-f1tTJWaGc p Daty. W którym roku...? A2
+pl81.1 B0EgZwVHs3c x 23. Adjective vs. Adverb. Forming Adverbs
+pl81.1 k40At-bsrzE u Що обрати: прикметник чи прислівник | Урок 57
+pl81.2 qicRG3qaBDI x Adjective vs Adverb in Polish | Przymiotnik vs przysłówek
+pl81.3 ItbAtbIOcQw x 25. Comparison of adverbs
+pl81.4 5O3sRScP2rg p GRAMATYKA: Stopniowanie (2)
+pl81.5 olpQQAsJFus u Головна біль в мові - прислівники. урок. 25 прикладів. частина 1
+pl81.6 VKzdPNXL5qs x BARDZO vs DUŻO in Polish
+pl81.6 VkynQonw-8s x DUŻO or WIELE? Common mistake in Polish explained
+pl82.1 PwnVqSviUOc p Narzędnik - liczba pojedyncza i mnoga
+pl82.1 X4_6mjuIYRE p Miejscownik - liczba pojedyncza i mnoga
+pl82.2 TteaiucPEc8 p Polski z Beatą - Lekcja 13 Narzędnik liczba mnoga
+pl82.2 PwnVqSviUOc p Narzędnik - liczba pojedyncza i mnoga
+pl82.3 xK7ROxuhWeg x The adjective and its declination
+pl82.4 WTwbqPazaqs x Part 2: Simple guide to mine, yours, ours etc. in plural in Polish (free lesson from my…
+pl82.5 SWFO8mGD5d0 x 16. N. Dative case, singular and plural-B1 level / Dative singular and plural-level B1.
+pl82.6 UP2hWvJymPM x Learn over 30 pluralia tantum Polish words (A2-C1)
+pl83.1 UR4P60X-Icc p Koniugacja -ę, -isz/-ysz - trudne czasowniki
+pl83.1 MPOYnmeEXMw p Koniugacja -ę, -esz - trudne czasowniki
+pl83.2 MPOYnmeEXMw p Koniugacja -ę, -esz - trudne czasowniki
+pl83.2 VdCfBxnZ7Gk x Verbs ‘to know’ | WIEDZIEĆ, ZNAĆ, UMIEĆ
+pl83.3 sBsFmCxOAUI x Past tense verbs ending in "ąć" (zacząć, wziąć, odpocząć, zasnąć, zamknąć)
+pl83.4 AunyPiWsqmU p Rozwijać i rozwinąć
+pl83.5 21B4x7hiZ-0 p CZAS PRZESZŁY. Ą i Ę w czasownikach na -ĄĆ [poziom B1]
+pl83.5 0CFN1fLYx_E p On wziął, a ona wzięła (czasowniki -ĄĆ)
+pl83.6 wZhYKbNwjes x Polish lesson with Dorota: Czasowniki ruchu we wszytkich czasach (B1-B2 level)
+pl84.1 II-B2L7PWuY u Polski z Kateryną
+pl84.2 s13cDCvHiFw u Polski z Kateryną
+pl84.3 iGEHJ5kop7g p Co będziesz robić za dwa lata? (PRZEZ, ZA, PO)
+pl84.4 Jt699HVu33M x Prepositions in Polish | Przyimek W
+pl84.4 1JnJuf0Etyk x Prepositions in Polish | Przyimek Na
+pl84.5 JBmlnsgCjes u Польська по плейлистах A1 | Урок 59 | Прислівники частотності
+pl84.5 112qbXysW_A x How often? ZAWSZE, CZĘSTO, NIGDY
+pl84.6 acsiLrb6lKw p When, if | kiedy, gdy, jak, jeśli, jeżeli, gdyby
+pl85.1 pYuxhiGxElo x Verb 'must' | MUSIEĆ
+pl85.2 63ccCQYd8XU x Mam, muszę czy powinnam? Jak to powiedzieć?
+pl85.3 MxaMPau5CI8 x 56 Real Life Sentences with the Polish Verb “MIEĆ” | Easy Polish 246
+pl85.4 UR1s0gtXaDE x Polish by Playlists A1 | Lesson 89 | Impersonal constructions — można, trzeba
+pl85.5 g_u_hkPC0OE x Information and Warning Signs in Polish
+pl85.6 TApHmDfpgGY p Na jej miejscu spróbowałabym jeszcze raz!
+pl86.1 39DHsC-pR_Q u Wołacz у польській мові Кличний відмінок
+pl86.2 bi53nTMaevE x How to address people in a formal and informal way in Polish
+pl86.2 lcFebNEhBNY p Szanowni Państwo! (formy oficjalne w liczbie mnogiej)
+pl86.3 1UOBXsTwMI4 x Formal vs. Informal Polish
+pl86.4 SrW4NtYTUds u Фрази польською телефонна розмова польською
+pl86.5 FFHiVfQYUxM u Чи вмієте ви просити правильно та ввічливо, щоб вам хотіли допомогти?
+pl86.5 iAfzxTV4KYM p Proszę Pani! Proszę Pana! (prośby po polsku)
+pl86.6 qW3h0MElXrs p Na półce była inna cena! Zakupy po polsku | Dialog A1–A2
+pl87.1 A2N938vIVxs p JAKI i KTÓRY
+pl87.2 -md9emvkEeE x Learn Polish Animal Comparisons - Porównania zwierząt
+pl87.3 bg4ScUeaDy8 p "Kevin SAM w domu" czy "Kevin JEDEN w domu"? Różnica między słówkami "sam" i "jeden".
+pl87.4 RWCdVF3LQgI p Czy wszyscy zrozumieli? (WSZYSCY, WSZYSTKIE, WSZYSTKO)
+pl87.5 BGN1talqYf0 p Jak wyrazić opinię? Jak coś powiedzieć? I Egzamin B1 - mówienie
+pl87.6 2SrVRuvZuQk p Jak napisać dobre zakończenie w rozprawce maturalnej?
+pl88.1 Nt-rO0SWmo8 x Prefixes in verbs | DO-, NA-, PO-, WY-, Z-, ZA-, …
+pl88.2 Lh5V43XjBIU x Prefixes in Polish | Polskie prefiksy
+pl88.3 PUHGo6XA9qY x Verbs with prefixes in Polish VERB RZUCAĆ | Czasowniki z prefiksami
+pl88.4 Uc6SOUtwjQE x Verbs with prefixes based on brać, part 2 (wybierać, zabierać, zbierać, odebrać, odbierać…
+pl88.5 q1Ecprac2vI x Verbs with prefixes based on brać, part 1(ubierać się, rozebrać się, przebrać się)
+pl88.6 vjvgqWD4VrM u Значення дієслова „ROBIĆ” з префіксами B2-C1. Znaczenia czasownika robić z przedrostkami
+pl89.1 4ovszZdK-T4 u Найпотрібніші частинки в польській мові
+pl89.2 pSH-EJU0_II x NO!
+pl89.3 plmnuRALmQU p Przyimek, spójnik, partykuła wykrzyknik
+pl89.4 -ehAsR03Jx0 u Сполучники в польській мові: więc, lecz, jeśli, ponieważ
+pl89.5 N1KxiUHxWCQ x 10 Polish filler phrases you have to know!
+pl89.6 om-h-2Ozuv8 x Let's analyze the dialogue in Polish. Polish language lesson
+pl90.1 QgTVSs4IAU8 p Dużo ludzi JEŹDZI na hulajnodze
+pl90.2 by5zjD_xKwI x 21.N. Składnia liczebnika, poziom B2 / The Syntax of Numerals, level B2 (upper intermediate)
+pl90.3 eYrbhB-RPXo p Prof. Jan Miodek: "Mnie jest tęskno do profesorki, dyrektorki, redaktorki"
+pl90.3 o7qDQ95BT6I p Żeńskie nazwy zawodów i funkcji. Feminatywy. Feminatives. Feminative. 1
+pl90.4 MSNuZTXWjL4 p Masz rodzeństwo? (RODZINA, RODZICE, RODZEŃSTWO)
+pl90.5 vLv1a1fEhLM x Polish conjunctions simply explained - a, i, dlaczego, czy, albo, że, co.
+pl90.6 niLnZmQ_yaM p O życiu po polsku - polskie skrótowce
+pl90.6 nJRjnqE5rCE x Abbreviations and acronyms
+pl91.1 plXkvBI2V-s p Polski z Beatą Lekcja 64 Rzeczowniki odczasownikowe
+pl91.2 O8pGeRxnkz8 p Język urzędowy | Przejrzysty Ojczysty, seria 2, odc. 4
+pl91.3 HJR-b8dgrIM x 30: Impersonal Verb Forms
+pl91.4 9awg2DaYV9M p Jak dobrze wykonać i opisać wykres
+pl91.5 uM2PtRvwg_o p Jak napisać abstrakt do pracy naukowej (z przykładem)
+pl91.6 Af4r8goBCWk p 40 słów, które poprawią Twoją elokwencję. Mówiąc Inaczej, odc. 154
+pl92.1 Re8tKUfv4m4 p TĄ, TĘ, TE
+pl92.2 zH2TjYL5_Zs p Błędy, które WCIĄŻ popełniacie. Mówiąc Inaczej, odc. 170
+pl92.3 AGWphQsvZ90 p Liczebniki w datach
+pl92.4 Ej5ppFmhvck p Mówiąc Inaczej. Masło maślane, czyli pleonazmy i tautologie. Odc. 4
+pl92.5 PN3egALWrgc x Upadek języka polskiego. Co to jest błond? | Maciej Makselon | TEDxKoszalin
+pl92.5 sZlpooE3pj4 x The Polish language has changed! New spelling rules from 2026
+pl92.6 BRy1FH3xqgs p Jak poprawiać błędy?
+pl93.1 zUBV2xx6tDE p Czytaj umowy jak prawnik! 5 minutowy poradnik
+pl93.2 lSZvWMo4FZo u 55 польських фраз В УЖЕНДІ || Оформлення документів та візити до держустанов
+pl93.3 YYY7bcRGzzw p Decyzja administracyjna - z czego się składa
+pl93.4 O8pGeRxnkz8 p Język urzędowy | Przejrzysty Ojczysty, seria 2, odc. 4
+pl93.5 q2v3WpiRH3E p PEŁNOMOCNICTWO lub tzw. "upoważnienie"
+pl93.6 5PH-7Jj7Zac p 7 rzeczy, które musisz sprawdzić przed wynajmem mieszkania
+pl94.1 BUjyWD-RNpg x Introducing interaction and mediation in language assessment
+pl94.2 sJ2DUkhWsK4 p Zawód tłumacza od A do Z - Rozdział 4. Proces tłumaczenia
+pl94.3 wF4-6wtgNSI p 12 polskich słów, których nie da się przetłumaczyć
+pl94.4 OUdiWwNuPJ4 p Przekładany 3 błędy początkujących tłumaczy
+pl94.5 uHpcDDtV-Uc x Learn Polish podcast: Polskie przysłowia i ich znaczenie
+pl94.5 XUAfJljzwmc u Польські прислів'я та приказки: чергова порція знань! Далі буде...
+pl94.6 bExO4uv72NI p Justyna Czechowska o pracy tłumacza literatury
+pl95.1 NAV7gPTQJ4A p Egzamin C1 - jak wygląda?
+pl95.2 lm_iUc08NBA u Як підготуватися до письмової частини екзамену з польської на рівні С1, В2?
+pl95.3 YhHXf2S3EjY p Jak napisać rozprawkę na maturze 2026? Instrukcja obsługi i gotowe zwroty!
+pl95.4 xAzbmFzziAQ p Moduł mówienie C1 - zadanie i
+pl95.5 WqxJYY9o52M u 30 фраз польською мовою, щоб підтримати розмову || Говори, як носій
+pl95.6 7Zia5-ScJhw p BUKIET, czyli opis przedmiotu na poziomie B2-C1.
+en1.1 DHWtawyJjvo e LanguageCert B2 Communicator: exploring the speaking exam
+en1.1 sWvTqkTkl2E e LanguageCert B2 Communicator: spoken exam, sample 2
+en1.1 oZx7L5f1xjs e LanguageCert International ESOL Exploring B2 (Communicator) Writing
+en1.2 fgt_JH4xzjo e HOW to STRUCTURE your B2 First (FCE) ESSAY - B2 First (FCE) Writing
+en1.3 Lws2zxCh_as e Test Your English Level | B2 English | English Level Test
+en1.3 qusfpfv3oiI e Do you have B2 ENGLISH? Take this test!
+en1.4 fgt_JH4xzjo e HOW to STRUCTURE your B2 First (FCE) ESSAY - B2 First (FCE) Writing
+en1.4 g4Av9dBi4n4 e Do THIS to SAVE TIME and SMASH your Essay! - B2 First (FCE) Writing Advice
+en2.1 dAz3UmAKvDU e Learn English Tenses: The Present Simple
+en2.1 kC8LI7TaEqY e PRESENT SIMPLE - the FIRST tense you must learn
+en2.2 rFdhrR6Dpco e Learn English Tenses: The Present Continuous
+en2.2 W3HdjN3cLiM e PRESENT SIMPLE and PRESENT CONTINUOUS | the complete grammar guide
+en2.3 P0GtK-CEfmA e The Stative Verbs Rule... EXPLAINED! (Action Verbs v State Verbs)
+en2.3 4UsLG9_dd9w e STATIVE VERBS | English Grammar | I understand? OR I am understanding?
+en2.4 cxiZikaTPGY e Dynamic and stative verbs
+en2.5 p8I5zw2Rels e Adverbs of Frequency – English Grammar Lessons
+en2.5 CtV77aDVM4U e English Grammar Hack: Where should you put the adverb?
+en3.1 _XP4le29BAM e Past Simple and Past Continuous - English grammar tutorial video lesson
+en3.1 uTB5I8V9Eog e Past simple and past continuous - 6 Minute Grammar
+en3.2 Jjj5-KnpdIQ e I HAD LEARNED... The Past Perfect Tense
+en3.2 -TrE6VdtgLE e Past Perfect Tense
+en3.3 BGVl_nTJY7A e USED TO| BE USED TO| GET USED TO - English grammar
+en3.4 yZeCWdZeKUk e How to Talk about the Past with "Used To" and "Would"
+en3.4 hYbiHPspLEo e USED TO and WOULD – an easy explanation!
+en3.5 BGVl_nTJY7A e USED TO| BE USED TO| GET USED TO - English grammar
+en3.5 pCt33tFzxZs e How to Use Used To, Be Use To & Get Used To in Real English Conversations
+en4.1 T09u75kiKGc e Present Perfect or Past Simple? - English Grammar lesson
+en4.1 vM5trdispow e PAST SIMPLE or PRESENT PERFECT? | Let's learn and compare! - English Tenses
+en4.2 Eoxx2ptKO6c e Present perfect tense with ADVERBS in English
+en4.3 sSZcAh42qtI e Present perfect with 'for' and 'since' - 6 Minute Grammar
+en4.4 7NGLHYVmr00 e The Present Perfect vs The Present Perfect Continuous
+en4.4 pvoqkQHb3lo e Present perfect simple or continuous? Ask BBC Learning English
+en4.5 LTWa-lEqYa4 e Writing a Job Application Letter | B2 ESL
+en4.5 WS4F4yKp_Kw e IMPRESSIVE B2/C1 Job Application Letter / Email Phrases
+en5.1 tri7u632AaA e Learn English Tenses: FUTURE SIMPLE with “WILL”
+en5.2 8HUj-FNEQiU e EXPLAINED! Will v Be Going To v Present Continuous
+en5.2 UISiuiPd_FY e Will vs Be Going To vs Present Continuous: Talk About the Future in English (Jack Explains)
+en5.3 _81bss_VyaA e How to use the PRESENT TENSE to talk about the FUTURE
+en5.4 p083mXSpdkc e EXPLANED! 3 Confusing Verb Tenses: Future Simple, Future Continuous and Future Perfect.
+en5.4 BG-20HkLQzo e Future Continuous and Future Perfect Explained | Advanced English Grammar
+en5.5 Y6HJcxnFDls e How to Use Likely and Unlikely: Advanced Vocabulary Lesson
+en5.5 ms0xQqWG9n4 e How To Talk About Certainty, Probability & Possibility in English
+en6.1 X5yJRAOlA1U e TYPES OF READING | Scanning Skimming Intensive Extensive
+en6.1 F1wPYHa5nUg e Skimming and Scanning
+en6.2 F912Y5RkmnY e How to pass reading - Cambridge English exam tips
+en6.2 MM45UAQ7L7o e HOW TO PASS B2 FIRST READING (FCE) PART 1 - B2 First (FCE) Reading Exam Part 1
+en6.3 UgKVGeYWhNY e How to Outsmart IELTS Multiple Choice Traps
+en6.4 F2ehVpfEseg e B2 FIRST READING PART 6 - GAPPED TEXT | How to complete gaps in a text?
+en6.5 CiNggzdWkIo e Using context clues to figure out new words | Reading | Khan Academy
+en6.5 yMDparYPBD0 e Guess the Meaning of Unknown words from Context
+en7.1 ST7JENcXChE e Have to vs Need to vs Must in English — What's the Difference (Updated)
+en7.1 -BN9rZg2pQk e MUST and HAVE TO: what's the difference and how to use them in English
+en7.2 00k85ENbak4 e English Grammar: Giving Advice – SHOULD, OUGHT TO, HAD BETTER
+en7.2 bJRHDihM5LM e Modals of advice - SHOULD | OUGHT TO | HAD BETTER and MUST
+en7.3 IyPH-lHuMTc e Can | could | be able to - English grammar
+en7.3 SyMHP0DAi8Y e CAN, COULD, BE ABLE TO - what's the difference and how to use them
+en7.4 eZPgGAJ_12Y e MODALS OF DEDUCTION | how to use MAY, MIGHT, COULD, MUST, CAN'T for deduction
+en7.4 lek32SczTh8 e May Might Must Can - Modal Verbs of Deduction - English Grammar
+en7.5 hBogiz8JWWo e An Introduction to Past Modals: must have, should have, would have, and could have
+en7.5 WQpM0NVM0CM e PAST MODALS: could have | may have | might have | must have | should have
+en8.1 N7uvEllP5Jg e PASSIVE VOICE - English Grammar step-by-step
+en8.2 DJvx6xmpv6A e EXPLAINED! Passive Voice in English – When and How to Use It!
+en8.2 C6pHfjH0Efg e The Passive: When, why, and how to use it
+en8.3 GuW4r5snq3s e The Passive Voice: Verbs with two objects
+en8.4 tY8ch2SdTw8 e Have something done: The causative - BBC English Class
+en8.4 I-O6thNzaWo e Have something done - how to use the causatives HAVE and GET in the passive
+en8.5 MpsrdpUKOTA e Passive Reporting Verbs in English | IT IS SAID THAT, IT IS THOUGHT THAT
+en8.5 vAHWhoOS6Sk e Passive Reporting Verbs: “It is said that...” and “He is said to...” (Unit 18SS, Level B2)
+en9.1 RGmKMInQZG8 e The zero conditional - Grammar: Conditionals with Georgie
+en9.2 kpDaqFQ1YCM e The first conditional - Grammar: Conditionals with Georgie
+en9.2 ZYdIhPgIDkg e When To Use ZERO + FIRST Conditional Sentences | Accurate English Grammar
+en9.3 71u-NoY4Ag8 e Second Conditional Sentences + Examples | English Grammar Lesson
+en9.3 0bHeJbPkAHA e The second conditional - Grammar: Conditionals with Georgie
+en9.4 dmtZNnzBM2o e Unless, As Long As, In Case Conditional Alternatives in English
+en9.4 hOBx2KkYCAM e Learn Conditional Structures in English Using If, Providing, As long as, Unless, Even if
+en9.5 vXp0ETWXbWo e THE CONDITIONALS - 0,1,2 & 3 Conditionals& QUIZ
+en10.1 pbm9IWNQmuM e The third conditional - Grammar: Conditionals with Georgie
+en10.1 xwOCqtaZDrk e Third Conditional Sentences + Examples | English Grammar Lesson
+en10.2 FuWk4lTt3UE e Mixed Conditionals | English Grammar | Examples & Practice
+en10.2 K_XikoZwM3M e if...MIXED CONDITIONALS | advanced English grammar
+en10.3 B6Si3Op79Sw e I WISH & IF ONLY (wishes and regrets) - English Grammar for B2 First (FCE)
+en10.3 ZV1cXwAHN68 e I WISH and IF ONLY in English: how to use them correctly
+en10.4 uPeOUDV8IN4 e SHOULD HAVE | SHOULDN'T HAVE - past modals of regret - English Grammar
+en10.5 sAr4sqsWNcc e [LETTER TEMPLATE] How To Write An Apology Letter Step by Step Guide
+en11.1 8ASrqpj0_bE e Exam skills: 6 more tips to help with your listening exams
+en11.2 qJRiIbo8omI e How to PASS B2 First LISTENING Part 1 - B2 First (FCE) Listening Exam
+en11.3 N-2uwNlNzhM e 6 essential tips to pass the listening test - Cambridge English exams
+en11.4 jyjL_YLQ9Io e Connected Speech You NEED to Know in English
+en11.4 Z5QZoua4DLw e Connected speech in English - why do we need it?
+en11.5 nMC16FZhsUM e ONE thing that will improve your English Listening Skills
+en12.1 h9fX7j27Xho e Verbs Followed by Gerunds
+en12.1 sa5FG3ZvlhU e 10 common verbs followed by gerunds
+en12.2 szb4FJHakIk e 10 common verbs followed by infinitives - English Grammar for Beginners
+en12.3 7pRzayx5JHU e Gerund After Prepositions (in, on, at, after, before, without, for) for B1 B2 C1 + EvAU…
+en12.4 s1htxRUiLNk e Verb + Gerund, Infinitive (Stop, Remember, Forget)
+en12.4 gqtmM3bVMaE e EXPLAINED! When to use the Infinitive and Gerund After Verbs
+en12.5 CobIKlKaw3w e Verbs followed by infinitive without TO | MAKE, LET, HELP | English Grammar
+en13.1 ZGdt9apUpqg e REPORTED SPEECH: Verb Tense Changes | Direct and Indirect Speech in English
+en13.1 vu5OSpxfK7c e Reported speech tense changes- Simple explanation
+en13.2 bCofzsyOOew e Time and Place in Reported Speech | English Grammar Lesson
+en13.2 P4GgZosNQl0 e Reported Speech 4- Time and place expressions changes
+en13.3 vh3Pu61uCuM e Learn English: SAY or TELL?
+en13.3 0QO-kCzRosM e SAY vs. TELL SAID vs. TOLD
+en13.4 cW3pdeTYFZc e Reported speech | indirect speech | direct speech
+en13.4 Hm-Kls1n8h0 e Intermediate English Reported Questions | Easy English at Home
+en13.5 Pu_3OgQxe2s e 6 Minute Vocabulary: How to use English reporting verbs like 'insist', 'demand' and 'advise'
+en13.5 sK3TiKy6GaE e Advanced Reporting Verbs Concede, Urge, Dismiss, Deny | English Grammar C1
+en14.1 G6u9_lbW2hY e The Testing Effect & Retrieval practice: the number 1 study hack
+en14.2 pVQLGLTh5VE e 10 TIPS for your B2 First (FCE) Writing Exam! - Do THIS to PASS!
+en14.3 hlSCFyOWSkg e How Examiners Mark Your B2 First Essay (Cambridge FCE Writing Exam)
+en14.4 nkAT7uUKQ2U e How to EDIT and PROOFREAD Your Writing | Full Tutorial
+en14.5 8rBhML1jXnk e How to Fix Your Foreign Language Mistakes on Your Own
+en15.1 cvwhip4dw3Y e ARTICLES - A? An? The? | How can I use these correctly?
+en15.1 RDkx4J__-QY e Articles – English Grammar Lessons
+en15.2 SKZSvtf9D_I e Please, learn the rules! When do we use “THE” in English? (+ when DON’T we?)
+en15.2 3zQVJ-rffAI e The Definite Article: When to use “the” with abstract nouns in English
+en15.3 azrYbrC-xXg e English Grammar: When NOT to use an article – 9 rules
+en15.3 Fio4C1CGTLQ e Zero Article
+en15.4 YsagocS1wGo e English Grammar Tricks - Countable & Uncountable Nouns
+en15.4 Va14eo0F3CA e 26 Uncountable Noun Rules (Advanced English Grammar C1 C2)
+en15.5 XxGzMZZ_Hjc e Quantifiers: much, many, little/few, a lot of, some, every, any
+en16.1 eFmfoeTkhH0 e Relative Clauses (Defining & Non-Defining) | EasyTeaching
+en16.1 a_mFlafGyy8 e Defining and Non-Defining Relative Clauses - English Grammar Lesson
+en16.2 amrVQG5jLmQ e Relative Pronouns: When and Why to Omit Them | EasyTeaching
+en16.3 7AfKYUwlClo e Defining and Non-Defining Relative clauses | Learn Basic English
+en16.4 zvddzzLtTx0 e Prepositions in Relative Clauses
+en16.5 8nC27LPY_Lg e PARTICIPLE CLAUSES - All you need to know!
+en16.5 W-lgmBwBOpE e Reduced Relative Clauses - Defining and Non- Defining Relative Clauses
+en17.1 Gd8v-FIjI9Y e How to Write a Formal Letter | Digital Literacy | Twinkl USA
+en17.1 UBO-ib-V8LM e How to write a formal letter | All you need to know!
+en17.2 v3AS9L-2ZRU e ESOL Level 1 Writing 8: Formal Letter Layout
+en17.3 hdKYl8Tg_FQ e Formal English and informal English - BBC English Masterclass
+en17.3 nwMI97hDTJk e Formal vs Informal writing
+en17.4 UClTb0O_JL8 e How to Write a Complaint Letter
+en17.4 ZAQvqQXCde4 e How to Write a COMPELLING COMPLAINT LETTER in English!
+en17.5 BYOrpqLJwqY e How To Write Enquiry Letter with Sample and Explanation | Writing Tutorials
+en18.1 jz8Fy5qQXu8 e Comparatives and Superlatives | Learn English | EasyTeaching
+en18.1 oGr7l3q7SMI e Comparative & Superlative Adjectives
+en18.2 Fr83ObluJ2A e English Grammar: Modifying Comparatives
+en18.3 bJyW_s9p8vk e Describing and Comparing Things Using AS and AS in English
+en18.3 XBA3aPCR1SI e As As | English Grammar (Comparisons)
+en18.4 NSphvuIdE9Q e Double Comparatives | the..., the...
+en18.4 qkDw98THwJI e How to use double comparatives - a Mini English Lesson
+en18.5 69IZZDivcZY e Comparing with As and Like - Learn English Grammar
+en18.5 6nDEvB5eWDU e English Grammar: Comparing with LIKE & AS
+en19.1 nh8r9SDmHn4 e What are collocations? | English Language Learning Tips | Cambridge English
+en19.2 s_VjtqfAdX0 e PREPOSITIONS IN ENGLISH: Learn 20 Verbs with Prepositions
+en19.2 cPE_pSBfIUg e Which Preposition to Use after Verbs... EXPLAINED!
+en19.3 n53H7G5G2ww e Adjective & Preposition Combinations (English Grammar)
+en19.3 503SPCOn2Ow e 16 Prepositions After Adjectives — Most Learners Get These Wrong
+en19.4 ROL4y5f3Xqk e Nouns with Prepositions | Noun-Preposition Collocations
+en19.5 92XBCRYZ1S8 e IN / ON / AT - Prepositions of PLACE AND TIME
+en19.5 fRrVkXG0-v4 e Prepositions of Time – English Grammar Lessons
+en20.1 e7tZSwasnR0 e An Introduction to Phrasal Verbs | Learn English | EasyTeaching
+en20.1 ONEq05oClnY e Why phrasal verbs are so difficult (and why they actually make sense).
+en20.2 vZn0Y0BwG9U e Phrasal Verbs: Part 1 – Grammar & Verb Tenses
+en20.3 8-ktHXX0BkI e MY TOP TIPS! Learn & Use More Phrasal Verbs | English Lesson
+en20.4 dz_Nho6gjbI e Transitive and Intransitive Phrasal Verbs in English
+en20.4 AGsLrtjfE_M e Learn 20 intransitive PHRASAL VERBS in English
+en20.5 WlcCvw79lXg e How to Learn Phrasal Verbs (without Memorizing Lists)! | English with Ferrol
+en20.5 utVSFiBe9Vs e Best Way to Remember Phrasal Verbs (Easiest Method!)
+en21.1 PIlxbK03PdM e Pass the Cambridge B2 First Speaking exam (FCE) Part 1
+en21.1 iTdte3pksBs e Speaking test tips from Cambridge examiners
+en21.2 PIlxbK03PdM e Pass the Cambridge B2 First Speaking exam (FCE) Part 1
+en21.3 1hkb2uuHk2g e English fillers to speak fluently. ( Gap fillers) Free English lesson
+en21.3 uKtB8eWqkHo e GAP FILLER Phrases In English Conversations (Daily & Formal Speaking)
+en21.4 2zyca6fGo4A e Making suggestions is easy - 03 - English at Work shows you how
+en21.4 jD3JvzaqrAg e How to... make polite requests
+en21.5 Qf7B6jI1UoI e 7 Ways to Say “NO” Politely in English
+en22.1 2R-9T9TgGnE e How to Write a Topic Sentence | Scribbr
+en22.1 xaovyYoPzvY e How to Write a Topic Sentence | Paragraph Writing: Part 1
+en22.2 PccESvY9H58 e Linking words of contrast: BBC English Class
+en22.2 ZYd3whIRpik e IN SPITE OF | DESPITE | ALTHOUGH | EVEN THOUGH | THOUGH - improve your grammar
+en22.3 Iinar3iM8NE e Learn English: Cause & Effect – so, since, hence, due to, as a result...
+en22.3 -JqAs_vdQb8 e How To Connect Ideas In English [with Linking Words]
+en22.4 IsDR3XEv50E e Writing: Transitions – in addition, moreover, furthermore, another
+en22.4 CpDTxvxuFpM e How to use Transition Words and Sentences in Essays | Scribbr
+en22.5 WpGAu-iPTOI e How to express purpose in English. Clauses of purpose.
+en23.1 7dNpyXehnaA e FCE Word Formation Explained (B2 First) | Full Exercise + Grammar Tips
+en23.1 e1x0_45m4ow e HOW TO DO: FCE Use of English PART 3 WORD FORMATION
+en23.2 -mVJ37Mipis e The most common prefixes and suffixes for NOUNS
+en23.3 0GWmY95LgwA e Now stop cramming: Adjective Suffixes in English with Examples: Learn English easily
+en23.4 lPtgQW3ryyk e English Grammar: Negative Prefixes - "un", "dis", "in", "im", "non"
+en23.5 tMxB8y9svbM e Learn 7x More Vocabulary with WORD FAMILIES
+en24.1 EdeZp0n0JHw e B2 First Speaking test - Victoria and Edward | Cambridge English
+en24.2 DsJ6bMBLUs8 e Exam skills: 6 tips to help you with reading exams
+en24.3 wmARUcJbv7c e B2 Listening Test | English Listening Test
+en24.4 AhlA55bflG4 e Why Do I Keep Making The Same Mistakes On My Practice Tests?
+en24.4 0plKYgn9b6k e How to Review Practice SATs — most important part of your digital SAT preparation
+en24.5 qU07t-VHrew e ENGLISH STUDY PLAN | Boost Your English Skills With This Morning Study Routine
+en25.1 OFyDZxANW2M e Money: Phrasal verbs with Georgie
+en25.1 ml7vkowQtNg e 11 PHRASAL VERBS for talking about MONEY in English
+en25.2 iHpdZ8h945k e 15 PHRASAL VERBS for Business and the Office
+en25.2 VciwKF7KAx4 e 10 Phrasal Verbs Used EVERY DAY at Work
+en25.3 n1wiovy1vPk e Phrasal verbs about change - Advanced vocabulary lesson
+en25.4 hdKYl8Tg_FQ e Formal English and informal English - BBC English Masterclass
+en25.5 zSAByYXSUuA e The difference between the English words 'owe', 'lend' and 'borrow'
+en25.5 LwupTQC3y6I e LEND or BORROW? What is the difference? English grammar video
+en26.1 JUQZxGkRW04 e SO and SUCH - What's the difference? IMPROVE your ENGLISH!
+en26.1 vR2bCsq6kTE e SO, SUCH, SUCH A and SUCH AN in English
+en26.2 ethbBja46v4 e How to use 'too' and 'enough' in English
+en26.2 q4xfTdojGEM e How To Use TOO & ENOUGH | English Grammar Lesson
+en26.3 PnTmWFfUCuE e Inversion with Negative Adverbs | Never Has It Been So Easy!
+en26.3 3blPspeGxw0 e inversion after negative adverbials | Never have I... | English grammar
+en26.4 4K0npnSYjJE e English Grammar - Inversion: "Had I known...", "Should you need..."
+en26.4 30utjWGq_SM e HAD I KNOWN vs IF I HAD KNOWN -- The Inverted Conditional That Makes You Sound Native
+en26.5 P7dcdEoNA_E e Grammar: Giving emphasis in English - BBC English Masterclass
+en26.5 Dj0ePce_xmE e CLEFT SENTENCES | advanced complex sentences in English + TEST!
+en27.1 Vvib4_VKp84 e How to do the Cambridge FCE writing exam - B2 First English
+en27.2 fgt_JH4xzjo e HOW to STRUCTURE your B2 First (FCE) ESSAY - B2 First (FCE) Writing
+en27.3 sVz53QJHKw4 e Are you using these B2-C1 Essay phrases correctly?
+en27.4 oBT1bOHxbpA e Cambridge B2 First (FCE) - How to Write an Article
+en27.4 5HGehzA-KYs e Write the PERFECT B2 (FCE) ARTICLE - 5 most common ARTICLE WRITING MISTAKES!
+en27.5 oAUKxr946SI e How to Write an Argumentative Essay - Planning
+en27.6 5-mQ4jhsbm0 e Exam skills: 6 tips to help you with writing exams
+en28.1 Sazwo9L68Fo e 35+ Collocations / Expressions with MAKE
+en28.1 xB8ySb_k-ME e MAKE vs DO in English | Advanced Collocations You Must Know
+en28.2 qsoqvPGaWGw e DO versus MAKE - collocations
+en28.3 28N8JezOOfg e 50 Useful Collocations with TAKE | Build Your Vocabulary
+en28.4 f_2JU3CgVuk e Learn 50 "GET" Phrases in English - Fast and Easy!
+en28.4 C-gAebSLw_s e How to use GET in English: MASTERCLASS!
+en28.5 smHbQeAi5Ig e 22 Essential English Collocations for Business Communication
+en28.5 aU5Jab9L5Go e 50 Business English Collocations You Need for Work + QUIZ
+en28.6 3-PmstlDsqk e What are COLLOCATIONS and WHY do YOU NEED THEM!?
+en29.1 dvCMckdiJf0 e 30 Phrases to Give Your Opinion in English
+en29.1 TizxLEYhhQM e Stop overusing 'I think...' - say THIS instead
+en29.2 MspXqjp3H8c e Agreeing and Disagreeing in English (PHRASES FOR EOI/IELTS/CAMBRIDGE!)
+en29.3 p8z71OCjw9E e SPEAKING PART 3 B2 FIRST de Cambridge (COLLABORATIVE TASK)
+en29.3 oY7AW8aEVRE e FCE Speaking Part 3 // " Collaborative Task "
+en29.4 5ELCKsF0xI0 e how to compare pictures | FCE/B2 first speaking exam part 2 | HOW TO ENGLISH
+en29.4 cHtAJlpxF1A e FCE Speaking Part 2 // " The Long Turn "
+en29.5 1hkb2uuHk2g e English fillers to speak fluently. ( Gap fillers) Free English lesson
+en29.5 uKtB8eWqkHo e GAP FILLER Phrases In English Conversations (Daily & Formal Speaking)
+en29.6 _tyBV0bnpxk e English Conversation Practice - How to ask follow-up questions
+en29.6 c0qeXWIF6yg e Follow-Up Questions in English: Keep a Conversation Going | Shadowing Drill
+en30.1 SkMVAesuSwc e English Grammar: The 5 Most Frequent Article Mistakes
+en30.1 qPqziqV8lew e ARTICLES [A, AN, THE] 33 ADVANCED RULES + Common Mistakes.- English Grammar
+en30.2 Slj2dk_6zys e Avoid these common preposition mistakes in English!
+en30.2 cRKbG4h2YQw e The 10 Most Frequent Preposition Mistakes in English
+en30.3 LWigoLHN9WU e Basic English Word Order: Place & Time
+en30.3 UzjfrW-kk0o e 3 common English mistakes (UNLESS, 'do you mind', and word order!)
+en30.4 GiI3wjFWSXQ e How to choose the correct tense in English - BBC English Masterclass
+en30.5 snmvrXT4EBs x 7 Words That Have Different Meaning in Ukrainian and English - False Friends
+en30.5 vhIHkUbdzBc u Англійська - суперурок! False Friends of Translator
+en30.6 _IbvaTi87DI x 10 mistakes in English that 90% of Ukrainians make. English online.
+en30.6 ghv35p64T0E u Чому англійці вас не розуміють? ТОП помилок українців
+en31.1 ZMVkP5ZD-6U e Time Management in IELTS Reading: BEST STRATEGY
+en31.2 LbO3lRXT0ww e Main Idea | Summarising | Reading Strategies
+en31.3 Q1y8c_MZYvE e 5 Rules (and One Secret Weapon) for Acing Multiple Choice Tests
+en31.4 _6jgygopp40 e IELTS Listening Tips: Predicting Answers
+en31.4 Tgv41KN59rs e IELTS Listening: Learn Prediction to Increase Scores
+en31.5 LZEG2hAcgE0 e The Distractor Trap in IELTS Listening: How to Spot It & Stop Losing Marks
+en31.6 0plKYgn9b6k e How to Review Practice SATs — most important part of your digital SAT preparation
+en32.1 EdeZp0n0JHw e B2 First Speaking test - Victoria and Edward | Cambridge English
+en32.2 ubF8kAZYZww e Cambridge English Exams: How to Calculate Your Score
+en32.2 Ok__pcQuGME e What is the B2 FIRST (FCE) exam? | B2 First scoring system EXPLAINED!
+en32.3 OUOO_cK7Kek e ALL B2 Grammar Explained in 20 Minutes | Upper Intermediate
+en32.4 nkAT7uUKQ2U e How to EDIT and PROOFREAD Your Writing | Full Tutorial
+en32.5 jz4ktA52za0 e The 7 most common mistakes in Cambridge English exam preparation. B2, C1, C2
+en32.5 lymqhMlIJJw e B2 English Test: Why People Fail – 7 Mistakes to Avoid | Trinity ISE II 2026
+en33.1 vYd2P4vQu4o e 3 Weaknesses Of Language Learners (And How To Fix Them!)
+en33.2 7ib_yKxKrlU e Spaced Repetition Simply Explained: How to Flatten the Forgetting Curve
+en33.3 -Xkk7l67_C4 e Why Do We Repeat the Same Mistakes? | Improve Your English Fluency
+en33.4 8KCTfTFrhyU e Interleaved Practice Video
+en33.4 Dibxu8FqZ8E e Interleaved Practice: The Science-Backed Way to Learn Faster
+en33.5 y0em7H1JIh4 e Stop memorizing words - here's how to learn vocabulary instead!
+en33.5 KIqLftqTyeo e How to learn vocabulary in a smart and effective way? Not just spaced repetition! (Subtitles)
+en34.1 qusfpfv3oiI e Do you have B2 ENGLISH? Take this test!
+en34.2 707J-IPB0Ak e Exam day routine + last minute study tips to get those A’s *･ﾟ:*
+en34.3 Sdx_7K1-P24 e What to do on exam day! Cambridge English exam preparation: B2 first, C1 advanced, C2…
+en34.3 Qn58LXdApEo e What to expect on the day of your Cambridge exam
+en34.4 eKInrP1n1Zk e How to pass speaking part 1 - Cambridge English exams tips || B2 first, C1 advanced, C2…
+en34.4 kPVEOHeKFCc e FCE (B2 First) Speaking Exam Part One - Cambridge FCE Speaking Test Advice
+en34.5 ZHGkwufzkpk e How To Go From B2 To C1 Level of English (What No One Tells You)
+en34.5 -2HgLNxqNIY e How to go from B2 to C1 in English (What *Actually* Works)
+en35.1 Y5Mv87X-Uz8 e INVERSION - a simple guide! Advanced English grammar
+en35.1 ivrER84mTOc e INVERSION - Advanced English Grammar
+en35.2 AzNxZGC-Hg0 e BBC English Masterclass: Inversion 1: After Negative or Limiting Adverbs
+en35.3 CPVx6fMjkt8 e Inversion Made Easy | Only After, Only When, Only If Rule
+en35.4 W6Dw1IHUrwU e Inversion: BBC English Class
+en35.5 hEitiEphKgg e Conditional Inversion: "Should", "Were", and "Had" without "If" (Unit 21Z, Level C1)
+en35.5 RmQH6B9P8r8 e BBC English Masterclass: Inversion 2: Reduced conditionals and more
+en35.6 P7dcdEoNA_E e Grammar: Giving emphasis in English - BBC English Masterclass
+en35.6 eMgr_xC2z88 e Adding Emphasis in English - 3 Advanced Tricks (With Subtitles)
+en36.1 knVy5fVm_sw e Do YOU know your CLEFT SENTENCES?!
+en36.1 Dj0ePce_xmE e CLEFT SENTENCES | advanced complex sentences in English + TEST!
+en36.2 P7dcdEoNA_E e Grammar: Giving emphasis in English - BBC English Masterclass
+en36.3 Dj0ePce_xmE e CLEFT SENTENCES | advanced complex sentences in English + TEST!
+en36.4 wwY3EdeN-Nc e Cleft Sentences: The reason why, The place where, The person who, and The time when (U 11NN…
+en36.5 zubBOxy6Qu4 e CLEFT SENTENCES Made Easy
+en36.6 uzQx8ItLZDY e Cleft Sentences for Cambridge C1 Advanced (CAE)
+en37.1 LBvXjZmpraU e Using Mixed conditionals - BBC English Class
+en37.1 FuWk4lTt3UE e Mixed Conditionals | English Grammar | Examples & Practice
+en37.2 _Mv7fBqauvc e Grammar: Mixing conditionals - BBC English Masterclass
+en37.2 GRCOcmmvU3Q e Mixed Conditionals: When the Time Frames Don't Match (Unit 19LL, Level B2)
+en37.3 cgataQLdxZ0 e Cambridge C1 Advanced Grammar
+en37.4 n8DvRP-p-QQ e Conditionals with Modals- Basic English Grammar **UPDATED**
+en37.5 NFiVsG5KN_A e When IF Disappears: The Hidden Conditionals of English
+en37.6 EP0Hn_9c3NE e What is Counterfactual History? A Military Historian's Guide to Historical What-Ifs
+en38.1 9cGxewHh3bw e Hedging Language - Academic Writing
+en38.1 MirQVuZsWEo e English Skills: Hedging Language
+en38.2 uXhzuWWBjW4 e Modal Verbs Masterclass: Boosters vs. Hedges in Academic & Everyday English
+en38.3 dkg5KIWVj-Q e Hedging and Distancing It Would Appear, Seem To Have, Allegedly
+en38.4 pkPqXTCfOjw e How to Hedge in English | Useful Vocabulary to Improve your Academic English
+en38.5 8CXXe5tGy_Y e Academic English: Using Cautious Language
+en38.6 kajoEOfT8w4 e Hedging (cautious language) in Academic Writing
+en39.1 32e3QlxHq7k e What is Nominalisation? How to nominalise a sentence in academic writing.
+en39.1 KHxi1j6Dyu4 e Make Your English More Advanced With NOMINALISATION (Improve English Speaking Skills)
+en39.2 4qOHbUQAqIM e Nominalisation in English | How to Write Formally in English
+en39.3 3EzJICqv3WY e Coherence and Cohesion in Academic Writing
+en39.3 -BiwmpPDCpk e Make Your Writing Flow | Ideas: Cohesion, Coherence, and Organization
+en39.4 6mb2nfiyMKI e Write in FORMAL Academic Style
+en39.5 6cUxIOZhhLM e How to use Active & Passive Voice in Academic Writing
+en39.6 dNlkHtMgcPQ e Beware of nominalizations (AKA zombie nouns) - Helen Sword
+en39.6 rLgFHx7aAeg e Nominalizations Explained: How to Fix Long and Confusing Sentences
+en40.1 iTJgIgCtNi4 e 25 Academic Words You Need to Know | Perfect for University, IELTS, or TOEFL
+en40.1 CVHg6k6sRjc e 25 Academic English Words You Should Know
+en40.2 tMxB8y9svbM e Learn 7x More Vocabulary with WORD FAMILIES
+en40.3 _qtzOh2-vxY e Photo, photograph, photographer, photography, photographic
+en40.3 rwU8T4bsM94 e How Word Stress Changes in English | Root Words & Word Families – Part 1
+en40.4 2r-eoymIUgw e The Academic Collocation List (ACL)
+en40.4 h26AUbHfdXg e 25 Common Collocations for Academic English Writing
+en40.5 bhtz7RSaKlc e How to Write a Summary of an Academic Article in English: Writing Tips
+en40.6 ZE4yH4wxpj4 e Reporting Verbs in Academic Writing
+en40.6 3oOe-OMsJkQ e Reporting Verbs in Academic Writing: Meaning & Grammar
+en41.1 yplWZs3dqNQ e How to Write a Research Methodology in 4 Steps | Scribbr
+en41.1 QAOe9SdY9KM e Writing The Methods Section For Your Research Paper (Proven Framework)
+en41.2 LUOITIlV15Q e Scientific Writing: Past Tense, Passive Voice
+en41.3 sFrHK7cHzkA e How to use sequencers in English: FIRST, THEN, NEXT, AFTER THAT, FINALLY
+en41.4 a-XtVF7Bofg e Quantitative vs. Qualitative Research: The Differences Explained | Scribbr
+en41.4 VQbkw-SI8c4 e QUANTITATIVE Research Design: Everything You Need To Know (With Examples)
+en41.5 gOEHkIJVxNc e How to Justify Your Qualitative Research Methodology Clearly
+en41.6 3pjilybtP8g e What Are RESEARCH ETHICS? The 4 Ethical Considerations Explained Simply (With Examples)
+en42.1 tApPdt_Y8jE e Describing graphs in English
+en42.2 LuqQEicswlw e The Language of Data
+en42.3 LuqQEicswlw e The Language of Data
+en42.4 cN1sv6b7spU e Describing Trends in English - Adjectives and Adverbs
+en42.5 mX_50rXbG1k e Prepositions for IELTS Writing Task 1 Graphs
+en42.6 A6_0QjlNJqk e Complete Guide to IELTS Academic Writing Task 1
+en43.1 nX-xshA_0m8 e How to Use Cornell Notes
+en43.1 _vKROJNFjWE e The Cornell Note-Taking Method
+en43.2 E7CwqNHn_Ns e Taking Notes: Crash Course Study Skills
+en43.3 msJqZ5yCAPo e Transition Statements for Public Speaking
+en43.4 9kpBWLXWg-g e HOW TO TAKE NOTES QUICKLY: 150+ Useful Symbols & Abbreviations For Speedy Note Taking
+en43.4 dxdQPGl7iIg e Learn Common Symbols and Abbreviations for Note Taking
+en43.5 baJ8hLZBKkk e The Forgetting Curve & the 24 Hour Rule to Overcome it
+en43.6 1aVwhhGUMV8 e How to listen to lectures: Understand & remember with these strategies
+en44.1 0dhcSP_Myjg e SQ3R Reading Method
+en44.1 Etv359djp-c e What is SQ3R Method and How to Use It?
+en44.2 x_hvnoAcmSw e How to Find a Thesis Statement: A Simple 4-Step Method
+en44.3 0O-5OrXJteg e Claims, Reasons and Evidence in Argumentative Writing
+en44.4 l3yWmXbC36s e Analyzing tone through word choice | Reading | Khan Academy
+en44.4 R_bgo8j6jxc e Analyzing an author's purpose | Reading | Khan Academy
+en44.5 dItUGF8GdTw e 5 tips to improve your critical thinking - Samantha Agoos
+en44.6 FsxK8RevcJo e 5 Steps to Summarize Literally Anything | The Reading Course
+en45.1 Uk1pq8sb-eo e What is plagiarism? | Scribbr
+en45.2 oiM0x0ApVL8 e How to Paraphrase in 5 Easy Steps | Scribbr
+en45.2 SObGEcok06U e How To Paraphrase
+en45.3 opp259YvaoE e APA 7th Edition: The Basics of APA In-text Citations | Scribbr
+en45.4 JmVZP2309P4 e APA 7th Edition: Formatting the APA Reference Page | Scribbr
+en45.5 KRfotFSR45k e Quote vs. Paraphrase: Using Research Effectively
+en45.6 H9FU90d-qjI e Voice in Academic Writing
+en46.1 DFp1uGTXo4Q e How to Write a STRONG Thesis Statement | Scribbr
+en46.2 oEFr1l_SkBw e 4 Steps to a Perfect English Paragraph: The P.E.E.L. Method
+en46.2 SGLhICEjNLU e How to write a PEEL paragraph
+en46.3 3ga_MbjKk-0 e Argumentative Essays: Counterargument and Rebuttal
+en46.3 7eQchYSy93Y e Writing a counterargument: counterclaim, concession, rebuttal
+en46.4 -BiwmpPDCpk e Make Your Writing Flow | Ideas: Cohesion, Coherence, and Organization
+en46.5 PLj7pj5V2x4 e How to Write An Introduction and Conclusion | English Writing Skills
+en46.6 nkAT7uUKQ2U e How to EDIT and PROOFREAD Your Writing | Full Tutorial
+en47.1 rlkyGPVr1N4 e Negotiation 101: What is your B.A.T.N.A.!?
+en47.2 lPinxUDxhVs e 62 Useful Phrases For Negotiating - Business English (FREE E-Phrasebook)
+en47.2 ZHenb2_eOTU e Professional & Business English: Negotiating Vocabulary
+en47.3 lPinxUDxhVs e 62 Useful Phrases For Negotiating - Business English (FREE E-Phrasebook)
+en47.4 ln5DTgcUg1c e Negotiation Follow-up - after the Negotiating Process
+en47.5 Y6-uVMInzPc e Mastering Pronoun Placement in Transitive Phrasal Verbs
+en47.6 0uO_GKExLMo e Polite & Professional English: How to soften your language
+en47.6 41JMWuGLDzk e How To Be More Diplomatic & Polite - Business English
+en48.1 cG7fUjEjeAw e How to Write Effective Email Subject Lines
+en48.2 XCJwyPFOXbg e How to Write Email: Common Greetings and Closings
+en48.3 WgSdZbZWj6w e How to start writing an email in English. Improve your Email Writing
+en48.4 cAS8DUDcFVs e Email | How to ask for something POLITELY | 2021
+en48.4 mdFw-erJIQs e Everyday Grammar TV: Making Polite Requests in Email
+en48.5 9ll3fUS2g0Y e How to Write Difficult Emails Without Sounding Rude
+en48.6 ATl3DQZ6mSc e How To Write The BEST Email To Your Professor (Effective Email Tips)
+en49.1 e85vWmdsw7s e Presentation Skills Tip: Use Just One Main Idea
+en49.2 w82a1FT5o88 e How to Start a Speech
+en49.2 LrjlW00kkws e How to start a presentation
+en49.3 msJqZ5yCAPo e Transition Statements for Public Speaking
+en49.3 6CrXDCXflXU e Signposting in presentations
+en49.4 tEF2vNP3S9A e The Do's and Don'ts of Effective Presentation Slides
+en49.4 rVC2VOGP7Qw e How to make a good PowerPoint slide - Easy Tutorial
+en49.5 PdZWpISPWUY e Introduction to Body Language by Vinh Giang
+en49.5 TmbQFWBvTtY e Body Language for Presentations
+en49.6 c5JGl3jZb2M e How to end a presentation
+en49.6 PS90YsHjAU4 e How to deal with questions during a presentation
+en50.1 Wwv4IgL0aJY e Common English Phrases to Keep Your Conversation Going!
+en50.2 4Hg6-MB0_B0 e How to Agree and Disagree in English
+en50.3 OvWDWx8Rshw e How to disagree politely in English
+en50.3 HakpWDCIXTw e How to Disagree in English Politely | English Conversation Skills
+en50.4 CNlpdgcAE34 e Clarifying What You Heard and Confirming Your Understanding in Business English
+en50.4 TLw5Q3rmnMo e 13 Ways to Clarify When You Don’t Understand Someone
+en50.5 LAGLxkrsUxM e Conversation Skills: Interrupting politely in English
+en50.5 GOC68daz6B8 e How to interrupt politely in English - tips for the speaking test || FCE CAE cpe exams
+en50.6 XlmKqkZkfqI e The Best Professional Connectors to Explain Your Opinions in English
+en51.1 KwDJnXt3ZVQ e BBC, Tim’s Pronunciation Workshop: The Schwa
+en51.1 TSkjotgtuNE e English Rhythm | Syllable Timed vs Stress Timed Languages Explained
+en51.2 mV_CEIroJs8 e BBC: consonant to vowel linking
+en51.2 wLprxwzWtc4 e BBC: the linking /r/
+en51.2 cu-VK3JlgAk e BBC: linking /w/
+en51.2 2Oi0NLl5Fdg e BBC: the linking /j/
+en51.2 c1l4HRaCMdw e BBC: elision of /t/
+en51.2 i_ohrkQmzdQ e BBC: assimilation of /t/ and /p/
+en51.2 gAHUTKm_1n0 e Connected Speech & Linking | English Pronunciation Lesson
+en51.2 N7WPLhRJ_Gk e The Complete Guide to Connected Speech and Linking in English
+en51.3 G2ujuSvohJs e 8 word stress rules
+en51.3 lAvmL_fBXAo e WORD STRESS / TRICKY WORDS / Pronunciation Change / Noun vs. Verb / PART 1
+en51.4 rnJCKda4oWU e Sentence Stress in English Pronunciation
+en51.4 _P7_69FeqnU e Sentence Stress and Intonation in English (The Complete Guide)
+en51.5 Y3SThAIpVRc e Rising and Falling Intonation
+en51.5 ImWCV5iRoq8 e How to use QUESTION INTONATION in ENGLISH
+en51.6 x6Pdp8GBwTM e BBC: how to pronounce the th sounds
+en51.6 xs92TR3ShJc e Sheep and ship: long and short vowels
+en51.6 e8NbVrMGrh8 e Pronunciation - V & W
+en51.6 jc1Eh1HCTJY e The Dreadful TH Sounds
+en52.1 l2D1xtNjLeg e Better English Conversations: Increase Your Economic Vocabulary
+en52.2 xVdXtRWlqRE e Liquidity (Financial) Explained
+en52.3 ezk9bPIFN5k e Global economy slows down: BBC News Review
+en52.4 0wqqEDedZwI e Bull and Bear Markets (Bullish vs. Bearish) Explained in One Minute: From Definition to…
+en52.4 lQZaAhrjRpI e Bear Market Vs Bull Market Explained
+en52.5 91kCarRIu70 e Learn Over 20 Common English Phrases About Money!
+en52.5 -mpsuWw27DY e Money Idioms & Expressions to Build Your Vocabulary
+en52.6 2lKHdlc5RPQ e How to Read News Headlines and Improve Your English Learn with JenniferESL
+en53.1 B0VitAqexw4 e Complex Prepositions: "In Terms Of" and "In Addition To" (Unit 17W, Level B1)
+en53.2 0RSgDbJ_weI e Legal Force in Contract English With 'Shall,' 'May,' 'Must,' 'Is Entitled To,' and 'Is…
+en53.3 vWQk67meYUA e WRITING – Advanced English Transitions: thereby, thereof, hereby, therein, wherein, whereby...
+en53.3 Zav33wSqcb8 e Hereby, Herein, Whereby: Formal English Words Made Simple. They're NOT BEYOND YOU!
+en53.4 C-uTzTTYLS8 e 18 Must-Know Legal English Words & Idioms
+en53.5 GyVMk4HOKXg e Contracts in Legal English | Essential Legal Vocabulary
+en53.6 6SXMbzb2mjc e How to Read a Contract Before You Sign: 5 Clauses That Bite
+en54.1 Bz9V1FfC6bA e DENOTATIONS & CONNOTATIONS | English Lesson
+en54.1 XRt1N0sJJQo e Connotation | Reading | Khan Academy
+en54.2 zHznHTMPXEg e Why English Has Two Words for Everything: Anglo-Saxon vs. French
+en54.2 9LlApsP7di4 e Why Is English Vocabulary So Varied?
+en54.3 vH6mOc9AGuE e Negative and Positive Connotations
+en54.4 36E1z-T0pUI e Pass Cambridge C1: Advanced Collocations You Need for the CAE Exam
+en54.5 B4sT6I1deIc e Persuasive Techniques Used in Advertising
+en54.6 hdKYl8Tg_FQ e Formal English and informal English - BBC English Masterclass
+en55.1 MQQ5OSSQqnY e How to Describe Mixed Charts With a Lot of Data [IELTS Writing Task 1 Pie Chart and Table]
+en55.2 nhySVJ628qA e Describing a Pie Chart - Getting Started
+en55.3 S0M3Jp7zDlM e Multiplying Comparisons: "Twice as ... as" and "half as ... as" (Unit 13CCC, Level B1)
+en55.4 ie1J-rECPsY e Approximations in English: -ish, Around, About, More or Less & Roughly Explained!
+en55.5 B1HEzNTGeZ4 e Math Antics - Mean, Median and Mode
+en55.6 XN6lH3X50oQ e IELTS Writing Task 1: Overviews
+en56.1 keZpj7PjNEo e How to Use Commas in English Writing
+en56.1 GHnl1O3NGJk e Comma story - Terisa Folaron
+en56.2 SGqGWMoRJC0 e Writing in English: Comma Splices & 4 easy ways to fix them
+en56.2 Fh45mhVsZrU e Run-ons and comma splices | Syntax | Khan Academy
+en56.3 xHa5tWKkvd4 e Colons and Semicolons
+en56.3 th-zyfvwDdI e How to use a semicolon - Emma Bryce
+en56.4 My6oGvkHnfY e When to use apostrophes - Laura McClure
+en56.5 An2ErKNJX-A e 5 Tips to Improve Your Proofreading
+en56.6 7jM5PmXWfMk e Proofreading tips for students and writers!
+en57.1 _XIMJLroIJ8 e How Many Englishes Are There? A World History of Spoken English
+en57.1 wSYMMkLgno4 e English Accents: How Different Countries Speak English
+en57.2 IvWUmPs12UU e American English vs. British English
+en57.3 Z-WliS0HHF8 e Scottish, Irish and English Compare Accents For The First Time!
+en57.4 xDSukhpik2o e Pakistani, Indian, Nigerian English | How English Changes Around the World
+en57.5 tQcGJTTshrg e How to Understand Native English Speakers: Advanced Listening Skills
+en57.6 HtnDKe3RzkU e Could You Say That Again? Polite Ways to Ask Someone to Repeat
+en58.1 71-GucBaM8U e How to Develop a STRONG Research Question | Scribbr
+en58.1 IF2FQeP5wpI e How to write a STRONG research question for research papers
+en58.2 UST2zJjGQ4I e Evaluating Resources with CRAAP
+en58.3 5-Yxv4AtOF8 e Literature Review Matrix || Creating a Literature Matrix || How to create a literature…
+en58.4 zIYC6zG265E e How to Write a Literature Review: 3 Minute Step-by-step Guide | Scribbr
+en58.4 Fj6W6Gly7Ss e Give me 3 mins... and I will help you write the perfect literature review
+en58.5 T3CZe5Rj_bI e How to Write a Report: 7-Step Guide
+en58.6 VLo_JsmucbI e How To Write A Research Proposal or Research Project Plan!
+en59.1 XbIxcqOCiio e C1 Advanced Teresa and Antonio
+en59.2 M7FjHjC0nNo e A complete guide to the C1 advanced Cambridge English exam. CAE exam preparation.
+en59.3 Yz1ZrHFIn2M e WHAT MAKES A SUCCESSFUL LANGUAGE LEARNER? - Welcome to Learning Out Loud
+en59.4 krOGpI5PIYM e How Do I Maintain My Languages?
+en59.5 -HNST1gwSbo e My $0 Secret to English Immersion | No Traveling Required | Daily Life English
+en59.6 vfoasf_bq3o e Measuring Your Language Learning Progress
+en60.1 b92xd-Fk8h4 e Subject vs. Object Questions: The Simple Trick (With Examples)
+en60.1 GgGXwpaYOS0 e Subject / Object Questions + PRACTICE | English grammar | WHO questions
+en60.2 UCCeR1u-rfE e How to use Prepositions at the End of a Sentence | Stranded prepositions
+en60.3 CzoxIVPtPgI e Indirect Questions - 6 Minute Grammar
+en60.3 6muaUJHMnFg e Indirect Questions – English Grammar lesson
+en60.4 _1ILi7_JfIQ e speak English naturally | USE QUESTION TAGS - grammar lesson
+en60.4 YTbGMGcyLPo e Tag Questions – English Grammar Lessons
+en60.5 xelT5cjBtys e Me too vs me neither // so do i vs neither do i // so have i vs neither have i
+en60.5 esml6XQVjEo e So do I, Neither do I
+en60.6 blUuMcKuzQE e SMALL TALK | How to keep a conversation going in English
+en60.6 BB7PJl3souA e How to keep a conversation going in English
+en61.1 8k5w7sfshXE e Learn English - the unreal past ("I wish, it's time, I'd better")
+en61.1 q6nk-I_nYeg e HOW TO USE THE UNREAL PAST in English | It's time in English
+en61.2 O_xmHMF-_Ls e How to use it's time, it's high time, it's about time | how to English
+en61.2 MHMaLTOciyo e It's time
+en61.3 7BKVGY5o8OI e English Grammar lesson
+en61.3 0-sWG2R8xYs e English lesson - How to use WOULD RATHER in English
+en61.4 XlBfQXcGg9w e 'prefer', 'would prefer', or 'would rather'? Ask BBC Learning English
+en61.4 uCQD9EWDMuU e Prefer | would prefer | would rather | rather than | had better
+en61.5 n99-4oA6N7Q e AS IF vs. AS THOUGH | the complete guide - vocabulary and grammar
+en61.5 jq3-o2uSqms e As If & As Though [How To Use "As If" and "As Though"]
+en61.6 Y8DGRrdUxOI e SUPPOSE vs WHAT IF -- The Conditional Openers That Reveal Your English Level
+en62.1 q-FOsRON-7A e The Subjunctive Mood in English Grammar… Explained Simply!
+en62.1 OUwkVFgaL5E e The Subjunctive in English - Complete Advanced English Grammar Lesson
+en62.2 kST0rQnegRU e The Subjunctive Mood: Verbs of Suggestion and Necessity (Unit 20LL, Level B1)
+en62.2 LXZMKtPpyME e THE SUBJUNCTIVE in 6 simple steps + TEST! I suggest that you watch this lesson ;)
+en62.3 adev01XL_30 e The SUBJUNCTIVE in English — Finally Explained Clearly! If I were you... / I wish I had...
+en62.4 OUwkVFgaL5E e The Subjunctive in English - Complete Advanced English Grammar Lesson
+en62.5 OUwkVFgaL5E e The Subjunctive in English - Complete Advanced English Grammar Lesson
+en62.6 lsn8ROHO_Yc e Learn English C2 - Fixed Subjunctive Phrases Song- 04 - Come What May
+en63.1 Q2nEU8YaJso e Cambridge C1 Grammar Ellipsis & Substitution
+en63.2 4clDYkIcOUI e Ellipsis: How to Omit Words and Speak English Naturally
+en63.3 GTgXbiUpQIk e Ellipsis and Substitution I Hope So, Neither Do I, I'd Love To
+en63.4 GTgXbiUpQIk e Ellipsis and Substitution I Hope So, Neither Do I, I'd Love To
+en63.5 maKH00--k1g e One and Ones in English Which One? The Red One! | English Grammar A2
+en63.6 4clDYkIcOUI e Ellipsis: How to Omit Words and Speak English Naturally
+en64.1 W-lgmBwBOpE e Reduced Relative Clauses - Defining and Non- Defining Relative Clauses
+en64.2 8nC27LPY_Lg e PARTICIPLE CLAUSES - All you need to know!
+en64.2 aQFEYicgePY e Participle Clauses in English Feeling Tired, Having Finished, Not Knowing
+en64.3 VD6k6NzUOCo e Having + Past Participle - Advanced English Grammar
+en64.3 j1qfoHv1p90 e "Having/Being" + Past Participle (Unit 18DD, Level B2)
+en64.4 48tAgfbJOrM e What is a dangling participle?
+en64.5 8B3zkyxK13I e Absolute Constructions With Noun Participles (Unit 21ZZ, Level C1)
+en64.6 fiWOg7NFoY4 e Carrying the Cake | Participle Clauses Made Clear
+en65.1 skqj4jOSQU4 e How to use English Modal Verbs | Possibility & Probability
+en65.1 FMGxeChtYLc e English Modal Verbs - May, Might, Could, Can - Talking About Possibilities
+en65.2 hBogiz8JWWo e An Introduction to Past Modals: must have, should have, would have, and could have
+en65.2 WQpM0NVM0CM e PAST MODALS: could have | may have | might have | must have | should have
+en65.3 MT8_5vC54Xo e ‘Didn’t need to’ and ‘needn’t have’
+en65.3 JeDD0SZ2W_s e You Didn't Need To Do That! | Needn't Have vs Didn't Need To
+en65.4 v0JoxPaH3_o e Past Modals of Criticism and Regret You Could Have Told Me!
+en65.5 ZFTtvWJF74E e ADVANCED "BE" GRAMMAR | be + to infinitive | be + to be + past participle
+en65.6 jJGESeH4MEY e Might as Well, May as Well (Meaning and Use)
+en66.1 aR2NdeLNpU0 e Gradable and non-gradable adjectives | how to English
+en66.1 77UyJ9KaY4o e Gradable and Ungradable Adjectives - English Grammar for B2 First (FCE)
+en66.2 RrRt6UQTWDk e How to use QUITE, RATHER, FAIRLY, and PRETTY
+en66.3 -SeGqvHLhAs e How to use intensifiers (extremely, highly, utterly, truly, really, so, totally, and more!)
+en66.4 V9OWrWr4fmA e Position of Adverbs in English Sentences
+en66.5 660sMtzBk44 e How & When to Use Hard, Hardly, Late, Lately in any Sentence
+en66.6 Q3knZjEPw6M e WRITE the PERFECT C1 ADVANCED REVIEW - Cambridge Advanced Writing Exam Part 2
+en66.6 Maas_MMx2E8 e Cambridge C1 Advanced (CAE): How to Write a Review
+en67.1 ZYd3whIRpik e IN SPITE OF | DESPITE | ALTHOUGH | EVEN THOUGH | THOUGH - improve your grammar
+en67.1 xN6Lme5apm4 e Although, though, even though, despite and in spite of | English Grammar
+en67.2 xy3C1-R_AJY e How To Use Whatever, Whoever, However, Whenever & Wherever
+en67.2 Gs6tSkBFkEI e Whatever, Whoever, Whenever: The -ever Words | Easy English Lesson
+en67.3 t0YF1oD6o-E e HOW TO CONTRAST with WHILE and WHEREAS - English Grammar Lesson
+en67.3 W8MGkLGgHDQ e CONCESSIVE CLAUSES: ALL YOU NEED TO KNOW! - B2 First (FCE) Grammar
+en67.4 aqpQiDKtyHY e 8 Types of Inversions in English
+en67.5 e6Xq_elZZbk e Are You Using 'Nevertheless' Wrong? The Truth About Contrast Markers
+en67.6 R48kHa6CK5E e Stop Losing Marks! 3 Moves for a C1 Essay - (C1 Advanced CAE)
+en68.1 zocXS4K7SN8 e 3-Word Phrasal Verbs: put up with, get around to, make up for...
+en68.1 rDy9WBCSEeo e Advanced Phrasal Verbs in English Put Up With, Come Up With, Run Out Of
+en68.2 CIT0MPkw5xI e 10 Advanced Phrasal Verbs to Understand Native English Speakers
+en68.3 3-I0qIIiRuw e Phrasal Verbs and Corresponding Unhyphenated Nouns (
+en68.4 3-I0qIIiRuw e Phrasal Verbs and Corresponding Unhyphenated Nouns (
+en68.5 -NMpUqCyJDw e TOP 20 Phrasal Verbs that use UP - A New Way To Study & Remember!
+en68.6 vt-lkQzDwx8 e Collocations, Phrasal Verbs & Idioms | Differences and when to use them
+en69.1 MMb9R8-NbLE e Compound Adjectives in English | Hyphenated Adjectives
+en69.1 eUM1O2pkLJM e Learn English Punctuation: How to use hyphens with compound adjectives
+en69.2 FMg3nqXNgdk e How to form Compound Adjectives with Hyphens
+en69.3 oBMlZTXlSAg e OVER and UNDER Prefixes: Grow Your Vocabulary With Simple English Videos
+en69.4 lPtgQW3ryyk e English Grammar: Negative Prefixes - "un", "dis", "in", "im", "non"
+en69.4 jf9dXm2Mtt0 e 10 PREFIXES That Change Words to Their OPPOSITE (B2 - C1 English)
+en69.5 cytJzPp6BUA e Word formation - use of English - part 3 (B2-C1) | Cambridge | FCE-CAE
+en69.6 OWa7RhB62W0 e Cambridge C1 Advanced (CAE): How to Write a Proposal
+en69.6 f3vOFpOLLsY e Write the perfect C1 advanced proposal
+en70.1 Xv_-ZJ6EOms e Improve Your ENGLISH FLUENCY with BINOMIALS
+en70.1 sMnCSaprQpQ e 10 Binomial Expressions You MUST Know For Fluent English!
+en70.2 fqpsF80BQHc e Study 30 English IDIOMS that describe PEOPLE
+en70.2 Qc2g-AwjrGg e Smart English Idioms to Describe Character and Personality
+en70.3 8b6LAUT_bgA e By and Large Meaning, English Idioms, By and Large Examples, C2 Vocabulary IELTS CAE CPE
+en70.3 U8-fBBzMymI e How to Use Idiom Once in a Blue Moon | English Expressions | English Lesson
+en70.4 HclqADvf35Y e Learn 15 Common English Idioms (With Examples)
+en70.5 e0Uih0lK870 e How to Write a Character DESCRIPTION (+ how to make your character describe herself)
+en70.6 MnbDCgwGY-s e How To Describe A Person In English
+en71.1 5pfZ3dyG1cg e Affect and effect | Frequently confused words | Usage | Grammar
+en71.1 jU1DKOcG68g e Affect vs. Effect: What's the difference?! (Usage and Pronunciation)
+en71.2 cvfVcC8RzdM e Economic or Economical? Confusing Adjective Pairs | Shadowing Drill
+en71.3 MSvVLfWjdFE e Confusing English: LIE or LAY? RAISE, RISE, or ARISE?
+en71.4 H079cxQ4jKk e 21 Confusing English Words | English Vocabulary
+en71.5 LO6WFZ9XwNw e Principal VS Principle - Commonly Confused English Words Lesson with QUIZ
+en71.6 pZeNx26R4pw e Easy and unique way to remember confusing words
+en72.1 RQ_0a7FZ6XI e Cambridge C1 Advanced (CAE) Reading and Use of English
+en72.2 M2XWGfaj62Q e Cambridge C1 & C2 Reading Part 1 | How to Pass Multiple Choice Cloze
+en72.3 id743TyB0I4 e How to do C1 Advanced (CAE) OPEN CLOZE - C1 Advanced Use of English Part 2
+en72.4 5kOBCzbuNOQ e HOW TO DO C1 Advanced WORD FORMATION - C1 Advanced (CAE) Use of English Part 3
+en72.4 Yc7b8D_oNYg e Cambridge C1 Advanced Word Formation | How to Pass Use of English Part 3
+en72.5 u4DKli7jwBQ e IMPOSSIBLE C1 Advanced Key Word Transformations
+en72.6 KChuVWw22ag e C1 Advanced Top tips for Reading & Use of English
+en73.1 BfHt16rJrv4 e Writing overview
+en73.2 jeT1HTBfjgE e C1 advanced essay writing part 1 / how to write the CAE essay / CAE exam tips, C1 advanced…
+en73.2 8tCQ2oQKuWg e How to Write a High-Scoring C1 Advanced (CAE) Essay
+en73.3 tM24TsaabwM e What's the difference between a PROPOSAL and a REPORT?
+en73.3 OWa7RhB62W0 e Cambridge C1 Advanced (CAE): How to Write a Proposal
+en73.4 Q3knZjEPw6M e WRITE the PERFECT C1 ADVANCED REVIEW - Cambridge Advanced Writing Exam Part 2
+en73.4 Maas_MMx2E8 e Cambridge C1 Advanced (CAE): How to Write a Review
+en73.5 pE50n2OFUaY e Cambridge C1 Advanced (CAE) - How to Write an Email/Letter
+en73.6 goqQFP8r4-o e How to Write Better Essays! 5 tips
+en74.1 Z_pS0T1UIlY e Pass Cambridge C1 Advanced (CAE) in 2026 - Cambridge English exam tips
+en74.2 fhVYtJxBhEo e How to COMPARE the Pictures! C1 Advanced (CAE) Speaking Part 2 ADVICE!
+en74.2 Z-yWj0_yj3E e C1 Speaking Part 2: Questions on photos
+en74.3 PFjrymWyBw8 e Why You Freeze in C1 Speaking (And the 3 Fixes That Save Your Score)
+en74.4 Ci_RAi5ENSY e Pass the Cambridge C1 Advanced Speaking Exam (CAE) Part 3 - COMPLETE GUIDE!
+en74.5 e9ta_isy9G4 e C1 Speaking Part 4: Long-turn questions
+en74.5 WXn1dE4m36k e Cambridge C1 Advanced Perfect Speaking Part 4 Answers
+en74.6 iTdte3pksBs e Speaking test tips from Cambridge examiners
+en74.6 8ZT5x6s_60E e 5 TIPS for your C1 ADVANCED (CAE) Speaking Exam in 5 MINUTES!
+en75.1 jDB886F5pj8 e Cambridge C1 Advanced Reading Part 5 - Multiple Choice
+en75.2 NsnRs7WSElU e How to Determine a Writer's Tone
+en75.2 IvIJl4xi8l8 e Understanding Tone and Mood
+en75.3 FuTUTuNegbE e 4 Essential Tips for Mastering Gapped Texts in CAE Part 7!
+en75.3 XiSjDy1LdOs e Cambridge C1 (CAE) Reading Part 7 - Gapped Text - Strategy
+en75.4 Ryvze8sNcnI e Use THESE STRATEGIES to PASS C1 Advanced Reading
+en75.4 w1IOEjDOSXg e How to Pass C1 Advanced CAE Reading Part 8
+en75.5 N-2uwNlNzhM e 6 essential tips to pass the listening test - Cambridge English exams
+en75.5 1_OSEZ686u4 e Watch This Before Your Cambridge C1 Advanced (CAE) Listening Exam! | 4K
+en75.6 Tn7E2PNfASg e Get Better at IELTS Reading in 13 Minutes
+ec1.1 Fs5Fwlk7-Sc e Linear Equations – Algebra – Clear and Understandable
+ec1.2 mgHO-bsCDrA e Math Antics - Basic Inequalities
+ec1.3 IlNAJl36-10 e How To Solve Quadratic Equations Using The Quadratic Formula
+ec1.3 qeByhTF8WEw e How To Solve Quadratic Equations By Factoring - Quick & Simple!
+ec1.4 JeVSmq1Nrpw e Math Antics - What Are Percentages?
+ec1.4 rR95Cbcjzus e Math Antics - Finding A Percent Of A Number
+ec1.5 kqVpPSzkTYA e Logarithms - The Easy Way!
+ec1.5 zzu2POfYv0Y e Logarithms, Explained - Steve Kelly
+ec2.1 52tpYl2tTqk e Algebra Basics: What Are Functions? - Math Antics
+ec2.2 lz8zVJxRFX8 e Graphing Lines in Algebra: Understanding Slopes and Y-Intercepts
+ec2.3 xSpFz8JDbZk e Intro to Quadratic Functions (Relations) - Nerdstudy
+ec2.4 nqpn0SQB5ds e Introduction to Exponential Functions - Nerdstudy
+ec2.5 kvhy8gz0VP0 e Inverse Demand Vs. Demand Function | Price on the y-axis? Weird.
+ec3.1 Tj89FA-d0f8 e Sequences and Series (Arithmetic & Geometric) Quick Review
+ec3.1 4XqZMUS-PCo e Arithmetic Sequences and Arithmetic Series
+ec3.2 pXo0bG4iAyg e Introduction to geometric sequences | Sequences, series and induction
+ec3.3 YNstP0ESndU e Calculus 1 - Introduction to Limits
+ec3.4 joewRl1CTL8 e Continuity Basic Introduction, Point, Infinite, & Jump Discontinuity, Removable & Nonremovable
+ec3.5 BKGx8GMVu88 e e and compound interest | Interest and debt | Finance & Capital Markets
+ec4.1 N2PpRnFqnqY e Derivative as a concept | Derivatives introduction | AP Calculus AB
+ec4.1 9vKqVkMQHKk e The paradox of the derivative | Chapter 2, Essence of calculus
+ec4.2 9Yz-RCdS2Tg e The Power Rule For Derivatives
+ec4.3 esxNDR1epeo e Differentiation Rules - Power/Product/Quotient/Chain
+ec4.4 Wkjz1LlX1CQ e Marginal cost & differential calculus | Applications of derivatives
+ec4.5 Dyl7jPlJXOM e Increasing and Decreasing Functions - Calculus
+ec5.1 lDY9JcFaRd4 e Critical points introduction | AP Calculus AB | Khan Academy
+ec5.2 G8GAsYkZlpE e Second Derivative Test
+ec5.3 SON0BtLMUHw e Profit maximization | AP Microeconomics | Khan Academy
+ec5.4 cUMvwG7wvzM e How to Solve ANY Optimization Problem [Calc 1]
+ec5.5 pkuQ-CiQnBo e Math 148 W7: Minimizing Average Cost
+ec6.1 yRwQ7A6jVLk e Intro to Matrices
+ec6.2 2spTnAiQg4M e How To Multiply Matrices - Quick & Easy!
+ec6.3 Ip3X9LOh2dk e The determinant | Chapter 6, Essence of linear algebra
+ec6.4 eDb6iugi6Uk e Gaussian Elimination & Row Echelon Form
+ec6.5 UxVbDJ3ERas e The Economics of Wassily Leontief: Input-Output Analysis
+ec7.1 AXqhWeUEtQU e Partial derivatives, introduction
+ec7.2 vwUV2IDLP8Q e Constrained optimization introduction
+ec7.3 8mjcnxGMwFo e Lagrange Multipliers | Geometric Meaning & Full Example
+ec7.4 __Uw1SXPW7s e Introduction to integral calculus | Accumulation and Riemann sums
+ec7.5 CtCfwMmzOBU e Markets: Consumer and Producer Surplus- Micro Topic 2.6
+ec8.1 12ZlNwgxsOI e Introduction to Economics: Scarcity and Opportunity Cost
+ec8.2 fSo777le8qo e Scarcity and Opportunity Cost | Economics Explained
+ec8.3 B9MPklfyRHI e What Is Thinking on the Margin, and How Does It Solve the Sunk Cost Fallacy?
+ec8.4 -FzVxsUQ3_w e Sunk Costs
+ec8.5 O6XL__2CDPU e Production Possibilities Curve Review
+ec9.1 LwLh6ax0zTE e Demand and Supply Explained- Macro Topic 1.4 (Micro Topic 2.1)
+ec9.2 qMX3CJDt22o e Y1 4) Supply and the Supply Curve
+ec9.3 7eZcPs9z9OA e The Equilibrium Price and Quantity
+ec9.4 9jLlOPqHxLs e Change in Demand vs. Change in Quantity Demanded
+ec9.5 V0tIOqU7m-c e Shifting Demand and Supply- Macro Topic 1.6 (Micro Topic 2.7)
+ec9.6 kl4n-EWwPyA e Changes in equilibrium price and quantity when supply and demand change
+ec10.1 HHcblIxiAAk e Elasticity of Demand- Micro Topic 2.3
+ec10.2 t8vaH-2CrIs e Price Elasticity of Demand | Midpoint Method Formula
+ec10.3 KEhy6SwW__I e Determinants of price elasticity of demand | AP Microeconomics | Khan Academy
+ec10.4 Udltkvm9HLc e Total revenue and elasticity | Elasticity | Microeconomics | Khan Academy
+ec10.5 1EzY4Vl460U e Price Ceilings and Floors- Micro Topic 2.8
+ec10.6 bvYpHK9I5YA e Elasticity Determines Tax Burden (Not What You Think)
+ec11.1 rv6Sq0fmclY e Absolute Advantage vs. Comparative Advantage
+ec11.2 ol4NexZ0iII e Comparative Advantage Explained
+ec11.3 o6pr06Yr2_0 e Calculating Comparative Advantage
+ec11.4 n2EWnTBiyvE e Terms of Trade
+ec11.5 1-wHnFJxpUE e The Winners and Losers of Free Trade | Microeconomics
+ec12.1 13JOGWzY8kE e Market Failures, Taxes, and Subsidies: Crash Course Economics
+ec12.2 2DYntAGD3wg e Everything you need to know about EXTERNALITIES- Micro Unit 6
+ec12.3 13JOGWzY8kE e Market Failures, Taxes, and Subsidies: Crash Course Economics
+ec12.4 nsWuzS_dEM8 e Public and Private Goods- Micro Topic 6.3
+ec12.5 Rtc4oYFR64g e Types of Goods and the Four Main Economic Systems
+ec12.6 sXPXpJ5vMnU e Asymmetric Information and Used Cars
+ec13.1 BnrBRuoVefY e GDP and the Circular Flow- Macro Topic 2.1
+ec13.2 7BQR3Mu80EY e Measuring GDP: The Expenditure Approach Explained
+ec13.3 TW_zfbbOu9k e Real vs Nominal GDP
+ec13.4 oRdLvp6H3CU e How the Consumer-Price Index Measures Inflation | WSJ
+ec13.5 9i6vf5Wz6nY e Unemployment- Macro Topic 2.3
+ec13.6 2YmhqKE5qKc e What GDP Misses: Limitations of GDP Explained | AP Macroeconomics 2.2
+ec14.1 kLKlsXZd0B8 e Answering the three fundamental questions of economics: What, how, and for whom.
+ec14.2 B43YEW2FvDs e Economic Systems and Macroeconomics: Crash Course Economics
+ec14.3 2Z1VyxIjS94 e Classical Economic Theory Intro - Assumptions
+ec14.4 xKGtmzLP8gw e Keynesian Economics and Deficit Spending with Jacob Clifford
+ec14.5 YWrWQ4TUVW0 e Game of Theories: The Monetarists
+ec14.6 lc1yJXtxew0 e What is institutional economics?
+ec15.1 04POar44758 e FINANCIAL SYSTEM explained in 18 mins
+ec15.2 ru-Hd3PNGDk e How Does the Financial System Work? Savers, Spenders & Banks Explained
+ec15.3 5ld2x94RuH0 e How Commercial Banks Make Money (Explained)
+ec15.4 7S4jfCFkMoE e Primary vs Secondary Market - Primary Markets and Secondary Markets Explained
+ec15.5 vUvIzshYyv8 e What is a Central Bank? | Back to Basics
+ec16.1 MhvjCWfy-lw e The time value of money - German Nande
+ec16.2 cy4PiY5ERTI e Time Value of Money - Present Value vs Future Value
+ec16.3 ks33lMoxst0 e Introduction to present value | Interest and debt | Finance & Capital Markets
+ec16.4 fXODYKLhM-U e Present value of an annuity
+ec16.5 cy4PiY5ERTI e Time Value of Money - Present Value vs Future Value
+ec17.1 vAdn7aLHpO0 e Investing Basics: Bonds
+ec17.2 WAqLZe-iEWA e Macro Minute -- Bond Prices and Interest Rates
+ec17.3 ti1LoNcgJ_0 e What does yield mean? | Marketplace Whiteboard
+ec17.4 p7HKvqRI_Bo e How does the stock market work? - Oliver Elfenbaum
+ec17.5 b24NXdOBoL8 e Dividend Discount Model Explained in 5 Minutes
+ec18.1 4KGvoy_Ke9Y e Financial Education: Risk & Return
+ec18.2 ExPK9V2wf1g e Standard Deviation in Finance: Volatility Explained
+ec18.3 3GqKIbmBOFQ e Understanding the Risk Return Tradeoff in Investments (11 Minutes)
+ec18.4 MZchH0Ddzn8 e What Is Diversification? | Fidelity Investments
+ec18.5 -fCYZjNA7Ps e CAPM - What is the Capital Asset Pricing Model
+ec19.1 qXojzGM6rRk e Public Finance Simplified: A Beginners Guide to Understanding Government Budgeting & Spending
+ec19.2 3sUCSGVYzI0 e Deficits & Debts: Crash Course Economics
+ec19.3 Z2r_apNMTeM e Taxes 101 (Tax Basics 1/3)
+ec19.4 i4q9XHMYUPQ e Tax Brackets - Marginal Vs. Average Tax Rate
+ec19.5 jNUbhmB8zw8 e How To Start Following The 50/30/20 Rule To Eliminate Budgeting Stress
+ec20.1 OdUzaIru1aQ e What is Management? | From A Business Professor
+ec20.2 WC6u9EskeN8 e Understand the 4 Management Functions in Less Than 8 Minutes | CAPS Aligned
+ec20.3 VIOn1ZMeRTE e Top, Middle & First-Line Managers Explained
+ec20.4 ijgTK_KwmT4 e Katz’s Three Skill Approach
+ec20.5 H9eXLm6w6mQ e Mintzberg's 10 Managerial Roles Explained (With Examples)
+ec21.1 Ue6hxaN0YoQ e Mission, Vision, & Values: Explained | Business + Corporate Strategy Course
+ec21.2 hj7Kw3fDNaw e SMART Goals (Explained)
+ec21.3 uC1k3KnW9Ik e How to do a SWOT Analysis (Explained in 3 Minutes)
+ec21.4 7bgBdkDWWQI e Porter's 5 Forces Explained
+ec21.5 1u3mczy61J8 e Porter's Generic Strategies
+ec22.1 LCAAivdxVTU e Organisational Structures Explained
+ec22.2 Z-F6EkjHK6M e Organizational Structures in Management
+ec22.3 zO9D0ScI4PI e What is Divisional Organisation Structure
+ec22.4 mCHUkLLSXt4 e What is a Matrix Organization Structure
+ec22.4 pPE9F34KPeI e What is a Matrix Organization?
+ec22.5 jviFsd4hhfE e Centralization vs Decentralization
+ec23.1 O-4ithG_07Q e Maslow's Hierarchy of Needs
+ec23.2 f_qyDfZYfXQ e Frederick Herzberg and the Two-factor Theory - Content Models of Motivation
+ec23.3 WDgF7Avijlc e What is Victor Vroom's Expectancy Theory? Process of Model of Motivation
+ec23.4 vilZazhIjoc e 5 Different Types of Leadership Styles | Brian Tracy
+ec23.5 gUU_J6m1Heo e What is a KPI? [KPI meaning + KPI examples]
+ec24.1 oT4emh72fuA e How to Clean Data in Excel in 10 Minutes (Free File)
+ec24.2 FRu48zy-Djk e Excel Cell Reference: Absolute, Relative or Mixed?
+ec24.3 0_w0LVBQ_t4 e Autosum, Average, Max, Min, Count & Autofill Functions | Excel
+ec24.4 y5H6Yi3V4cw e How to Use XLOOKUP in Excel – Step-by-Step Tutorial for Beginners
+ec24.4 xIynD1gFOLo e VLOOKUP in Excel | Step-by-Step Tutorial for Beginners
+ec24.5 dvbLrwD2SpA e Pivot Table Excel | Step-by-Step Tutorial
+ec24.6 eHtZrIb0oWY e Excel Charts and Graphs Tutorial
+ec25.1 UOVU6qQ2iOM e How to use Styles in Microsoft Word
+ec25.2 aO6ipI-d2fw e IMRD: The Parts of a Research Paper
+ec25.3 Al3QzVCHEu8 e Using & Citing Sources in Academic Writing
+ec25.4 esuRxK44d00 e How to use Google Scholar (Find FREE Journal Articles for University Essays)
+ec25.5 tEF2vNP3S9A e The Do's and Don'ts of Effective Presentation Slides
+ec26.1 m8o2GrbR3d8 e SIMPLEST Explanation of How Artificial Intelligence Works? No Jargon
+ec26.2 cfqtFvWOfg0 e Why Large Language Models Hallucinate
+ec26.3 jC4v5AS4RIM e Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!
+ec26.4 GoQG6Tin-1E e Check Yourself with Lateral Reading: Crash Course Navigating Digital Information
+ec26.5 7pnl4cYG4gQ e AI and Academic Integrity: What Students Need to Know
+ec27.1 EUo4G1lw-w8 e Intellectual Property Law Explained
+ec27.2 Tamoj84j64I e Copyright Basics: Crash Course Intellectual Property
+ec27.3 RrN7IxvAJto e Patents, Novelty, and Trolls: Crash Course Intellectual Property
+ec27.4 3gWaAJR5L18 e Trademarks and Avoiding Consumer Confusion: Crash Course Intellectual Property
+ec27.5 4ZvJGV6YF6Y e Creative Commons licences explained
+ec27.6 C5urX3jsc84 e The Synopsis - AI and Copyright Law
+ec28.1 bJm2pt-mq2c e Population vs Sample EXPLAINED with Examples
+ec28.2 hZxnzfnt5v8 e Types of Data: Nominal, Ordinal, Interval/Ratio - Statistics Help
+ec28.3 LuBD49SFpWs e Scales of Measurement - Nominal, Ordinal, Interval, & Ratio Scale Data
+ec28.4 9PaR1TsvnJs e What Are The Types Of Sampling Techniques In Statistics
+ec28.5 Rf-fIpB4D50 e Sampling Methods and Bias with Surveys: Crash Course Statistics
+ec28.6 LoMgvSfKp6Y e Understanding Data Structures: Time Series, Cross-Sectional, and Panel Data Explained
+ec29.1 B1HEzNTGeZ4 e Math Antics - Mean, Median and Mode
+ec29.2 gpKEfVZlPj4 e The Standard Deviation (and Variance) Explained in One Minute: From Concept to Definition &…
+ec29.3 9jYqZS142mg e What Are And How To Calculate Quartiles, The Interquartile Range, IQR, And Outliers Explained
+ec29.4 9dwLKGoaeEs e What is the Coefficient Of Variation?? (+ examples!)
+ec29.5 s_w3EJ2Jzw0 e Comparing dot plots, histograms, and box plots | Data and statistics
+ec30.1 SkidyDQuupA e Introduction to Probability, Basic Overview - Sample Space, & Tree Diagrams
+ec30.2 g-ARnzajpu4 e Addition Rule of Probability - Explained
+ec30.3 ibINrxJLvlM e Intro to Conditional Probability
+ec30.4 BQrQBnsKUOU e The Multiplication Rule of Probability - Explained
+ec30.5 XQoLVl31ZfQ e Bayes' Theorem - The Simplest Case
+ec31.1 3v9w79NhsfI e Random variables | Probability and Statistics | Khan Academy
+ec31.2 OvTEhNL96v0 e Expected Value and Variance of Discrete Random Variables
+ec31.3 rvg9oUHtX50 e Binomial Distribution EXPLAINED with Examples
+ec31.4 jmqZG6roVqU e An Introduction to the Poisson Distribution
+ec31.5 eexQyHj6hEA e The Relationship Between the Binomial and Poisson Distributions
+ec32.1 rzFX5NWojp0 e The Normal Distribution, Clearly Explained!!!
+ec32.2 Txylq6RLiK8 e Empirical Rule (68-95-99.7) for Normal Distributions
+ec32.3 2tuBREK_mgE e Z-Scores, Standardization, and the Standard Normal Distribution (5.3)
+ec32.4 p_KApjpyBHE e Normal Distribution: Calculating Probabilities/Areas (z-table)
+ec32.5 7S7j75d3GM4 e Sampling Distributions (7.2)
+ec33.1 ugd4k3dC_8Y e The Correlation Coefficient - Explained in Three Steps
+ec33.2 Tg6e2Y3IEUk e Correlation vs Causation (Statistics)
+ec33.3 2WOB5AnCZt4 e Y1 3) Index Numbers
+ec33.4 PNejWGSzmK4 e Understanding the Laspeyres Price Index and Paasche Price Index
+ec33.5 GE3JOFwTWVM e What is Time Series Analysis?
+ec34.1 1exopHOl1jo e Marginal Analysis and Consumer Choice- Micro Topic 1.6
+ec34.2 sNRZE0kwNGI e Budget Constraints
+ec34.3 7G4BUm7M6MY e Indifference curves and marginal rate of substitution | Microeconomics
+ec34.4 MXIgp-P-FeY e Consumer Optimization
+ec34.5 APK_84dI0Nc e Microeconomics: Three Types of Indifference Curves
+ec35.1 xGL5mbOvTmQ e Substitution and income effects and the Law of Demand
+ec35.1 6MKIEhyMpH4 e 2.2 Income and Substitution Effects
+ec35.2 GB3VVQaNC4k e Income and Substitution Effects with an Inferior Good
+ec35.3 jAya0Npvoxw e 2.2.10 Giffen Goods - Intermediate Microeconomics
+ec35.4 3F3aomnhuho e Introduction to Income and Substitution Effects (Hicksian)
+ec35.4 vW8vYB-2IOw e Hicksian Decomposition: Substitution & Income Effect (L1.20)
+ec35.5 k2IBueoWy8Q e Slutsky Substitution Effect
+ec36.1 z3AvLKWuGyU e Point Elasticity of Demand Explained (Easy Formula + Step-by-Step Example)
+ec36.2 ojONQSS5wPE e The Total Revenue Test of Price Elasticity of Demand ( part 1)
+ec36.3 RDcf5L6o0mI e Income elasticity of demand | AP Microeconomics | Khan Academy
+ec36.4 Ngv0Be9NxAw e Cross elasticity of demand | Elasticity | Microeconomics | Khan Academy
+ec36.5 wi1x3sYHU6I e Introduction to price elasticity of supply | AP Microeconomics | Khan Academy
+ec36.6 glLwaQwC5kA e The Lerner Index in Monopoly Economics
+ec37.1 xLSRMt-wWAM e Diminishing Returns and the Production Function- Micro Topic 3.1
+ec37.2 8fm9FjDV0iA e Total product, marginal product and average product | AP Microeconomics
+ec37.3 xLSRMt-wWAM e Diminishing Returns and the Production Function- Micro Topic 3.1
+ec37.4 OhEcCvaBkn0 e Law of RETURNS TO SCALE in Economics | Think Econ
+ec37.5 NSCqNsAiHOM e Cost minimizing choice of inputs | Microeconomics | Khan Academy
+ec38.1 ucJBO9UTmwo e Short-Run Costs (Part 1)- Micro Topic 3.2
+ec38.2 qYKJdooEnwU e Short-Run Cost Curves (Part 2)- Micro Topic 3.2
+ec38.3 uPp1QZZKc8E e Marginal Cost and Average Total Cost
+ec38.4 06j_zPdPWOY e Economic profit vs accounting profit | Microeconomics | Khan Academy
+ec38.5 JdCgu1sOPDo e Economies of Scale and Long-Run Costs- Micro Topic 3.3
+ec39.1 ZtSZNcaWbf4 e Perfect Competition- Microeconomics 3.7
+ec39.2 qRPwI-XiGE8 e MR=MC The Profit Maximization Rule
+ec39.3 w0HbGX0KFFM e Maximizing Profit and the Shut Down Rule- Micro Topics 3.5 and 3.6
+ec39.4 xEK8VX7FOq4 e Firm Short Run Supply Curve (as Marginal Cost)
+ec39.5 Xx5-O8kDMvU e Long-run economic profit for perfectly competitive firms | Microeconomics
+ec40.1 Sb_-wfmJnHA e Monopolies and Anti-Competitive Markets: Crash Course Economics
+ec40.2 b_0EcN-R0A0 e Why Marginal Revenue is less than Price / Average Revenue for firms with Market Power…
+ec40.3 ZiuBWSFlfoU e Monopoly Graph Review and Practice- Micro Topic 4.2
+ec40.4 YNcPxPz9fng e Monopoly Dead Weight Loss Review- AP Microeconomics
+ec40.5 s3wFJHIuJPs e Price Discrimination- Micro Topic 4.3
+ec40.6 A2ePDt6-k8Q e Regulating Monopolies (Socially Optimal and Fair Return)- Micro Topic 6.4
+ec41.1 yYX4bvQSqbo e ACCOUNTING BASICS: a Guide to (Almost) Everything
+ec41.2 PxnfbMBUFwM e 11 Users of Accounting
+ec41.3 56xscQ4viWE e The accounting equation for beginners
+ec41.4 qzvuV9wkVx8 e Current vs Non Current Assets - Explained Simply!
+ec41.5 cjO8qHM5Wjg e DOUBLE-ENTRY ACCOUNTING: Explained in (Almost) 2 Minutes!
+ec42.1 cjO8qHM5Wjg e DOUBLE-ENTRY ACCOUNTING: Explained in (Almost) 2 Minutes!
+ec42.2 mJfalbgYwzI e DEBITS & CREDITS: Explained in (Almost) 2 Minutes!
+ec42.3 IEqkQRp7rXk e Why are the Rules of Debits & Credits Backwards?
+ec42.4 HR37VUq1LM0 e GENERAL LEDGER: Explained in (Almost) 2 Minutes!
+ec42.5 -EfaH-hBnn0 e JOURNAL ENTRIES: Explained in (Almost) 2 Minutes!
+ec43.1 C8UuX75ZarU e Accrual Accounting: How it Works & Why it's
+ec43.2 H0N7tvXuJlU e Prepayments and Accruals | Adjusting Entries
+ec43.2 ILa6NhOnHck e FA13 - Adjusting Journal Entries Explained
+ec43.3 _pas1ETbrj8 e DEPRECIATION BASICS! With Journal Entries
+ec43.4 M-VzJ51zZoM e DOUBLE DECLINING BALANCE Method of Depreciation
+ec43.5 3_PfoTzSCQE e The TRIAL BALANCE Explained (Full Example!)
+ec44.1 wcvyJhRUpno e INCOME STATEMENT: Explained in (Almost) 2 Minutes!
+ec44.2 CMv1zlZhb4Q e The BALANCE SHEET for BEGINNERS (Full Example)
+ec44.3 f3T0tCjw1k8 e How the 3 Financial Statements Connect Together
+ec44.4 O_RtmfWvEoY e Cost Of Goods Sold, COGS Explained.
+ec44.5 Xna_o9T5ABU e Chapter 6 | Lecture 11 - Limitations of Accounting Statements
+ec45.1 DiVPAjgmnj0 e The cash flow statement for beginners
+ec45.2 lkEtgnhsV04 e Cash Flow vs. Profit: What’s the Difference? | Business: Explained
+ec45.3 4_GoWaMLGHI e 3 Liquidity Ratios You Should Know
+ec45.4 YxUK0nzf6eg e 6 Profitability Ratios You Should Know
+ec45.5 UOmVnbNKDP0 e Leverage Ratio (Debt to Equity)
+ec46.1 1TxWhgRPq3s e Contribution Margin
+ec46.2 tuKLU6aQnJg e MA22 - Breakeven Point and CVP Analysis - Explained
+ec46.3 HVeHSQNgouI e Breakeven and Margin of Safety in Accounting (EXPLAINED WITH EXAMPLES)
+ec46.4 X037nQVxLbc e Relevant Costs (Managerial Accounting)
+ec46.5 Mqwx7ASaZ5E e MA49 - Relevant Costs for Decision Making
+ec47.1 KGs4n4kV-qQ e Corporate Governance Explained | Unpacked | J.P. Morgan Insights
+ec47.2 eYVZMUGyWYo e Internal Control Basics | Principles of Accounting
+ec47.3 P1VVzshSSig e Internal Audit vs External Audit
+ec47.4 zn-oVlETTLM e Financial Accounting - Lesson 5.2 - The Fraud Triangle
+ec47.5 wM_zKiU995k e AAT Q2022 All Levels - Ethics, The Five Fundamental Principles
+ec48.1 3sAM8RH4rbA e An Introduction to Law
+ec48.2 qRt8j6xjjd0 e Public versus private law
+ec48.2 mXw-hEB263k e Legal System Basics: Crash Course Government and Politics
+ec48.3 i9rRIg9FjOw p Hierarchia źródeł prawa
+ec48.3 dKC-egWase4 e WOS. Hierarchy of legal acts in Poland
+ec48.4 dbQ3UifYB9c e EU Law Explained: GDPR, Directives & Regulations Guide!
+ec48.5 A2DJFcIE4HM e IRAC Explained
+ec49.1 yjDyfhc4Els e Contract Law: Formation of the Offer [LEAP Preview]
+ec49.2 cT4bGuNJrb0 e Does My Contract Have To Be In Writing?
+ec49.3 A8XJ6rTzVsU e Legal Capacity in Contract Law • Can Minors Enter Into Contracts?
+ec49.4 en_NzQ65d5g e Void vs Voidable Contracts | Real Estate Laws & Vocabulary
+ec49.5 sWaBizSRXmM e Contract Law: Remedies in 5 mins. Great for bar prep
+ec50.1 H0ddna58suE e Limited Liability and Unlimited Liability | The Key Differences Explained!
+ec50.2 m0NdAPO9WoE p Jak założyć firmę
+ec50.3 VT3iEXbVjaI x Spółka z ograniczoną odpowiedzialnością: co to jest i komu się opłaca? Zalety i wady
+ec50.4 AlFHtkXHUyE p Jaką spółkę wybrać? | Porównanie rodzajów spółek
+ec50.5 rJW-Anhm1Gg p Spółka z o.o. czy JDG: którą formę firmy wybrać?
+ec51.1 xARM4jZGOY0 p UMOWA O PRACĘ - co warto wiedzieć?
+ec51.2 qTGp_sVjYCo p Umowa o pracę a umowa zlecenie - różnice, zasady 2025
+ec51.3 b5YTMPJrRo4 p UWAGA! Kiedy PIP może zakwestionować UMOWĘ zlecenie?
+ec51.4 IeVs-txSsXM e EU Consumer Rights Directive: Overview
+ec51.5 -ll6UdVyhWo e EU Competition Law
+ec51.5 O0coWltRKgE e Cartels explained in 6 minutes
+ec52.1 rfRpLUrOVqE e Bounded Rationality: Gateway Drug to Behavioral Economics
+ec52.2 Cfd8z3l3TYk e Thinking Fast and Slow - System 1 & System 2
+ec52.3 -6JDRXQB3LU e The Anchoring Heuristic
+ec52.3 Y8neHG561MI e Representativeness Heuristic
+ec52.4 wEwGBIr_RIw e 12 Cognitive Biases Explained
+ec52.5 wEwGBIr_RIw e 12 Cognitive Biases Explained
+ec53.1 nHi49IAppFs e The St. Petersburg Paradox and Expected Utility
+ec53.2 sM91d5I36Po e Prospect Theory (explained in a minute) - Behavioural Finance
+ec53.3 rqea2nW5IMg e Loss Aversion Effect: Why Hating Losses Makes You Lose Even More
+ec53.4 wYN1bfOSQSY e What is Prospect Theory? (Easiest Explanation)
+ec53.5 _WYo2kHIq7Q e Behavioural economics on a post-it Framing
+ec54.1 fA5eGIMZTRQ e Nudge explained in less than 10 minutes
+ec54.2 5b3m2YpvuzA e What is the EAST Framework?
+ec54.3 arbAvAqsixo e APPLICATION: How do people use mental accounting to aid decision making?
+ec54.4 CIqpiOOckhQ e Hyperbolic Discounting | What Is Hyperbolic Discounting?
+ec54.5 M_5wH1sEcmw e The Ultimatum Game | The Greatest Example of Human "Irrationality"
+ec55.1 bw-NvGvLHtM e What is Project Management? | Explained in 10 Minutes
+ec55.2 0otZqQ_d7T0 e PM 101 Course: The 5 Phases of the Project Lifecycle
+ec55.3 wJoipiqjsTc e The Project Management Triple Constraint - Project Management Training
+ec55.4 xvj0bbOfyTg e What is a Project Charter? | Explained in 4 Minutes
+ec55.5 BVcd9uy9kuQ e Work Breakdown Structure [WBS EXPLAINED]
+ec56.1 -TDh-5n90vk e Project Scheduling - PERT/CPM | Finding Critical Path
+ec56.2 Nui3YvFV64o e Calculating Critical Path with Forward and Backward Pass
+ec56.3 tIxIfLfTCF0 e What is a Gantt chart? ...explained in under 3 minutes
+ec56.4 uJD4G9EDH8w e Fast Tracking Vs Crashing
+ec56.5 kVHlqlAM1bs e Management Reserves versus Contingency Reserves
+ec56.5 xzBbcYCu7wQ e Calculating Budget Contingency - Project Risk Analysis Course
+jp173.3 FaS5RhSMHGA u Ряди さ і た: де видно різницю між さ і ち
+jp173.4 FaS5RhSMHGA u Ряди さ і た: послухай, як звучать す, し, つ, ち
+jp174.3 VN-kfAeqF28 u Ряди な і は: про は у другій половині
+jp174.4 VN-kfAeqF28 u Ряди な і は: порівняй, як пишуться ぬ і ね
+jp175.2 bGvp-WD4m0c u Ряди ま і や: про や у другій половині
+jp175.3 bGvp-WD4m0c u Ряди ま і や: порівняй, як пишуться ま і も
+jp2.2 bGvp-WD4m0c u Знаки わ, を, ん: кінець відео
+jp2.3 wD3FJgij79c e Рукою каліграфа: порівняй る і ろ, れ і ね
+jp176.2 E-xbgf9H0Lc u Ряд は з рисками і з кружечком
+jp176.3 E-xbgf9H0Lc u Як риски міняють звук
+jp176.4 E-xbgf9H0Lc u Риски біля ряду か: послухай звук が
+jp3.3 rf-n_qI2occ e Уся катакана рукою каліграфа: ряд サ
+jp3.4 ej_W82YvKDM u Довга риска ー і подвоєння ッ
+jp178.2 fXmhAR1rIJk e Катакана: читаємо і пишемо разом, ряд ナ
+jp178.4 rf-n_qI2occ e Рукою каліграфа: порівняй シ, ツ, ソ, ノ
+jp4.2 fXmhAR1rIJk e Катакана: ряди ラ, ワ і ン у другій половині
+jp4.4 rf-n_qI2occ e Рукою каліграфа: порівняй ソ і ン, ワ і ク

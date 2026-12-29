@@ -309,7 +309,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 54;
+const BUILD = 55;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -574,25 +574,9 @@ const wtest = (u, c, p) => `<div>${c.map((w, i) => rev(`${u.id}-${p}${i}`, esc(w
 const allW = x => [...x.cards, ...(x.voc || [])];
 /* Перевірка слів: переклад і 4 слова цієї ж теми. Помилка кладе слово в картки. */
 const wquiz = (u, list, p) => { const all = allW(les(u)), near = u.lang === 'jp' && u.lv === 0 && list.length > 3 ? list : all; return `<div>${list.map((w, n) => { const i = all.indexOf(w), o = near.filter(y => y.f !== w.f && y.b !== w.b && (u.lang !== 'jp' || isSign(y.f) === isSign(w.f))).map((y, j) => [mix(`${j}|${w.f}`), y.f]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(y => y[1]); return choice(u, `${u.id}-${p}${i}`, `${n + 1}. ${esc(w.b)}`, { a: w.f, o: [w.f, ...o] }, 'w', i); }).join('')}</div>`; };
-/* Відео вчителів до правил про вимову: ключ «урок.правило» або «урок». Плеєр з'являється після натискання. */
-const VID = {
-  pl1: [['DkIDut3Qefw', 'Як читати польською: алфавіт українською']],
-  'pl1.1': [['fBYBo0Y0Kr0', 'Наголос у польських словах, 2 хвилини'], ['KdDCmBjLPCA', 'Наголос у польській мові'], ['mUcL54ZQ0k0', 'Accent in Polish']],
-  'pl1.2': [['CTxZb4sRk6U', 'Як вимовляти складні польські звуки'], ['cB50bb4qRPk', 'Звуки C, Ć, CZ'], ['wJIg_gyCu60', 'Літери cz, sz, dz, dż, ż/rz, h/ch, u/ó']],
-  'pl1.3': [['GSTGU04VlHc', 'Звуки S, Ś, SZ'], ['Zhbg7U2KFjE', 'Звуки Z, Ź, Ż']],
-  'pl1.4': [['LpNLM-UZ-f4', 'Звуки Ą, Ę']],
-  'pl11.5': [['iwlXADAou_M', 'Наголос у pisaliśmy, czytałyśmy'], ['CW8IDA8RedY', 'Mówiąc Inaczej: про наголос']],
-  en1: [['DHWtawyJjvo', 'LanguageCert B2 Communicator: exploring the speaking exam'], ['sWvTqkTkl2E', 'LanguageCert B2 Communicator: spoken exam, sample 2']],
-  'en40.3': [['_qtzOh2-vxY', 'Photo, photograph, photographer, photography, photographic']],
-  'en51.1': [['KwDJnXt3ZVQ', 'BBC, Tim’s Pronunciation Workshop: The Schwa']],
-  'en51.2': [['mV_CEIroJs8', 'BBC: consonant to vowel linking'], ['wLprxwzWtc4', 'BBC: the linking /r/'], ['cu-VK3JlgAk', 'BBC: linking /w/'], ['2Oi0NLl5Fdg', 'BBC: the linking /j/'], ['c1l4HRaCMdw', 'BBC: elision of /t/'], ['i_ohrkQmzdQ', 'BBC: assimilation of /t/ and /p/']],
-  'en51.3': [['G2ujuSvohJs', '8 word stress rules']],
-  'en51.6': [['x6Pdp8GBwTM', 'BBC: how to pronounce the th sounds'], ['xs92TR3ShJc', 'Sheep and ship: long and short vowels']]
-};
-const vids = k => (VID[k] || []).map(([id, n]) => lazy(`${k.replace('.', '_')}-v${id}`, `Відео вчителя: ${esc(n)}`, () => `<iframe class="yt" src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(n)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Відкрити на YouTube</a></p>`)).join('');
-/* Відео японського уроку стоять перед поясненням: велика картинка, після натискання плеєр. */
-const LNV = { u: 'українською', e: 'англійською', j: 'японською', r: 'без слів' };
-const vface = (k, id, n, g, m) => { const o = 'vf-' + k.replace(/[^\w-]/g, '_') + '-' + id; return V.open[o] ? `<div class="vfo" id="${o}"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${esc(n)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="sm"><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Відкрити на YouTube</a></p></div>` : `<button class="vfc" id="${o}" data-a="vplay" data-v="${o}"><span class="vth"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" onerror="this.remove()"><i aria-hidden="true"></i></span><span class="vtx"><b>${esc(n)}</b><span class="sm mut">Відео ${LNV[g]}${m ? `, ${num(m, 'хвилина', 'хвилини', 'хвилин')}` : ''}</span></span></button>`; };
+/* Відео вчителя є в кожному правилі й стоїть перед поясненням: велика картинка, після натискання плеєр. */
+const LNV = { u: ' українською', p: ' польською', e: ' англійською', j: ' японською', r: ' без слів' };
+const vface = (k, id, n, g, m) => { const o = 'vf-' + k.replace(/[^\w-]/g, '_') + '-' + id; return V.open[o] ? `<div class="vfo" id="${o}"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${esc(n)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="sm"><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Відкрити на YouTube</a></p></div>` : `<button class="vfc" id="${o}" data-a="vplay" data-v="${o}"><span class="vth"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" onerror="this.remove()"><i aria-hidden="true"></i></span><span class="vtx"><b>${esc(n)}</b><span class="sm mut">Відео${LNV[g] || ''}${m ? `, ${num(m, 'хвилина', 'хвилини', 'хвилин')}` : ''}</span></span></button>`; };
 const vj = (k, p = '') => VJ[k] ? `<div class="vfs">${VJ[k].map(([id, g, n, m]) => vface(p + k, id, n, g, m)).join('')}</div>` : '';
 /* Картка знака: 1) як пише рука, 2) звук або значення, 3) підказка, 4) слова, 5) напиши сам. */
 const hanC = c => /[\u4e00-\u9fff]/.test(c), smallK = 'ゃゅょっ';
@@ -676,8 +660,8 @@ const shadow = (u, a, id) => `<div class="mis">${a.map(t => `<div class="exm"><p
 const talk = (u, list, p) => `<div>${list.map((t, i) => { const id = `${u.id}-${p}${i}`, f = frames(t.a); return `<section><h4>${i + 1}. ${u.lang === 'en' ? vtext(t.q, u.lang) : fx(t.q, u.lang)}</h4>${f.length ? shadow(u, f, id) : `<p>${vtext(t.a, u.lang)}</p>${recBtn(id)}`}${free(u, id)}</section>`; }).join('')}</div>`;
 const SAY3 = 'Спочатку послухай зразок і повтори його тричі. Потім натисни «Записати себе» і порівняй із зразком. Кнопка «У відео» покаже, як цю фразу кажуть люди.';
 /* Під кожним правилом, для якого є повна тема, стоїть її розбір: без нього до тем без власного завдання в уроці не дістатися. */
-const expl = (u, pts, k = 'x') => pts.map(p => { const n = p.more ? les(u).points.indexOf(p) + 1 : 0, r = n ? ruleOf(u, n) : null, J = u.lang === 'jp' ? `${u.id}.${les(u).points.indexOf(p) + 1}` : ''; return `<section><h4>${fx(p.h, u.lang)}</h4>${J ? vj(J) + sgn(J.replace('.', '_') + k, signsIn(p.h)) : ''}<p>${vtext(p.t, u.lang)}</p>${hear([p.t], u.lang)}${r ? lazy(`${u.id}-${k}${n}`, `Розібрати детально: приклади, помилки, ${PQ(r).length} завдань`, () => topic(r)) : ''}${vids(`${u.id}.${les(u).points.indexOf(p) + 1}`)}</section>`; }).join('') + (pts[0] === les(u).points[0] ? vids(u.id) : '');
-const recap = (u, pts, p) => `<div>${pts.map((x, i) => rev(`${u.id}-${p}${i}`, fx(x.h, u.lang), `<p>${vtext(x.t, u.lang)}</p>${hear([x.t], u.lang)}`)).join('')}</div>`;
+const expl = (u, pts, k = 'x') => pts.map(p => { const n = p.more ? les(u).points.indexOf(p) + 1 : 0, r = n ? ruleOf(u, n) : null, J = `${u.id}.${les(u).points.indexOf(p) + 1}`; return `<section><h4>${fx(p.h, u.lang)}</h4>${vj(J)}${u.lang === 'jp' ? sgn(J.replace('.', '_') + k, signsIn(p.h)) : ''}<p>${vtext(p.t, u.lang)}</p>${hear([p.t], u.lang)}${r ? lazy(`${u.id}-${k}${n}`, `Розібрати детально: приклади, помилки, ${PQ(r).length} завдань`, () => topic(r, [], 1)) : ''}</section>`; }).join('');
+const recap = (u, pts, p) => `<div>${pts.map((x, i) => rev(`${u.id}-${p}${i}`, fx(x.h, u.lang), `${vj(`${u.id}.${les(u).points.indexOf(x) + 1}`, p)}<p>${vtext(x.t, u.lang)}</p>${hear([x.t], u.lang)}`)).join('')}</div>`;
 const trBtn = u => u.lang === 'jp' && u.lv === 0 ? `<div class="row"><button class="lk" data-a="trl">${S.settings?.trOff ? 'Показати вимову українськими літерами' : 'Сховати вимову українськими літерами'}</button></div>` : '';
 const exs = (u, a) => a.map(e => `<div class="exm"><p><b>${fx(e.a, u.lang)}</b>${u.lang === 'jp' ? trl(e.a) : ''}<br>${fx(e.b, u.lang)}</p>${snd(e.a, u.lang)}</div>`).join('') + trBtn(u);
 const listen = (u, x) => `<div class="row">${sayBtn(x.text.t, u.lang, 'Слухати')}${sayBtn(x.text.t, u.lang, 'Слухати повільно', .75)}</div>`;
@@ -697,11 +681,11 @@ function badRules(u, ids) {
 }
 /* Повна тема одного правила: пояснення, приклади, розбір помилок і свої завдання (points[n].more). Де окремого матеріалу ще немає, береться весь урок. */
 const PQ = r => r.z.more?.q || [], pid = (r, i) => `${r.k}-g${r.n * 100 + i}`, solved = r => PQ(r).filter((_, i) => SC[pid(r, i)] === 1).length;
-function topic(r, own = []) {
+function topic(r, own = [], seen) {
   const { u, x, z } = r, l = u.lang, m = z.more, q = PQ(r), skip = own.map(w => w.u.id + '.' + w.t.i), same = t => t.p === r.n;
   const rest = q.length ? [] : numd(x).filter(t => t.o && !skip.includes(u.id + '.' + t.i)).sort((a, b) => same(b) - same(a)).slice(0, 6);
   const parts = [
-    ['Правило', `<p>${vtext(z.t, l)}</p>${m ? m.d.map(t => `<p>${vtext(t, l)}</p>`).join('') : ''}${hear([z.t, ...(m ? m.d : [])], l)}`],
+    ['Правило', `${seen ? '' : vj(`${r.k}.${r.n}`, 't')}<p>${vtext(z.t, l)}</p>${m ? m.d.map(t => `<p>${vtext(t, l)}</p>`).join('') : ''}${hear([z.t, ...(m ? m.d : [])], l)}`],
     [m ? 'Приклади з розбором' : 'Приклади з уроку', `<div class="mis">${m ? m.e.map(e => `<div class="exm"><p><b>${fx(e[0], l)}</b><br>${fx(e[1], l)}</p>${snd(e[0], l)}</div>`).join('') : exs(u, x.examples)}</div>`],
     ['Часті помилки', m ? `<div class="mis">${m.b.map(e => `<div class="exm"><p><span class="no" aria-label="Неправильно">✗</span> <s>${fx(e[0], l)}</s></p><p><span class="ok" aria-label="Правильно">✓</span> <b>${fx(e[1], l)}</b></p><p>${l === 'pl' || l === 'jp' ? vtext(e[2], l) : fx(e[2], l)}</p>${snd(e[1], l)}</div>`).join('')}</div>` : errs(u, x)],
     ...(own.length ? [['Завдання, де ти помилився', own.map(w => quiz(w.u, [w.t], 'e').replace('>1. ', '>')).join('')]] : []),
