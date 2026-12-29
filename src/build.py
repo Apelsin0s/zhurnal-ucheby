@@ -37,12 +37,38 @@ def slovnyk():
     assert not bad,'\n'.join(bad[:40])
     print('словник',{l:sum(len(t[1]) for t in T) for l,T in D.items()},'тем',{l:len(T) for l,T in D.items()})
     return D
+def sluh():
+    # Аудіювання: sluh/<мова>.txt. «= рівень назва», далі речення|переклад і «? питання|правильна|хибна|хибна».
+    D={}; bad=[]
+    for l in ('en','pl','jp'):
+        T=[]; names=set()
+        for n,x in enumerate(open(f'sluh/{l}.txt',encoding='utf8').read().split('\n'),1):
+            x=x.strip()
+            if not x: continue
+            if re.search('[ыэёъЫЭЁЪ]',x) or '//' in x or '<' in x: bad.append(f'{l}:{n} знаки')
+            if x[0]=='=':
+                m=re.match(r'= ([12]) (.+)$',x); T.append([int(m[1]),m[2],[],[]])
+                if m[2]+m[1] in names: bad.append(f'{l}:{n} повтор назви')
+                names.add(m[2]+m[1]); continue
+            z=[c.strip() for c in x.lstrip('? ').split('|')]
+            if x[0]=='?':
+                T[-1][3].append(z)
+                if len(z)!=4 or len(set(z))!=4 or not all(z): bad.append(f'{l}:{n} варіанти')
+            else:
+                T[-1][2].append('|'.join(z))
+                if len(z)!=2 or not all(z) or re.search('[а-яіїєґ]',z[0],re.I): bad.append(f'{l}:{n} речення')
+                if l=='jp' and re.search(r'[\u4e00-\u9fff々]',re.sub(r'[\u4e00-\u9fff々]+\([\u3040-\u309f]+\)','',z[0])): bad.append(f'{l}:{n} ієрогліф без читання')
+        bad+=[f'{l} {t[1]}' for t in T if not t[2] or not t[3]]
+        D[l]=T
+    assert not bad,'\n'.join(bad[:40])
+    print('аудіювання',{l:[sum(t[0]==k for t in T) for k in (1,2)] for l,T in D.items()})
+    return D
 def lessons_js():
     import json,zlib
     t=open('lessons.js',encoding='utf8').read(); d=json.loads(re.sub(r'^(\w+):(?=\{)',r'"\1":',t[t.index('{'):t.rindex('}')+1],flags=re.M).replace(',\n}','\n}'))
     assert d==json.load(open('uroki.json',encoding='utf8'))['lessons']
     rd=lambda f: json.load(open(f,encoding='utf8'))
-    d={**d,'$':slovnyk(),'$z':rd('znaky.json'),'$v':rd('video.json'),'$r':rd('vymova.json')}
+    d={**d,'$':slovnyk(),'$l':sluh(),'$z':rd('znaky.json'),'$v':rd('video.json'),'$r':rd('vymova.json')}
     r=json.dumps(d,ensure_ascii=False,separators=(',',':')).encode(); c=zlib.compressobj(9,zlib.DEFLATED,-15,9); z=c.compress(r)+c.flush()
     return open('zip.js',encoding='utf8').read().replace('ZLEN',str(len(r))).replace('ZDATA',base64.urlsafe_b64encode(z).decode())
 def SRC(n):

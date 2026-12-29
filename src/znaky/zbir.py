@@ -88,5 +88,7 @@ for f in glob.glob(R+'slovnyk/jp-*.txt'):
     for l in open(f,encoding='utf8'):
         z=l.strip().split('|')
         if len(z)>2: vymova.WORDS.add(FU.sub(r'\2',z[0])); add(z[0],FU.sub(r'\2',z[0])); [add(s) for s in z[2::2]]
+for l in open(R+'sluh/jp.txt',encoding='utf8'):
+    if l[0] not in '=?\n': add(l.split('|')[0].strip())
 json.dump(T,open(R+'vymova.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print('знаків',len(D),'без відео руки',nov,'без слів',[c for c in D if not D[c]['w']],'відео до правил',sum(map(len,V.values())),'уроків з відео',len({k.split('.')[0] for k in V}),'без відео',[i for i in L if i[:2]=='jp' and not any(k.split('.')[0]==i for k in V)],'вимов',len(T),[os.path.getsize(R+f)//1024 for f in('znaky.json','video.json','vymova.json')])
