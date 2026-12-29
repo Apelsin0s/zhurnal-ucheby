@@ -309,7 +309,7 @@ const lessonsAll = () => local ? Object.fromEntries(Object.keys(localStorage).fi
 addEventListener('storage', e => { if (local && e.key === LS) { try { S = JSON.parse(e.newValue) || {}; } catch { return; } build(); later(); } });
 /* ---------- оновлення ----------
    BUILD: номер версії сторінки, PACK: остання партія уроків, вбудована в неї. Нове лежить у відкритому сховищі HOME, туди нічого не надсилається. */
-const BUILD = 52;
+const BUILD = 53;
 const PACK = 2;
 const HOME = 'https://raw.githubusercontent.com/Apelsin0s/zhurnal-ucheby/main/';
 const take = async f => { const x = await fetch(HOME + f + '?t=' + Date.now(), { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }); if (!x.ok) throw { code: x.status }; return x; };
@@ -397,7 +397,7 @@ for (const [l, T] of Object.entries(LB.$ || {})) {
   th.forEach((t, i) => { for (let j = t.from; j < t.to; j++) W[j].th = i; }); DU[l + '_d'] = { id: l + '_d', lang: l, lv: 0, i: 0, g: 'Словник', t: '' }; DW[l] = { id: l + '_d', cards: W, points: [], examples: [], tasks: [], mistakes: [], th };
 }
 /* Японська: SG знаки (риски, значення, підказка, відео, слова), VJ відео до правил, TJ вимова українськими літерами. */
-const SG = LB.$z || {}, VJ = LB.$v || {}, TRL = LB.$r || {}, LSD = LB.$l || {}; for (const k of ['$', '$z', '$v', '$r', '$l']) delete LB[k];
+const SG = LB.$z || {}, VJ = LB.$v || {}, TRL = LB.$r || {}, LSD = LB.$l || {}, ALT = LB.$w || {}; for (const k of ['$', '$z', '$v', '$r', '$l', '$w']) delete LB[k];
 const trl = t => { const x = S.settings?.trOff ? '' : TRL[t]; return x ? `<span class="trl">${esc(x)}</span>` : ''; };
 const kanaU = x => x.cards.filter(c => isSign(c.f)).length > 4;
 const les = u => LB[u.id] || (DU[u.id] ? DW[u.lang] : null) || (isO(LES[u.id]) ? LES[u.id] : null);
@@ -756,14 +756,27 @@ function align(a, b, eq = (x, y) => x === y) {
   return { A, B, n: t[0][0] };
 }
 const wordsOf = (t, l) => l === 'jp' ? [...kanaOf(t)] : canon(t).split(' ').filter(Boolean);
+/* Форми, які означають те саме: I'd = I would або I had, he's = he is або he has. У польській займенник на початку можна пропустити. */
+const forms = (t, l) => { const c = canon(t), o = [full(c)]; if (l === 'en') { if (/'d\b/.test(c)) { o.push(full(c.replace(/'d\b/g, ' had'))); if (!/'d better/.test(c)) o.push(full(c.replace(/'d\b/g, ' would'))); } if (/\b(it|he|she|that|there|what|who|where)'s\b/.test(c)) o.push(full(c.replace(/\b(it|he|she|that|there|what|who|where)'s\b/g, '$1 has'))); } else if (l === 'pl') o.push(o[0].replace(/^(?:ja|ty|my|wy) (?=\S+ |\S{4})/, '')); return [...new Set(o)]; };
+/* Завдання з пропуском або виправленням можна писати словом, частиною речення або цілим реченням. sp.s = готове речення, sp.c = те саме без відповіді; рахуються лише шматки, де є все, що треба було вставити чи змінити. */
+const gapSp = (t, l) => { const s = l === 'jp' ? '' : filled(t, l), P = String(t.o[0]).split(/\s*[,;/]\s*|\s+…\s+/); return s && BLANK.test(t.q) ? { s, c: fillIn(t.q, null, l), P } : null; };
+function partOk(v, sp, l) {
+  if (!sp) return 0; const T = full(sp.s).split(' '), C = full(sp.c).split(' '), B = align(C, T).B, need = B.flatMap((x, i) => x ? [] : [i]); if (!need.length) return 0;
+  const lo = need[0], hi = need.at(-1), key1 = w => l === 'pl' ? strip(w) : w; let r = 0;
+  for (const f of forms(v, l)) { const x = f.split(' '); for (let a = Math.max(0, hi - x.length + 1); a <= lo; a++) { const z = T.slice(a, a + x.length); if (z.length < x.length || a + x.length <= hi) continue; if (z.every((w, i) => w === x[i])) return 2; if (z.every((w, i) => key1(w) === key1(x[i]))) r = 1; } }
+  /* Ціле речення з описки поза пропуском: вставлене правильно, тож «майже». */
+  const x = full(v).split(' '), g = align(x, T); if (!r && sp.P && x.length > 3 && need.every(i => g.B[i]) && g.n / Math.max(x.length, T.length) >= .8) r = 1;
+  return r;
+}
 /* Оцінка надрукованого: 2 правильно, 1 майже (без польських рисочок, одна літера, одне слово диктанту), 0 неправильно. */
 function judge(v, it) {
   const l = it.l; let best = null;
   for (const e of it.a) {
     const x = l === 'jp' && !cyr.test(e) ? kanaOf(v) : full(v), y = l === 'jp' && !cyr.test(e) ? kanaOf(e) : full(e), a = wordsOf(v, l), b = wordsOf(e, l), g = align(a, b), art = z => z.replace(/^(?:to|a|an|the) /, '');
     const r = !x || it.bad && x === full(it.bad) ? 0 : x === y || it.k === 'w' && art(x) === art(y) ? 2 : strip(x) === strip(y) ? 1 : it.k === 'w' && y.length > 4 && lev(x, y) === 1 ? 1 : 'ds'.includes(it.k) && g.n / Math.max(a.length, b.length) >= .8 ? 1 : 0;
-    const z = { r, e, a, A: g.A, p: b.length ? g.n / b.length : 0, dia: r === 1 && strip(x) === strip(y) }; if (!best || r > best.r || r === best.r && z.p > best.p) best = z;
+    const same = l !== 'jp' && r < 2 && x && !(it.bad && x === full(it.bad)) && forms(v, l).some(p => forms(e, l).includes(p)), z = { r: same ? 2 : r, e, a, A: g.A, p: b.length ? g.n / b.length : 0, dia: r === 1 && strip(x) === strip(y) }; if (!best || z.r > best.r || z.r === best.r && z.p > best.p) best = z;
   }
+  if (it.sp && best.r < 2 && full(v) && !(it.bad && full(v) === full(it.bad))) { const r = partOk(v, it.sp, l), a = wordsOf(v, l), b = wordsOf(it.sp.s, l); if (r > best.r || !best.r && a.length > wordsOf(it.a[0], l).length) best = { r: Math.max(r, best.r), e: it.sp.s, a, A: align(a, b).A, p: best.p, dia: r === 1 && strip(full(v)) === strip(full(it.sp.s)) }; }
   return best;
 }
 const NUMW = { en: /^(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thir|fif|twen|for|hundred|thousand|first|second|third)/, pl: /^(zer|jed|dw|trz|czter|czwar|pię|piąt|sześ|szós|sied|siód|osiem|ósm|dzies|dziew|st|tysi|pierwsz|drug|pół)/ };
@@ -791,10 +804,10 @@ function item(ref) {
   }
   if (k === 'L') { const e = LF[l]?.[i]; return e ? { ...z, id: `${id}-L${i}`, say: e.s, tr: e.t, r: e.r, y: e.y, nm: 1 } : null; }
   if (k === 'e') { const e = x.cards[Math.floor(i / 10)]?.ex[i % 10]; return e ? { ...z, say: e.s, tr: e.t, r: e.r, y: e.y, nm: 1 } : null; }
-  if ('cg'.includes(k)) { const t = x.tasks[i]; return t?.o ? { ...z, q: fx(t.q, l), t, a: [t.o[0]], say: filled(t, l), pk: 't', rule: t.p, why: expA(t, u) } : null; }
+  if ('cg'.includes(k)) { const t = x.tasks[i]; return t?.o ? { ...z, q: fx(t.q, l), t, a: [t.o[0]], ...(k === 'g' ? { sp: gapSp(t, l) } : {}), say: filled(t, l), pk: 't', rule: t.p, why: expA(t, u) } : null; }
   if (k === 'C') { const t = M?.q[j]; return t ? { ...z, q: fx(t.q, l), t, say: filled(t, l), pk: 'g', rule: pn, why: expA(t, u) } : null; }
   if (k === 'q') { const t = x.quest?.[i]; return t?.o ? { ...z, q: fx(t.q, l), t, say: filled(t, l), pk: 'q', why: expA(t, u) } : null; }
-  if (k === 'f') { const b = M?.b[j]; return b ? { ...z, q: `Виправ: «${esc(b[0])}»`, a: [b[1]], bad: b[0], say: b[1], rule: pn, why: `<p>${vtext(b[2], l === 'en' ? 'ec' : l)}</p>` } : null; }
+  if (k === 'f') { const b = M?.b[j]; return b ? { ...z, q: `Виправ: «${esc(b[0])}»`, a: [b[1], ...(ALT[`${id}:${i}`] || [])], bad: b[0], sp: { s: b[1], c: b[0] }, say: b[1], rule: pn, why: `<p>${vtext(b[2], l === 'en' ? 'ec' : l)}</p>` } : null; }
   const s = 'dv'.includes(k) ? M?.e[j]?.[0] : sents(x.text?.t || '')[i]; if (!s) return null;
   return { ...z, a: [s], say: s, tr: 'dv'.includes(k) ? M.e[j][1] : '', q: 'ds'.includes(k) ? 'Послухай і запиши речення' : '' };
 }
@@ -807,10 +820,12 @@ function pool(u) {
   x.tasks.forEach((t, i) => { if (!t.o) return; put('c', i); if (t.d) o.h.push(`c:${u.id}:${i}`); if ((l === 'en' || l === 'pl') && BLANK.test(t.q) && /\([^)]*[a-zà-ž]{2}[^)]*\)/i.test(t.q) && !cyr.test(t.o[0]) && !/[/…()]/.test(t.o[0]) && t.o[0].split(' ').length < 5) put('g', i); });
   x.points.forEach((p, n) => { const m = p.more; if (!m) return; const b = (n + 1) * 100;
     m.q.forEach((t, j) => put('C', b + j)); m.e.forEach((e, j) => { if (l !== 'ec' && goodS(e[0], l)) { put('d', b + j); put('v', b + j); } });
-    m.b.forEach((e, j) => { if (l !== 'ec' && goodS(e[1], l) && !cyr.test(e[0]) && !/[=…\[]/.test(e[0]) && full(e[0]) !== full(e[1])) put('f', b + j); }); });
+    m.b.forEach((e, j) => { if (l !== 'ec' && goodS(e[1], l) && !cyr.test(e[0]) && !/[=…\[]/.test(e[0]) && full(e[0]) !== full(e[1]) && ALT[`${u.id}:${b + j}`] !== 0 && fixable(e[0], e[1])) put('f', b + j); }); });
   if (x.text && l !== 'ec') sents(x.text.t).forEach((s, i) => { if (goodS(s, l)) { put('s', i); put('y', i); } });
   (x.quest || []).forEach((t, i) => t.o && put('q', i)); PL.set(u.id, o); return o;
 }
+/* Виправити можна лише те, що схоже на правильне речення: інакше відповідь не вгадати. */
+const fixable = (p, q) => { const x = full(p), y = full(q), a = x.split(' '), b = y.split(' '); return align(a, b).n / Math.max(a.length, b.length) >= .6 || lev(x, y) / Math.max(x.length, y.length) <= .35; };
 /* Чергуємо правила, щоб поспіль не йшло кілька завдань на одне. */
 const spreadBy = (a, f) => { const n = {}; return a.map((r, i) => { const k = f(r); n[k] = (n[k] || 0) + 1; return [n[k], i, r]; }).sort((p, q) => p[0] - q[0] || p[1] - q[1]).map(p => p[2]); };
 const ruleKey = r => { const [k, id, n] = r.split(':'); return 'Cfdv'.includes(k) ? `${id}.${Math.floor(n / 100)}` : `${id}.${les(unit(id))?.tasks[n]?.p}`; };
@@ -999,7 +1014,9 @@ function exSteps(l) {
   return [{ n: 'Перед початком', w: 1, h: `<p class="big2">${esc(exTopics(E))}</p>${hint(`Завдань: ${E.r.length}. Працюй без конспекту, перекладача й підказок. Відповіді зберігаються на цьому пристрої, тому можна зробити перерву.`)}<p>Потрібно 75%. ${E.r.some(r => !E.u.includes(r.split(':')[1])) ? 'Приблизно третина завдань зі старіших тем, щоб вони не забувалися.' : ''} Якщо буде менше, через 3 дні з’явиться перескладання з іншими завданнями.</p>` }, ...out,
     { n: 'Здати роботу', w: 1, h: `<div class="note"><b>${miss ? `Без відповіді: ${num(miss, 'завдання', 'завдання', 'завдань')}` : 'На всі завдання є відповідь'}</b><p>${miss ? 'Пропуск рахується як помилка. Спробуй відповісти хоч щось.' : 'Перевір ще раз місця, де вагався, і здавай.'}</p></div>` }];
 }
-const exPoint = (E, r) => { const it = item(r), a = E.a[r]; if (!it) return null; if (it.t && it.k !== 'g') return a === 0 ? 1 : 0; if (secOf(r) === 'v') { if (!answered(E, r)) return null; const p = typeof a === 'string' ? spoken(a, it.say, it.l).p : a.p; return voiceR(p) / 2; } return judge(a || '', it).r / 2; };
+/* Завдання, які прибрано з контрольних, бо відповідь на них не вгадати, у рахунок не йдуть. */
+const deadTask = r => { if (r[0] !== 'f') return false; const it = item(r); return !!it && (ALT[r.slice(2)] === 0 || !fixable(it.bad, it.a[0])); };
+const exPoint = (E, r) => { const it = item(r), a = E.a[r]; if (!it || deadTask(r)) return null; if (E.fx?.[r]) return 1; if (it.t && it.k !== 'g') return a === 0 ? 1 : 0; if (secOf(r) === 'v') { if (!answered(E, r)) return null; const p = typeof a === 'string' ? spoken(a, it.say, it.l).p : a.p; return voiceR(p) / 2; } return judge(a || '', it).r / 2; };
 function handIn(l) {
   const E = EX_[l]; if (!E) return; const s = {}, b = [], m = {}, d = {}, rr = {}; let w = 0, sum = 0, add1 = [];
   for (const r of E.r) { const p = exPoint(E, r); if (p == null) continue; const k = secOf(r), it = item(r); (s[k] ||= [0, 0]); s[k][0] += p; s[k][1]++;
@@ -1011,13 +1028,26 @@ function handIn(l) {
   if (E.k === 'l') patch('tests', { t: { [uid()]: { l, lv: l === 'ec' ? COURSE[l].levels[E.lv].id : COURSE[l].levels[E.lv].id, sc, dt: k, n: 'Іспит у журналі' } } });
   E.ok = 1; keepEx(); setDay(k, { [l]: { x: id, m: mins(k, l) + XM[E.k] } }); toast(`Роботу здано: ${sc}%`);
 }
+/* Перевірка стала точнішою: здані роботи, відповіді на які ще є на цьому пристрої, перераховуємо. Оцінка може лише зрости. */
+function regrade() {
+  let n = 0;
+  for (const l in EX_) { const E = EX_[l]; if (!E?.r) continue; if (!E.ok) { const a = E.r.filter(r => !deadTask(r)); if (a.length < E.r.length) { E.r = a; keepEx(); } continue; }
+    const R = recs(l).find(z => z.id === E.id); if (!R) continue; const s = {}, b = []; let w = 0, sum = 0;
+    for (const r of E.r) { const p = exPoint(E, r); if (p == null) continue; const k = secOf(r); (s[k] ||= [0, 0]); s[k][0] += p; s[k][1]++; if (p < 1) b.push(r); }
+    for (const k in s) { w += SEC[k][1]; sum += SEC[k][1] * s[k][0] / s[k][1]; } const sc = Math.round(100 * sum / (w || 1)), was = R.b || []; if (sc < R.sc || b.length >= was.length) continue;
+    const m = {}, rr = {}, left = new Set(wrongRules({ b }).map(z => z.k + '-' + z.n));
+    for (const r of was) { if (b.includes(r)) continue; const it = item(r), z = it?.rule && ruleOf(it.u, it.rule), k = z && z.k + '-' + z.n; if (!it) continue; if (SC[it.id] === 0 && !deadTask(r)) m[it.id] = 1; if (k && !left.has(k) && S.marks?.r?.[k] != null && S.marks.r[k] === S.marks.d?.[it.id]) rr[k] = null; }
+    patch('marks', { m, r: rr }); patch(R.doc, { x: { [R.id]: { sc, s, b } } }); const t = items('tests', 't').find(z => z.l === l && z.dt === R.d && z.n === 'Іспит у журналі'); if (t) patch('tests', { t: { [t.id]: { sc } } });
+    n++; toast(sc > R.sc ? `Контрольну перераховано: було ${R.sc}%, стало ${sc}%` : 'Контрольну перераховано'); }
+  if (n) later();
+}
 const wrongRules = R => { const o = {}; for (const r of R.b || []) { const it = item(r), z = it?.rule && ruleOf(it.u, it.rule); if (z) o[z.k + z.n] = z; } return Object.values(o); };
 function exRes(R, brief1) {
   const E = EX_[R.l]?.id === R.id ? EX_[R.l] : null, bad = (R.b || []).map(r => [r, item(r)]).filter(x => x[1]), rules = wrongRules(R);
   return `<div class="note"><b class="xsc">${R.sc}%</b><p>За шкільною шкалою ${grade(R.sc)} з 12. ${R.sc >= 75 ? 'Складено.' : R.k === 'r' ? 'Повтори слабкі правила в розділі «Помилки», завдання повернуться в картках.' : `Потрібно 75%. Перескладання з іншими завданнями відкриється ${fmt(add(R.d, 3))}.`}</p></div>
   <div>${Object.keys(SEC).filter(k => R.s?.[k]).map(k => `<div class="li"><span>${SEC[k][0]}</span><b>${String(R.s[k][0]).replace('.', ',')} з ${R.s[k][1]}</b></div>`).join('')}${R.l !== 'ec' && !R.s?.v ? '<div class="li"><span>Вимова</span><span class="mut">не перевірено</span></div>' : ''}</div>
   ${rules.length ? `<h4>Повтори ці правила</h4><div>${rules.map(r => lazy(`xr-${R.id}-${r.k}_${r.n}`, fx(r.z.h, r.u.lang), () => topic(r))).join('')}</div>` : ''}
-  ${bad.length ? `<h4>Де були помилки</h4><div>${bad.map(([r, it]) => { const a = E?.a[r], my = a == null ? '' : it.t && it.k !== 'g' ? it.t.o[a] : a.h ?? a, okA = it.t && it.k !== 'g' ? it.t.o[0] : it.sign ? it.w.b : it.a?.[0] || it.say; return `<div class="qz"><p>${it.q || 'Прочитай уголос'}</p><div class="fb"><p>${E ? `Твоя відповідь: ${my ? `<s>${fx(my, it.l)}</s>` : 'немає'}<br>` : ''}Правильно: <b>${fx(okA, it.l)}</b></p>${it.why || ''}${it.say && it.l !== 'ec' ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати правильно')}</div>` : ''}</div></div>`; }).join('')}</div>` : '<p>Жодної помилки.</p>'}`;
+  ${bad.length ? `<h4>Де були помилки</h4><div>${bad.map(([r, it]) => { const a = E?.a[r], my = a == null ? '' : it.t && it.k !== 'g' ? it.t.o[a] : a.h ?? a, okA = it.t && it.k !== 'g' ? it.t.o[0] : it.sign ? it.w.b : it.a?.[0] || it.say; return `<div class="qz"><p>${it.q || 'Прочитай уголос'}</p><div class="fb"><p>${E ? `Твоя відповідь: ${my ? `<s>${fx(my, it.l)}</s>` : 'немає'}<br>` : ''}Правильно: <b>${fx(okA, it.l)}</b></p>${it.why || ''}${it.say && it.l !== 'ec' ? `<div class="row">${sayBtn(it.say, it.l, 'Слухати правильно')}</div>` : ''}${my && 'wgf'.includes(it.k) ? `<button class="lk" id="xk-${r}" data-a="exok" data-v="${r}" data-l="${R.l}">Мій варіант теж правильний</button>` : ''}</div></div>`; }).join('')}</div>` : '<p>Жодної помилки.</p>'}`;
 }
 /* Домашнє в день контрольної: робота над помилками і текст, що поєднує теми. */
 function exHome(E, u) {
@@ -1902,6 +1932,7 @@ function badge() { const n = ready ? dueCards('all').length : 0; $('due').textCo
 function render() {
   const see = l => TL.includes(l); if (ready && !see(V.planL)) { V.planL = TL[0]; V.unit = V.mat = null; } if (V.lang !== 'all' && !see(V.lang)) V.lang = 'all'; if (V.ef && V.ef !== 'all' && !see(V.ef)) V.ef = 'all'; for (const i of ['cl', 'tl', 'el']) if (V.draft[i] && !see(V.draft[i])) { delete V.draft[i]; if (i === 'tl') delete V.draft.tv; }
   dirty = false; const id = document.activeElement?.id, el = document.activeElement, pos = el && 'selectionStart' in el ? (() => { try { return [el.selectionStart, el.selectionEnd]; } catch { } })() : null;
+  if (ready && !V.rg) { V.rg = 1; setTimeout(regrade); }
   hero(); badge(); const fv = V.focus ? vFocus() : V.ls && tab() === 'dict' ? lcard() : V.ds && tab() === 'dict' ? dcardv() : '', bar = topBar(), fh = fv && (bar && !V.ds && !V.ls ? `<div class="w upw">${bar}</div>` : '') + fv; $('focus').innerHTML = fh; $('ver').textContent = 'версія ' + BUILD; $('focus').hidden = !fh; document.documentElement.style.overflow = fh ? 'hidden' : ''; $('view').innerHTML = fh ? '' : (bar ? `<div class="upw">${bar}</div>` : '') + VIEWS[tab()]();
   document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab() ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   $('tip').hidden = true; cmSeek(); if (T_) { if (fh || tab() !== 'tutor') tstop(); else { $('t-log').scrollTop = 1e6; if (!mraf) mraf = requestAnimationFrame(lips); } }
@@ -1978,6 +2009,7 @@ const ACT = {
   talk: (v, b) => { const x = b.dataset.e, id = v.slice(3); if (v.startsWith('fr|')) return hark(v, b.dataset.l, true, t => { V.fr[id] = t; delete FB['fr' + id]; });
     const it = item(v); if (!x) return hark(v, it.l, false, a => heard(v, a)); const E = EX_[x], was = E.a[v]; if (was?.k >= 3 && !hr) return toast('Три спроби вже використано'); hark(v, it.l, false, a => { const p = spoken(a, it.say, it.l); E.a[v] = { ...(was && was.p > p.p ? was : { h: p.h, p: p.p }), k: (was?.k || 0) + 1 }; keepEx(); }); },
   auto: (v, b) => { const u = unit(b.dataset.u); if (V.fr[v] != null) return void autoCheck('fr' + v, V.fr[v], u, ''); flushAll(); autoCheck(v, work(b.dataset.l, v.slice(2)), u, b.dataset.g); },
+  exok: (v, b) => { const E = EX_[b.dataset.l]; (E.fx ||= {})[v] = 1; keepEx(); regrade(); },
   exa: (v, b) => { EX_[b.dataset.l].a[v] = +b.dataset.n; keepEx(); },
   exgo: l => { let E = exam(l); if (E?.done) return toast('Сьогодні контрольну вже написано. Нова буде завтра: після сну перевірка точніша.');
     if (!E) { const dm = doneMap(), a = COURSE[l].units.filter(u => LB[u.id] && dm[u.id]).sort((p, q) => dm[p.id] < dm[q.id] ? 1 : -1).slice(0, 4).map(u => u.id); E = EX_[l] = makeExam(l, { k: 't', u: a }, true); keepEx(); }

@@ -1,0 +1,397 @@
+# Виправлення речень: урок:номер|ще один правильний варіант|... Рядок «-урок:номер» прибирає завдання, відповідь на яке не можна вгадати.
+-en1:201
+-en11:500
+-en27:600
+-en31:200
+-en31:601
+-en32:101
+-en38:601
+-en39:301
+-en44:600
+-en45:100
+-en46:401
+-en49:500
+-en52:401
+-en54:301
+-en72:200
+-en72:300
+-pl45:400
+-pl48:101
+-pl48:401
+-pl51:100
+-pl58:300
+-pl60:601
+-pl61:501
+-pl64:600
+-pl70:100
+-pl71:100
+-pl72:500
+-pl76:101
+en2:102|I am working in a bank.
+en2:201|Look! It is raining now.
+en2:202|What are you going to do tonight?|What will you do tonight?
+en2:402|I think you are right.
+en2:501|I don't ever smoke.|I don't smoke.
+en3:100|As I opened the door, the cat ran out.
+en3:101|While I was cooking, the phone rang.
+en3:300|I go to bed at ten now.|I usually go to bed at ten.|I'm used to going to bed at ten now.
+en3:400|I lived in Odesa as a child.
+en3:401|She had long hair.
+en3:501|I used to live alone.
+en3:502|I played football as a child.
+en4:200|I finished two days ago.
+en4:201|I still haven't called her.
+en4:202|I just arrived.
+en4:301|I've been here three days.
+en4:400|I've been writing emails.|I wrote five emails.
+en4:401|She has studied since noon.
+en5:100|The phone! I'll get it.
+en5:101|She is going to call you.|She calls you.
+en5:102|It will probably not rain.|It isn't likely to rain.
+en5:200|Look at the sky! It is about to rain.
+en5:201|It's going to rain tomorrow.
+en5:202|I am visiting her.|I will visit her.
+en5:500|Prices will likely rise.|It is likely that prices will rise.
+en5:501|He will come.|He might come.
+en5:502|They will probably not agree.
+en7:102|Have you got to work on Saturday?
+en7:200|You ought to rest.
+en7:300|Yesterday I was finally able to repair it.
+en7:400|It can not be true!|It couldn't be true!
+en7:402|Maybe he is ill.|He might be ill.
+en7:500|She must have forgotten it.|She must have forgotten.
+en7:501|He couldn't have seen us.
+en7:502|You ought to have told me.
+en8:201|The door was opened with the key.
+en8:401|I had a mechanic repair my car.
+en8:402|I want to get my hair cut.
+en8:500|It is said that he is rich.
+en8:501|He is said to be rich.
+en9:202|If it rains tomorrow, we will stay in.
+en9:301|If I have time, I will come.
+en9:302|If I was you, I would wait.
+en9:400|If you don't call, I'll worry.
+en10:101|If he had studied, he would have passed.
+en10:301|I hope you will win.
+en10:401|I ought to have called you.
+en10:500|I'm sorry I was late.|I'm sorry that I was late.|I'm sorry for having been late.
+en10:502|I apologise.
+en12:101|He suggested that I go.|He suggested that I should go.|He suggested I go.
+en12:302|Before you eat, wash your hands.
+en12:502|They let me go.
+en13:202|He said that he had seen it two days earlier.|He told me that he had seen it two days before.|He said he had seen it two days before.
+en13:102|He said he was ill.|He said to me he was ill.
+en13:301|He told me that he was busy.|He said he was busy.
+en13:401|He asked whether I was tired.|He asked me if I was tired.
+en13:501|She denied that she knew him.
+en15:400|He gave me advice.|He gave me a piece of advice.
+en15:500|I have many friends.|I have lots of friends.
+en15:502|I have a little time.|I don't have much time.
+en16:100|The man that called was angry.
+en16:101|The film I saw was boring.|The film which I saw was boring.
+en16:200|The man that lives upstairs is a doctor.|The man living upstairs is a doctor.
+en16:201|The town I was born in is small.|The town in which I was born is small.
+en16:501|The man who is standing at the door is my boss.|The man who stood at the door is my boss.
+en17:200|Dear Peter,|Dear Mr Peter Smith,
+en17:202|Dear Manager,|Dear Sir or Madam,
+en18:100|This one is cheaper.|This is much cheaper.
+en18:101|He is taller than I am.|He is taller than I.
+en18:200|It's far better now.|It's a lot better now.
+en18:202|I'm two years older than she is.
+en18:500|It is different to my old job.
+en19:200|I paid for dinner.
+en19:201|He replied to my question.
+en19:400|the reason for the visit
+en20:301|I'm looking forward to it.
+en20:401|I raised two children.
+en21:401|How about we go out?
+en22:202|Despite the late hour, she called.|Despite being late, she called.|Though it was late, she called.|Even though it was late, she called.
+en22:300|Because of the rain, we stayed.|Since it was raining, we stayed.|As it was raining, we stayed.
+en22:302|Due to the storm, we lost our roof.
+en22:402|The hotel was dirty, but the food was great.
+en22:500|I came here in order to study.|I came here for study.
+en22:501|I turned off the radio in order not to disturb you.|I turned off the radio not to disturb you.
+en23:101|Her singing is beautiful.
+en23:401|I don't agree.|I do not agree.
+en25:102|I took out a bank loan.|I took a loan out from the bank.|I took out a loan from a bank.
+en25:200|He was sacked for stealing.
+en25:201|Please fill out this form.|Please fill this form in.|Please fill this form out.
+en25:300|They moved the match from Sunday to Saturday.|They brought forward the match from Sunday to Saturday.
+en25:401|Hi Tom, I have to put off our coffee.
+en25:500|Can I borrow some money from you?|Can I borrow some money?
+en26:201|Thank you, you're a too kind person.|Thank you, you're too kind.|Thank you, you're such a kind person.
+en26:402|Had I time, I would help.
+en26:501|All I need is sleep.
+en26:502|He told me.
+en28:102|We made big progress.|We made a lot of progress.|We made good progress.
+en28:301|I need two hours to write it.
+en28:302|He was part of the project.|He participated in the project.
+en30:102|She gave me useful information.|She gave me a useful piece of information.
+en30:200|Explain it to me, please.
+en30:302|There was a concert in the park yesterday.
+en30:401|I have been living here for five years.
+en30:500|This is a very current problem.|This is a very relevant problem.
+en30:602|I like this song very much.|I like this song a lot.
+en32:301|It is said that they are rich.|They say that they are rich.
+en60:501|I don't smoke. Nor do I.|I don't smoke. I don't either.
+en61:200|It's time to go.|It's time for us to go.|It's time we were going.
+en61:201|It's high time for you to learn.|It's high time you learnt.
+en61:400|I'd rather have tea than coffee.
+en61:500|He behaves as if he was the boss.
+en61:501|She looked as if she had seen a ghost a minute ago.|She looked as if she had seen a ghost a minute before.
+en61:600|Suppose you lose your passport.
+en61:601|If only I was rich!
+en35:400|On the wall a portrait hung.|On the wall was hanging a portrait.
+en35:600|I believed him.|I do believe him.
+en36:100|It was my aunt that taught me.
+en36:200|It is the parents that decide.
+en36:302|What he did was to call a lawyer.
+en36:401|All that I want is sleep.|What I want is sleep.
+en36:500|That's the reason why I called.
+en36:601|It is not money but trust which matters.
+en37:501|If you don't hurry, you'll be late.
+en37:500|If he had not helped, I would have failed.|But for him, I would have failed.
+en38:201|She might have left already.|She may already have left.
+en38:302|The results suggest sleeping more.
+en38:400|Prices will likely rise.|Prices will probably rise.
+en38:600|It could possibly be true.|It could perhaps be true.|It might be true.|It may be true.
+en39:100|The fast growth of the city|The quick growth of the city
+en39:101|The sharp price increase
+en62:101|They demanded that she should leave.
+en62:201|He demands that she should go.
+en62:300|It is essential that he should be told.|It is essential to tell him.
+en62:301|It is important that she should come on time.|It is important for her to come on time.
+en62:400|They insisted that he should not smoke.
+en62:401|We request that the plan should be changed.
+en62:500|I suggest that he go and that she go.|I suggest that he should go and that she should go.
+en63:101|She said she would come and she came.
+en63:401|He likes tea, and I do too.
+en63:500|This tea is better than that one.
+en63:601|Have you heard the news?|Did you hear the news?
+en64:100|the letter which was sent yesterday
+en64:400|When I read the letter, my hands shook.|While I was reading the letter, my hands shook.|As I was reading the letter, my hands shook.
+en64:401|As a child, I was taught to swim by my father.|When I was a child my father taught me to swim.
+en64:601|While I was waiting, I read.
+en65:101|It is likely that it will rain.
+en65:201|She couldn't have known.
+en65:300|I needn't cook.|I don't need to cook.|I don't have to cook.
+en65:301|I needn't have cooked.
+en65:400|You ought to have told me.
+en65:401|You ought to have told me!
+en65:600|I lived in Kyiv as a child.
+en66:201|The test was very hard.|The test was impossible.|The test was absolutely impossible.
+en66:400|I really like this song.
+en40:401|have an effect on prices
+en40:600|The author talks about pollution.|The author writes about pollution.|The author speaks about pollution.
+en40:601|She suggests that the law be changed.|She suggests that we change the law.
+en41:301|After the lunch, they wrote.|After lunch, they wrote.|Subsequent to the lunch, they wrote.
+en41:501|In order to ensure quality, we checked twice.
+en42:101|Prices rose.|Prices have been raised.
+en42:200|The bank cut its rates.|The bank reduced its rates.|The bank dropped its rates.
+en42:201|Prices fell.
+en47:100|Let's look at the details.|Let's go into the details.
+en47:201|He brought the problem up.
+en67:102|Although he was ill|Despite his illness|Despite the fact that he was ill
+en67:300|although it is expensive|albeit an expensive one
+en67:400|Tired though she was, she went on.|Although she was tired, she went on.
+en67:401|Strange though it may seem|As strange as it may seem
+en68:101|get around to calling
+en68:301|The plan has a downside: it is expensive.|The plan has a disadvantage: it is expensive.
+en69:101|a girl with blue eyes
+en69:601|This would allow us to save money.
+en70:601|He had a red bicycle.
+en71:301|Can I borrow ten euros?|Can I borrow ten euros from you?
+en48:201|Dear Prof. Lis,|Dear Prof Lis,
+en48:401|I would be grateful if you sent it.|I would be grateful if you would send it.
+en49:301|Let's move on to the solution.|Let's turn now to the solution.
+en51:601|Take a seat!|Sit down!
+en52:101|The government injected capital into the bank.
+en53:100|If it rains, stay inside.|In case of rain, stay inside.
+en53:401|The law prohibits people from smoking here.
+en54:100|My kids are at school today.
+en54:101|He is exhausted.|He is absolutely exhausted.|He is totally exhausted.|He is very tired.
+en55:301|twice as many students
+en56:201|It was late and we left.|As it was late, we left.|Because it was late, we left.
+en72:500|I wished I had called.
+en73:301|I would recommend that you open a desk.|I would recommend that we open a desk.
+en74:301|He looks like he is sad.|He seems sad.
+pl2:500|Ona jest z Ukrainy.
+pl2:300|To moja siostra.
+pl2:302|On jest studentem.
+pl3:501|Nie piję kawy.
+pl3:500|Ja się uczę polskiego.
+pl4:101|On jest studentem.
+pl5:301|Kupuję nowe telefony.
+pl6:502|Marek nie jest w domu.
+pl7:200|Uczę się polskiego.
+pl8:100|Idę do domu.|Jadę do domu.
+pl8:101|Mówię o filmach.
+pl8:400|Jestem w sklepie.
+pl8:501|Skręcić w lewą stronę
+pl8:502|Jak dojadę autobusem?
+pl9:100|Która godzina?
+pl9:402|Chcę do domu.
+pl9:501|Można palić tutaj?|Można tu palić?|Czy można tutaj palić?
+pl9:502|Czy mógłby pan powtórzyć?|Czy pani mogłaby powtórzyć?
+pl10:300|Chciałam kawę.|Chciałem kawy.
+pl10:302|Musiałem iść.
+pl10:401|Szedłem do domu.
+pl11:102|Kobiety pracują.
+pl11:202|Czy byli państwo w hotelu?|Czy wy byliście w hotelu?
+pl12:101|Już napisałem list, możesz go teraz wysłać.
+pl12:401|Jutro będę robić zakupy.|Jutro będę robił zakupy.
+pl12:500|Zacząłem to czytać.
+pl13:200|Będę pracował jutro.|Będę pracowała jutro.|Jutro będę pracować.|Jutro będę pracował.
+pl13:201|Ona będzie czytać.|On będzie czytał.
+pl13:302|Codziennie czytam gazetę.|Codziennie będę czytał gazetę.
+pl13:400|Będę mogła przyjść.|Mogę przyjść.
+pl13:401|Będę musiała pracować.|Muszę pracować.
+pl13:500|Jak wrócę jutro, zadzwonię.|Kiedy jutro wrócę, zadzwonię.
+pl13:502|Jeśli jutro będę miał czas, przyjdę.|Jeśli będę mieć jutro czas, przyjdę.
+pl14:101|Dzwonię do mojej mamy.
+pl14:102|Dziękuję za pomoc.|Dziękuję ci bardzo za pomoc.
+pl14:300|Nie przeszkadza mi to.|To mi nie przeszkadza.
+pl14:301|Daj mi wody.
+pl14:400|Ten film mi się podoba.|Mnie podoba się ten film.
+pl14:500|Zimno mi.|Mnie jest zimno.
+pl15:101|Do kina idę pieszo.|Idę pieszo do kina.
+pl19:302|Niech pan wchodzi.
+pl19:401|Otwórz na chwilę okno.
+pl19:200|Idziemy do parku!
+pl19:500|Głowa mnie boli.|Mnie boli głowa.
+pl20:100|Cieszę się bardzo.|Ja się bardzo cieszę.
+pl20:101|Mnie się podoba.|To mi się podoba.
+pl20:301|Kupiłem buty.
+pl20:400|Moja siostra mieszka w Łodzi.
+pl20:500|Smutno mi.|Jestem smutny.|Jestem smutna.
+pl21:101|Gdzie idziesz? Do sklepu.
+pl21:302|między sklepem i szkołą
+pl24:102|Dwaj panowie czekają.
+pl25:100|Ja zrobiłbym to.|Zrobiłabym to.|Ja bym to zrobił.|On zrobiłby to.
+pl25:101|Chciałybyśmy poczekać.
+pl25:102|Poszłabym do domu.
+pl25:200|Chętnie poszedłbym.|Chętnie bym poszła.
+pl25:202|Co zrobiłbyś?|Co byś zrobiła?
+pl25:400|Ty powinieneś odpocząć.|Powinnaś odpocząć.|On powinien odpocząć.
+pl25:401|Na twoim miejscu poszłabym do lekarza.|Na twoim miejscu ja poszedłbym do lekarza.
+pl25:501|Chcę, żebyś przyszła.
+pl26:200|Jeśli będę miał czas, przyjdę.|Gdybym miał czas, to przyszedłbym.
+pl26:202|Jeśli miałbym milion, kupiłbym dom.|Gdybym miał milion, to kupiłbym dom.
+pl26:301|Gdybym wiedział wczoraj, zadzwoniłbym.
+pl26:400|Przyjdę, chyba że zachoruję.
+pl27:401|Nie chcę kupować nowych telefonów.
+pl28:300|Używam internetu.
+pl28:301|Śmieją się z nich.
+pl28:500|Pracuję na cały etat.|Pracuję w pełnym wymiarze godzin.
+pl28:501|Zwolniłem się.|Zwolniono mnie.|Zwolniłam się.
+pl79:201|Nie ufam mu.
+pl79:500|Ja go widziałem wczoraj.|Wczoraj go widziałem.|Jego widziałem wczoraj.
+pl79:501|Daj mi to.
+pl80:200|Dziś jest piąty maja.
+pl81:100|Ona śpiewa ładnie.
+pl81:101|Dobrze mówisz.
+pl81:200|Źle się czuję.
+pl81:201|Zimno mi.|Mnie jest zimno.
+pl81:401|Im więcej ćwiczę, tym lepiej czuję się.
+pl81:601|zbyt dużo ludzi|zbyt wielu ludzi|za wielu ludzi
+pl84:200|wrócę za dwa dni
+pl84:300|Jadę do Krakowa na tydzień.
+pl84:301|Pisałem esej przez godzinę.|Pisałem esej godzinę.
+pl84:500|w każdym tygodniu ćwiczę|ćwiczę co tydzień|ćwiczę w każdym tygodniu
+pl84:600|Czekaj, aż wrócę.|Poczekaj, aż wrócę.
+pl84:601|Przed wyjściem zjedz.
+pl85:201|Ja powinienem zadzwonić.|Powinnam zadzwonić.
+pl85:300|Co ja mam robić?|Co robić?
+pl85:301|Kupię mleko.
+pl85:601|Na twoim miejscu poszłabym do lekarza.
+pl86:100|Proszę, panie Marku!
+pl86:300|Pan wie co?|Czy pan wie co?|Czy wie pan co?
+pl86:500|Czy pani mogłaby pomóc?|Czy mógłby pan pomóc?
+pl86:601|Chciałbym, żeby przyszedł technik.|Chciałabym, żeby technik przyszedł.
+pl29:101|Wpisz swoje imię w formularz.|Wpisz swoje imię do formularza.
+pl29:301|Podpiszę.|Ja podpiszę.
+pl30:101|Przyjadę jutro.|Jutro przyjeżdżam.
+pl30:302|Przeszłam ulicę.
+pl30:400|Wyszłam z domu.
+pl30:402|Zaraz wyjdę.
+pl30:500|Kuzyn przyjechał z Kanady.
+pl30:601|Każdego dnia przychodzi o ósmej.
+pl31:200|Poprosił, żebym zadzwoniła.
+pl31:201|Chcę, żebyś ty przyszła.|Chcę, żebyś przyszedł.
+pl31:500|Kazał, żebym czekał.
+pl31:501|Pozwoliła, żebym wyszedł.
+pl31:600|Według mnie to błąd.
+pl31:601|Podobno wyjechał.|On podobno wyjechał.
+pl32:500|Film opowiada o wojnach.
+pl32:501|Aktorzy mi się podobali.|Aktorzy podobali mi się.
+pl33:100|Trzeba, żebym zadzwonił.
+pl33:400|Jak się to pisze po polsku?|Jak to pisać po polsku?|Jak pisze się to po polsku?
+pl33:600|Lepiej nie pij tej wody.
+pl33:601|Nie ma sensu, żebyś czekał.|Czekać nie ma sensu.
+pl34:101|jakiś telefon dzwoni
+pl87:401|Wszystkie modele są drogie.
+pl35:101|Most będzie otwarty jutro.
+pl35:400|Mój dziadek zbudował dom.
+pl36:501|Film był ciekawy.
+pl36:600|Brak wody jest przyczyną.
+pl37:100|Zostaliśmy w domu, bo padało.|Skoro padało, zostaliśmy w domu.
+pl37:200|Nie przyszedłem, dlatego że byłem chory.|Byłem chory, więc nie przyszedłem.
+pl37:300|Padało, ale poszliśmy.|Chociaż padało, to poszliśmy.
+pl37:401|Z jednej strony tanio, z drugiej daleko.|Z jednej strony tanio, a z drugiej strony daleko.
+pl37:501|Im więcej pracuję, tym bardziej zmęczony jestem.
+pl37:502|Zarówno Anna jak Marek
+pl38:301|Mam doświadczenie ze sprzedażą.
+pl38:401|Znajomość języków jest moim atutem.|Mój atut to znajomość języków.
+pl39:201|Dwóch studentów zdało.
+pl39:601|Za godzinę do ciebie zadzwonię.
+pl40:100|Napisawszy list, płakała.
+pl40:300|Gdy czytałem książkę, zadzwonił telefon.|Kiedy czytałam książkę, zadzwonił telefon.
+pl40:301|Gdy byłem dzieckiem, mama czytała mi bajki.|Kiedy byłam dzieckiem, mama czytała mi bajki.
+pl42:100|Otworzono nową szkołę.
+pl42:400|Muzeum było otwarte.|Muzeum otwarto.
+pl42:401|Rad odkryła Curie.|Rad odkryto.
+pl42:500|Teraz buduje się tutaj szkołę.|Teraz budują tu szkołę.
+pl42:600|Sądzono, że Ziemia była płaska.
+pl43:401|Dziś mamy rozmowę z szefem.|Rozmawiamy dziś z szefem.
+pl44:301|w związku z podwyżkami
+pl44:600|Zamiast kupować kawę, robię ją sam w domu.
+pl45:301|Otworzyłem okno i teraz jest otwarte.
+pl45:501|Dużo zjadłem.|Zjadłem dużo.
+pl46:101|Myj zęby dwa razy na dzień.
+pl46:601|Niech pan siada.|Niech pan siądzie.
+pl47:100|Jeśli byłbym bogaty, to kupiłbym jacht.|Gdybym był bogaty, to kupiłbym jacht.
+pl47:101|Jak będę miał czas, przyjdę.|Gdybym miał czas, przyszedłbym.
+pl47:200|Gdybym wiedział wczoraj
+pl47:300|Ja nie kupiłbym tego.|Ja bym nie kupił tego.|Nie kupiłbym tego.
+pl47:600|Mało nie spadłem.|O mało co nie spadłem.
+pl47:601|Mało brakowało, a bym spadł.|Mało brakowało, żebym spadł.
+pl48:100|On podobno jest chory.|Podobno jest chory.
+pl48:400|Oskarżył go o kradzieże.
+pl49:200|Wczoraj przypadkiem spotkaliśmy się na ulicy.|Wczoraj spotkaliśmy się na ulicy przypadkiem.|Wczoraj przypadkiem się spotkaliśmy na ulicy.
+pl49:201|Ten film mi się podoba.|Mnie się podoba ten film.
+pl52:200|Trzymam kciuki za ciebie.
+pl54:200|Poproszę szklankę herbaty.|Poproszę kubek herbaty.
+pl54:301|Śmieją się z nas.
+pl55:101|Trzech studentów przyszło.|Trzej studenci przyszli.
+pl57:601|Stąd pojechaliśmy dalej.
+pl61:601|Ile to kosztuje pieniędzy?
+pl62:300|dwóch piłkarzy
+pl66:200|Uprasza się o zachowanie ciszy
+pl67:201|O ile Anna lubi góry, o tyle Jan morze.
+pl67:301|Pada, ale idę.
+pl67:400|Skoro padało, zostałem w domu.|Zostałem w domu, bo padało.
+pl67:401|Skoro już wiesz, czemu pytasz?|Jeśli wiesz, czemu pytasz?
+pl68:201|Musi wiedzieć.
+pl68:401|Wypadałoby, żeby zadzwonił.|Wypadałoby, żebym zadzwonił.
+pl88:200|Nie mogę dodzwonić się do lekarza.
+pl88:300|Dobrze się wyspałem.|Wyspałam się dobrze.
+pl89:501|Co, idziemy?
+pl90:201|Przyszło dwadzieścia jeden osób.
+pl90:500|Ola i ja pojedziemy.
+pl72:501|Publiczność śmiała się.
+pl73:100|Celem tego artykułu jest analiza.
+pl74:301|Pomija kwestię kosztów.
+pl92:400|dziś nie wiem|dzisiaj nie wiem|obecnie nie wiem
+pl93:500|Upoważniam brata, żeby odebrał paczkę.
+pl94:500|Bez pracy nie ma owoców.
+pl77:300|odnośnie do pytań
